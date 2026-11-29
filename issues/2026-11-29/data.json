@@ -1,0 +1,790 @@
+{
+ "date": "2026-11-29",
+ "weekday": "日",
+ "issue_no": 53,
+ "lede": "廣州車展第三天，BMW 全新 i3 長軸版把 Neue Klasse 的數位天使翼燈組帶進中國，Audi Q9、國產賓士 VLE 中國首秀，212 X03 以 X 形中網全球首發。設計專欄看 Omoda X 怎麼用機甲機器人的寬肩窄腰比例，重寫越野跨界車。",
+ "design_news": [
+  {
+   "id": "bmw-i3-lwb-cn",
+   "tag": "上市 · 廣州車展",
+   "date": "2026-11-27",
+   "brand": "BMW",
+   "title": "BMW 全新 i3 長軸版在中國上市：Neue Klasse 數位天使翼燈組首度落地三廂轎車",
+   "orig": "BMW launches all-new i3 in China: up to 1,028 km CLTC range, priced from 37,300 USD",
+   "summary": "BMW 11/27 在廣州車展上市全新 i3 長軸版，是 Neue Klasse 平台在中國的長軸三廂車，售價 24.99–31.99 萬元人民幣，2027 年 1 月交車。車長 4,864 mm、軸距拉長到 3,005 mm。",
+   "analysis": [
+    [
+     "Digital Angel Wing 燈組",
+     "把雙腎格柵與重新詮釋的經典四眼頭燈整合成一組數位燈號，輔助駕駛感測器也藏在車頭組件裡。"
+    ],
+    [
+     "短前懸＋溜背",
+     "側面維持 BMW 短前懸、長軸距比例，配上溜背車頂線與加寬葉子板，讓長軸版不顯笨重。"
+    ],
+    [
+     "L 形尾燈呼應",
+     "尾部橫向燈條從廠徽向外延伸成 L 形，呼應車頭 7 字形日行燈，前後燈號語彙一致。"
+    ],
+    [
+     "高對比座艙",
+     "內裝採高對比配色，17.9 吋無邊框中控屏搭配標配 43.3 吋全景抬頭顯示，提供 9 種車色。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（11/28）",
+     "https://carnewschina.com/2026/11/28/bmw-launches-all-new-i3-in-china-up-to-1028-km-cltc-range-priced-from-37300-usd/"
+    ],
+    [
+     "Interesting Engineering（11/28）",
+     "https://interestingengineering.com/transportation/bmw-rolls-out-a-new-i3-sedan-in-china"
+    ]
+   ],
+   "image": {
+    "file": "news-bmw-i3-lwb.jpg",
+    "alt": "綠色 BMW 全新 i3 長軸版在廣州車展展台上的前 3/4 視角",
+    "credit": "BMW (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/11/28/bmw-launches-all-new-i3-in-china-up-to-1028-km-cltc-range-priced-from-37300-usd/"
+   },
+   "more_images": [
+    {
+     "file": "news-bmw-i3-lwb-2.jpg",
+     "alt": "BMW i3 長軸版綠色車身側面",
+     "credit": "BMW (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/11/28/bmw-launches-all-new-i3-in-china-up-to-1028-km-cltc-range-priced-from-37300-usd/"
+    },
+    {
+     "file": "news-bmw-i3-lwb-3.jpg",
+     "alt": "BMW i3 長軸版座艙：淺色座椅與全景抬頭顯示",
+     "credit": "BMW (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/11/28/bmw-launches-all-new-i3-in-china-up-to-1028-km-cltc-range-priced-from-37300-usd/"
+    }
+   ]
+  },
+  {
+   "id": "audi-q9-cn",
+   "tag": "中國首秀 · 廣州車展",
+   "date": "2026-11-27",
+   "brand": "Audi 奧迪",
+   "title": "Audi Q9 中國首秀：品牌史上最大 SUV，直瀑格柵配第三代數位 OLED 尾燈",
+   "orig": "Audi Q9 debuts in China: 5.3-metre flagship SUV takes on BMW X7 and Mercedes-Benz GLS",
+   "summary": "一汽奧迪 11/27 在廣州車展讓 Q9 完成中國首秀。這台 7 月在海外首發的全尺寸旗艦 SUV 車長超過 5.3 公尺、軸距 3.14 公尺，是 Audi 首次使用「9」命名，明年第一季陸續到店。",
+   "analysis": [
+    [
+     "直瀑式大格柵",
+     "大面積直條格柵配鍍鉻細節，兩側是分離式 LED 頭燈，細長日行燈放在矩陣頭燈上方。"
+    ],
+    [
+     "數位 OLED 尾燈",
+     "尾部貫穿式燈條用第三代數位 OLED，可依駕駛情境顯示不同動態燈語。"
+    ],
+    [
+     "三屏座艙",
+     "儀表、中控與副駕各一塊螢幕，排檔移到轉向柱，讓出中央通道空間。"
+    ],
+    [
+     "九區調光天窗",
+     "全景天窗分九區獨立調光，高階版的車頂燈光還能和氛圍燈同步。"
+    ]
+   ],
+   "sources": [
+    [
+     "BitAuto Malaysia（11/27）",
+     "https://www.bitauto.my/en/news/audi-q9-makes-china-debut-at-auto-guangzhou-2026-53-metre-fl-1005692/"
+    ],
+    [
+     "每日經濟新聞（11/28）",
+     "https://www.nbd.com.cn/articles/2026-11-28/4661753.html"
+    ]
+   ],
+   "image": {
+    "file": "news-audi-q9-cn.jpg",
+    "alt": "黑色 Audi Q9 在廣州車展的前 3/4 視角，直條格柵與分離式頭燈",
+    "credit": "Audi (via BitAuto)",
+    "credit_url": "https://www.bitauto.my/en/news/audi-q9-makes-china-debut-at-auto-guangzhou-2026-53-metre-fl-1005692/"
+   },
+   "more_images": [
+    {
+     "file": "news-audi-q9-cn-2.jpg",
+     "alt": "Audi Q9 黑色車身側面",
+     "credit": "Audi (via BitAuto)",
+     "credit_url": "https://www.bitauto.my/en/news/audi-q9-makes-china-debut-at-auto-guangzhou-2026-53-metre-fl-1005692/"
+    },
+    {
+     "file": "news-audi-q9-cn-3.jpg",
+     "alt": "Audi Q9 三屏儀表板",
+     "credit": "Audi (via BitAuto)",
+     "credit_url": "https://www.bitauto.my/en/news/audi-q9-makes-china-debut-at-auto-guangzhou-2026-53-metre-fl-1005692/"
+    }
+   ]
+  },
+  {
+   "id": "mercedes-vle-cn",
+   "tag": "中國首秀 · 廣州車展",
+   "date": "2026-11-27",
+   "brand": "Mercedes-Benz 賓士",
+   "title": "國產 Mercedes-Benz VLE 首秀：風阻 0.25 的純電 MPV，加後輪轉向",
+   "orig": "China-made Mercedes-Benz VLE revealed with rear-wheel steering",
+   "summary": "福建賓士 11 月中開始量產的國產 VLE，11/27 在廣州車展首秀。外觀和歐洲版一致，800V 平台、Momenta 輔助駕駛，尚未公布售價與上市日期。",
+   "analysis": [
+    [
+     "大車低風阻",
+     "車身 5,310×2,000×1,922 mm、軸距 3,340 mm，風阻係數仍壓到 0.25 Cd。"
+    ],
+    [
+     "後輪轉向",
+     "配後輪轉向後迴轉半徑 5.45 公尺，和三門 Mini Cooper 相當。"
+    ],
+    [
+     "2+2+3 座艙",
+     "七座 2+2+3 配置，前兩排座椅標配通風、加熱、按摩，二排獨立座椅含無線充電與腿托。"
+    ],
+    [
+     "可開尾門玻璃",
+     "尾門上的玻璃可單獨開啟，方便放小物；還有 AMG Night 套件可選。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（11/27）",
+     "https://carnewschina.com/2026/11/27/china-made-mercedes-benz-vle-revealed-with-rear-wheel-steering/"
+    ]
+   ],
+   "image": {
+    "file": "news-mercedes-vle-cn.jpg",
+    "alt": "棕色國產 Mercedes-Benz VLE 前 3/4 視角",
+    "credit": "Mercedes-Benz (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/11/27/china-made-mercedes-benz-vle-revealed-with-rear-wheel-steering/"
+   },
+   "more_images": [
+    {
+     "file": "news-mercedes-vle-cn-2.jpg",
+     "alt": "Mercedes-Benz VLE 後 3/4 視角與直立尾燈",
+     "credit": "Mercedes-Benz (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/11/27/china-made-mercedes-benz-vle-revealed-with-rear-wheel-steering/"
+    },
+    {
+     "file": "news-mercedes-vle-cn-3.jpg",
+     "alt": "Mercedes-Benz VLE 前座與橫向螢幕",
+     "credit": "Mercedes-Benz (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/11/27/china-made-mercedes-benz-vle-revealed-with-rear-wheel-steering/"
+    }
+   ]
+  },
+  {
+   "id": "212-x03",
+   "tag": "全球首發 · 廣州車展",
+   "date": "2026-11-27",
+   "brand": "212（北汽）",
+   "title": "212 X03 全球首發：方盒子硬派加 X 形中網，品牌首款中大型 SUV",
+   "orig": "2026广州车展：212 X03正式亮相",
+   "summary": "北汽旗下 212 在廣州車展首發中大型 SUV X03，是品牌首款混動車，提供 2.3T 柴油與 2.0T 插混兩種動力，車長 5,095 mm、軸距 2,950 mm。",
+   "analysis": [
+    [
+     "X 形中網＋圓燈",
+     "延續家族方盒子造型，前臉用創新的 X 形中網，兩側保留經典圓形燈組。"
+    ],
+    [
+     "越野比例",
+     "粗壯前保桿與 33° 接近角、30° 離去角，車頂另配光達。"
+    ],
+    [
+     "小書包備胎",
+     "尾門掛經典外掛備胎罩，側面配電動踏板與新輪圈。"
+    ],
+    [
+     "暖色座艙",
+     "展車內裝用棕色皮革與寬幅螢幕，中控台延續方正線條。"
+    ]
+   ],
+   "sources": [
+    [
+     "鳳凰網汽車／易車（11/27）",
+     "https://auto.ifeng.com/c/8yP9xepUuuV"
+    ],
+    [
+     "China Car Index",
+     "https://chinacarindex.com/auto-shows/guangzhou-2026"
+    ]
+   ],
+   "image": {
+    "file": "news-212-x03.jpg",
+    "alt": "金黃色 212 X03 在廣州車展的前 3/4 視角，X 形中網與圓燈",
+    "credit": "212 (via 鳳凰網汽車)",
+    "credit_url": "https://auto.ifeng.com/c/8yP9xepUuuV"
+   },
+   "more_images": [
+    {
+     "file": "news-212-x03-2.jpg",
+     "alt": "212 X03 後 3/4 視角與外掛備胎",
+     "credit": "212 (via 鳳凰網汽車)",
+     "credit_url": "https://auto.ifeng.com/c/8yP9xepUuuV"
+    },
+    {
+     "file": "news-212-x03-3.jpg",
+     "alt": "212 X03 棕色皮革儀表板",
+     "credit": "212 (via 鳳凰網汽車)",
+     "credit_url": "https://auto.ifeng.com/c/8yP9xepUuuV"
+    }
+   ]
+  },
+  {
+   "id": "wey-v9x-ev",
+   "tag": "開放預訂 · 廣州車展",
+   "date": "2026-11-27",
+   "brand": "WEY 魏牌",
+   "title": "魏牌 V9X EV 開放預訂：品牌首款純電旗艦，雙色車身配貫穿燈帶",
+   "orig": "Wey Unveils Three Models at Guangzhou Auto Show: Pure Electric Flagship Opens for Reservation",
+   "summary": "長城魏牌在廣州車展展出 V9X EV、第二代藍山與高山 8 HEV。V9X EV 是品牌首款純電旗艦，已開放預訂，12 月與 V8X EV 一起上市。",
+   "analysis": [
+    [
+     "雙色車身",
+     "展車黑色車身配淺色車頂與 D 柱，頭燈之上一道細長貫穿燈帶勾出車頭。"
+    ],
+    [
+     "900V 快充",
+     "900V 平台與 6C 超充，官方稱充電 5 分鐘可補約 260 公里。"
+    ],
+    [
+     "一體化全景屏",
+     "座艙導入一體化全景智慧屏，二排是雙零重力座椅並配雙開冰箱。"
+    ]
+   ],
+   "sources": [
+    [
+     "42HOW（11/27）",
+     "https://en.42how.com/auto/article/wey-v9x-ev-lanshan-gaoshan-8-hev"
+    ]
+   ],
+   "image": {
+    "file": "news-wey-v9x-ev.jpg",
+    "alt": "黑色魏牌 V9X EV 在廣州車展的前 3/4 視角，車牌標示 V9X",
+    "credit": "WEY (via 42HOW)",
+    "credit_url": "https://en.42how.com/auto/article/wey-v9x-ev-lanshan-gaoshan-8-hev"
+   }
+  },
+  {
+   "id": "toyota-camry-jp",
+   "tag": "日本上市預告",
+   "date": "2026-11-25",
+   "brand": "Toyota 豐田",
+   "title": "新款 Camry 12/23 在日本上市：鎚頭車頭的油電轎車回歸日本",
+   "orig": "Launch of the New Camry in Japan",
+   "summary": "Toyota 11/25 宣布新款 Camry 將於 12 月 23 日在日本上市，官方新聞室同步釋出外觀、內裝與 GT-S Concept 圖片。",
+   "analysis": [
+    [
+     "鎚頭車頭",
+     "官方主視覺是灰色車身與 C 形日行燈，延續 Toyota 鎚頭（hammerhead）車頭語彙。"
+    ],
+    [
+     "低伏轎車比例",
+     "側面車頂線平順下滑，維持四門轎車低矮修長的比例。"
+    ],
+    [
+     "雙色內裝",
+     "官方圖庫同時提供黑色與淺色兩種內裝配色。"
+    ]
+   ],
+   "sources": [
+    [
+     "Toyota Global Newsroom（11/25）",
+     "https://global.toyota/en/newsroom/toyota/44987481.html"
+    ]
+   ],
+   "image": {
+    "file": "news-toyota-camry-jp.jpg",
+    "alt": "灰色新款 Toyota Camry 側前方官方主視覺",
+    "credit": "Toyota",
+    "credit_url": "https://global.toyota/en/newsroom/toyota/44987481.html"
+   }
+  },
+  {
+   "id": "innova-hycross-2026",
+   "tag": "新車上市 · 印度",
+   "date": "2026-11-25",
+   "brand": "Toyota 豐田",
+   "title": "印度新 Innova HyCross 上市：菱格立體下格柵，印度首款彈性燃料油電車",
+   "orig": "Toyota Kirloskar Motor Launches the All-New Innova HyCross",
+   "summary": "豐田印度 11/25 推出新 Innova HyCross，是印度首款可用 E20 到 E85 汽油的彈性燃料油電車，起價 199.9 萬盧比，11/26 開放預訂。",
+   "analysis": [
+    [
+     "新前臉",
+     "新保桿與格柵，雙層 LED 日行燈整合在上格柵，下格柵改成立體造型並整合霧燈框。"
+    ],
+    [
+     "雙層尾燈",
+     "後方同樣換成雙層組合尾燈，前後燈號一致。"
+    ],
+    [
+     "深栗色內裝",
+     "絎縫 Dark Chestnut 人造皮椅、軟質儀表板與銀色、鋼琴黑飾條，加間接藍色氛圍燈。"
+    ]
+   ],
+   "sources": [
+    [
+     "Toyota Kirloskar Motor 新聞稿（11/25）",
+     "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html"
+    ]
+   ],
+   "image": {
+    "file": "news-innova-hycross.jpg",
+    "alt": "黑色新 Innova HyCross 車頭特寫：菱格立體格柵與雙層日行燈",
+    "credit": "Toyota Kirloskar Motor",
+    "credit_url": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html"
+   }
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "ad-omoda-x-off-roading-robot",
+   "source": "Auto&Design",
+   "credit": "Auto&Design",
+   "kind": "analysis",
+   "column": "Auto&Design",
+   "date": "2026-11-06",
+   "url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/",
+   "paywalled": false,
+   "orig": "OMODA X, OFF-ROADING ROBOT",
+   "design_tag": "造型手法",
+   "title": "Omoda X 的「超級機甲」：用機器人比例重寫越野跨界車",
+   "points": [
+    "比例取自機甲機器人：寬肩窄腰加寬輪距，讓 4.95 米車身穩重又不笨重。",
+    "刻意避開傳統硬派越野的厚重感，用銳利幾何輪廓與實心面做出運動感。",
+    "燈光被當成「開機」動作：頭燈點亮像機甲啟動，尾燈取材閃電的瞬間能量。",
+    "內裝延伸同主題，雙翼儀表板與 X 形懸浮中控，常用功能仍保留實體鍵。"
+   ],
+   "image": {
+    "file": "col-omoda-x-main.jpg",
+    "alt": "Omoda X 前 3/4 視角，橘紅光線下的方正車身",
+    "credit": "Omoda (via Auto&Design)",
+    "credit_url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/"
+   },
+   "more_images": [
+    {
+     "file": "col-omoda-x-front.jpg",
+     "alt": "Omoda X 正面，貫穿式燈帶與方正車頭",
+     "credit": "Omoda (via Auto&Design)",
+     "credit_url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/"
+    },
+    {
+     "file": "col-omoda-x-side.jpg",
+     "alt": "Omoda X 側面輪廓",
+     "credit": "Omoda (via Auto&Design)",
+     "credit_url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/"
+    }
+   ],
+   "sources": [
+    [
+     "Auto&Design（11/06）",
+     "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/"
+    ]
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景：一個家族、三種機甲",
+      "p": [
+       "Mecha（機甲）是新一代 Omoda 家族共用的設計語言，靈感來自未來科技、機甲文化與機械美學，但每台車的詮釋不同。Omoda 4 走年輕、數位感的 Cyber Mecha；10 月 20 日全球首發的 Omoda X 則被定位為 Super Mecha，品牌形容它更成熟、更有力量、更未來。",
+       "X 在家族中負責越野跨界的角色，車長 4,954 mm，落在品牌 4.2–5.2 米產品線的上段，因此造型要同時撐起尺寸感與越野感。"
+      ]
+     },
+     {
+      "h": "造型手法：機器人的寬肩窄腰",
+      "p": [
+       "比例直接借自機甲機器人：寬肩、窄腰，再加上寬輪距。車身用銳利的幾何輪廓、實心的面與雕刻感線條，營造穩固的姿態。",
+       "Omoda 說目標是在肌肉感與運動感之間取得平衡，避免傳統極限越野車那種過度厚重的外觀。車身細節參考未來感機甲飛行器，用分層的結構線與轉折去傳達「機械張力」。"
+      ]
+     },
+     {
+      "h": "燈光：把點亮當成開機",
+      "p": [
+       "品牌招牌燈組讓車頭一眼可辨，點亮時被設計成像機甲機器人「甦醒」的瞬間。",
+       "尾部的 Signature Lightning 尾燈則取材閃電瞬間釋放的能量，用銳利線條與動態燈效呼應前臉。Omoda 也提到，從最初草圖到工程整合，設計團隊一直在科幻美學與量產要求之間找平衡。"
+      ]
+     },
+     {
+      "h": "內裝：機甲星艦座艙",
+      "p": [
+       "內裝主題叫 Mecha Starship Cockpit，拆成三個原則：Wild Mecha（機械強悍感＋未來元素）、Geometric（銳角與分層面）、Functional（直覺操作）。",
+       "雙翼式儀表板讓左右對稱，中央控制區像戰機座艙；X 形懸浮中控台從扶手一路往前伸到儀表板。10.25 吋儀表與 13.2 吋中控之外，最常用的功能保留實體按鍵與旋鈕，減少行車時翻選單。"
+      ]
+     },
+     {
+      "h": "重點收穫",
+      "p": [
+       "這篇的價值在於看一個品牌怎麼把同一套「機甲」語彙分級：同樣的關鍵字，用比例、面處理和燈光動作的強弱，做出年輕版與成熟越野版的差異。",
+       "對設計師而言，「寬肩窄腰＋寬輪距」是讓大尺寸跨界車看起來不臃腫的直接手法；而把燈光點亮設計成角色的動作，則是讓品牌識別從靜態造型延伸到互動體驗。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-omoda-x-front.jpg",
+      "alt": "Omoda X 正面：貫穿燈帶與方正車頭",
+      "credit": "Omoda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/",
+      "section": 0
+     },
+     {
+      "file": "col-omoda-x-side.jpg",
+      "alt": "Omoda X 側面：寬輪拱與分層車身線",
+      "credit": "Omoda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/",
+      "section": 1
+     },
+     {
+      "file": "col-omoda-x-rear.jpg",
+      "alt": "Omoda X 後 3/4：閃電主題尾燈",
+      "credit": "Omoda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/",
+      "section": 2
+     },
+     {
+      "file": "col-omoda-x-main.jpg",
+      "alt": "Omoda X 前 3/4：機甲比例的方正姿態",
+      "credit": "Omoda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/11/omoda-x-off-roading-robot/",
+      "section": 4
+     }
+    ]
+   }
+  }
+ ],
+ "design_fallback": {
+  "reason": "今天候選中沒有設計師專訪或草圖、製程類文章；Auto&Design 的 Omoda X 雖有完整造型手法解析，但內容多根據品牌說明，屬次好選擇。"
+ },
+ "cmf": [
+  {
+   "id": "cmf-car-porsche-gt1-tribute-cabin",
+   "kind": "car",
+   "car": "Porsche 911 GT3 Tribute to 911 GT1",
+   "tag": "一車一式 · 手繪塗裝",
+   "title": "911 GT3 致敬 GT1：手繪三色塗裝與紅色座艙",
+   "points": [
+    "Sonderwunsch 歷時 1.5 年打造的唯一一台，致敬 1996 年在珠海奪冠的 911 GT1。",
+    "塗裝用 Club Blue、Jebsen Blue 與 Guards Red 手工噴繪，重新詮釋而非照抄當年彩繪。",
+    "後窗換成白色碳纖維蓋板，印金黑平行四邊形紋，尾翼側板刻上珠海賽道線形。",
+    "內裝紅色細節呼應 GT1 原車，儀表飾板與腳踏墊皮革嵌片印上「Tribute to 911 GT1」字樣。"
+   ],
+   "sources": [
+    [
+     "Porsche Newsroom（11/25）",
+     "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+    ]
+   ],
+   "image": {
+    "file": "cmf-car-porsche-gt1-tribute-cabin.jpg",
+    "alt": "911 GT3 Tribute to 911 GT1 座艙：紅黑賽車桶椅與紅色細節",
+    "credit": "Porsche (via Porsche Newsroom)",
+    "credit_url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-porsche-gt1-tribute-cabin-2.jpg",
+     "alt": "技師手工處理車身上的藍紅塗裝與 Mobil 1 字樣",
+     "credit": "Porsche (via Porsche Newsroom)",
+     "credit_url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+    },
+    {
+     "file": "cmf-car-porsche-gt1-tribute-cabin-3.jpg",
+     "alt": "戴白手套的技師安裝紅色門檻與座椅細節",
+     "credit": "Porsche (via Porsche Newsroom)",
+     "credit_url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+    }
+   ],
+   "deep": true
+  },
+  {
+   "id": "cmf-paint-bmw7-dual-texture",
+   "kind": "paint",
+   "car": "BMW 7 系個性化定製",
+   "tag": "車漆工藝 · 廣州車展",
+   "title": "BMW 7 系雙質感塗裝：同一色上亮下霧，以腰線分界",
+   "points": [
+    "全新 7 系個性化定製雙質感塗裝在中國首秀，同一車身同時呈現高光與霧面兩種質感。",
+    "展車丹泉石藍上半部是高光金屬漆、下半部為霧面漆，中間以腰線分隔，腰線同時是設計線與質感分界。",
+    "工序是機器先噴下半部，技師手工遮蔽後再手噴上半部並上亮光清漆；研發逾兩年半，每台約 75 小時。",
+    "金沙紅玉金屬漆與專屬 Fiona Red 皮革配色由 BMW 上海設計中心聯合開發。"
+   ],
+   "sources": [
+    [
+     "新浪汽車（11/27）",
+     "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaenea7904286.shtml"
+    ]
+   ],
+   "image": {
+    "file": "cmf-paint-bmw7-dual-texture.jpg",
+    "alt": "BMW 7 系丹泉石藍雙質感塗裝特寫：上方高光、下方霧面",
+    "credit": "BMW (via 新浪汽車)",
+    "credit_url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaenea7904286.shtml"
+   },
+   "more_images": [
+    {
+     "file": "cmf-paint-bmw7-dual-texture-2.jpg",
+     "alt": "BMW 7 系車門與後照鏡，可見腰線分隔亮面與霧面",
+     "credit": "BMW (via 新浪汽車)",
+     "credit_url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaenea7904286.shtml"
+    },
+    {
+     "file": "cmf-paint-bmw7-dual-texture-3.jpg",
+     "alt": "BMW 個性化定製展區的車漆色板牆",
+     "credit": "BMW (via 新浪汽車)",
+     "credit_url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaenea7904286.shtml"
+    }
+   ]
+  },
+  {
+   "id": "cmf-mat-polestar-flax-composite",
+   "kind": "material",
+   "car": "Polestar 亞麻纖維複材",
+   "tag": "永續內飾 · 歐洲",
+   "title": "Polestar 亞麻纖維複材：比塑膠輕 40%，想取代碳纖維",
+   "points": [
+    "天然亞麻纖維複材比塑膠輕 40%、化石原料少用 50%，目前用在門板與椅背飾板等非結構件。",
+    "做法是把編織亞麻片與聚丙烯黏合；回收時可燒掉亞麻、回收聚丙烯再做新飾板。",
+    "CMF 專家 Komal Singh 說它斷裂方式與碳纖維不同，碰撞測試還過不了外板，但 Polestar 5 的整個內行李廂已採用。",
+    "Polestar 4 另有單一材質門飾板，結構與填充同一種塑膠，可整片拆下直接回收。"
+   ],
+   "sources": [
+    [
+     "CAR magazine（11/27）",
+     "https://www.carmagazine.co.uk/car-news/industry-news/polestar/sustainable-engineering/"
+    ]
+   ],
+   "image": {
+    "file": "cmf-mat-polestar-flax.jpg",
+    "alt": "Polestar 亞麻纖維飾板樣品：米色與深灰織紋面板，中間是亞麻纖維罐",
+    "credit": "Polestar (via CAR magazine)",
+    "credit_url": "https://www.carmagazine.co.uk/car-news/industry-news/polestar/sustainable-engineering/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-mat-polestar-flax-2.jpg",
+     "alt": "Polestar 5 椅背飾板上的亞麻纖維紋理",
+     "credit": "Polestar (via CAR magazine)",
+     "credit_url": "https://www.carmagazine.co.uk/car-news/industry-news/polestar/sustainable-engineering/"
+    },
+    {
+     "file": "cmf-mat-polestar-flax-3.jpg",
+     "alt": "Polestar 4 單一材質可回收門飾板",
+     "credit": "Polestar (via CAR magazine)",
+     "credit_url": "https://www.carmagazine.co.uk/car-news/industry-news/polestar/sustainable-engineering/"
+    }
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-android-auto-182-side-rail",
+   "kind": "case",
+   "brand": "Google Android Auto",
+   "tag": "介面與 HMI",
+   "title": "Android Auto 18.2：寬螢幕導覽列移到左側",
+   "date": "2026-11-25",
+   "points": [
+    "Android Auto 18.2 透過 Google Play 推送，唯一明顯的前台變化是針對寬螢幕車機。",
+    "原本放在畫面上方的導覽按鈕改成直立欄，移到螢幕左側，更靠近駕駛。",
+    "目的是避免駕駛在寬螢幕上要往右傾身才點得到較遠的選項。",
+    "音樂封面與歌名等資訊改為橫跨整個介面，縮圖也變大。"
+   ],
+   "image": {
+    "file": "hmi-android-auto-182-side-rail.jpg",
+    "alt": "寬螢幕車機上的 Android Auto 介面，左側直立導覽列與分割畫面",
+    "credit": "Google (via autoevolution)",
+    "credit_url": "https://www.autoevolution.com/news/android-auto-182-starts-rolling-out-with-a-big-navigation-change-for-wide-screens-278950.html"
+   },
+   "sources": [
+    [
+     "autoevolution（11/25）",
+     "https://www.autoevolution.com/news/android-auto-182-starts-rolling-out-with-a-big-navigation-change-for-wide-screens-278950.html"
+    ]
+   ],
+   "deep": true
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "關稅 · 美國",
+   "date": "2026-11-27",
+   "title": "美國擬依 301 條款對 14 個經濟體加關稅，汽車供應鏈成本承壓",
+   "summary": "美國貿易代表署提出新一輪 301 條款關稅提案，點名中國、歐盟與多個東南亞經濟體，並特別指出中國與歐盟的汽車產業，以及中國的電池、半導體、鋼鋁產能。提案預計明年生效；除中國外，已受 232 條款課稅的車輛與零件不會重複課徵，但其他製造投入可能墊高美國本地生產成本，也讓車廠把供應鏈移往泰國、馬來西亞、印尼的策略更複雜。",
+   "sources": [
+    [
+     "Automotive Logistics（11/27）",
+     "https://www.automotivelogistics.media/news/us-tariff-proposals-threaten-further-disruption-to-automotive-supply-chains/2776159"
+    ],
+    [
+     "The Clairmont Automotive Report（11/28）",
+     "https://report.clairmont.info/2026/11/28/two-tariff-notices-one-proposed-one-procedural/"
+    ]
+   ]
+  },
+  {
+   "tag": "產能 · 日本／中國",
+   "date": "2026-11-27",
+   "title": "日產研議 2027 下半年起從中國進口插混車到日本",
+   "summary": "共同社引述消息人士指出，日產正研究從 2027 財年下半年起，把中國合資廠生產的 NV200 商用車與 Terrano 插電混動版運回日本銷售；日產目前在日本沒有插混車。日產 10 月在中國銷量年減 67.1%，希望利用中國產線閒置產能，每年從中國出口約 20 萬輛到約 70 國。",
+   "sources": [
+    [
+     "The Mainichi／Kyodo（11/27）",
+     "https://mainichi.jp/english/articles/20261127/p2g/00m/0bu/012000c"
+    ],
+    [
+     "Nissan 10 月產銷數據",
+     "https://global.nissannews.com/en/releases/nissan-production-sales-exports-oct-2026"
+    ]
+   ]
+  },
+  {
+   "tag": "人事 · 韓國",
+   "date": "2026-11-26",
+   "title": "現代汽車集團人事：Munoz、宋虎聲續任現代與起亞 CEO",
+   "summary": "現代汽車集團年度人事留任現代汽車 CEO José Muñoz 與起亞 CEO 宋虎聲，以穩定領導層應對市場逆風。現代汽車第三季出現六年來首次營收季減，起亞雖創第三季營收紀錄、營業利益年增 24.3%，但營益率較前一季降 2.2 個百分點至 5.8%；兩人任務包括守住韓國市場、擴大美歐油電車供應。",
+   "sources": [
+    [
+     "The Korea Herald（11/26）",
+     "https://www.koreaherald.com/article/10950649"
+    ]
+   ]
+  },
+  {
+   "tag": "銷量 · 中國",
+   "date": "2026-11-27",
+   "title": "蔚來螢火蟲累計交付突破 10 萬輛，11 月可望首度單月破萬",
+   "summary": "蔚來旗下小車品牌螢火蟲在廣州車展開幕日宣布累計交付達 10 萬輛，距 10/16 的第 9 萬輛只隔 42 天，距 2025 年 4 月首批交付約 19 個月。螢火蟲 10 月交付 7,738 輛創新高，占蔚來公司交付的 22.6%，品牌預期 11 月交付將首度超過 1 萬輛。",
+   "sources": [
+    [
+     "CnEVPost（11/27）",
+     "https://cnevpost.com/2026/11/27/nio-firefly-reaches-100000-cumulative-deliveries/"
+    ]
+   ]
+  },
+  {
+   "tag": "零組件 · 中國",
+   "date": "2026-11-27",
+   "title": "偉世通與欣銳合資廠攜手英飛凌，開發 GaN 單級車載充電器",
+   "summary": "偉世通與深圳欣銳科技的合資公司 VSPE 宣布與英飛凌合作，用英飛凌氮化鎵單晶片雙向開關開發單級車載充電器（OBC）。單級架構省去傳統兩級式的大容量電容，可縮小體積、降低成本，支援 22 kW 三相與 19.2 kW 單相交流充電，並具備 V2X 雙向充放電。",
+   "sources": [
+    [
+     "新電子（11/27）",
+     "https://www.mem.com.tw/%e5%81%89%e4%b8%96%e9%80%9a%e5%90%88%e8%b3%87%e5%bb%a0%e6%94%9c%e8%8b%b1%e9%a3%9b%e5%87%8c%e3%80%80%e9%96%8b%e7%99%bcgan-bds%e5%96%ae%e7%b4%9a%e8%bb%8a%e8%bc%89%e5%85%85%e9%9b%bb%e5%99%a8/"
+    ]
+   ]
+  },
+  {
+   "tag": "電池循環 · 台灣",
+   "date": "2026-11-27",
+   "title": "格斯科技與東海大學聯盟、鋰電池資源協會簽 MOU，推電動車電池回收",
+   "summary": "東海大學淨零碳技術與服務聯盟（ZCTSA）、台灣鋰電池資源產業協會與格斯科技 11/25 簽署合作備忘錄，在電動車與儲能電池的回收、降規再利用上合作。格斯將在東海智慧碳中和園區設置儲能機櫃結合太陽光電做長期監控；同日也舉辦電巴動力電池退役與回收研討會。",
+   "sources": [
+    [
+     "經濟日報（11/27）",
+     "https://money.udn.com/money/story/5723/9905055"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Livery",
+  "zh": "賽車塗裝（Livery）",
+  "body": "Livery 原本指制服或家徽，在汽車上是指車身上整套具識別性的彩繪：顏色、線條、號碼與贊助商標組成的圖像，讓車在賽道上遠遠就認得出來。好的 livery 會順著車身的面與線走，用斜向色帶強調速度感，而不是把圖案平貼上去。今天色彩與材質的 911 GT3 Tribute to 911 GT1，就把 1996 年珠海奪冠 GT1 的藍紅彩繪重新詮釋到新一代 911 上，用 Club Blue、Jebsen Blue 和 Guards Red 手工噴繪出流動的色帶。",
+  "source": [
+   [
+    "Wikipedia：Livery",
+    "https://en.wikipedia.org/wiki/Livery"
+   ],
+   [
+    "Porsche Newsroom：911 GT3 Tribute to 911 GT1",
+    "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Graphite, Club Blue & Guards Red",
+   "zh": "石墨灰、賽道藍配衛紅：致敬賽車塗裝的座艙示意",
+   "intro": "每日一組內裝配色示例：上儀表板用沉穩的石墨灰，飾條借 Porsche Club Blue 的藍，門板嵌飾換成 Guards Red 紅，縫線用白色呼應 GT1 彩繪的白底，扶手換成 Innova 深栗色。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 軟質",
+     "Graphite 石墨灰（示意）",
+     "#33363B",
+     false,
+     "ip-upper"
+    ],
+    [
+     "儀表板飾條 · 烤漆",
+     "Club Blue 賽道藍（示意）",
+     "#2C5AA0",
+     false,
+     "ip-decor",
+     {
+      "src": "Porsche 911 GT3 Tribute to 911 GT1",
+      "url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+     }
+    ],
+    [
+     "門板嵌飾 · 皮革",
+     "Guards Red 衛紅（示意）",
+     "#B8202E",
+     false,
+     "door-insert",
+     {
+      "src": "Porsche 911 GT3 Tribute to 911 GT1",
+      "url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+     }
+    ],
+    [
+     "門扶手 · 人造皮",
+     "Dark Chestnut 深栗（示意）",
+     "#5A3A2C",
+     false,
+     "armrest",
+     {
+      "src": "Toyota Innova HyCross",
+      "url": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html"
+     }
+    ],
+    [
+     "縫線",
+     "Racing White 白縫線（示意）",
+     "#ECEBE6",
+     false,
+     "stitch"
+    ],
+    [
+     "下門板 · 深色",
+     "Charcoal 炭灰（示意）",
+     "#26282B",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "Porsche Newsroom：Club Blue、Jebsen Blue、Guards Red",
+     "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html"
+    ],
+    [
+     "Toyota Kirloskar：Dark Chestnut 人造皮",
+     "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html"
+    ]
+   ],
+   "mood": "racing heritage bold",
+   "mood_text": "石墨灰撐住整體，藍紅兩色像賽車彩繪一樣在飾條與門板跳出來，深栗扶手讓手碰到的地方多一點溫度。",
+   "vars": {
+    "headliner": "dark",
+    "seat": "#33363B",
+    "seat-bolster": "#26282B",
+    "seat-center": "#B8202E",
+    "console": "#2B2D31",
+    "console-arm": "#5A3A2C",
+    "steering": "#26282B",
+    "ip-lower": "#2B2D31",
+    "accent-pod": "#2C5AA0",
+    "accent-pod2": "#B8202E"
+   }
+  }
+ }
+}

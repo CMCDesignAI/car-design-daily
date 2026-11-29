@@ -1,0 +1,12 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" fill="none" stroke="currentColor" stroke-width="2" font-family="sans-serif">
+  <path d="M60 190 L60 160 Q70 140 120 132 L230 120 Q290 82 360 80 L440 84 Q500 96 545 128 L585 140 Q600 150 598 190 Z"/>
+  <circle cx="160" cy="192" r="34"/><circle cx="500" cy="192" r="34"/>
+  <path d="M250 118 Q300 92 360 90 L430 94 Q470 104 500 126 Z"/>
+  <path d="M130 172 L300 110 L340 110 L170 176 Z" fill="#2C5AA0" fill-opacity=".55"/>
+  <path d="M190 178 L360 112 L392 112 L222 180 Z" fill="#B8202E" fill-opacity=".55"/>
+  <path d="M250 180 L420 116 L440 118 L272 182 Z" fill="#6A8FD0" fill-opacity=".5"/>
+  <text x="300" y="240" font-size="15" stroke="none" fill="currentColor" text-anchor="middle">斜向色帶順著車身面走＝有速度感的 livery</text>
+  <text x="120" y="60" font-size="14" stroke="none" fill="currentColor">色帶 1：Club Blue</text>
+  <text x="360" y="50" font-size="14" stroke="none" fill="currentColor">色帶 2：Guards Red</text>
+  <path d="M190 64 L230 140" stroke-dasharray="4 4"/><path d="M420 56 L340 118" stroke-dasharray="4 4"/>
+</svg>

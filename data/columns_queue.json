@@ -4512,7 +4512,9 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/10/2026110502_HyundaiTucson.jpg?x11123",
       "excerpt": "Between the expressive force of “Art of Steel” and the welcoming ethos of “Art of Comfort”, the Korean C‑SUV redefines the balance between outdoor capability and everyday practicality. In today’s car design landscape, forging an authentic formal identity demands a constant dialogue between surfaces and function. With the new Tucson, Hyundai develops its stylistic language, channelling an adventurous spirit without compromising day‑to‑day usability. Functionality oriented This is not mere cosmetic tweaking, but the synthesis of a dual vision: a body that proclaims the solidity of steel, and a c",
       "added": "2026-11-06",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ad-jeep-design-cambiare-senza-tradire": {
       "id": "ad-jeep-design-cambiare-senza-tradire",
@@ -4527,7 +4529,9 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/10/2026110502_JeepDesign.jpg?x11123",
       "excerpt": "We meet him at the Design Centre in Turin, just after an online meeting has just finished with his American colleagues. The dialogue between Turin and Auburn Hills is now one of the central elements of Jeep’s global design organisation: a continuous exchange of projects, ideas, and interpretations about the future of the brand, which this year received the Car Design Award for Brand Design Language. Daniele Calonaci, Head of Jeep Design Europe, speaks to us about the evolution of “Jeepness” and the delicate balance between identity and innovation for a marque that has always been synonymous wi",
       "added": "2026-11-06",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ad-faw-trucks-tl-x-inside-out": {
       "id": "ad-faw-trucks-tl-x-inside-out",
@@ -4735,7 +4739,7 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/OMODA_X_14_Rear_Three_Quarter_View.jpg?x11123",
       "excerpt": "Mecha is the design language that unites the new Omoda family. It draws inspiration from futuristic technology, mecha culture and mechanical aesthetics, with a different interpretation for each model. While the Omoda 4 offers a youthful, digital take on the concept, dubbed Cyber Mecha, the new Omoda X, unveiled in a world premiere on 20 October 2026, takes things a step further with its Super Mecha styling, which the brand describes as more mature, powerful and futuristic. The proportions are inspired by those of mecha robots, with broad shoulders and a narrow waist. The design focuses on a wi",
       "added": "2026-11-07",
-      "used": false
+      "used": true
     },
     "wp-1970-psychedelic-porsche-917-043": {
       "id": "wp-1970-psychedelic-porsche-917-043",
@@ -5228,7 +5232,9 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/2026111302_MTD_van_den_Acker.jpg?x11123",
       "excerpt": "A life in car design seeking “to establish the right balance between creativity and precision”. Laurens van den Acker is Chief Design Officer of Renault Group, and under his management the French group’s style department has created incredible concept cars – the remarkable futuristic TreZor of 2016 – bestsellers like the Captur crossover, and also given new life with his team to icons of the past such as R5 and R4. What are your reference objects in the world of design? “I started off as a student of industrial design because at the time, in Holland, where I was born, there wasn’t a school ent",
       "added": "2026-11-14",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ad-paul-bracq-joins-the-automotive-hall-of-fame": {
       "id": "ad-paul-bracq-joins-the-automotive-hall-of-fame",
@@ -6162,6 +6168,82 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/11/rasic-ctrx8144fs.jpg?v=1795737578",
       "excerpt": "これまでの一般的なADAS用ミリ波レーダーは、バンパー内に配置されるセンサーモジュール内部にDSPやマイコン、大容量メモリを抱え込み、センサー側でFFT（高速フーリエ変換）や物体認識を行って「抽出した物体リスト」だけをC […]",
       "added": "2026-11-28",
+      "used": false,
+      "language": "ja"
+    },
+    "cdtv-kia-at-the-2026-los-angeles-auto-show-bold-suv-design-hybrid-efficiency-and-a-growing-electric-identity": {
+      "id": "cdtv-kia-at-the-2026-los-angeles-auto-show-bold-suv-design-hybrid-efficiency-and-a-growing-electric-identity",
+      "source": "Car Design TV",
+      "credit": "Car Design TV",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design Analysis",
+      "title_en": "Kia at the 2026 Los Angeles Auto Show: Bold SUV Design, Hybrid Efficiency and a Growing Electric Identity",
+      "date": "2026-11-28",
+      "url": "https://www.cardesigntv.com/kia-at-the-2026-los-angeles-auto-show-bold-suv-design-hybrid-efficiency-and-a-growing-electric-identity/",
+      "image": null,
+      "excerpt": "Photography: Chris Jones Kia’s presence at the 2026 Los Angeles Auto Show demonstrated how rapidly the... The post Kia at the 2026 Los Angeles Auto Show: Bold SUV Design, Hybrid Efficiency and a Growing Electric Identity appeared first on Car Design TV .",
+      "added": "2026-11-29",
+      "used": false
+    },
+    "cdtv-hyundai-at-the-2026-los-angeles-auto-show-the-all-new-elantra-brings-ambitious-design-back-to-the-compact-sedan": {
+      "id": "cdtv-hyundai-at-the-2026-los-angeles-auto-show-the-all-new-elantra-brings-ambitious-design-back-to-the-compact-sedan",
+      "source": "Car Design TV",
+      "credit": "Car Design TV",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design Analysis",
+      "title_en": "Hyundai at the 2026 Los Angeles Auto Show: The All-New Elantra Brings Ambitious Design Back to the Compact Sedan",
+      "date": "2026-11-28",
+      "url": "https://www.cardesigntv.com/hyundai-at-the-2026-los-angeles-auto-show-the-all-new-elantra-brings-ambitious-design-back-to-the-compact-sedan/",
+      "image": null,
+      "excerpt": "Photography: Chris Jones Hyundai’s unveiling of the eighth-generation Elantra was one of the most significant world... The post Hyundai at the 2026 Los Angeles Auto Show: The All-New Elantra Brings Ambitious Design Back to the Compact Sedan appeared first on Car Design TV .",
+      "added": "2026-11-29",
+      "used": false
+    },
+    "wp-micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale": {
+      "id": "wp-micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale",
+      "source": "Wallpaper*",
+      "credit": "Wallpaper*",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Transportation",
+      "title_en": "Micro-mobility pioneers: a rare collection of vintage microcars is up for sale",
+      "date": "2026-11-28",
+      "url": "https://www.wallpaper.com/transportation/micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale",
+      "image": "https://cdn.mos.cms.futurecdn.net/aZb82Cbw2RPJpyhJPYTxe3-1920-80.jpg",
+      "excerpt": "Micro-mobility is having a moment in the modern era , thanks to electrification, congestion and shifting urban priorities. There are countless start-ups in the field, as well as major players like Citroën , Fiat , Toyota , and many more. Teilhol Citadine, c.1975 (Image credit: Collector Cars Auction) France has always been ahead of the game in this field, with fluid licensing laws that let 14-year-olds behind the wheel of certain vehicle classes as well as a burgeoning market for tiny two-stroke-engined cars pitched at the elderly and the temporarily license-less. Car collector Jean-Claude Jol",
+      "added": "2026-11-29",
+      "used": false
+    },
+    "c77-Audi-Reveals-Shape-Shifting-Skysphere-Concept": {
+      "id": "c77-Audi-Reveals-Shape-Shifting-Skysphere-Concept",
+      "source": "Core77",
+      "credit": "Core77",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Analysis",
+      "title_en": "Audi Reveals Shape-Shifting Skysphere Concept",
+      "date": "2026-11-29",
+      "url": "https://www.core77.com/posts/109692/Audi-Reveals-Shape-Shifting-Skysphere-Concept",
+      "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1205421_lead_400_109692_.jpg",
+      "excerpt": "The car changes length, depending on whether you're driving it or going autonomous",
+      "added": "2026-11-29",
+      "used": false
+    },
+    "mft-1691101": {
+      "id": "mft-1691101",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "車載と定置の共用設計でリパーパスを前提化。スズキとエリーパワーが湖西市で量産する国産LFP電池の構造",
+      "date": "2026-11-28",
+      "url": "https://motor-fan.jp/article/1691101/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/11/842d8da3-ada6-4384-8738-19dceb439511.jpg?v=1795818674",
+      "excerpt": "一般的に、BEV用バッテリーは走行時の高い出力密度・エネルギー密度を優先して三元系（NMC等）や専用構造セルで設計されることが多く、車両廃車後の定置型蓄電池への転用は、パック解体工数、セルごとの劣化度のばらつき、BMS通 […]",
+      "added": "2026-11-29",
       "used": false,
       "language": "ja"
     }

@@ -1160,5 +1160,29 @@
   "angle": "Hyundai MERCURY Concept 專屬 Cit",
   "url": "https://www.hyundaimotorgroup.com/en/news/hyundai-motor-company-china-ioniq-auto-guangzhou-2026",
   "image": "cmf-paint-hyundai-citrine-neon.jpg"
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "car",
+  "car_key": "car:porsche-gt1-tribute-cabin",
+  "angle": "911 GT3 致敬 GT1：手繪三色塗裝與紅色座艙",
+  "url": "https://newsroom.porsche.com/en/2026/products/porsche-911-gt3-tribute-to-911-gt1-sonderwunsch-43828.html",
+  "image": "cmf-car-porsche-gt1-tribute-cabin.jpg"
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "paint",
+  "car_key": "paint:bmw7-dual-texture",
+  "angle": "BMW 7 系雙質感塗裝：同一色上亮下霧，以腰線分界",
+  "url": "https://auto.sina.com.cn/newcar/2026-11-27/detail-inkaenea7904286.shtml",
+  "image": "cmf-paint-bmw7-dual-texture.jpg"
+ },
+ {
+  "date": "2026-11-29",
+  "kind": "material",
+  "car_key": "material:polestar-flax-composite",
+  "angle": "Polestar 亞麻纖維複材：比塑膠輕 40%，想取代碳纖",
+  "url": "https://www.carmagazine.co.uk/car-news/industry-news/polestar/sustainable-engineering/",
+  "image": "cmf-mat-polestar-flax.jpg"
  }
 ]
