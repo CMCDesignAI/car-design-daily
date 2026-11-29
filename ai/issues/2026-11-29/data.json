@@ -1,0 +1,613 @@
+{
+ "date": "2026-11-29",
+ "weekday": "週日",
+ "issue_no": 53,
+ "lede": "感恩節週末大廠依舊沒發新模型，本期重點是 VW 集團設計總監談 AI 在設計流程的位置，以及 NVIDIA 自迴歸文生圖、Sber 432B 全模態兩個重磅開源。文生圖榜第 1 名 GPT Image 2.6 Sunburst 分數再拉高 5 分，其餘兩榜無重大變化。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "vw-mindt-ai-design",
+   "org": "Volkswagen 集團設計",
+   "tag": "AI 輔助汽車設計",
+   "date": "2026-11-24",
+   "title": "VW 集團設計總監 Andreas Mindt：AI 角色很重，但不拿來發想；集團 AI 工具做一次、分給所有品牌用",
+   "short_title": "VW 設計：AI 不碰發想",
+   "one": "VW 集團 350 位設計師的做法：創意由人來，AI 只用在發想之後的中間步驟；集團自己開發 AI 工具，再發給各品牌共用。",
+   "orig": "AI plays a huge role, but we don't use it for ideation. Creativity comes from us but then AI can be helpful for the steps between.",
+   "summary": "【誰在做】Car Design News 11/24 專訪 VW 集團設計負責人 Andreas Mindt（2026 年 2 月上任，前 Bentley 設計總監）。\n【流程怎麼走】Mindt 說：AI 在設計流程中角色很重，但不用在發想（ideation）；創意由設計師自己來，AI 用在發想之後的「中間步驟」。集團的做法是新 AI 工具只為整個 VW 集團開發一次，再發給所有品牌（含小品牌）使用；他舉例 Bentley 只有約 50 位設計師，VW 有 350 位，方法差很多。\n【限制】作者說（Mindt）：他常自己試 AI，但 AI 只會用市場上已有的東西，把草圖丟進 AI，結果會把他「拉回過去」，因為它把舊的和新的混在一起；他認為現階段對創意沒有幫助，明年可能會改觀。\n【沒有提到的】訪談未說明用了哪些 AI 工具或模型、中間步驟具體指哪些工作。",
+   "links": [
+    [
+     "Car Design News：Andreas Mindt 專訪（11/24）",
+     "https://www.cardesignnews.com/designers/the-key-in-design-is-to-be-synergetic-andreas-mindt-on-the-volkswagen-group-one-platform-approach/2773743"
+    ]
+   ],
+   "image": {
+    "file": "vw-mindt-cdn.webp",
+    "alt": "VW 集團各品牌設計負責人在巴黎車展前夕同台，左起 Andreas Mindt、Jorge Díez、Oliver Stefani 與主持人",
+    "credit": "Volkswagen AG（Car Design News 刊出）",
+    "credit_url": "https://www.cardesignnews.com/designers/the-key-in-design-is-to-be-synergetic-andreas-mindt-on-the-volkswagen-group-one-platform-approach/2773743"
+   },
+   "gloss": [
+    [
+     "發想（ideation）",
+     "設計最前段想點子、畫第一批草圖的階段"
+    ]
+   ]
+  },
+  {
+   "id": "nemotron-labs-image-30b",
+   "org": "NVIDIA",
+   "tag": "重磅開源",
+   "date": "2026-11-27",
+   "title": "NVIDIA 開放 Nemotron-Labs-Image-30B-A3B：自迴歸文生圖（非擴散），屬 VisualCreation 框架的生圖元件；僅限非商用",
+   "short_title": "NVIDIA 自迴歸文生圖開源",
+   "one": "NVIDIA 用「像 LLM 一樣逐個產生圖像 token」的方式生圖，擅長圖中文字與資訊圖；但只限非商用，官方範例要 4 張 H100 80GB。",
+   "orig": "Nemotron-Labs-Image-30B-A3B is its raster image-generation component. The initial model release covers the image generator and its bundled visual tokenizer.",
+   "summary": "【是什麼】官方模型卡：Nemotron-Labs-VisualCreation 是做圖像、網頁、簡報、圖表、科學圖的代理框架（Pixel as Code），Nemotron-Labs-Image-30B-A3B 是其中的點陣圖生成元件，採自迴歸生成（多數開源生圖模型是擴散模型），經漸進式中期訓練加 GRPO 對齊；首波只開放生圖模型與配套的視覺 tokenizer，harness 與 VisionCode 要等法務核准後才放。\n【成績（官方，整個框架的最佳設定）】GenEval 92.86（GPT Image 2 為 89.00）、LongTextBench 97.98、WISE Verified 91.50、BizGenEval 86.0（GPT Image 2 83.2、Nano Banana Pro 76.7）；但 GenEval2、Qwen-Image-Bench 輸給 GPT Image 2，OneIG 輸給 Nano Banana Pro。注意這是框架分數，不是 30B 模型單跑。\n【硬體與授權】Linux、Python 3.12、CUDA 13.0，官方推論範例用 4 張 NVIDIA H100 80GB（vLLM 0.21），更低顯存的設定未記載；NVIDIA License，非商用。\n【實測】尚未找到可查證的第三方實測比較，屬初步資訊。",
+   "links": [
+    [
+     "Hugging Face：nvidia/Nemotron-Labs-Image-30B-A3B",
+     "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+    ],
+    [
+     "官方生圖範例圖庫",
+     "https://fuxiaoliu-nemotron-labs-visualcreation-gallery.static.hf.space/image-generation/index.html"
+    ],
+    [
+     "GIGAZINE：NVIDIA 發表 Nemotron-Labs-Image（英文）",
+     "https://www.gigazine.net/gsc_news/en/20261127-nemotron-labs-image-30b-a3b/"
+    ]
+   ],
+   "image": {
+    "file": "nemotron-labs-image.webp",
+    "alt": "Nemotron-Labs-Image 論文圖 2：資訊圖、手寫風文字、人像、立體字與商品圖等生成範例",
+    "credit": "NVIDIA（Hugging Face 模型卡論文圖）",
+    "credit_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+   },
+   "gloss": [
+    [
+     "自迴歸（autoregressive）",
+     "像 LLM 寫字一樣，一個接一個預測下一個 token 來組出整張圖"
+    ],
+    [
+     "30B-A3B",
+     "總參數 300 億、每次只啟用約 30 億的 MoE 模型"
+    ]
+   ]
+  },
+  {
+   "id": "gigachat-3-5-omni",
+   "org": "Sber",
+   "tag": "重磅開源",
+   "date": "2026-11-27",
+   "title": "Sber 開源 GigaChat 3.5 Omni：432B MoE，能「邊看邊聽」影片原聲，MIT 授權",
+   "short_title": "GigaChat 3.5 Omni 全模態開源",
+   "one": "一個能同時看影片畫面、聽影片原聲再用文字回答的大型開源模型，MIT 授權可商用；不過 FP8 權重約 437GB，屬機房等級。",
+   "orig": "GigaChat 3.5 Omni is the multimodal version of GigaChat 3.5 Ultra. It accepts any combination of text, images, audio, and video with its soundtrack, and responds in text.",
+   "summary": "【是什麼】官方模型卡：GigaChat 3.5 Ultra 的多模態版，輸入可任意組合文字、圖片、音訊、帶原聲的影片，輸出文字；432B MoE、每 token 啟用 28B，上下文 131K。影片以每秒 1 格、最多 512 格取樣，每格後面接該段原聲，讓模型依時間順序同時看與聽。\n【成績（官方自測）】四項「影片＋原聲」平均 61.17，高於 Qwen3-Omni-30B-A3B 的 55.26，略低於騰訊 WeMM-Video 的 61.24；Daily-Omni 81.04、Video-MME（含原聲）80.74。GPUJournal 註明這些是原廠數字、尚未有獨立重測。\n【硬體與授權】FP8 權重約 437GB，Sber 用 8 張 H100 測試；目前要用 SGLang 的 PR 版本才能跑；MIT 授權（可商用、修改、再散布）。GPUJournal 說權重於 11/27 公開。",
+   "links": [
+    [
+     "Hugging Face：ai-sage/GigaChat3.5-Omni-432B-A28B",
+     "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+    ],
+    [
+     "GPUJournal：GigaChat 3.5 Omni 開源整理",
+     "https://gpujournal.ai/story/gigachat-3-5-omni-nov-27"
+    ]
+   ],
+   "image": {
+    "file": "gigachat35-omni-arch.webp",
+    "alt": "GigaChat 3.5 Omni 架構圖：InternViT 視覺編碼器與 GigaAM 音訊編碼器接入 Hybrid MoE 語言模型",
+    "credit": "Sber ai-sage（Hugging Face 模型卡架構圖）",
+    "credit_url": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+   },
+   "gloss": [
+    [
+     "全模態（Omni）",
+     "同一個模型能吃文字、圖片、聲音、影片等多種輸入"
+    ],
+    [
+     "MoE",
+     "混合專家模型：很多「專家」子網路，每次只叫用其中幾個，省運算"
+    ]
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "教學",
+   "status": "2 則：用 Grok Bot 清除自己外流的個資（附整套貼上即用的提示詞與 routine），以及在 Grok App 對話中 @ 標記 Bot、搭配「分工地圖」讓總管 Bot 派工。",
+   "updates": [
+    {
+     "title": "整套提示詞：讓 Grok Bot 找出並清除網路上的個人資料，每月 1 日自動複查",
+     "short_title": "用 Bot 清除外流個資",
+     "date": "2026-11-24",
+     "one": "學到：先設「只讀、草稿要我同意才送出」的權限規則，再分六步讓 Bot 找個資、寄刪除請求、每月複查；作者實測 52 個網站有他的住址，44 個已顯示移除。",
+     "summary": "作者實測（@unicodef1wn，X 長文〈Wipe Your Data From the Internet With Grok Bot〉，11/24 台北時間）：\n【權限先行】在 Settings → Permissions 把 Approvals 設成 Auto-review，在 Always Ask 逐條加入「代我寄信或送表單、刪除任何東西、附加證件、使用密碼或付款資料、聯絡外部、改設定」等規則；Bot 說明欄加一句「預設只讀、所有信件與刪除都先是草稿」。\n【六個做法】①用開源工具 Blackbird 查帳號、Obsidian 做關聯圖（作者 15 分鐘建出 216 個節點）②人肉搜尋網站下架住址（52 站有、44 站已移除，8 站要證件或郵寄由本人處理）③匯出 5 個 AI 聊天 App 共 4,827 則對話，找出 23 組 API key、17 組密碼明文④讀 180 家公司隱私條款並寄刪除請求（63 家書面確認）⑤先改密碼、處理證件與存卡⑥每月 1 日 9:00 的 routine 複查，沒變化就不出聲。\n數字皆為作者單人實測；GDPR／CCPA 在台灣是否適用，作者也說無法保證。",
+     "links": [
+      [
+       "X：@unicodef1wn 長文原文",
+       "https://x.com/unicodef1wn/status/2124904773522538861"
+      ]
+     ],
+     "image": {
+      "file": "grokbot-privacy-cleanup.webp",
+      "alt": "X 長文封面：Wipe your data from the internet with Grok Bot，右側為個資關聯圖",
+      "credit": "@unicodef1wn（X 長文封面）",
+      "credit_url": "https://x.com/unicodef1wn/status/2124904773522538861"
+     },
+     "gloss": [
+      [
+       "Always Ask 規則",
+       "Bot 權限設定裡「一定要先問我」的動作清單，和自動放行規則衝突時以它為準"
+      ]
+     ]
+    },
+    {
+     "title": "在 Grok App 對話中 @ 標記 Bot 交接工作；搭配「一件事一個負責 Bot」分工地圖讓總管 Bot 派工",
+     "short_title": "@ 標記 Bot＋分工地圖",
+     "date": "2026-11-29",
+     "one": "學到：一般 Grok 聊天裡可直接 @ 某個 Bot 把內容或任務丟給它；作者說用總管 Bot 派工加上分工地圖，效果比預期好。",
+     "summary": "作者實測（@mikepat711，11/27–29 台北時間）：他把 Grok Bot App 從主畫面移除、改用 Grok App 測試，發現能在一般 Grok 對話中標記任一 Bot，把它拉進來或把資訊帶出去，適合臨時聊天後要把脈絡或任務交給 Bot。作者說：如果主要透過「幕僚長」Bot 溝通，用 Grok App 就夠；若像他每天直接跟 8–10 個 Bot 對話，Grok Bot App 的釘選介面比較好找。他從前一天開始試透過主 Bot 派工，並做了一張分工地圖（附圖）：快問題任何 Bot 都能答、只有負責的 Bot 能新增或修改東西、其他一律原話轉給負責者，由名為 HBIC 的前台 Bot 分派。屬作者個人心得，未提供量化數字。",
+     "links": [
+      [
+       "X：@mikepat711 分工地圖與心得",
+       "https://x.com/mikepat711/status/2126735457861992795"
+      ],
+      [
+       "X：@mikepat711 在 Grok App 標記 Bot",
+       "https://x.com/mikepat711/status/2126275949444374875"
+      ]
+     ],
+     "image": {
+      "file": "grokbot-delegation-map.webp",
+      "alt": "「One job, one owner」分工地圖：前台路由 Bot HBIC 下分 Builder、Vault、Doc 等十多個負責 Bot",
+      "credit": "@mikepat711（X 貼文附圖）",
+      "credit_url": "https://x.com/mikepat711/status/2126735457861992795"
+     }
+    }
+   ]
+  }
+ ],
+ "columns": [],
+ "tutorials": [
+  {
+   "id": "tut-pixeldit",
+   "title": "ComfyUI 跑 NVIDIA PixelDiT：不用 VAE、直接在像素空間生成 1024px 圖",
+   "learn": "學會用官方範本跑 1.3B 的 PixelDiT，認識「像素空間生圖」和一般潛空間模型的差別。",
+   "level": "入門",
+   "vram": "官方頁未列 VRAM；官方說約 1.3B 參數、消費級顯卡可跑（依原頁為準）",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "像素空間（pixel space）",
+     "直接在真實像素上生成，不先壓縮成潛空間，所以不需要 VAE 編解碼"
+    ],
+    [
+     "Subgraph",
+     "ComfyUI 把多個節點包成一個節點的功能，方便只露出常用參數"
+    ]
+   ],
+   "steps": [
+    "先把 ComfyUI 更新到最新版；在範本庫（Template Library）搜尋「PixelDiT」或從官方頁下載工作流 JSON。",
+    "下載兩個模型：gemma_2_2b_it_elm_bf16.safetensors 放 models/text_encoders，pixeldit_1300m_1024px_bf16.safetensors 放 models/diffusion_models。",
+    "用 ResolutionSelector 選輸出解析度（1024px 為基準，支援多種長寬比）。",
+    "在 Text to Image (PixelDiT) 節點填正向／反向提示詞、seed，選好 UNet 與 CLIP 模型後執行；注意授權是 NSCLv1，僅限非商用研究評估。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：PixelDiT",
+     "https://docs.comfy.org/tutorials/image/pixeldit/pixeldit"
+    ],
+    [
+     "Hugging Face：Comfy-Org/PixelDiT",
+     "https://huggingface.co/Comfy-Org/PixelDiT"
+    ]
+   ]
+  },
+  {
+   "id": "tut-flux1-canny-depth",
+   "title": "ComfyUI 用 FLUX.1 Canny／Depth：用線稿邊緣或深度圖鎖住構圖再換風格",
+   "learn": "學會用 FLUX.1 Canny（邊緣）與 Depth（深度）兩種控制，把草圖線條或既有照片的結構保留下來重新出圖。",
+   "level": "中階",
+   "vram": "官方頁未列 VRAM；Canny／Depth 完整版為 12B 模型，Depth 另有較小的 LoRA 版（依原頁為準）",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "Canny",
+     "一種邊緣偵測，把圖片變成黑底白線的輪廓圖"
+    ],
+    [
+     "LoRA 版",
+     "從完整模型抽出的小型外掛，掛在 FLUX.1 [dev] 上就有類似效果、檔案較小"
+    ]
+   ],
+   "steps": [
+    "先到 Hugging Face 的 black-forest-labs/FLUX.1-Canny-dev 頁面同意使用條款，否則無法下載。",
+    "下載 clip_l、t5xxl_fp16 放 models/text_encoders，ae.safetensors 放 models/vae，flux1-canny-dev.safetensors 放 models/diffusion_models（Depth 用 LoRA 版則另放 LoRA）。",
+    "從官方頁拖入工作流，在 LoadImage 上傳官方範例輸入圖；自己的圖要先用 ComfyUI ControlNet aux 等節點轉成邊緣圖或深度圖。",
+    "確認 Load VAE 載入 ae.safetensors、模型節點選對檔案後執行；Canny 適合保留草圖線條，Depth 適合保留空間前後關係。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：Flux.1 ControlNet（Canny／Depth）",
+     "https://docs.comfy.org/tutorials/flux/flux-1-controlnet"
+    ],
+    [
+     "Hugging Face：black-forest-labs/FLUX.1-Canny-dev",
+     "https://huggingface.co/black-forest-labs/FLUX.1-Canny-dev"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "Nemotron 的榜上分數是整個 VisualCreation 框架的最佳設定、GigaChat 3.5 Omni 是 Sber 自測，皆未經獨立驗證。",
+  "名家專欄本期無合格新內容（松音快取為空；YouTube 7 天內新片為時事、越獄或說明欄以連結為主），推薦影片本期無相關新片。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-11-29",
+  "compared_to": "2026-11-28",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-11-29",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-11-28",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-11-29",
+    "fetched": "2026-11-29",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-11-28",
+    "status": "changed",
+    "compared_to": "2026-11-28",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1261→1266 (+5)",
+      "GPT Image 2.5 Sunburst (max): #2→#2 (0 名), 1229→1230 (+1)",
+      "MAI-Image-2.7: #4→#4 (0 名), 1214→1216 (+2)",
+      "GPT Image 2.5 Flare (max): #5→#5 (0 名), 1210→1212 (+2)",
+      "GPT Image 2 (high): #6→#6 (0 名), 1192→1197 (+5)",
+      "Kling Image 4.0: #7→#7 (0 名), 1180→1181 (+1)",
+      "Nano Banana 2.1: #8→#8 (0 名), 1176→1174 (-2)",
+      "Grok Imagine Image 2.0: #10→#9 (+1 名), 1167→1169 (+2)",
+      "MAI-Image-2.6: #9→#10 (-1 名), 1168→1166 (-2)"
+     ],
+     "dropped": []
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 1495,
+      "delta": 5
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1230,
+      "ci": 1095,
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 1295
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1216,
+      "ci": 1495,
+      "delta": 2
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1212,
+      "ci": 1095,
+      "delta": 2
+     },
+     {
+      "rank": 6,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1197,
+      "ci": 1195,
+      "delta": 5
+     },
+     {
+      "rank": 7,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1181,
+      "ci": 1295,
+      "delta": 1
+     },
+     {
+      "rank": 8,
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "score": 1174,
+      "ci": 1195,
+      "delta": -2
+     },
+     {
+      "rank": 9,
+      "model": "Grok Imagine Image 2.0",
+      "org": "SpaceXAI",
+      "score": 1169,
+      "ci": 1295,
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 10,
+      "model": "MAI-Image-2.6",
+      "org": "Microsoft AI",
+      "score": 1166,
+      "ci": 1195,
+      "move": -1,
+      "delta": -2
+     }
+    ],
+    "dropped": [],
+    "analysis": "文生圖前 10 名單與順序大致不變，觸發「重大變化」的是分數：第 1 名 GPT Image 2.6 Sunburst (max) 從 1261 升到 1266（+5），和第 2 名的差距拉大到 36 分；GPT Image 2 (high) 也 +5 到 1197。Grok Imagine Image 2.0 以 1169 小幅超車 MAI-Image-2.6（1166），兩者互換第 9、10 名。本期沒有新模型進入前 10，前 10 仍全是閉源模型，OpenAI 占 5 席。",
+    "analysis_short": "沒有新面孔；榜首 GPT Image 2.6 Sunburst 再 +5 分領先擴大到 36 分，Grok Imagine Image 2.0 與 MAI-Image-2.6 互換第 9、10 名。"
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-11-26",
+    "fetched": "2026-11-29",
+    "metric": "Elo",
+    "carried_from": "2026-11-26",
+    "latest_as_of": "2026-11-29",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1175,
+      "ci": 12,
+      "released": "Aug 2026"
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1173,
+      "ci": 12,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 3,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1164,
+      "ci": 12,
+      "released": "Jul 2026",
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 13,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 5,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1154,
+      "ci": 12,
+      "released": "Jul 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1152,
+      "ci": 13,
+      "released": "Nov 2026",
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1150,
+      "ci": 13,
+      "released": "Nov 2026",
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1150,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1150,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1145,
+      "ci": 13,
+      "released": "Aug 2026",
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-11-28",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   }
+  ]
+ }
+}
