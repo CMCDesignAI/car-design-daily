@@ -1,0 +1,17 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" fill="none" stroke="currentColor" stroke-width="2" font-family="sans-serif">
+  <path d="M50 195 L50 140 Q55 122 100 118 L150 112 L200 62 L520 58 L548 64 L552 120 L590 128 Q600 140 598 195 Z"/>
+  <circle cx="150" cy="196" r="34"/><circle cx="480" cy="196" r="34"/>
+  <path d="M212 72 L250 72 L246 112 L170 114 Z"/>
+  <path d="M262 72 L360 72 L360 112 L258 112 Z"/>
+  <path d="M374 72 L470 72 L470 112 L374 112 Z"/>
+  <path d="M484 70 L522 68 L524 112 L484 112 Z"/>
+  <path d="M470 66 L484 66 L484 116 L470 116 Z" fill="#2F5D46" fill-opacity=".35"/>
+  <path d="M522 62 L546 64 L548 118 L524 116 Z" fill="#2F5D46" fill-opacity=".75"/>
+  <path d="M60 128 L590 132" stroke-dasharray="5 4"/>
+  <path d="M200 60 L520 56" stroke-width="5"/>
+  <text x="535" y="36" font-size="14" stroke="none" fill="currentColor" text-anchor="middle">D 柱：直立</text>
+  <path d="M535 42 L536 62" stroke-dasharray="4 4"/>
+  <text x="150" y="40" font-size="13" stroke="none" fill="currentColor">A</text><text x="248" y="64" font-size="13" stroke="none" fill="currentColor">B</text><text x="362" y="64" font-size="13" stroke="none" fill="currentColor">C</text>
+  <text x="300" y="150" font-size="13" stroke="none" fill="currentColor" text-anchor="middle">平直肩線繞全車</text>
+  <text x="320" y="248" font-size="15" stroke="none" fill="currentColor" text-anchor="middle">D 柱立直＝車尾方正、空間感強；往前斜＝動感跑旅</text>
+</svg>

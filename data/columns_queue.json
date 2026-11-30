@@ -5907,7 +5907,7 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/11/luc-donckerwolkes-design-archive-exhibition-in-seoul_1.jpg?v=1795476439",
       "excerpt": "ひとりのデザイナーの夢が、多くの人の手を経て形になるまで。4フロア、8つの空間を順路どおりにたどる構成 ルク・ドンカーヴォルケは、30年以上にわたってカーデザインの第一線を歩んできた。アウディ、シュコダ、ランボルギーニ、 […]",
       "added": "2026-11-25",
-      "used": false,
+      "used": true,
       "language": "ja"
     },
     "mft-1687321": {
@@ -6244,6 +6244,37 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/11/842d8da3-ada6-4384-8738-19dceb439511.jpg?v=1795818674",
       "excerpt": "一般的に、BEV用バッテリーは走行時の高い出力密度・エネルギー密度を優先して三元系（NMC等）や専用構造セルで設計されることが多く、車両廃車後の定置型蓄電池への転用は、パック解体工数、セルごとの劣化度のばらつき、BMS通 […]",
       "added": "2026-11-29",
+      "used": false,
+      "language": "ja"
+    },
+    "cbd-tatsuyoshi-ohmiya-wins-world-car-design-student-award": {
+      "id": "cbd-tatsuyoshi-ohmiya-wins-world-car-design-student-award",
+      "source": "Car Body Design",
+      "credit": "Car Body Design",
+      "paywalled": false,
+      "kind": "making_of",
+      "column": "Making-of",
+      "title_en": "Tatsuyoshi Ohmiya wins World Car Design Student Award",
+      "date": "2026-11-28",
+      "url": "https://www.carbodydesign.com/2026/11/tatsuyoshi-ohmiya-wins-world-car-design-student-award/",
+      "image": "http://www.carbodydesign.com/media/2026/11/Yukinoko-Concept-Design-Panel-by-Tatsuyoshi-Ohmiya-01-180x135.jpg",
+      "excerpt": "Tatsuyoshi Ohmiya, a fourth-year industrial design student at Kanazawa College of Art and Design, received the World Car Design Student Award on November 3, 2026, at the college’s campus in Ishikawa Prefecture, Japan.",
+      "added": "2026-11-30",
+      "used": false
+    },
+    "mf-1691632": {
+      "id": "mf-1691632",
+      "source": "CAR STYLING / Motor-Fan",
+      "credit": "CAR STYLING / Motor-Fan",
+      "paywalled": false,
+      "kind": "concept",
+      "column": "CAR STYLING",
+      "title_en": "低いシャークノーズでスピード感を表現したBセグメントSUV。ヒョンデ・アイオニックの中国向け第3弾「マーキュリー・コンセプト」登場",
+      "date": "2026-11-29",
+      "url": "https://motor-fan.jp/article/1691632/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/11/Hyundai_Mercury-Concept_1.jpg?v=1795995139",
+      "excerpt": "水星の速い公転をモチーフにしたシルエット。デザインの基本は「Lead, don’t follow」 ヒョンデは、11月27日に開幕した広州モーターショー2026で、BEVブランドのアイオニック（IONIQ）が […]",
+      "added": "2026-11-30",
       "used": false,
       "language": "ja"
     }

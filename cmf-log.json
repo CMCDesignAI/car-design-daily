@@ -1184,5 +1184,29 @@
   "angle": "Polestar 亞麻纖維複材：比塑膠輕 40%，想取代碳纖",
   "url": "https://www.carmagazine.co.uk/car-news/industry-news/polestar/sustainable-engineering/",
   "image": "cmf-mat-polestar-flax.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "car",
+  "car_key": "car:bmw-5-yaoying-merino-cabin",
+  "angle": "BMW 5 系曜影：Merino 黑灰雙拼配磨砂深灰車漆",
+  "url": "https://www.ithome.com/1/034/082.htm",
+  "image": "cmf-car-bmw5-yaoying-cabin.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "material",
+  "car_key": "material:ultrafabrics-sierra",
+  "angle": "Ultrafabrics Sierra：五層乾式結構，從柔軟到超霧面",
+  "url": "https://www.cardesignnews.com/partner-content/with-sierra-ultrafabrics-brings-new-dimension-to-automotive-materiality/2772665",
+  "image": "cmf-mat-ultrafabrics-sierra.jpg"
+ },
+ {
+  "date": "2026-11-30",
+  "kind": "material",
+  "car_key": "material:jaguar-type01-impossible-panel",
+  "angle": "Jaguar Type 01「不可能的鋁板」：三公尺一體沖壓",
+  "url": "https://lampoonmagazine.com/jaguar-type-01-impossible-aluminum-panel-alexey-andreev-axel-goulee-materials-artissima-2026/",
+  "image": "cmf-mat-jaguar-impossible-panel.jpg"
  }
 ]
