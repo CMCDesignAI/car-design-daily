@@ -1,0 +1,762 @@
+{
+ "date": "2026-12-01",
+ "weekday": "二",
+ "issue_no": 55,
+ "lede": "Porsche 公開純電 718 Boxster 第一張官方草圖，長安在泰國車展全球首發 Nevo X 未來座艙概念，廣汽豐田也預告首款增程車 Highlander 9X。設計專欄讀 Ford 歐洲設計總監 Amko Leenarts 專訪，看新 Capri 怎麼用「每十年改款一次」的假想，把經典車名做成現代電動車。",
+ "design_news": [
+  {
+   "id": "porsche-718-boxster-ev-sketch",
+   "tag": "官方草圖 · 預告",
+   "date": "2026-11-29",
+   "brand": "Porsche",
+   "title": "純電 718 Boxster 首張官方草圖：Taycan 式頭燈、直立進氣口，2027 年第一季首發",
+   "orig": "Boxster Christmas Special: 30 years of driving pleasure and a look into the future",
+   "summary": "Porsche 為 Boxster 30 週年推出四集 YouTube 特輯，由 1993 年 Boxster 概念車設計師 Grant Larson 主持，第一集首度公開純電 718 Boxster 的官方設計草圖與官方剪影。新車預計 2027 年第一季首發，在 Zuffenhausen 生產。",
+   "analysis": [
+    [
+     "頭燈與進氣",
+     "草圖可見接近 Taycan 的頭燈，前保桿兩側是類似 911 Turbo S 的直立進氣口，臉部延續品牌現行家族語彙。"
+    ],
+    [
+     "敞篷比例不變",
+     "長車頭、低座艙與軟頂敞篷輪廓仍是 Boxster 招牌；車尾有擾流翼與細長尾燈帶。"
+    ],
+    [
+     "電池放在座椅後方",
+     "新平台 PPE Sport 採 E-Core 配置，把電池放在原本中置引擎的位置，保留低坐姿與 40:60 前後配重，造型比例才能維持中置跑車的樣子。"
+    ],
+    [
+     "保留傳統細節",
+     "草圖仍是一般拉式門把與傳統後照鏡，沒有改成隱藏式門把或鏡頭。"
+    ]
+   ],
+   "sources": [
+    [
+     "Porsche Newsroom（11/29）",
+     "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-986-43861.html"
+    ],
+    [
+     "Autocar India（11/30）",
+     "https://www.autocarindia.com/car-news/porsche-boxster-718-ev-first-design-sketches-revealed-441451"
+    ]
+   ],
+   "image": {
+    "file": "news-porsche-718-sketch.jpg",
+    "alt": "純電 Porsche 718 Boxster 官方設計草圖：銀色敞篷車前 3/4 視角",
+    "credit": "Porsche (via Autocar India)",
+    "credit_url": "https://www.autocarindia.com/car-news/porsche-boxster-718-ev-first-design-sketches-revealed-441451"
+   }
+  },
+  {
+   "id": "changan-nevo-x-cockpit",
+   "tag": "全球首發 · 泰國車展",
+   "date": "2026-11-30",
+   "brand": "Changan 長安啟源（Nevo）",
+   "title": "長安 Nevo X 未來座艙全球首發：「流光」設計語言，把車變成移動客廳",
+   "orig": "Changan unveils Nevo X: SDA Future Cockpit at Thailand Motor Expo 2026",
+   "summary": "長安在第 43 屆泰國國際車展（Motor Expo 2026）全球首發 Nevo X: SDA Future Cockpit 座艙概念，是長安首次在歐洲以外舉辦全球首發。由長安全球設計顧問 Klaus Zyciora 主導，概念依中國、日本、義大利、英國、德國的研發設計網路共同完成。",
+   "analysis": [
+    [
+     "SDA Flowing Light",
+     "採用「SDA 流光」設計理念，把科技整合進座艙每個元件，強調直覺好用而不是展示複雜功能。"
+    ],
+    [
+     "移動客廳",
+     "把座艙定義為 Mobility Living Room，可讓乘員休息、連線、聊天，空間配置能依需求變換。"
+    ],
+    [
+     "三個原則",
+     "座艙架構、健康座椅、沉浸式燈光與數位介面都依 Comfort、Health、Learning 三原則設計。"
+    ],
+    [
+     "草圖先行",
+     "官方發表以水彩感草圖呈現雙握把方向盤與座椅，主打以人為中心的使用情境。"
+    ]
+   ],
+   "sources": [
+    [
+     "autoinfo（11/30）",
+     "https://www.autoinfo.co.th/online/573800"
+    ],
+    [
+     "Bangkok Biz News（11/30）",
+     "https://www.bangkokbiznews.com/auto/1262949"
+    ]
+   ],
+   "image": {
+    "file": "news-changan-nevo-x.jpg",
+    "alt": "長安 Nevo X 未來座艙概念渲染：白色雙握把方向盤與中央標誌",
+    "credit": "Changan (via Bangkok Biz News)",
+    "credit_url": "https://www.bangkokbiznews.com/auto/1262949"
+   },
+   "more_images": [
+    {
+     "file": "news-changan-nevo-x-2.jpg",
+     "alt": "Nevo X 座艙概念草圖：包覆式座椅與窗外光影",
+     "credit": "Changan (via Bangkok Biz News)",
+     "credit_url": "https://www.bangkokbiznews.com/auto/1262949"
+    }
+   ]
+  },
+  {
+   "id": "toyota-highlander-9x-teaser",
+   "tag": "官方預告 · 中國",
+   "date": "2026-11-30",
+   "brand": "GAC-Toyota",
+   "title": "廣汽豐田 Highlander 9X 預告：星芒頭燈連貫燈帶，Toyota 首款增程電動車",
+   "orig": "Toyota Teases Range-Extender Highlander Packed With Chinese Tech",
+   "summary": "廣汽豐田在廣州車展期間發布 Highlander 9X 官方預告影片，這是 Toyota 第一款增程電動車，鎖定中國「9 系」旗艦 SUV 市場，2027 年正式發表上市。",
+   "analysis": [
+    [
+     "星芒頭燈",
+     "車頭是星芒狀頭燈，以一條全寬 LED 燈帶相連，夜間辨識度高。"
+    ],
+    [
+     "流線細節",
+     "搭配深色輪圈與空力門把，車頂擾流板內整合分離式煞車燈與直立鰭片。"
+    ],
+    [
+     "車尾像 Lexus",
+     "尾燈造型接近 Lexus 的貫穿式燈組，並有發光 TOYOTA 字標；先前預告可見車頂光達。"
+    ],
+    [
+     "中國夥伴技術",
+     "電池與寧德時代合作，華為提供電驅、鴻蒙座艙與乾崑輔助駕駛。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（11/30）",
+     "https://www.carscoops.com/2330475/toyota-highlander-9x/"
+    ]
+   ],
+   "image": {
+    "file": "news-toyota-highlander-9x.jpg",
+    "alt": "Toyota Highlander 9X 官方預告剪影：大型 SUV 側面輪廓與金色光影",
+    "credit": "GAC-Toyota (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2330475/toyota-highlander-9x/"
+   }
+  },
+  {
+   "id": "kia-ev5-facelift-spotted",
+   "tag": "實車捕捉 · 韓國",
+   "date": "2026-11-30",
+   "brand": "Kia",
+   "title": "小改款 Kia EV5 無偽裝上路：新臉向 Seltos 靠攏，內裝換 27 吋寬螢幕",
+   "orig": "Kia is overhauling the EV5 with a new style and high-tech interior",
+   "summary": "小改款 Kia EV5 GT Line 在南韓首度被拍到無偽裝上路（影片來源 ShortsCar），澳洲 ADR 認證文件稍早也已揭露外觀變化，前驅與四驅版本馬力都提升。官方尚未正式發表。",
+   "analysis": [
+    [
+     "新臉更像 Seltos",
+     "車頭改用 Kia 新一代設計，與新 Seltos 相近，保桿借用去年廣州車展 EV5 WKNDR 概念車的元素。"
+    ],
+    [
+     "輪圈更運動",
+     "GT Line 輪圈造型接近高性能 EV5 GT，整體更有運動感。"
+    ],
+    [
+     "27 吋寬螢幕",
+     "內裝換上 27 吋寬幅中控螢幕，類似 Hyundai Elexio 與中國版 Seltos，方向盤前另有小型儀表。"
+    ]
+   ],
+   "sources": [
+    [
+     "Electrek（11/30）",
+     "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/"
+    ]
+   ],
+   "image": {
+    "file": "news-kia-ev5-facelift.jpg",
+    "alt": "黑色小改款 Kia EV5 GT Line 在高速公路上行駛的前 3/4 視角",
+    "credit": "ShortsCar (via Electrek)",
+    "credit_url": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/"
+   }
+  },
+  {
+   "id": "baw-212-t10",
+   "tag": "上市 · 中國",
+   "date": "2026-11-29",
+   "brand": "BAW 212",
+   "title": "北汽 212 T10 兩門越野上市：致敬 BJ212，可拆車頂與實體按鍵",
+   "orig": "Meet the Soviet Jeep's Chinese descendant: BAW's 212 T10 two-door 4x4 launches at 27,000 USD",
+   "summary": "北汽旗下越野品牌 212 推出兩門版 T10，是四門 T01 的衍生車型，汽油與柴油各一個版本，售價 17.99–18.99 萬元人民幣；廣州車展展車掛「Mavero」車牌，可能以此名稱外銷。",
+   "analysis": [
+    [
+     "BJ212 圖像",
+     "雙圓燈加三槽格柵延續生產超過六十年的 BJ212，配凸出保桿、寬輪眉與側踏板。"
+    ],
+    [
+     "兩門開頂比例",
+     "短前後懸與可拆車頂讓剪影更接近 Wrangler；四門 T01 則偏向 G-Class 的車頂線。"
+    ],
+    [
+     "軍用車細節",
+     "葉子板上的探照燈致敬軍用車的燈火管制行車燈。"
+    ],
+    [
+     "保留實體按鍵",
+     "12.3 吋中控加 10.25 吋儀表，但空調、差速鎖與燈光仍用實體按鍵，沒有觸控面板。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（11/29）",
+     "https://carnewschina.com/2026/11/29/meet-the-soviet-jeeps-chinese-descendant-baws-212-t10-two-door-4x4-launches-at-27000-usd/"
+    ]
+   ],
+   "image": {
+    "file": "news-baw-212-t10.jpg",
+    "alt": "沙色 212 T10 兩門越野車後 3/4 視角，尾門掛備胎、車頂拆除",
+    "credit": "BAW 212 (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/11/29/meet-the-soviet-jeeps-chinese-descendant-baws-212-t10-two-door-4x4-launches-at-27000-usd/"
+   },
+   "more_images": [
+    {
+     "file": "news-baw-212-t10-2.jpg",
+     "alt": "212 T10 側面：短軸距兩門車身與寬輪眉",
+     "credit": "BAW 212 (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/11/29/meet-the-soviet-jeeps-chinese-descendant-baws-212-t10-two-door-4x4-launches-at-27000-usd/"
+    },
+    {
+     "file": "news-baw-212-t10-3.jpg",
+     "alt": "212 T10 內裝：棕色座椅、中控螢幕下方一排實體按鍵",
+     "credit": "BAW 212 (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/11/29/meet-the-soviet-jeeps-chinese-descendant-baws-212-t10-two-door-4x4-launches-at-27000-usd/"
+    }
+   ]
+  },
+  {
+   "id": "jeep-avenger-marvel",
+   "tag": "限量版 · 巴西",
+   "date": "2026-11-30",
+   "brand": "Jeep",
+   "title": "Jeep Avenger Marvel 特別版：紅車身黑車頂，復仇者徽章貼滿車身",
+   "orig": "Jeep Avenger Finally Lives Up To Its Name With Marvel Special Edition",
+   "summary": "Jeep 巴西配合電影《Avengers: Doomsday》上映推出 Avenger Marvel 特別版，以頂規 Limited 為基礎，限量 400 台。",
+   "analysis": [
+    [
+     "紅黑配色",
+     "紅色車身配黑色車頂與深色 18 吋輪圈，和年初綠黑配色的 Doctor Doom 概念車不同。"
+    ],
+    [
+     "徽章與貼紙",
+     "引擎蓋霧面貼紙整合復仇者、驚奇四超人、X 戰警、黑豹四個徽章，C 柱另有 Avengers 標誌。"
+    ],
+    [
+     "內裝主題化",
+     "黑色人造皮座椅有紅縫線與 Avengers 刺繡，軟質門板印「Heroes Assemble」，儀表板有 Marvel | Jeep 字樣。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（11/30）",
+     "https://www.carscoops.com/2331379/jeep-avenger-marvel-special-edition-brazil/"
+    ]
+   ],
+   "image": {
+    "file": "news-jeep-avenger-marvel.jpg",
+    "alt": "紅色車身黑色車頂的 Jeep Avenger Marvel 特別版前 3/4 視角",
+    "credit": "Jeep (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2331379/jeep-avenger-marvel-special-edition-brazil/"
+   }
+  },
+  {
+   "id": "mustang-cobra-badge",
+   "tag": "官方預告 · 美國",
+   "date": "2026-11-30",
+   "brand": "Ford",
+   "title": "新 Mustang Cobra 徽章曝光：線條更少、立體感更強的眼鏡蛇",
+   "orig": "Ford Quietly Teased The New Mustang Cobra, And It Already Looks Aggressive",
+   "summary": "Ford 在 GT41 Hypercar 廣告中帶到一台紅色 Mustang 的新 Cobra 葉子板徽章，Instagram 也貼出「為下一代 Mustang Cobra 重新設計的徽章」。新 Cobra 由 Ford Racing 打造，預計 2027 年底上市。",
+   "analysis": [
+    [
+     "徽章重繪",
+     "新眼鏡蛇比歷代少了許多分段細節，但立體深度更強，蛇頭輪廓更兇。"
+    ],
+    [
+     "性格定位",
+     "Ford 消費者網站稱它「為純粹派而生」，可能接替上一代 Shelby GT350 的位置。"
+    ],
+    [
+     "先看細節",
+     "目前只公開徽章，完整外觀與技術資料預計明年初發布。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（11/30）",
+     "https://www.motor1.com/news/817257/ford-mustang-cobra-badge-teased/"
+    ]
+   ],
+   "image": {
+    "file": "news-mustang-cobra-badge.jpg",
+    "alt": "紅色 Mustang 葉子板上的新 Cobra 眼鏡蛇立體徽章",
+    "credit": "Ford (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/817257/ford-mustang-cobra-badge-teased/"
+   }
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "adp-1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri",
+   "source": "Automotive Design Planet",
+   "credit": "Automotive Design Planet",
+   "kind": "interview",
+   "column": "Design Story",
+   "date": "2024-07-10",
+   "url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri",
+   "paywalled": false,
+   "orig": "Interview with Amko Leenarts on the design of new all-electric 2024 Ford Capri",
+   "design_tag": "設計師專訪",
+   "title": "Ford Capri 設計總監專訪：不做復古車，想像它每十年改款一次會變成什麼樣",
+   "points": [
+    "團隊假設 Capri 從 1986 年後每十年改款一次，推演出現代版，而不是照抄經典外形。",
+    "用 Capri Swoosh 側窗線、狗骨頭狀雙頭燈與黑化 A 柱，讓車遠遠就認得出來。",
+    "坐姿比 Model 3 高約 10 公分，研究顯示客群想要轎跑輪廓，也想要看得遠、坐得安心。",
+    "內裝膝部收窄、肩部放寬，中控台下藏 17 公升置物空間，杯架 3D 檔案開放車主自製配件。"
+   ],
+   "image": {
+    "file": "col-capri-main.jpg",
+    "alt": "黃色 2024 Ford Capri 純電車前 3/4 視角，狗骨頭狀雙頭燈",
+    "credit": "Ford (via Automotive Design Planet)",
+    "credit_url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri"
+   },
+   "more_images": [
+    {
+     "file": "col-capri-sketch-1.jpg",
+     "alt": "Ford Capri 演進草圖：橘色轎跑與手寫 Capri 字樣",
+     "credit": "Ford (via Automotive Design Planet)",
+     "credit_url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri"
+    },
+    {
+     "file": "col-capri-interior.jpg",
+     "alt": "Ford Capri 座艙：直立中控螢幕與三輻方向盤",
+     "credit": "Ford (via Automotive Design Planet)",
+     "credit_url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri"
+    }
+   ],
+   "sources": [
+    [
+     "Automotive Design Planet（2024/07/10）",
+     "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri"
+    ]
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "命題：把傳奇車名做成現代車",
+      "p": [
+       "Ford 歐洲設計總監 Amko Leenarts 說，Capri 屬於 Ford 的「Hero Nameplates」（英雄車名）策略，和 Mustang、Bronco 一樣，每台車要有自己的個性，而不是整個車系長得像俄羅斯娃娃。",
+       "最大的挑戰是避免做成復古車。團隊設想的客群是「Aspirer」：願意先嘗試新科技、樂觀、重視社交的人，所以專案一開始就決定叫 Capri，但目標是一台現代車。"
+      ]
+     },
+     {
+      "h": "演進草圖：每十年改款一次的假想",
+      "p": [
+       "設計團隊的做法是假想：如果 Capri 從 1986 年停產後每十年都改款一次，今天會長成什麼樣？草圖從 80 年代楔形轎跑一路推演到現代跨界車，再挑出值得保留的元素。",
+       "外觀設計師 Andrey Konopatov 與乘用車首席設計師 Murat Gueler 都在這個團隊裡。推演的結果是保留原版的轎跑剪影、雕塑感線條與大輪圈站姿，再用側窗的「Capri Swoosh」線條當成最容易辨認的圖像。"
+      ]
+     },
+     {
+      "h": "造型手法：從遠處就認得出來",
+      "p": [
+       "車頭用 A 柱做出像帽簷的效果，兼顧開闊與厚實；雙頭燈重新詮釋成粗壯的狗骨頭圖形，車尾燈語跟車頭呼應。Capri 字樣放在玻璃後方，向原版致敬。",
+       "原版車頭很長，新車用黑化 A 柱把側面線條一路延伸到車頭，讓車看起來更修長。另一個難題是不裝後雨刷，避免破壞輪廓、變成過去的五門車，所以要靠空力讓後窗保持乾淨，同時兼顧頭部空間與後輪上方的量感。"
+      ]
+     },
+     {
+      "h": "人因與坐姿：高 10 公分的理由",
+      "p": [
+       "Capri 坐姿比 Tesla Model 3 高約 10 公分。Ford 在開發中做了三輪研究：先了解客群生活，概念階段再收回饋，最後連價格一起做市場接受度調查。結果一致顯示，客人想要轎跑或轎車輪廓，但坐高一點更有安全感、視野更好。",
+       "設計語氣因此定為樂觀、大膽、有自信，而不是硬派 SUV。"
+      ]
+     },
+     {
+      "h": "內裝：以人為本的收納與共創",
+      "p": [
+       "座艙在膝部收窄、肩部放寬，儀表板強調寬度，讓小車也有開闊感。從門板延伸到中控台的光帶呼應外觀的運動感，方向盤第三輻是打孔金屬，向 60 年代賽車致敬；Bang & Olufsen 音響條橫跨三分之二儀表板。",
+       "中控台淺托盤下有 17 公升空間，可放筆電或手提包，另有可上鎖、附 USB 的 My Private Locker。可拆杯架的數位檔案公開在 Ford 網站，讓車隊或計程車業者自己做手機架或小桌板。座椅用無皮革的 Sensical 材質，目標車輛報廢時 78% 可回收。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-capri-sketch-1.jpg",
+      "alt": "Ford Capri 演進草圖：80 年代風格的橘色楔形轎跑",
+      "credit": "Ford (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri",
+      "section": 1
+     },
+     {
+      "file": "col-capri-sketch-2.jpg",
+      "alt": "Ford Capri 演進草圖：太空梭背景前的低趴轎跑",
+      "credit": "Ford (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri",
+      "section": 1
+     },
+     {
+      "file": "col-capri-sketch-3.jpg",
+      "alt": "Ford Capri 演進草圖：從斜背轎跑走向現代跨界車的兩張側視圖",
+      "credit": "Ford (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri",
+      "section": 2
+     },
+     {
+      "file": "col-capri-interior.jpg",
+      "alt": "Ford Capri 座艙：直立中控螢幕、光帶與三輻方向盤",
+      "credit": "Ford (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1720476009-interview-with-amko-leenarts-on-the-design-of-new-all-electric-2024-ford-capri",
+      "section": 4
+     }
+    ],
+    "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-onvo-l60-black-knight",
+   "kind": "car",
+   "car": "樂道 L60 黑騎士版",
+   "tag": "特別版 · 透色打孔",
+   "title": "樂道 L60 黑騎士：遠看黑、近看紅的透色打孔座艙",
+   "points": [
+    "廣州車展上市，基於 Max+ 版打造，Nappa 真皮、義大利進口 Alcantara 與麂皮三種材質同時用在一套內裝。",
+    "Nappa 採無鉻鞣製；透色打孔用黑色表皮配紅色基底，打孔後透出暗紅，方格紋理取 52° 傾角呼應品牌標誌。",
+    "座椅肩部用麂皮包覆，與光滑的 Nappa 形成觸感落差；肩部壓印紅黑雙色 ONVO 標誌，側看才透出紅色。",
+    "安全帶雙色雙染、雙色縫線收邊，外觀是星空黑車漆與全燻黑標誌、20 吋曜黑輪圈。"
+   ],
+   "sources": [
+    [
+     "CnEVPost（11/27）",
+     "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/"
+    ],
+    [
+     "新浪財經（11/29）",
+     "https://finance.sina.com.cn/roll/2026-11-29/doc-inkakuah4179429.shtml"
+    ]
+   ],
+   "image": {
+    "file": "cmf-car-onvo-l60-black-knight.jpg",
+    "alt": "樂道 L60 黑騎士版前座特寫：黑色 Nappa 座椅與紅色縫線",
+    "credit": "Onvo (via CnEVPost)",
+    "credit_url": "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-onvo-l60-black-knight-2.jpg",
+     "alt": "樂道 L60 黑騎士版後座：黑色直條紋座椅與扶手",
+     "credit": "Onvo (via CnEVPost)",
+     "credit_url": "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/"
+    },
+    {
+     "file": "cmf-car-onvo-l60-black-knight-3.jpg",
+     "alt": "樂道 L60 黑騎士版前座艙：黑色儀表板與中控螢幕",
+     "credit": "Onvo (via CnEVPost)",
+     "credit_url": "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/"
+    }
+   ]
+  },
+  {
+   "id": "cmf-paint-buick-e7-mozhuqing",
+   "kind": "paint",
+   "car": "別克至境 E7",
+   "tag": "新車色 · 珠光",
+   "title": "別克至境 E7「墨竹青」：低飽和青綠珠光新車色",
+   "points": [
+    "別克 11/28 宣布至境 E7 上市 6 個月交付破 4 萬台，同時推出全新車色「墨竹青」，11/30 釋出官圖。",
+    "墨竹青是低飽和度的青綠色，搭配珠光漆面，不同光線下層次明顯，風格內斂，不走亮色路線。",
+    "車身延續「展翼美學」：一體化封閉前臉、C 字形 LED 頭燈與貫穿式尾燈，新色只改外觀、不動硬體。"
+   ],
+   "sources": [
+    [
+     "IT之家（11/28）",
+     "https://www.ithome.com/1/033/855.htm"
+    ],
+    [
+     "網易／汽車網評（11/30）",
+     "https://www.163.com/dy/article/LD0T82C4052781GQ.html"
+    ]
+   ],
+   "image": {
+    "file": "cmf-paint-buick-e7-mozhuqing.jpg",
+    "alt": "墨竹青色別克至境 E7 側前方，地面倒影映出青綠車身",
+    "credit": "Buick (via IT之家)",
+    "credit_url": "https://www.ithome.com/1/033/855.htm"
+   }
+  },
+  {
+   "id": "cmf-mat-persiskin-auto",
+   "kind": "material",
+   "car": "PersiSKIN Auto",
+   "tag": "植物基表皮 · 歐洲",
+   "deep": true,
+   "title": "PersiSKIN Auto：用剩餘柿子做的植物基內裝表皮",
+   "points": [
+    "西班牙 PersiSKIN 與 Antolin 合作的植物基內裝表皮，11/19 在布魯塞爾獲 CLEPA 創新獎綠色類中小企業獎。",
+    "原料是瓦倫西亞 Ribera Alta 產區進不了食品市場的剩餘柿子，不必另外種作物，作為動物皮與部分合成材料的替代品。",
+    "Antolin 協助調整到車規的性能與表面品質，已做出門板概念件，展示在座艙中的整合方式。",
+    "生物基含量最高約 80%，觸感、粗糙度、壓紋、光澤與顏色都可調，也能縫紉或雷射雕刻，目標用在門板、儀表板與中控台。"
+   ],
+   "sources": [
+    [
+     "Diario PYME（11/23）",
+     "https://eldiariopyme.es/en/valencia/general/persiskin-from-uv-science-park-wins-award-for-kaki-based-automotive-coatings"
+    ],
+    [
+     "Car Design News",
+     "https://www.cardesignnews.com/cmf/could-persimmon-fruit-create-a-viable-leather-alternative/2656607"
+    ],
+    [
+     "Automotive Interiors World（2024）",
+     "https://www.automotiveinteriorsworld.com/news/materials/antolin-and-persiskin-introduce-plant-based-interior-material.html"
+    ]
+   ],
+   "image": {
+    "file": "cmf-mat-persiskin-auto.jpg",
+    "alt": "深綠色 PersiSKIN Auto 植物基表皮的細緻織紋特寫",
+    "credit": "PersiSKIN (via Car Design News)",
+    "credit_url": "https://www.cardesignnews.com/cmf/could-persimmon-fruit-create-a-viable-leather-alternative/2656607"
+   },
+   "more_images": [
+    {
+     "file": "cmf-mat-persiskin-auto-2.jpg",
+     "alt": "黑色 PersiSKIN Auto 表皮的蛇紋壓花樣品",
+     "credit": "PersiSKIN (via Car Design News)",
+     "credit_url": "https://www.cardesignnews.com/cmf/could-persimmon-fruit-create-a-viable-leather-alternative/2656607"
+    },
+    {
+     "file": "cmf-mat-persiskin-auto-3.jpg",
+     "alt": "棕色 PersiSKIN Auto 表皮的柔和光澤特寫",
+     "credit": "PersiSKIN (via Car Design News)",
+     "credit_url": "https://www.cardesignnews.com/cmf/could-persimmon-fruit-create-a-viable-leather-alternative/2656607"
+    }
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-geely-monjaro-plus-30in-6k",
+   "kind": "case",
+   "brand": "Geely",
+   "tag": "介面與 HMI",
+   "title": "吉利星越L PLUS 換 30 吋 6K 一體屏",
+   "date": "2026-11-30",
+   "points": [
+    "星越L PLUS（海外名 Monjaro Plus）延續星越L座艙設計，中控到副駕的大螢幕不再是雙屏，改成一塊 30 吋 6K 螢幕。",
+    "系統跑 Flyme Auto，由高通 Snapdragon 8295 晶片驅動。",
+    "駕駛前方保留 10.2 吋儀表，另配 32 吋抬頭顯示器。",
+    "高配車型後座有 17.3 吋螢幕並整合卡拉 OK 功能；新車 12 月 6 日上市。"
+   ],
+   "image": {
+    "file": "hmi-geely-monjaro-plus-cockpit.jpg",
+    "alt": "吉利星越L PLUS 前座艙：橫跨中控到副駕的 30 吋螢幕與棕色內裝",
+    "credit": "Geely (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/11/30/geely-monjaro-plus-i-hev-suv-with-4-62-l-100km-fuel-figure-to-launch-dec-6-starts-at-23700-usd-in-china/"
+   },
+   "sources": [
+    [
+     "CarNewsChina（11/30）",
+     "https://carnewschina.com/2026/11/30/geely-monjaro-plus-i-hev-suv-with-4-62-l-100km-fuel-figure-to-launch-dec-6-starts-at-23700-usd-in-china/"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "供應鏈 · 日本",
+   "date": "2026-11-30",
+   "title": "日本車廠共推零件標準化：鋼材、高壓線束、再生塑膠先行",
+   "summary": "為因應中國車廠競爭，日本汽車工業會（JAMA）推動 Toyota、Honda、Nissan 等車廠的供應商零件標準化。第一批針對三個領域：與日本鋼鐵聯盟統一鋼材品質評估流程、統一高壓線色碼並推動以鋁線取代部分銅線、建立共同的塑膠與樹脂回收流程。這些項目都影響成本，又不影響各品牌的產品差異。",
+   "sources": [
+    [
+     "Carscoops（11/30，引 Automotive News）",
+     "https://www.carscoops.com/2331427/honda-nissan-toyota-standardize-parts-japan/"
+    ]
+   ]
+  },
+  {
+   "tag": "海外建廠 · 越南",
+   "date": "2026-11-29",
+   "title": "奇瑞越南合資廠投產，首期年產能 12 萬台",
+   "summary": "奇瑞與越南 Geleximco 合資的 GEL-O&J 工廠 11/29 在興安省投產，距動工約一年。前兩期投資 3.19 億美元、年產能 12 萬台，第三期完成後總投資 8.75 億美元、年產能 20 萬台；先供應越南市場再轉出口，首批組裝 Jaecoo 5 與 iCaur V27，同步啟用研發中心。",
+   "sources": [
+    [
+     "CnEVPost（11/30）",
+     "https://cnevpost.com/2026/11/30/chery-vietnam-jv-plant-begins-production/"
+    ]
+   ]
+  },
+  {
+   "tag": "設計權 · 英國",
+   "date": "2026-11-30",
+   "title": "McLaren 控告 Gordon Murray：S1 外形抄襲 F1",
+   "summary": "McLaren Automotive 在英國對 Gordon Murray Automotive 提起著作權與設計權訴訟，指 8 月發表的 GMA S1 與 McLaren F1 過於相似：整體比例、前輪拱、頭燈、裝在 A 柱上的後照鏡、車頂進氣口、四顆圓尾燈與中置四出排氣都很接近。McLaren 表示有責任保護 F1 的傳承；GMA 表示將「積極抗辯」。F1 當年正是 Gordon Murray 構思推動、Peter Stevens 操刀外觀，讓這場官司格外受關注。",
+   "sources": [
+    [
+     "The Telegraph（11/28）",
+     "https://www.telegraph.co.uk/business/2026/11/28/mclaren-sues-former-design-chief-over-copycat-supercar/"
+    ],
+    [
+     "Carscoops（11/30）",
+     "https://www.carscoops.com/2331502/gordon-murray-mclaren-f1-lawsuit/"
+    ]
+   ]
+  },
+  {
+   "tag": "法規 · 歐盟",
+   "date": "2026-11-28",
+   "title": "歐盟插混車排放新算法延到 2030 年",
+   "summary": "歐盟執委會 11/28 提案，把原訂 11/29 生效的插混車「效用係數」（utility factor）更新延到 2030 年 1 月 1 日，並追溯自原規定到期日適用。效用係數決定官方假設插混車有多少里程用電行駛；新係數會讓插混車的官方 CO2 數字普遍上升，延後等於車廠多四年沿用 2025 年的計算方式，2030 年起再改用實際行駛數據。",
+   "sources": [
+    [
+     "Motor1（11/30）",
+     "https://www.motor1.com/news/817149/eu-plug-in-hybrid-co2/"
+    ]
+   ]
+  },
+  {
+   "tag": "產量里程碑 · 中國",
+   "date": "2026-11-30",
+   "title": "極氪第 100 萬台量產車下線，後 50 萬台不到 18 個月",
+   "summary": "一台黑色極氪 009 在 11/30 成為品牌第 100 萬台量產車。極氪花了三年八個月造出前 50 萬台，後 50 萬台不到 18 個月；今年 1–10 月交付 32.1 萬台，年增 94%，已超過去年全年。7X 約占三成，旗艦插混 9X 上市以來累計交付 9 萬台。",
+   "sources": [
+    [
+     "CarNewsChina（11/30）",
+     "https://carnewschina.com/2026/11/30/zeekr-builds-its-millionth-electric-vehicle-in-china-with-the-second-500000-taking-less-than-18-months/"
+    ],
+    [
+     "CnEVPost（11/30）",
+     "https://cnevpost.com/2026/11/30/zeekr-rolls-out-1-millionth-production-vehicle/"
+    ]
+   ]
+  },
+  {
+   "tag": "電動二輪 · 台灣",
+   "date": "2026-11-30",
+   "title": "光陽與豐田通商簽約，電動機車 2027 年進軍日本外送市場",
+   "summary": "光陽工業與日本豐田通商簽署日本電動車代理合約，雙方鎖定餐飲外送等 B2B 商用市場。豐田通商經三年多評估，把策略從換電系統轉向充電式二輪車，首波導入單電池的 i-One Air 與商用載重的 Agility EV，將依日本法規調整規格，預計 2027 年上路營運。",
+   "sources": [
+    [
+     "工商時報（11/30）",
+     "https://www.ctee.com.tw/news/20261130700162-439901"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Roadster",
+  "zh": "Roadster（雙座敞篷跑車）",
+  "body": "Roadster 指只有兩個座位、沒有固定車頂的敞篷跑車，通常配可收折軟頂或可拆硬頂。造型重點是長車頭、低座艙和短車尾：座艙壓得越低、擋風玻璃越斜，車看起來越輕快。中置引擎的 Roadster 會把引擎放在座椅後方，所以座艙稍微往前，車尾有一段隆起的引擎蓋。今天新車快訊的純電 718 Boxster 把電池放在原本引擎的位置（座椅後方），就是為了保住這種低坐姿、座艙偏前的中置跑車比例。",
+  "source": [
+   [
+    "Wikipedia：Roadster (automobile)",
+    "https://en.wikipedia.org/wiki/Roadster_(automobile)"
+   ],
+   [
+    "Porsche Newsroom：Boxster Christmas Special",
+    "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-986-43861.html"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Mozhu Teal, Obsidian Nappa & Persimmon Red",
+   "zh": "墨竹青、曜黑 Nappa 配柿紅透色打孔：沉靜帶一點暖的座艙示意",
+   "intro": "每日一組內裝配色示例：上儀表板借別克至境 E7「墨竹青」的低飽和青綠，門板嵌飾與座椅用樂道 L60 黑騎士那種曜黑 Nappa，扶手是 Alcantara 炭黑，縫線和點綴取透色打孔底下的暗紅，像 PersiSKIN 柿子表皮的暖色。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 軟質",
+     "Mozhu Teal 墨竹青（示意）",
+     "#3E5F5B",
+     false,
+     "ip-upper",
+     {
+      "src": "別克至境 E7",
+      "url": "https://www.ithome.com/1/033/855.htm"
+     }
+    ],
+    [
+     "儀表板飾條 · 鋼琴黑",
+     "Obsidian Gloss 曜石亮黑（示意）",
+     "#1B1C1E",
+     false,
+     "ip-decor"
+    ],
+    [
+     "門板嵌飾 · 真皮",
+     "Obsidian Nappa 曜黑 Nappa（示意）",
+     "#1F2022",
+     false,
+     "door-insert",
+     {
+      "src": "樂道 L60 黑騎士版",
+      "url": "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/"
+     }
+    ],
+    [
+     "門扶手 · Alcantara",
+     "Charcoal Alcantara 炭黑麂皮（示意）",
+     "#2C2D2F",
+     false,
+     "armrest",
+     {
+      "src": "樂道 L60 黑騎士版",
+      "url": "https://finance.sina.com.cn/roll/2026-11-29/doc-inkakuah4179429.shtml"
+     }
+    ],
+    [
+     "縫線",
+     "Persimmon Red 柿紅縫線（示意）",
+     "#A8382C",
+     false,
+     "stitch",
+     {
+      "src": "樂道 L60 黑騎士版",
+      "url": "https://finance.sina.com.cn/roll/2026-11-29/doc-inkakuah4179429.shtml"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "Deep Graphite 深石墨（示意）",
+     "#232427",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "IT之家：別克至境 E7 墨竹青新車色",
+     "https://www.ithome.com/1/033/855.htm"
+    ],
+    [
+     "CnEVPost：樂道 L60 黑騎士版 Nappa 與 Alcantara",
+     "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/"
+    ],
+    [
+     "新浪財經：黑色表皮配紅色基底的透色打孔",
+     "https://finance.sina.com.cn/roll/2026-11-29/doc-inkakuah4179429.shtml"
+    ],
+    [
+     "Diario PYME：PersiSKIN 剩餘柿子植物基表皮",
+     "https://eldiariopyme.es/en/valencia/general/persiskin-from-uv-science-park-wins-award-for-kaki-based-automotive-coatings"
+    ]
+   ],
+   "mood": "calm deep teal warm accent",
+   "mood_text": "青綠儀表板壓住整個座艙的溫度，曜黑皮革讓它更沉，只有縫線和小點綴透出一點柿紅的暖。",
+   "vars": {
+    "headliner": "dark",
+    "seat": "#1F2022",
+    "seat-bolster": "#1A1B1D",
+    "seat-center": "#2C2D2F",
+    "console": "#232427",
+    "console-arm": "#2C2D2F",
+    "steering": "#1C1D1F",
+    "ip-lower": "#232427",
+    "accent-pod": "#A8382C",
+    "accent-pod2": "#3E5F5B"
+   }
+  }
+ }
+}

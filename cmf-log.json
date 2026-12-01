@@ -1208,5 +1208,29 @@
   "angle": "Jaguar Type 01「不可能的鋁板」：三公尺一體沖壓",
   "url": "https://lampoonmagazine.com/jaguar-type-01-impossible-aluminum-panel-alexey-andreev-axel-goulee-materials-artissima-2026/",
   "image": "cmf-mat-jaguar-impossible-panel.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "kind": "car",
+  "car_key": "car:onvo-l60-black-knight-perforation",
+  "angle": "樂道 L60 黑騎士：遠看黑、近看紅的透色打孔座艙",
+  "url": "https://cnevpost.com/2026/11/27/nio-onvo-launches-updated-l60-black-knight-edition/",
+  "image": "cmf-car-onvo-l60-black-knight.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "kind": "paint",
+  "car_key": "paint:buick-e7-mozhuqing",
+  "angle": "別克至境 E7「墨竹青」：低飽和青綠珠光新車色",
+  "url": "https://www.ithome.com/1/033/855.htm",
+  "image": "cmf-paint-buick-e7-mozhuqing.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "kind": "material",
+  "car_key": "material:persiskin-auto-persimmon",
+  "angle": "PersiSKIN Auto：用剩餘柿子做的植物基內裝表皮",
+  "url": "https://eldiariopyme.es/en/valencia/general/persiskin-from-uv-science-park-wins-award-for-kaki-based-automotive-coatings",
+  "image": "cmf-mat-persiskin-auto.jpg"
  }
 ]

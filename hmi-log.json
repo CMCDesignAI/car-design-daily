@@ -250,5 +250,11 @@
   "key": "hmi-tesla-2026-38-fsd-streaks",
   "url": "https://www.notateslaapp.com/news/5103/tesla-update-2026-38-the-undocumented-changes",
   "image": "hmi-tesla-legacy-sx-fsd-streaks.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "key": "hmi-geely-monjaro-plus-30in-6k",
+  "url": "https://carnewschina.com/2026/11/30/geely-monjaro-plus-i-hev-suv-with-4-62-l-100km-fuel-figure-to-launch-dec-6-starts-at-23700-usd-in-china/",
+  "image": "hmi-geely-monjaro-plus-cockpit.jpg"
  }
 ]

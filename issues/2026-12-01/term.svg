@@ -1,0 +1,16 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" fill="none" stroke="currentColor" stroke-width="2" font-family="sans-serif">
+  <path d="M40 190 L42 160 Q48 140 110 132 L230 120 Q262 104 290 96 L318 92 L336 120 L372 122 L420 118 Q470 116 540 124 Q580 130 598 150 L600 190 Z"/>
+  <circle cx="140" cy="192" r="32"/><circle cx="500" cy="192" r="32"/>
+  <path d="M290 96 L318 92 L330 118" stroke-width="3"/>
+  <path d="M336 120 Q342 104 356 102 L366 104 L372 122"/>
+  <path d="M378 120 L470 118 Q520 120 556 128" stroke-dasharray="5 4"/>
+  <rect x="384" y="132" width="92" height="34" rx="4" fill="#A8382C" fill-opacity=".25"/>
+  <text x="430" y="154" font-size="12" stroke="none" fill="currentColor" text-anchor="middle">電池／引擎</text>
+  <path d="M352 124 L352 170" stroke-dasharray="3 3"/>
+  <text x="300" y="40" font-size="14" stroke="none" fill="currentColor" text-anchor="middle">斜擋風玻璃＋無固定車頂</text>
+  <path d="M300 46 L304 90" stroke-dasharray="4 4"/>
+  <text x="150" y="100" font-size="13" stroke="none" fill="currentColor" text-anchor="middle">長車頭</text>
+  <text x="352" y="186" font-size="12" stroke="none" fill="currentColor" text-anchor="middle">雙座、低坐姿</text>
+  <text x="520" y="104" font-size="13" stroke="none" fill="currentColor" text-anchor="middle">短車尾</text>
+  <text x="320" y="248" font-size="15" stroke="none" fill="currentColor" text-anchor="middle">Roadster：兩座敞篷，中置動力放在座椅後方，座艙偏前、姿態低</text>
+</svg>
