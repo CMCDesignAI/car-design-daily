@@ -1,26 +1,5 @@
 [
  {
-  "date": "2026-10-31",
-  "key": "col-songyin-h3-toybox",
-  "creator_key": "dseditor",
-  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02sjmEzkJCLMn1BRLg1faTDLZXtKFZUNeZCA4QmtBL7exKn6KLvjjP4NY7SZg751PFl",
-  "topic": "MiniMax H3 Colab 玩具箱"
- },
- {
-  "date": "2026-10-31",
-  "key": "col-t8-drama3",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=a9YzHLZNj8A",
-  "topic": "T8 開源 Drama-3 語音導演台"
- },
- {
-  "date": "2026-10-31",
-  "key": "col-aisd-unlimited-ocr2",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=W7lSIikNJBI",
-  "topic": "unlimited-ocr-2-local-test"
- },
- {
   "date": "2026-11-01",
   "key": "col-t8-code-animate",
   "creator_key": "t8star-aix",
@@ -222,5 +201,26 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=YJNs1FGckpc",
   "topic": "stitch-mcp-skills-antigravity-ui"
+ },
+ {
+  "date": "2026-12-01",
+  "key": "col-dseditor-fTPxFcwl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid0d3qHBTKBVygxmygoAzEnfQS6SiswPSzBcLJSdzNiA6SLhwxrCKDN2F63vfTPxFcwl",
+  "topic": "minimax-h3-merge-sulphur3-colab"
+ },
+ {
+  "date": "2026-12-01",
+  "key": "col-t8-sulphur3-h3",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=6CHtco7q-XY",
+  "topic": "sulphur3-minimax-h3-usage-nodes"
+ },
+ {
+  "date": "2026-12-01",
+  "key": "col-t8-video-edit-skills",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=ye-ooRh4FPI",
+  "topic": "hyperframes-shotcraft-ffmpeg-skill-compare"
  }
 ]

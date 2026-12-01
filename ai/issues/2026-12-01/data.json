@@ -1,0 +1,820 @@
+{
+ "date": "2026-12-01",
+ "weekday": "週二",
+ "issue_no": 55,
+ "lede": "週末過後一口氣多則大廠消息：Cursor 正式改名 Grok Build、Anthropic 延後下一代模型預訓練、Claude Projects 開放 Team／Enterprise，Gemini 4 Argon／Carbon API 今天起漲價一倍。三個榜單皆無重大變化。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "grok-build-cursor-rename-1201",
+   "org": "xAI",
+   "tag": "平台異動",
+   "date": "2026-12-01",
+   "title": "Cursor 正式改名 Grok Build：桌面 App 改名、Agents 視窗重寫（官方稱快 3–10 倍），12/7 起 Slack／GitHub 改標 @Build",
+   "short_title": "Cursor 改名 Grok Build",
+   "one": "用 Cursor 寫程式的人：App 名稱換成 Grok Build，功能與第三方模型照舊；12/7 起在 Slack、GitHub 要改用 @Build 呼叫。",
+   "orig": "Today, Cursor becomes Grok Build. We also rewrote it from scratch. It's 3-10x faster and uses less memory.",
+   "summary": "【發生什麼事】SpaceXSI 在 8 月完成收購 Cursor 後，11/30（美國時間）宣布把 Cursor 與自家程式工具統一成 Grok Build 品牌：Cursor 桌面 App 改名 Grok Build，保留 Cursor 標誌；終端機版 Grok Build TUI 改用 Cursor 的代理系統（agent harness）。IDE、雲端代理、第三方模型都照舊可用。\n【新功能（依 9to5Mac、Engadget）】管理代理的 Agents 視窗重寫，官方稱快 3–10 倍、更省記憶體、反應快 3 倍，切換長對話近乎即時；Agents 視窗今天起開放 beta，未來幾週擴大推出。終端機版支援 Anthropic、Google 與部分開放權重模型，並有跨工作階段記憶、代理協作，可接續 Claude Code 或 Codex 的工作階段。\n【要注意】12 月 7 日起在 Slack、GitHub 等外部 App 要標記 @Build 而不是 @Cursor；官方說既有命令列與 API 自動化照常運作。Engadget 指出 OpenAI 原定 11/12 切斷 Cursor 存取，當天宣布暫時延長，尚未說何時結束。\n【和 Grok Bot 的關係】9to5Mac 註明 Grok Bot 仍是另一個通用 AI 代理 App；GrokShelf 指出 Grok Bot 方案文件裡與 Grok、Grok Bot 共用的每週用量池中的 Cursor 部分，現在就是 Grok Build。",
+   "links": [
+    [
+     "Grok Build 官方 X 貼文",
+     "https://x.com/build/status/2127470300136964424"
+    ],
+    [
+     "Cursor 論壇官方公告",
+     "https://forum.cursor.com/latest"
+    ],
+    [
+     "9to5Mac",
+     "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+    ]
+   ],
+   "image": {
+    "file": "grok-build-agents-window.webp",
+    "alt": "Grok Build 介面示意：Projects、Apps、Agents SDK、Computer use",
+    "credit": "Engadget（SpaceXSI 提供）",
+    "credit_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+   },
+   "gloss": [
+    [
+     "Grok Build",
+     "SpaceXSI 的 AI 寫程式工具品牌，現在包含原本的 Cursor 編輯器與終端機版"
+    ],
+    [
+     "agent harness",
+     "讓 AI 代理能規劃、呼叫工具、執行多步驟工作的底層框架"
+    ]
+   ]
+  },
+  {
+   "id": "anthropic-delay-openai-limits-1201",
+   "org": "Anthropic／OpenAI",
+   "tag": "大廠動向",
+   "date": "2026-11-30",
+   "title": "Anthropic 下一代模型預訓練延到 1 月（至少 6 週）；OpenAI 同日提「超級智慧能力上限」兩原則",
+   "short_title": "Anthropic 延後下一代、OpenAI 提上限",
+   "one": "短期內 Claude 下一代旗艦會比原計畫晚；兩家龍頭同一天公開談「放慢」，但目前產品照常運作。",
+   "orig": "Anthropic delayed the pretraining of its next model until January as part of its effort to pace the frontier and meet \"desired safety and security goals.\"",
+   "summary": "【Anthropic】執行長 Dario Amodei 11/30 發表長文〈We Must Pace the Frontier, Part 2〉（CNBC 報導）：下一代前沿模型的預訓練原訂 11 月開始，延到 1 月，目的是達成安全與資安目標；並提出 5 項 AI 立法原則（風險評估標準、嚴格測試與稽核、組織內嵌獨立評估者、控制前沿能力進展、防止完全遞迴自我改進），說公司內部已在實施。CNBC 指 Anthropic 股價當天收漲近 16%。\n【OpenAI】同日 OpenAI（Sam Altman、Greg Brockman 署名）發表〈People must remain in control of the future〉，提兩原則：超級智慧相對人類的能力應有隨時間調整的上限；跨越每個能力門檻前須證明有足夠安全措施。文中說 9 月曾暫停最強模型的訓練與評估去做安全工作，並決定公開 perplexity 進展作為共同衡量。\n【對使用者】兩篇都是政策與研發節奏聲明，沒有宣布產品下架或價格變動。",
+   "links": [
+    [
+     "CNBC：Anthropic 延後預訓練",
+     "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    ],
+    [
+     "OpenAI 官方：People must remain in control of the future",
+     "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    ],
+    [
+     "Benton：We Must Pace the Frontier, Part 2 摘錄",
+     "https://www.benton.org/headlines/we-must-pace-frontier-part-2"
+    ]
+   ],
+   "image": {
+    "file": "openai-control-future.webp",
+    "alt": "OpenAI 文章主視覺：People must remain in control of the future",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+   },
+   "gloss": [
+    [
+     "預訓練",
+     "用大量資料先把模型基本能力訓練出來的階段，是做新一代模型最花算力的一步"
+    ]
+   ]
+  },
+  {
+   "id": "claude-projects-team-enterprise-1201",
+   "org": "Anthropic",
+   "tag": "產品更新",
+   "date": "2026-12-01",
+   "title": "Claude 新版 Projects 開放 Team／Enterprise beta：一個協調對話自動拆成多條平行執行緒，關掉筆電也會繼續跑",
+   "short_title": "Claude Projects 上 Team／Enterprise",
+   "one": "公司用 Claude 的人：一個專案丟一串需求，Claude 會自己拆成多條工作同時做，進度在同一處看；Team 方案 12/9 起預設開啟。",
+   "orig": "We're bringing the redesigned projects experience to Team and Enterprise plans.",
+   "summary": "【官方說法】新版 Projects 每個專案有一個主對話「coordinator」，你把需求與修正丟進去，Claude 把每件事分成獨立執行緒平行跑；新執行緒會帶入專案指示，雲端執行緒還會用專案記憶，關掉筆電後仍繼續工作。網頁、桌面與手機 App 都能操作，從 Chat 與 Code 分頁都能開，新專案不會分享給其他成員。\n【舊專案】原本的專案改稱 classic projects，照常運作；升級是選用、只有建立者能升級，共享專案等部分專案不能升級，有自訂資料保存設定的組織上線時不能升級。\n【開啟方式（說明中心）】Team 組織 12/9 起預設開啟，除非 Owner 關閉；Enterprise 要到組織設定 > Projects 開啟 Project coordinator。\n【官方範例】準備產品上線（同時做上線頁、FAQ、公告信）、分析客服工單、一次改所有 repo（每個 repo 一條執行緒各開 PR）。",
+   "links": [
+    [
+     "Claude 官方公告",
+     "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+    ],
+    [
+     "Claude 說明中心：開啟新版 Projects",
+     "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization"
+    ],
+    [
+     "Claude Code 文件：Projects",
+     "https://code.claude.com/docs/en/claude-projects"
+    ]
+   ],
+   "image": {
+    "file": "claude-projects-beta.webp",
+    "alt": "Claude Projects 介面：Product launch 專案拆成三條執行緒",
+    "credit": "Anthropic",
+    "credit_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+   },
+   "gloss": [
+    [
+     "執行緒（thread）",
+     "專案裡的一條獨立工作，可以和其他條同時進行"
+    ]
+   ]
+  },
+  {
+   "id": "gemini4-argon-carbon-price-1201",
+   "org": "Google",
+   "tag": "價格異動",
+   "date": "2026-12-01",
+   "title": "Gemini 4 Argon／Carbon API 優惠價今天結束：每百萬 token 輸入 $2→$4、輸出 $10→$20",
+   "short_title": "Gemini 4 Argon／Carbon API 漲一倍",
+   "one": "用 Gemini API 跑 Argon 或 Carbon 的開發者，今天起帳單單價變兩倍；Batch／Flex 也同步從 $1／$5 變 $2／$10。",
+   "orig": "$2.00 through November 30, 2026. $4.00 starting December 1, 2026.",
+   "summary": "【官方價格頁】Gemini 4 Argon 與 Gemini 4 Carbon 付費層：輸入每百萬 token 由 $2.00（至 11/30）變 $4.00（12/1 起），輸出（含思考 token）由 $10.00 變 $20.00，context caching 由 $0.10 變 $0.20；Batch 與 Flex 由輸入 $1／輸出 $5 變 $2／$10。免費層原本就不提供這兩個模型。\n【對照】KD Agentic 的每日整理指出，漲價後 Neon（$3／$15）每 token 反而比 Carbon 便宜。\n【注意】這是 Gemini API（AI Studio）的計價；Gemini App 與 Antigravity 的訂閱方案未見同步變動。",
+   "links": [
+    [
+     "Google AI Studio：Gemini API 價格",
+     "https://aistudio.google.com/docs/pricing"
+    ],
+    [
+     "Gemini 4 Carbon 模型頁",
+     "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    ],
+    [
+     "KD Agentic 12/1 整理（DEV）",
+     "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+    ]
+   ],
+   "image": null,
+   "gloss": [
+    [
+     "token",
+     "AI 計算文字量的單位，API 依用量收費"
+    ]
+   ]
+  },
+  {
+   "id": "chatgpt-capcut-plugin-1201",
+   "org": "OpenAI／CapCut",
+   "tag": "平台功能",
+   "date": "2026-12-01",
+   "title": "CapCut 外掛上線 ChatGPT 與 Codex（先限美國）：聊天產生影片、改剪輯，再交給 CapCut 細修",
+   "short_title": "ChatGPT 可用 CapCut 做影片",
+   "one": "在 ChatGPT 打一句「做 30 秒直式宣傳片」就能出可編輯的影片草稿；目前只有美國可用。",
+   "orig": "CapCut's plugin is now live in ChatGPT and Codex for U.S. users.",
+   "summary": "【怎麼用（依 ShiftDelete）】先在 ChatGPT 桌面 App 的外掛目錄安裝 CapCut 並授權，之後桌面、網頁、手機版 ChatGPT 都能用；輸入主題、長度、風格、比例，外掛會產生圖片與影片片段並組成可編輯草稿，也可上傳自己的素材。在同一個對話說「縮短第 2 段」「換音樂」就會改時間軸，草稿可帶到 CapCut 編輯器細修。同一外掛也能在 Codex 使用。\n【背景】CapCut 10 月在 CapCut World Los Angeles 預告這個 ChatGPT 外掛（官方新聞稿說「未來幾個月」），11/30 美國上線。\n【限制】目前只開放美國用戶；其他地區時程未公布。",
+   "links": [
+    [
+     "ShiftDelete：CapCut 外掛上線 ChatGPT",
+     "https://shiftdelete.net/en/capcut-plugin-chatgpt-codex-live"
+    ],
+    [
+     "CapCut 官方：ChatGPT 外掛頁",
+     "https://www.capcut.com/mcp/chatgpt"
+    ],
+    [
+     "CapCut 新聞稿：CapCut World LA",
+     "https://www.capcut.com/newsroom/capcut-world-la"
+    ]
+   ],
+   "image": {
+    "file": "capcut-chatgpt-plugin.webp",
+    "alt": "CapCut 在 ChatGPT 中用對話修改剪輯的示意",
+    "credit": "CapCut",
+    "credit_url": "https://www.capcut.com/newsroom/capcut-world-la"
+   },
+   "gloss": [
+    [
+     "外掛（plugin）",
+     "裝進 ChatGPT 的第三方功能，讓它能直接操作別的服務"
+    ]
+   ]
+  },
+  {
+   "id": "google-search-ai-training-optout-1201",
+   "org": "Google",
+   "tag": "平台異動",
+   "date": "2026-12-01",
+   "title": "Google 新增「搜尋紀錄不拿去訓練 AI」獨立開關：保留搜尋記錄也能退出生成式 AI 訓練",
+   "short_title": "搜尋紀錄可單獨退出 AI 訓練",
+   "one": "想保留 Google 搜尋紀錄、又不想被拿去訓練 AI 的人，未來幾個月會在 Search Services History 頁看到新開關。",
+   "orig": "you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.",
+   "summary": "【官方說法】Google 11/30 公告新設定：可以保持 Search Services History 開啟，同時讓之後在搜尋服務（含 Google 搜尋、地圖、購物）的活動不用於訓練生成式 AI 模型；未來幾個月全球陸續推出，到 Search Services History 頁面管理。\n【背景（TechCrunch）】今年稍早的政策讓使用者只能整個關掉搜尋紀錄才能避免被用於 AI 訓練，EFF 等團體批評；這次等於把兩者拆開。Google 沒有說明改變原因。\n【注意】只對「之後」的活動生效。",
+   "links": [
+    [
+     "Google 官方部落格",
+     "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+    ]
+   ],
+   "image": {
+    "file": "google-search-ai-training-control.webp",
+    "alt": "Google 搜尋設定控制項示意圖",
+    "credit": "Google",
+    "credit_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+   }
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "教學",
+   "status": "2 則：用 Grok Bot 追家譜到 1823 年的研究流程，以及 7 個網友實用 Bot 設定。（官方 changelog 最新仍是 11/24 的 1.3.0）",
+   "updates": [
+    {
+     "title": "用 Grok Bot 追家譜追到 1823 年：一個專職任務＋餵已知資料＋查免費檔案庫＋每項事實要附出處",
+     "short_title": "Bot 追家譜到 1823 年",
+     "date": "2026-11-30",
+     "one": "學到：雜亂的研究題目，給 Bot 單一任務、先餵已知線索、強制附出處並標出不確定處，效果最好；作者案例追到 1823 年。",
+     "summary": "作者實測（@Kinzhixun 轉述 @DallasAptGP 的做法，11/30 台北時間）：①給代理一個專注的任務 ②餵它已知的姓名、家族故事、老照片與信件 ③讓它搜尋 FamilySearch 等免費檔案庫 ④每項事實都要附出處，並強制標出不確定的地方。結果作者說家譜追溯到 1823 年；貼文提到 Musk 回覆 @bot「do this for me」。未提供完整提示詞與準確度驗證。",
+     "links": [
+      [
+       "X：@Kinzhixun 貼文",
+       "https://x.com/Kinzhixun/status/2127175780916424831"
+      ]
+     ],
+     "image": null,
+     "gloss": [
+      [
+       "FamilySearch",
+       "免費的家譜與歷史檔案資料庫網站"
+      ]
+     ]
+    },
+    {
+     "title": "7 個網友回覆裡的 Grok Bot 實用設定：保險比價、每週把回饋變技能、每次 routine 寫紀錄、共用晨報檔",
+     "short_title": "7 個實用 Bot 設定",
+     "date": "2026-11-30",
+     "one": "學到：讓每個 routine 每次寫一份紀錄、晨報寫成檔案給其他 Bot 讀而不重搜，可省用量又好追蹤；有人說保險比價一年省約 3,600 美元。",
+     "summary": "作者整理（@Shawkat_m1，11/30 台北時間，彙整回覆）：①請 Bot 幫個人＋公司保險詢價，作者說至今每年省約 3,600 美元 ②CFO Bot 找到無人認領的款項、代填表單，兩週拿回 ③每週日每個 Bot 檢討使用者對其工作的回饋，把差異存成技能 ④每個 routine 每次執行都寫紀錄（做了什麼、連結、跳過什麼與原因）⑤一個監看 Bot 寫晨報檔，其他 Bot 讀檔而不重複搜尋 ⑥業務開發 Bot 每週找 50 英里內的潛在客戶 ⑦一個「前門」Bot 接單、專職 Bot 回報給它，任何寄送、發布、花錢都要先核准。數字皆為原作者自述。",
+     "links": [
+      [
+       "X：@Shawkat_m1 貼文",
+       "https://x.com/Shawkat_m1/status/2127427154723881294"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-dseditor-fTPxFcwl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-11-28",
+   "title": "MiniMax H3 三方混合模型實測：Colab 上的推薦組合，加入 Sulphur3 後動作較好但會冒出字幕",
+   "short_title": "H3 三方混合模型比較",
+   "orig": "也是H3，最近很流行三位混合模型，那...",
+   "one": "在 Colab 跑 MiniMax H3 社群混合模型的人可以參考：作者比較兩個組合的動作、真實感與副作用，並說明自己偏好哪一個。",
+   "points": [
+    "作者實測：目前在 Colab 給大家用的組合是 Minimax-h3_Singularity_x_10Eros-Max_PRISM_int8（11 月初的混合模型），作者個人仍偏好它掛 Pika 的基本組合。",
+    "作者實測：這週新出的 Sulphur3_10ErosMax_SingularityV2_TriPRISM 混合模型，抽幾次後原本沒有字幕的影片出現字幕，作者認為是混入 Sulphur3 造成，有字幕先扣分。",
+    "作者實測：用 Claude 評分時新組合分數較高、動作也較好，但真實感偏向膚色變暗（附圖右兩張為 TriPRISM 三混合）；作者說這組模型會刻意拉近鏡頭來迴避小臉問題。",
+    "作者說：當天有新的 VAE 主張對小臉有幫助，隔天再測。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid0d3qHBTKBVygxmygoAzEnfQS6SiswPSzBcLJSdzNiA6SLhwxrCKDN2F63vfTPxFcwl",
+   "image": {
+    "file": "col-dseditor-fTPxFcwl.webp",
+    "alt": "H3 混合模型測試附圖：不同組合生成的人像比較",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid0d3qHBTKBVygxmygoAzEnfQS6SiswPSzBcLJSdzNiA6SLhwxrCKDN2F63vfTPxFcwl"
+   },
+   "links": [],
+   "gloss": [
+    [
+     "混合模型（merge）",
+     "把幾個微調過的模型權重按比例混在一起，想兼得各自優點"
+    ]
+   ]
+  },
+  {
+   "id": "col-t8-sulphur3-h3",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-11-30",
+   "title": "Sulphur3 版 MiniMax H3 跑出來崩壞？T8 示範正確用法與注意事項（附兩個 ComfyUI 節點）",
+   "short_title": "Sulphur3 H3 正確用法",
+   "orig": "曾经火爆出圈到限流的Sulphur3推出Minimax H3新一代，跑出来崩坏？T8教你正确使用方式及所有注意事项！",
+   "one": "想試新一代 Sulphur3 版 MiniMax H3 影片模型卻跑出崩壞畫面的人可以看：作者整理正確設定與現成工作流。",
+   "points": [
+    "說明欄附兩個作者自製 ComfyUI 節點：MiniMax H3 提示詞增強（prompt-enhancer）與 H3 音訊節點，都在 GitHub。",
+    "說明欄提供多組 RunningHub 雲端工作流：多參考圖生影片單採樣，以及雙採樣參考生影片的「無／前／後／雙 Corrector」四種版本，可對照差異。",
+    "作者說：模型跑出崩壞多半是用法問題，片中逐項講正確使用方式與注意事項（影片約 11 分鐘）。"
+   ],
+   "url": "https://www.youtube.com/watch?v=6CHtco7q-XY",
+   "image": {
+    "file": "col-t8-sulphur3-h3.webp",
+    "alt": "T8star-Aix 影片縮圖：Sulphur3 推出 MiniMax H3 新一代",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=6CHtco7q-XY"
+   },
+   "links": [
+    [
+     "GitHub：H3 提示詞增強節點",
+     "https://github.com/T8mars/comfyui-minimax-h3-prompt-enhancer-T8"
+    ],
+    [
+     "GitHub：H3 音訊節點",
+     "https://github.com/T8mars/comfyui-minimax-h3-audio-T8"
+    ]
+   ],
+   "gloss": [
+    [
+     "Corrector",
+     "工作流裡額外修正畫面的處理步驟，可放在採樣前、後或兩者"
+    ]
+   ]
+  },
+  {
+   "id": "col-t8-video-edit-skills",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-11-27",
+   "title": "同一支影片交給 3 個開源 AI 剪輯專案：HyperFrames、video-shotcraft、ffmpeg-skill 實測橫評",
+   "short_title": "3 個 AI 剪輯專案橫評",
+   "orig": "Rea-video续集，HyperFrames / video-shotcraft / ffmpeg-skill实测横评，同一条视频交给3个开源AI项目剪辑",
+   "one": "想讓 Claude Code／Codex 這類代理幫忙剪片的人：三個熱門開源工具同題比較，看哪個適合你的需求。",
+   "points": [
+    "測法：同一條影片分別交給 HyperFrames、video-shotcraft、ffmpeg-skill 三個開源專案剪輯，比較成品（Rea-video 續集）。",
+    "HyperFrames（HeyGen 開源）：GitHub 說明是用 Claude Code、Codex 或免費 Studio App 剪自己的素材或重製影片，寫 HTML 輸出 MP4。",
+    "video-shotcraft 主打 Remotion 產品宣傳片（124 張鏡頭配方卡、節拍同步、可匯出剪映）；ffmpeg-skill 是本機 42 個 FFmpeg 工具加 MCP 伺服器，不需雲端或 API 金鑰。"
+   ],
+   "url": "https://www.youtube.com/watch?v=ye-ooRh4FPI",
+   "image": {
+    "file": "col-t8-video-edit-skills.webp",
+    "alt": "T8star-Aix 影片縮圖：HyperFrames／video-shotcraft／ffmpeg-skill 實測橫評",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=ye-ooRh4FPI"
+   },
+   "links": [
+    [
+     "GitHub：HyperFrames",
+     "https://github.com/heygen-com/hyperframes"
+    ],
+    [
+     "GitHub：video-shotcraft",
+     "https://github.com/Vincentwei1021/video-shotcraft"
+    ],
+    [
+     "GitHub：ffmpeg-skill",
+     "https://github.com/kajisho5/ffmpeg-skill"
+    ]
+   ],
+   "gloss": [
+    [
+     "MCP",
+     "讓 AI 代理連接外部工具／服務的標準介面"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-wan-animate-2",
+   "title": "ComfyUI 用 Wan Animate 2：一張角色圖＋一段動作影片，直接做動作轉移",
+   "learn": "學會把參考影片的動作套到一張靜態角色圖上，不用先抽骨架，還能用提示詞另外指定鏡頭與背景。",
+   "level": "中階",
+   "vram": "官方頁未列 VRAM；預設 INT8 模型檔 16.65 GB、FP8 文字編碼器 6.74 GB（BF16 版 32.79 GB），依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "動作轉移",
+     "把一段影片裡人物的動作，套到另一個角色身上"
+    ],
+    [
+     "INT8",
+     "把模型權重壓成 8 位元，檔案約減半、較省顯存"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI（長影片迴圈需 0.36.0 以上），在範本庫搜尋「Wan Animate 2」或下載官方工作流 JSON。",
+    "從 Hugging Face Comfy-Org/Wan-Animate-2 下載：wan_animate_2_int8_convrot（diffusion_models）、LightX2V 加速 LoRA（loras）、umt5_xxl fp8 文字編碼器、clip_vision_h、Wan2.1 VAE，放到對應資料夾。",
+    "LoadImage 放要動起來的角色圖，LoadVideo 放提供動作的影片；提示詞描述場景、背景與鏡頭運動。",
+    "按 Run；每段生成 81 格（24fps 約 3.4 秒），子圖會自動迴圈接續到整支動作影片長度，片長參數須符合 4n+1。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：Wan Animate 2",
+     "https://docs.comfy.org/tutorials/video/wan/wan-animate-2"
+    ],
+    [
+     "Hugging Face：Comfy-Org/Wan-Animate-2",
+     "https://huggingface.co/Comfy-Org/Wan-Animate-2"
+    ],
+    [
+     "官方工作流 JSON",
+     "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/video_wan_animate2.json"
+    ]
+   ]
+  },
+  {
+   "id": "tut-triposplat",
+   "title": "ComfyUI 用 TripoSplat：一張圖生成 3D Gaussian Splat",
+   "learn": "學會用單張圖片直接產生可從任意角度觀看的 3D Gaussian Splat，適合快速把概念圖變成可轉看的 3D 預覽。",
+   "level": "入門",
+   "vram": "官方頁未列 VRAM；所需模型檔合計約 4.5 GB（主模型 0.74 GB），依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "Gaussian Splat",
+     "用大量彩色 3D 小橢球表示物體或場景的 3D 格式，可快速從任意角度渲染"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在範本庫搜尋「TripoSplat: Image to Gaussian Splat」或下載官方工作流 JSON。",
+    "從 Hugging Face VAST-AI/TripoSplat 下載 triposplat_fp16（diffusion_models）、TripoSplat VAE 解碼器與 FLUX.2 VAE（vae）、dino_v3_vit_h（clip_vision）、birefnet（background_removal）。",
+    "LoadImage 放一張圖（官方範例是岩島上的白色旅館）；流程內含 BiRefNet 去背。",
+    "在 TripoSplat 子圖調 num_gaussians（數量越多越精細、越吃效能）與 seed，執行後得到 Gaussian Splat。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：TripoSplat",
+     "https://docs.comfy.org/tutorials/3d/triposplat"
+    ],
+    [
+     "Hugging Face：VAST-AI/TripoSplat",
+     "https://huggingface.co/VAST-AI/TripoSplat"
+    ],
+    [
+     "官方工作流 JSON",
+     "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/3d_triposplat_image_to_gaussian_splat.json"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "Anthropic 延後預訓練依 CNBC 報導與 Benton 摘錄整理（Anthropic 原文頁未能直接讀取）；Gemini 漲價依官方價格頁。",
+  "近 7 天沒有新的 AI 輔助汽車設計案例；追蹤四個模型今天無官方新消息；forge-classic 只有零星 commit、無新 release；推薦影片本期無合適新片。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-01",
+  "compared_to": "2026-11-30",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-01",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-11-30",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-11-29",
+    "fetched": "2026-12-01",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-01",
+    "status": "unchanged",
+    "compared_to": "2026-11-30",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    },
+    "dropped": [],
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 1495,
+      "delta": 5
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1230,
+      "ci": 1095,
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 1295
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1216,
+      "ci": 1495,
+      "delta": 2
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1212,
+      "ci": 1095,
+      "delta": 2
+     },
+     {
+      "rank": 6,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1197,
+      "ci": 1195,
+      "delta": 5
+     },
+     {
+      "rank": 7,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1181,
+      "ci": 1295,
+      "delta": 1
+     },
+     {
+      "rank": 8,
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "score": 1174,
+      "ci": 1195,
+      "delta": -2
+     },
+     {
+      "rank": 9,
+      "model": "Grok Imagine Image 2.0",
+      "org": "SpaceXAI",
+      "score": 1169,
+      "ci": 1295,
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 10,
+      "model": "MAI-Image-2.6",
+      "org": "Microsoft AI",
+      "score": 1166,
+      "ci": 1195,
+      "move": -1,
+      "delta": -2
+     }
+    ]
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-11-26",
+    "fetched": "2026-12-01",
+    "metric": "Elo",
+    "carried_from": "2026-11-26",
+    "latest_as_of": "2026-12-01",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1175,
+      "ci": 12,
+      "released": "Aug 2026"
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1173,
+      "ci": 12,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 3,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1164,
+      "ci": 12,
+      "released": "Jul 2026",
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 13,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 5,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1154,
+      "ci": 12,
+      "released": "Jul 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1152,
+      "ci": 13,
+      "released": "Nov 2026",
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1150,
+      "ci": 13,
+      "released": "Nov 2026",
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1150,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1150,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1145,
+      "ci": 13,
+      "released": "Aug 2026",
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-11-30",
+    "diff": {
+     "summary": [
+      "Utopai X: #2→#2 (0 名), 1173→1174 (+1)",
+      "MiniMax H3 (768p): #3→#3 (0 名), 1164→1165 (+1)",
+      "Hyperflow H3: #4→#4 (0 名), 1156→1158 (+2)",
+      "Dreamina Seedance 2.5: #5→#5 (0 名), 1154→1155 (+1)",
+      "FLUX 3 Max: #8→#7 (+1 名), 1150→1151 (+1)",
+      "MAGI-2: #7→#8 (-1 名), 1150→1151 (+1)",
+      "MiniMax H3 Max: #10→#10 (0 名), 1145→1147 (+2)"
+     ]
+    }
+   }
+  ]
+ }
+}
