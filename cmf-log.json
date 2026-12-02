@@ -1232,5 +1232,29 @@
   "angle": "PersiSKIN Auto：用剩餘柿子做的植物基內裝表皮",
   "url": "https://eldiariopyme.es/en/valencia/general/persiskin-from-uv-science-park-wins-award-for-kaki-based-automotive-coatings",
   "image": "cmf-mat-persiskin-auto.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "car",
+  "car_key": "car:porsche-cayenne-coupe-electric-jordan",
+  "angle": "Cayenne Coupé Electric 約旦特製版：黑配薰衣草紫的雙色座艙",
+  "url": "https://newsroom.porsche.com/en_PME/2026/products/porsche-jordan-cayenne-coupe-electric-43886.html",
+  "image": "cmf-car-porsche-jordan.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "trend",
+  "car_key": "trend:pantone-2027-aqua-splash",
+  "angle": "Pantone 2027 年度代表色：14-4812 Aqua Splash 水漾藍綠",
+  "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash",
+  "image": "cmf-trend-pantone-aqua-splash.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "kind": "material",
+  "car_key": "material:rolls-royce-chengxintang-paper",
+  "angle": "Rolls-Royce 首次把手工宣紙放進車內：重現千年前的澄心堂紙",
+  "url": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-introduces-handmade-chinese-paper-as-a-new-medium-for-bespoke/",
+  "image": "cmf-mat-rr-chengxintang-paper.jpg"
  }
 ]
