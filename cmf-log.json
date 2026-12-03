@@ -1256,5 +1256,29 @@
   "angle": "Rolls-Royce 首次把手工宣紙放進車內：重現千年前的澄心堂紙",
   "url": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-introduces-handmade-chinese-paper-as-a-new-medium-for-bespoke/",
   "image": "cmf-mat-rr-chengxintang-paper.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "car",
+  "car_key": "car:kaiyi-kunlun-amber",
+  "angle": "凱翼昆侖 2027 款新增琥珀棕內裝：3D 軟包中控配仿麂皮門板",
+  "url": "https://www.cnsonews.com.cn/auto-news/20261202/514247ae51a1cb8bab4ee9a7492393d6.html",
+  "image": "cmf-car-kaiyi-kunlun-amber.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "paint",
+  "car_key": "paint:ppg-liquid-silver",
+  "angle": "PPG Liquid Silver 液態銀入圍 PACE 獎：四層塗裝做出鏡面金屬感",
+  "url": "https://www.specialchem.com/coatings/news/ppg-named-2026-pace-award-finalist-for-liquid-silver-automotive-coating",
+  "image": "cmf-paint-ppg-liquid-silver.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "kind": "paint",
+  "car_key": "paint:fiat-paints-italy",
+  "angle": "FIAT Paints Italy：2027 年起每年一個取自義大利城鎮的新車色",
+  "url": "https://www.media.stellantis.com/em-en/fiat/press/fiat-paints-italy-new-fiat-colors-inspired-by-italian-municipalities-from-2027-with-anci-patronage",
+  "image": null
  }
 ]

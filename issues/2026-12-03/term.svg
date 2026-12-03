@@ -1,0 +1,17 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="100%" role="img" aria-label="Flush door handle 隱藏式門把示意：平時與車門齊平，使用時才彈出；右側為一般外露門把" fill="none" stroke="currentColor" stroke-width="2" font-family="sans-serif">
+  <text x="130" y="34" font-size="14" stroke="none" fill="currentColor" text-anchor="middle">隱藏式門把（收起／彈出）</text>
+  <text x="390" y="34" font-size="14" stroke="none" fill="currentColor" text-anchor="middle">一般外露門把</text>
+  <path d="M30 70 L230 70 L230 250 L30 250 Z"/>
+  <path d="M30 120 L230 120"/>
+  <rect x="80" y="140" width="100" height="16" rx="8" stroke="#f08a5d" stroke-width="3" fill="#f08a5d" fill-opacity=".15"/>
+  <text x="130" y="178" font-size="12" stroke="none" fill="currentColor" text-anchor="middle">平時與鈑件齊平</text>
+  <rect x="80" y="200" width="100" height="16" rx="8" stroke="#f08a5d" stroke-width="3" stroke-dasharray="5 4"/>
+  <path d="M80 208 L66 214 L80 222" stroke="#f08a5d"/><path d="M180 208 L194 214 L180 222" stroke="#f08a5d"/>
+  <text x="130" y="238" font-size="12" stroke="none" fill="currentColor" text-anchor="middle">按壓或通電後彈出</text>
+  <path d="M290 70 L490 70 L490 250 L290 250 Z"/>
+  <path d="M290 120 L490 120"/>
+  <path d="M340 160 Q340 146 356 146 L424 146 Q440 146 440 160 L440 166 Q440 176 428 176 L352 176 Q340 176 340 166 Z" stroke="#f08a5d" stroke-width="3"/>
+  <path d="M350 186 Q390 200 430 186" stroke-dasharray="4 4"/>
+  <text x="390" y="218" font-size="12" stroke="none" fill="currentColor" text-anchor="middle">手可直接拉開</text>
+  <text x="260" y="284" font-size="12" stroke="none" fill="currentColor" text-anchor="middle">中國新規 2027/1/1 起禁止隱藏式門把</text>
+</svg>

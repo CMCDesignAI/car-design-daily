@@ -262,5 +262,11 @@
   "key": "hmi-mercedes-meta-ai-glasses-audio",
   "url": "https://group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html",
   "image": "hmi-mercedes-meta-glasses.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "key": "hmi-gemini-android-auto-gmail",
+  "url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
+  "image": "hmi-gemini-android-auto-gmail.jpg"
  }
 ]

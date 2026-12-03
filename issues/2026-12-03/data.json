@@ -1,0 +1,729 @@
+{
+ "date": "2026-12-03",
+ "weekday": "四",
+ "issue_no": 57,
+ "lede": "Honda Alpha 在印度首發，0 Series 只剩它走到量產；BMW 確認重生 Alpina 的 B7 與 XB7 明年登場，方程豹鯊魚皮卡回中國上市。設計專欄讀 Auto&Design 的 Mazda CX-6e 封面故事：歐洲設計中心怎麼用雙層 C 柱和雙體船靈感，把魂動推向電動。",
+ "design_news": [
+  {
+   "id": "honda-alpha",
+   "tag": "全新車型 · 印度",
+   "date": "2026-12-02",
+   "brand": "Honda",
+   "title": "Honda Alpha 印度首發：0 Series 唯一倖存的量產車，明年銷歐洲",
+   "orig": "Honda Alpha Debuts As Brand's First Made In India Electric Car And Will Be Sold In Europe",
+   "summary": "Honda Alpha 是第一台在印度生產的 Honda 電動車，也是已取消的 0 Series 計畫中唯一走到量產的車型。外型幾乎照搬 2025 年的 0 Alpha 原型車，只改了頭尾燈的 LED 圖形；2027 年起出口歐洲與亞洲。",
+   "analysis": [
+    [
+     "封閉式車頭",
+     "封閉格柵配上誇張的保桿和亮黑包覆件，車身色細節點綴其間，看起來像縮小版的 Honda 0 SUV。"
+    ],
+    [
+     "粗壯 C 柱與直立尾門",
+     "強壯的 C 柱加上近乎垂直的尾門，後擋風玻璃四周繞一圈 U 型 LED 燈帶。"
+    ],
+    [
+     "極簡座艙",
+     "懸浮式 12.9 吋中控螢幕支援手勢操作，搭 10.25 吋數位儀表；儀表板用白色飾板，空調控制獨立放在中央通道。"
+    ],
+    [
+     "尺寸與動力",
+     "車長 4,359 mm、軸距 2,660 mm，比美規 HR-V 短 208 mm 但軸距多 5 mm；51.3 kWh 磷酸鋰鐵電池，MIDC 續航 502 公里。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/2）",
+     "https://www.carscoops.com/2334359/honda-alpha-india-debut/"
+    ]
+   ],
+   "image": {
+    "file": "news-honda-alpha.jpg",
+    "alt": "白色 Honda Alpha 前 3/4 視角：封閉式車頭與亮黑保桿包覆",
+    "credit": "Honda (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2334359/honda-alpha-india-debut/"
+   },
+   "more_images": [
+    {
+     "file": "news-honda-alpha-2.jpg",
+     "alt": "Honda Alpha 座艙：懸浮式中控螢幕與白色儀表板飾板",
+     "credit": "Honda (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2334359/honda-alpha-india-debut/"
+    },
+    {
+     "file": "news-honda-alpha-3.jpg",
+     "alt": "Honda Alpha 車尾：直立尾門與環繞後窗的 U 型燈帶",
+     "credit": "Honda (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2334359/honda-alpha-india-debut/"
+    }
+   ]
+  },
+  {
+   "id": "bmw-alpina-b7-xb7",
+   "tag": "官方預告 · 德國",
+   "date": "2026-12-02",
+   "brand": "BMW Alpina",
+   "title": "BMW Alpina B7 與 XB7 確認 2027 年登場：收購後首批量產車",
+   "orig": "BMW Is Going Maybach Hunting With Alpina B7 And XB7 In 2027",
+   "summary": "BMW 確認重生的 Alpina 品牌首批兩款量產車將在 2027 年亮相：以小改款 7 Series 為基礎的 B7 先推出，X7 為基礎的 XB7 隨後在同年登場。官方目前只釋出兩張仍帶輕度偽裝的照片。",
+   "analysis": [
+    [
+     "品牌招牌輪圈",
+     "B7 用 Alpina 經典的 20 輻輪圈，XB7 則是四組五輻造型，偽裝下也一眼認得出。"
+    ],
+    [
+     "深的雙腎格柵",
+     "兩車都保留深的 BMW 雙腎格柵，和新 3 Series、iX3、X5 等小車改用的淺格柵不同。"
+    ],
+    [
+     "分離式燈組",
+     "超細 LED 日行燈在上，真正的頭燈藏在保桿更下方，讓車頭看起來更兇。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/2）",
+     "https://www.carscoops.com/2333557/bmw-alpina-b7-xb7-confirmed-2027/"
+    ]
+   ],
+   "image": {
+    "file": "news-alpina-b7-xb7.jpg",
+    "alt": "帶輕度偽裝的 Alpina XB7 與 B7 並排停放",
+    "credit": "BMW (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2333557/bmw-alpina-b7-xb7-confirmed-2027/"
+   }
+  },
+  {
+   "id": "fcb-shark-china",
+   "tag": "中國上市 · 皮卡",
+   "date": "2026-12-02",
+   "brand": "方程豹",
+   "title": "方程豹鯊魚皮卡回中國上市：沿用外銷版硬派造型，只換廠徽",
+   "orig": "BYD brings Shark pickup home: Fang Cheng Bao Shark launches in China at 32,400 USD",
+   "summary": "BYD 首款新能源皮卡 Shark 以方程豹品牌在中國上市，單一配置售價 21.68 萬元人民幣。這台車 2024 年 5 月先在墨西哥首發，海外稱 BYD Shark 6，2026 年前 10 個月海外賣出 38,367 台。",
+   "analysis": [
+    [
+     "外觀幾乎不變",
+     "中國版沿用外銷版設計，最明顯的差別是水箱罩上的 BYD 字樣換成方程豹廠徽。"
+    ],
+    [
+     "硬派車頭",
+     "大型格柵、貫穿式 LED 燈條、重型保桿與外擴輪拱，車側加裝踏板。"
+    ],
+    [
+     "尺寸",
+     "車長 5,457 mm、寬 1,971 mm、高 1,925 mm，軸距 3,260 mm，五人座雙排車廂。"
+    ],
+    [
+     "座艙",
+     "10.25 吋數位儀表、12.8 吋可旋轉中控螢幕與抬頭顯示器，保留大量實體按鍵和機械感的電子排檔。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/2）",
+     "https://carnewschina.com/2026/12/02/byd-brings-shark-pickup-home-fang-cheng-bao-shark-launches-in-china-at-32400-usd/"
+    ]
+   ],
+   "image": {
+    "file": "news-fcb-shark.jpg",
+    "alt": "橘色方程豹鯊魚皮卡前 3/4 視角：大型格柵與貫穿式燈條",
+    "credit": "Fang Cheng Bao (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/02/byd-brings-shark-pickup-home-fang-cheng-bao-shark-launches-in-china-at-32400-usd/"
+   },
+   "more_images": [
+    {
+     "file": "news-fcb-shark-2.jpg",
+     "alt": "橘色方程豹鯊魚皮卡停在沙丘上的後 3/4 視角",
+     "credit": "Fang Cheng Bao (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/02/byd-brings-shark-pickup-home-fang-cheng-bao-shark-launches-in-china-at-32400-usd/"
+    },
+    {
+     "file": "news-fcb-shark-3.jpg",
+     "alt": "方程豹鯊魚皮卡在沙漠中行駛揚起沙塵",
+     "credit": "Fang Cheng Bao (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/02/byd-brings-shark-pickup-home-fang-cheng-bao-shark-launches-in-china-at-32400-usd/"
+    }
+   ]
+  },
+  {
+   "id": "tvr-griffith-production",
+   "tag": "量產確認 · 英國",
+   "date": "2026-12-02",
+   "brand": "TVR",
+   "title": "TVR Griffith 發表 9 年後終於要量產：外型幾乎不改，交給 Lotus 工廠生產",
+   "orig": "The TVR Griffith Is Finally Happening, 9 Years After Its Unveiling",
+   "summary": "2017 年發表、原定 2019 年投產的第二代 TVR Griffith 一再延期，如今由 MOTV Group 取得 TVR 完整經營權，新任執行長 Paul Abercrombie 宣布車子將在 Lotus 位於 Hethel 的 Performance Hub 生產。",
+   "analysis": [
+    [
+     "九年前的造型原封不動",
+     "要上市的 Griffith 基本上和近十年前發表的車一樣，沒有為電動化改造型。"
+    ],
+    [
+     "Gordon Murray 骨架",
+     "輕量化空間構架底盤由傳奇設計師 Gordon Murray 設計。"
+    ],
+    [
+     "傳統動力",
+     "Ford 的 5.0 升 Coyote V8 約 500 匹馬力，搭六速手排、後輪驅動。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/2）",
+     "https://www.carscoops.com/2333386/tvr-griffith-return-2028/"
+    ]
+   ],
+   "image": {
+    "file": "news-tvr-griffith.jpg",
+    "alt": "紅色 TVR Griffith 車尾：寬臀與雙出排氣",
+    "credit": "TVR (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2333386/tvr-griffith-return-2028/"
+   }
+  },
+  {
+   "id": "bmw-ix1-spy-handles",
+   "tag": "偽裝車 · 德國",
+   "date": "2026-12-02",
+   "brand": "BMW",
+   "title": "下一代 BMW iX1 偽裝車改回傳統門把：為了中國隱藏式門把禁令",
+   "orig": "BMW's Next iX1 Is Going Back To Basics In One Surprising Way",
+   "summary": "最新被拍到的 Neue Klasse 世代 iX1 原型車，把早期原型上的隱藏式門把換回一般外露門把。中國禁止隱藏式門把的新規將在 2027 年 1 月 1 日生效，Carscoops 推測 BMW 會乾脆全球只用一套符合中國法規的設計。",
+   "analysis": [
+    [
+     "外露門把回歸",
+     "隱藏式門把雖然好看又降低風阻，但使用不便，在電動車起火事故後被中國立法禁止。"
+    ],
+    [
+     "量產燈組上身",
+     "新原型車看起來已裝上量產版頭燈與尾燈。"
+    ],
+    [
+     "不只是小改款",
+     "新車將在 2027 年亮相，變化幅度超過一般 LCI 中期改款。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/2）",
+     "https://www.carscoops.com/2333311/bmw-ix1-spy-shots-handles/"
+    ]
+   ],
+   "image": {
+    "file": "news-bmw-ix1-spy.jpg",
+    "alt": "帶偽裝的下一代 BMW iX1 原型車前 3/4 視角",
+    "credit": "SH Proshots (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2333311/bmw-ix1-spy-shots-handles/"
+   },
+   "more_images": [
+    {
+     "file": "news-bmw-ix1-spy-2.jpg",
+     "alt": "下一代 BMW iX1 偽裝原型車後 3/4 視角，可見外露門把",
+     "credit": "SH Proshots (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2333311/bmw-ix1-spy-shots-handles/"
+    }
+   ]
+  },
+  {
+   "id": "li-mega-rhd-thailand",
+   "tag": "右駕首發 · 泰國",
+   "date": "2026-12-02",
+   "brand": "理想汽車",
+   "title": "理想 MEGA 右駕版泰國車展首秀：理想第一款在泰國銷售的車",
+   "orig": "Li Auto debuts right-hand-drive Mega at Thailand Auto Show, expects overseas deliveries to begin in Q1 2027",
+   "summary": "理想汽車在 2026 泰國國際車展首度展出右駕版 MEGA，12/9 先在香港正式上市，泰國預計 2027 年第一季交車；理想也計畫在泰國在地生產，首批泰製車預計 2027 年第四季交付。",
+   "analysis": [
+    [
+     "右駕改造",
+     "MEGA 是理想第一款在泰國銷售的車，經在地化調整後以單一車型上市。"
+    ],
+    [
+     "座艙配置",
+     "標配 4 張零重力座椅，車展上打開側滑門展示第二排獨立座椅。"
+    ],
+    [
+     "在地化布局",
+     "2028 年前要在泰國設 20 個銷售服務據點，並和當地夥伴建 5C 超充網路。"
+    ]
+   ],
+   "sources": [
+    [
+     "CnEVPost（12/2）",
+     "https://cnevpost.com/2026/12/02/li-auto-debuts-right-hand-drive-mega-thailand/"
+    ]
+   ],
+   "image": {
+    "file": "news-li-mega-rhd.jpg",
+    "alt": "白色右駕版理想 MEGA 在泰國車展展台正面",
+    "credit": "Li Auto (via CnEVPost)",
+    "credit_url": "https://cnevpost.com/2026/12/02/li-auto-debuts-right-hand-drive-mega-thailand/"
+   },
+   "more_images": [
+    {
+     "file": "news-li-mega-rhd-2.jpg",
+     "alt": "理想 MEGA 側滑門打開，可見米色第二排獨立座椅",
+     "credit": "Li Auto (via CnEVPost)",
+     "credit_url": "https://cnevpost.com/2026/12/02/li-auto-debuts-right-hand-drive-mega-thailand/"
+    }
+   ]
+  },
+  {
+   "id": "novitec-296-speciale",
+   "tag": "改裝 · 德國",
+   "date": "2026-12-02",
+   "brand": "Novitec",
+   "title": "Novitec 改 Ferrari 296 Speciale：排氣管鍍真金，碳纖維點到為止",
+   "orig": "Novitec's Ferrari 296 Speciale Has Real Gold Plating",
+   "summary": "德國改裝廠 Novitec 推出 Ferrari 296 Speciale 套件，外觀改動克制：碳纖維後視鏡、側進氣與前下擾流；重點是不鏽鋼或 Inconel 排氣系統，可選 999 純金鍍層。",
+   "analysis": [
+    [
+     "真金鍍層",
+     "Inconel 排氣可選 999 純金鍍層，用來幫助散熱；渦輪進氣管也有隔熱和同樣的金鍍層。"
+    ],
+    [
+     "克制的外觀",
+     "Ferrari 原廠已為 Speciale 重做前後保桿、進氣口與擾流，Novitec 只加碳纖維後視鏡、側進氣和前擾流。"
+    ],
+    [
+     "聲浪",
+     "排氣加裝蝶閥可調整音量，引擎與油電系統本身不動。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/2）",
+     "https://www.carscoops.com/2332301/novitec-ferrari-296-speciale/"
+    ]
+   ],
+   "image": {
+    "file": "news-novitec-296-speciale.jpg",
+    "alt": "黃色 Novitec Ferrari 296 Speciale 正面，車頭有黑色條紋",
+    "credit": "Novitec (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2332301/novitec-ferrari-296-speciale/"
+   },
+   "more_images": [
+    {
+     "file": "news-novitec-296-speciale-2.jpg",
+     "alt": "黃色 Novitec Ferrari 296 Speciale 後 3/4 視角：碳纖維擾流與排氣",
+     "credit": "Novitec (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2332301/novitec-ferrari-296-speciale/"
+    }
+   ]
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "od-279-s1",
+   "source": "Auto&Design",
+   "credit": "Auto&Design",
+   "kind": "issue_sample",
+   "column": "Cover story",
+   "date": "2026-07-03",
+   "url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/",
+   "paywalled": false,
+   "orig": "A Sculpted Future: Mazda CX-6e (Cover story)",
+   "design_tag": "設計師專訪",
+   "title": "Mazda CX-6e 設計專訪：歐洲設計中心用「雙層 C 柱」和雙體船靈感，把魂動推向電動",
+   "points": [
+    "CX-6e 同時鎖定中國和歐洲，Jo Stenuit 刻意做得更銳利、更大膽，回應中國客人對科技感的期待。",
+    "比例參考歐洲 GT：長車頭、往後收窄的座艙，像轎跑一樣，但不模仿任何一台特定車。",
+    "Bahram Partaw 以雙體船為靈感，追求「有力量但輕盈」，避免強勢存在感變成笨重的量體。",
+    "Changan 原本的 C 柱是平的，團隊外加一層柱面兼顧空力，做出懸浮感的車尾。"
+   ],
+   "image": {
+    "file": "col-cx6e-front.jpg",
+    "alt": "Mazda CX-6e 正面渲染圖：封閉車頭與懸浮式燈語",
+    "credit": "Mazda (via Auto&Design)",
+    "credit_url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/"
+   },
+   "more_images": [
+    {
+     "file": "col-cx6e-sketch.jpg",
+     "alt": "Mazda CX-6e 草圖：正面、背面與側後視角",
+     "credit": "Mazda (via Auto&Design)",
+     "credit_url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/"
+    },
+    {
+     "file": "col-cx6e-interior.jpg",
+     "alt": "Mazda CX-6e 內裝草圖：橫向螢幕與紫色點綴",
+     "credit": "Mazda (via Auto&Design)",
+     "credit_url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/"
+    }
+   ],
+   "sources": [
+    [
+     "Auto&Design（7/3）",
+     "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/"
+    ],
+    [
+     "Auto&Design No.279（OverDrive 試閱）",
+     "https://downloadlibrary.overdrive.com/media/13347324"
+    ],
+    [
+     "AutoWeek NL（4/6）",
+     "https://www.autoweek.nl/autonieuws/artikel/mazda-designer-die-moest-werken-met-chinese-basis-we-hebben-alles-veranderd/"
+    ],
+    [
+     "Automotive World（8/18）",
+     "https://www.automotiveworld.com/topics/e-mobility/mazda-cx-6e-design-takes-kodo-into-the-electric-era/"
+    ],
+    [
+     "Mazda Nederland",
+     "https://nieuws.mazda.nl/consistentie-en-menselijkheid-maken-het-verschil/"
+    ]
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景：為兩個市場做的全球車",
+      "p": [
+       "CX-6e 不是 Mazda 第一台純電車，也不是和長安合作的第一台（之前已有 6e 轎車）。差別在於 6e 要延續 Mazda6 的傳承，CX-6e 則讓 Mazda 歐洲設計總監 Jo Stenuit 的團隊可以用最純粹的方式，畫出他們對近未來的想像。",
+       "車子在德國 Oberursel 的歐洲設計中心和日本團隊合作完成，主要市場是中國和歐洲。Stenuit 說：「設計必須強到兩個市場都能接受。中國客人通常期待更未來、更科技的語言，所以這台車比大家印象中的 Mazda 更銳利、更大膽、更前衛。」"
+      ]
+     },
+     {
+      "h": "比例：歐洲 GT 的姿態",
+      "p": [
+       "這個意圖最先表現在比例上：一台中大型 SUV，強調運動感但不過頭，借用歐洲 grand tourer（長途跑車）的元素——長車頭、往後收窄的座艙，近乎轎跑的輪廓。",
+       "首席外觀設計師 Bahram Partaw 強調他們不模仿任何特定車款：「我們感興趣的是一個物件能帶來的感覺。我們總是抓住一種情緒或經驗，再用自己的設計語言重新詮釋。」早期草圖還沒有後來招牌的帆形 C 柱，但運動化比例已經很清楚。"
+      ]
+     },
+     {
+      "h": "造型手法：更緊繃的魂動",
+      "p": [
+       "最明顯的是封閉式車頭，Auto&Design 形容是 Mazda 有史以來最激進的一張臉：懸浮的燈光圖形、乾淨的面，打破不少過去的慣例。Partaw 說，CX-6e 仍遵守魂動（Kodo）設計的基本原則，但用了「更緊繃、更銳利、更科技的語言，把魂動推進我們從沒去過的領域」。",
+       "靈感來源很少見：雙體船（catamaran）。「對我來說它完美代表力量和輕盈的關係。想要強烈的道路存在感，通常會做出很重的量體；我們反而想保留優雅和纖細。」成品是一個看起來輕盈、卻有份量感的輪廓。"
+      ]
+     },
+     {
+      "h": "空力與工程：雙層 C 柱",
+      "p": [
+       "Stenuit 在 AutoWeek 專訪中說明，CX-6e 是在長安原有設計上加了空力特徵讓它更好看：原本的 C 柱是平的，團隊在外面再包一層柱面，「工程師得到最佳空力，設計師得到漂亮的 C 柱，雙贏」。",
+       "Mazda 官方資料也提到，空力從一開始就納入設計：車頭導流口把氣流引過前保桿和雕塑感的引擎蓋，小巧的數位後視鏡維持車身的空力純度；Partaw 用快速的剪影、懸浮的 D 柱和雕塑化的車身面營造張力。"
+      ]
+     },
+     {
+      "h": "內裝與配色",
+      "p": [
+       "內裝取消傳統儀表，改用大型抬頭顯示器，中控螢幕一路延伸到副駕前方。Stenuit 認為好的抬頭顯示器比儀表更重要，因為駕駛更能專心看路，也邀請副駕參與駕駛體驗。",
+       "專屬車色 Nightfall Violet（夜幕紫）由兩位設計師從日本旅行中得到靈感，會隨光線角度改變性格，讓雕塑般的車身面更突出。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-cx6e-sketch.jpg",
+      "alt": "CX-6e 早期草圖：正面、背面與側後視角",
+      "credit": "Mazda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/",
+      "section": 1
+     },
+     {
+      "file": "col-cx6e-front.jpg",
+      "alt": "封閉式車頭與懸浮燈語的正面渲染",
+      "credit": "Mazda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/",
+      "section": 2
+     },
+     {
+      "file": "col-cx6e-render.jpg",
+      "alt": "紫色 CX-6e 側前方渲染：快速剪影與車身面",
+      "credit": "Mazda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/",
+      "section": 3
+     },
+     {
+      "file": "col-cx6e-interior.jpg",
+      "alt": "內裝草圖：延伸到副駕前方的橫向螢幕",
+      "credit": "Mazda (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/07/mazda-cx-6e-futuro-scolpito/",
+      "section": 4
+     }
+    ],
+    "note": "Auto&Design 網站只公開本文前段，完整專訪在 A&D No.279；本篇另參考 AutoWeek NL 對 Jo Stenuit 的專訪、Mazda 官方設計資料（Automotive World 轉載）與 Mazda 荷蘭部落格的車色訪談。"
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-kaiyi-kunlun-amber",
+   "kind": "car",
+   "car": "凱翼昆侖 2027 款",
+   "tag": "琥珀棕內裝 · 軟包",
+   "title": "凱翼昆侖 2027 款新增琥珀棕內裝：3D 軟包中控配仿麂皮門板",
+   "points": [
+    "凱翼昆侖 2027 款 12/2 上市，定位七座家庭 SUV，內裝新增琥珀棕配色。",
+    "中控台用高回彈 3D 軟包材料，門護板採仿麂皮微絨，全車軟包覆蓋率 45%。",
+    "座椅用 NAPPA 皮紋菱格絎縫工藝，配合展翼環抱式座艙布局。",
+    "15.6 吋 2.5K 中控螢幕與 8.8 吋液晶儀表嵌在環抱式儀表板裡，全車另有 29 處置物空間。"
+   ],
+   "sources": [
+    [
+     "中訊社（12/2）",
+     "https://www.cnsonews.com.cn/auto-news/20261202/514247ae51a1cb8bab4ee9a7492393d6.html"
+    ]
+   ],
+   "image": {
+    "file": "cmf-car-kaiyi-kunlun-amber.jpg",
+    "alt": "凱翼昆侖 2027 款琥珀棕內裝：環抱式儀表板與棕色座椅",
+    "credit": "凱翼 (via 中訊社)",
+    "credit_url": "https://www.cnsonews.com.cn/auto-news/20261202/514247ae51a1cb8bab4ee9a7492393d6.html"
+   }
+  },
+  {
+   "id": "cmf-paint-ppg-liquid-silver",
+   "kind": "paint",
+   "car": "PPG",
+   "tag": "液態金屬漆 · 水性",
+   "title": "PPG Liquid Silver 液態銀入圍 PACE 獎：四層塗裝做出鏡面金屬感",
+   "points": [
+    "PPG 的 AQUACRON 高階水性底漆以 Liquid Silver 液態銀應用，入圍 Automotive News 2026 PACE 獎，是和中國車廠合作開發的。",
+    "整套塗層做出平滑、會反光的液態金屬效果，有深度也有流動感。",
+    "PPG 說它只要四層，傳統液態金屬做法要五層，而且能直接用在既有的車廠塗裝線。",
+    "PACE 獎表揚已商業化的供應商創新，入圍者要經過獨立評審與實地訪視。"
+   ],
+   "sources": [
+    [
+     "SpecialChem（12/2）",
+     "https://www.specialchem.com/coatings/news/ppg-named-2026-pace-award-finalist-for-liquid-silver-automotive-coating"
+    ]
+   ],
+   "image": {
+    "file": "cmf-paint-ppg-liquid-silver.jpg",
+    "alt": "液態銀與紅色塗裝對比的跑車車身光影",
+    "credit": "PPG (via SpecialChem)",
+    "credit_url": "https://www.specialchem.com/coatings/news/ppg-named-2026-pace-award-finalist-for-liquid-silver-automotive-coating"
+   }
+  },
+  {
+   "id": "cmf-paint-fiat-paints-italy",
+   "kind": "paint",
+   "car": "FIAT",
+   "tag": "車色企劃 · 義大利",
+   "title": "FIAT Paints Italy：2027 年起每年一個取自義大利城鎮的新車色",
+   "points": [
+    "FIAT 12/2 在義大利城市協會（ANCI）年會上發表「FIAT Paints Italy」，由 ANCI 支持。",
+    "從 2027 年起，每年會有一個靈感來自某個義大利市鎮的新顏色加入 FIAT 車色，逐步拼成一張「義大利色彩地圖」。",
+    "各地政府可以提案：顏色可以來自歷史建築的石材、傳統工藝、地景特色或在地傳統。",
+    "FIAT 說這延續了用設計講義大利文化的做法，例如 Grande Panda 的儀表板造型呼應杜林 Lingotto 屋頂測試跑道。"
+   ],
+   "sources": [
+    [
+     "Stellantis Media（12/2）",
+     "https://www.media.stellantis.com/em-en/fiat/press/fiat-paints-italy-new-fiat-colors-inspired-by-italian-municipalities-from-2027-with-anci-patronage"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-gemini-android-auto-gmail",
+   "kind": "case",
+   "brand": "Google Android Auto",
+   "tag": "介面與 HMI",
+   "title": "Android Auto 的 Gemini 接上 Gmail：開車用說的整理信箱",
+   "date": "2026-12-02",
+   "points": [
+    "Gemini for Android Auto 隨 12 月 Android Drop 加入更深的 Gmail 整合，開車時不用看螢幕就能處理信件。",
+    "可以請 Gemini 檢查收件匣、摘要長信，並把重要的信加星號，之後再處理。",
+    "收到改約的信時，可以直接用語音改行事曆上的約會，眼睛留在路上。"
+   ],
+   "image": {
+    "file": "hmi-gemini-android-auto-gmail.jpg",
+    "alt": "Android Auto 示意圖：Gemini 浮動卡片疊在導航與媒體畫面上",
+    "credit": "Google (via 9to5Google)",
+    "credit_url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/"
+   },
+   "sources": [
+    [
+     "9to5Google（12/2）",
+     "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "關稅與貿易 · 歐盟",
+   "date": "2026-12-02",
+   "title": "歐盟對進口油電車設配額：中國 86,301 台、日本 76,900 台",
+   "summary": "為了因應 2024 年對中國電動車課稅後油電車進口暴增，歐盟祭出臨時進口配額，12/1 生效到 2027/2/28。依產地設上限：中國 86,301 台、日本 76,900 台、土耳其 56,844 台、英國 47,431 台、韓國 30,566 台、墨西哥 15,640 台，美國只有 8,317 台。",
+   "sources": [
+    [
+     "Carscoops（12/2）",
+     "https://www.carscoops.com/2333900/eu-quotas-hybrids/"
+    ]
+   ]
+  },
+  {
+   "tag": "法規 · 美國",
+   "date": "2026-12-02",
+   "title": "Ford、Honda、VW、Stellantis 告新澤西州：經銷商保固工時「灌水」",
+   "summary": "四家車廠在聯邦法院挑戰新澤西州 2026 年 4 月 1 日生效的召回與公平補償法，指控部分經銷商服務廠向車廠申報根本沒做的保固與召回工時。車廠告的是州政府而不是經銷商，目標是修改或廢除這條法律；車廠強調問題不在向消費者多收錢，而是向車廠多收。",
+   "sources": [
+    [
+     "Carscoops（12/2）",
+     "https://www.carscoops.com/2333374/automakers-challenge-new-jersey-repair-law/"
+    ]
+   ]
+  },
+  {
+   "tag": "自駕 · 中國",
+   "date": "2026-12-02",
+   "title": "比亞迪在中國開始 L3 自動駕駛公開道路測試，時速上限 120 公里",
+   "summary": "比亞迪宣布在中國公開道路測試 SAE Level 3 自動駕駛系統，最高時速 120 km/h，是中國最早取得 L3 測試牌照的車廠之一。L3 在一般情況下不需駕駛監督，只在緊急時要求接手；比亞迪在廣州車展展示的方程豹鈦 9 摺疊方向盤，就是為 L3/L4 時代設計的座艙。",
+   "sources": [
+    [
+     "CarNewsChina（12/2）",
+     "https://carnewschina.com/2026/12/02/byd-begins-l3-autonomous-120-km-h-public-tests-in-china-one-step-closer-to-self-driving/"
+    ]
+   ]
+  },
+  {
+   "tag": "換電 · 中國",
+   "date": "2026-12-02",
+   "title": "上汽通用五菱華境加入寧德時代「巧克力」換電生態，首款車 2027 年第二季",
+   "summary": "上汽通用五菱 12/1 和寧德時代簽署戰略合作，旗下華境品牌加入「巧克力」換電生態，首款換電車預計 2027 年第二季推出。寧德時代最新的 30# 巧克力電池容量 100 kWh、續航最高 700 公里，換電只要 99 秒，全中國已有超過 2,500 座換電站。",
+   "sources": [
+    [
+     "CarNewsChina（12/2）",
+     "https://carnewschina.com/2026/12/02/sgmws-huajing-joins-catls-ev-battery-swap-ecosystem-first-model-due-in-q2-2027/"
+    ]
+   ]
+  },
+  {
+   "tag": "資安 · 日本",
+   "date": "2026-12-02",
+   "title": "三菱汽車經銷商再傳郵件帳號遭入侵，宮崎據點被冒名寄出 1 萬多封信",
+   "summary": "三菱汽車 12/2 更新經銷商個資外洩公告：宮崎三菱汽車販賣一個 Microsoft 365 郵件帳號遭入侵，被用來冒名寄出 10,028 封釣魚信，收件人的信箱與姓名可能外洩，過去郵件內容也可能被看過，但不含銀行帳戶與信用卡資料。這是 10 月以來東日本、西日本之後的又一起案例。",
+   "sources": [
+    [
+     "三菱汽車（12/2）",
+     "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261202/index.html"
+    ]
+   ]
+  },
+  {
+   "tag": "車市 · 台灣",
+   "date": "2026-12-02",
+   "title": "台灣 11 月新車掛牌 3.6 萬台、月增 8.2%，進口車市占回到 55%",
+   "summary": "11 月新車登錄約 3.6 萬台，年減 1.3% 但月增 8.2%；進口車在 LEXUS 與雙 B 到港交車帶動下登錄 1.99 萬台、年增 9.6%，市占 55.2%。和泰 TOYOTA、LEXUS 合計 1.48 萬台、市占 41.1%；Corolla Cross 以 3,877 台奪冠。和泰預估 12 月總市場 4.8 萬台，全年可望突破 42 萬台。",
+   "sources": [
+    [
+     "工商時報（12/2）",
+     "https://www.ctee.com.tw/news/20261202700158-439901"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Flush door handle",
+  "zh": "Flush door handle（隱藏式門把）",
+  "body": "隱藏式門把平時和車門鈑件齊平，靠電動或按壓才彈出，車側因此看起來乾淨俐落，也能降低風阻、幫電動車擠出一點續航。代價是操作不直覺，斷電或事故時可能打不開；中國已立法禁止，新規 2027 年 1 月 1 日生效。今天新車快訊的下一代 BMW iX1 偽裝車，就從早期原型的隱藏式門把改回一般外露門把。",
+  "source": [
+   [
+    "Carscoops：BMW's Next iX1 Is Going Back To Basics",
+    "https://www.carscoops.com/2333311/bmw-ix1-spy-shots-handles/"
+   ],
+   [
+    "Wikipedia：Door handle",
+    "https://en.wikipedia.org/wiki/Door_handle"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Amber Nappa, Liquid Silver & Nightfall Violet",
+   "zh": "琥珀棕真皮配液態銀與夜幕紫：溫暖帶一點冷光的座艙示意",
+   "intro": "每日一組內裝配色示例：上儀表板與門板上緣取凱翼昆侖 2027 款那種琥珀棕軟包，飾條用 PPG Liquid Silver 液態銀的鏡面金屬感，門板嵌飾換成 Mazda CX-6e 夜幕紫的低調紫灰；座椅中段延續琥珀棕，側翼壓深。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 軟包",
+     "Amber Brown 琥珀棕（示意）",
+     "#9A5A36",
+     false,
+     "ip-upper",
+     {
+      "src": "凱翼昆侖 2027 款",
+      "url": "https://www.cnsonews.com.cn/auto-news/20261202/514247ae51a1cb8bab4ee9a7492393d6.html"
+     }
+    ],
+    [
+     "儀表板飾條 · 金屬漆",
+     "Liquid Silver 液態銀（示意）",
+     "#C9CDD2",
+     false,
+     "ip-decor",
+     {
+      "src": "PPG Liquid Silver",
+      "url": "https://www.specialchem.com/coatings/news/ppg-named-2026-pace-award-finalist-for-liquid-silver-automotive-coating"
+     }
+    ],
+    [
+     "門板嵌飾 · 仿麂皮",
+     "Nightfall Violet 夜幕紫（示意）",
+     "#4A3F5C",
+     false,
+     "door-insert",
+     {
+      "src": "Mazda CX-6e 車色",
+      "url": "https://nieuws.mazda.nl/consistentie-en-menselijkheid-maken-het-verschil/"
+     }
+    ],
+    [
+     "門扶手 · 真皮",
+     "Amber Nappa 琥珀棕真皮（示意）",
+     "#A8653D",
+     false,
+     "armrest",
+     {
+      "src": "凱翼昆侖 2027 款",
+      "url": "https://www.cnsonews.com.cn/auto-news/20261202/514247ae51a1cb8bab4ee9a7492393d6.html"
+     }
+    ],
+    [
+     "縫線",
+     "Silver Stitch 銀灰縫線（示意）",
+     "#BFC3C8",
+     false,
+     "stitch"
+    ],
+    [
+     "下門板 · 深色",
+     "Espresso Black 濃縮咖啡黑（示意）",
+     "#231C19",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "中訊社：凱翼昆侖 2027 款琥珀棕內裝",
+     "https://www.cnsonews.com.cn/auto-news/20261202/514247ae51a1cb8bab4ee9a7492393d6.html"
+    ],
+    [
+     "SpecialChem：PPG Liquid Silver",
+     "https://www.specialchem.com/coatings/news/ppg-named-2026-pace-award-finalist-for-liquid-silver-automotive-coating"
+    ],
+    [
+     "Mazda Nederland：Nightfall Violet 訪談",
+     "https://nieuws.mazda.nl/consistentie-en-menselijkheid-maken-het-verschil/"
+    ]
+   ],
+   "mood": "warm amber liquid silver dusk violet",
+   "mood_text": "琥珀棕把座艙包得溫暖柔軟，液態銀飾條帶進一道冷光，夜幕紫門板讓整體在傍晚光線下更沉穩。",
+   "vars": {
+    "headliner": "dark",
+    "seat": "#2A211D",
+    "seat-bolster": "#231C19",
+    "seat-center": "#A8653D",
+    "console": "#2B2420",
+    "console-arm": "#A8653D",
+    "steering": "#1E1A18",
+    "ip-lower": "#2B2420",
+    "accent-pod": "#C9CDD2",
+    "accent-pod2": "#4A3F5C"
+   }
+  }
+ }
+}

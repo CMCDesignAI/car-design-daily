@@ -3613,7 +3613,7 @@
         "/workspace/car-design-daily/data/od_samples/279/crops/a279-cx6e-render.jpg"
       ],
       "added": "2026-11-04",
-      "used": false,
+      "used": true,
       "issue_no": 279,
       "part": 1,
       "sample_pages": [
@@ -6442,6 +6442,52 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/12/c1e888cfdf3ba031d3f33a0626cd8cde.jpg?v=1796082170",
       "excerpt": "自動車の車体溶接工程において、アンダーフロア、左右サイドパネル、ルーフを正確に位置決めして仮留め・本溶接する「メインフレーミングステーション」は、寸法精度を出すために巨大な鉄骨の中央固定台座を床面に固定して設置するのが一 […]",
       "added": "2026-12-02",
+      "used": false,
+      "language": "ja"
+    },
+    "ad-cpc-carbon-fibre-with-heart-and-soul": {
+      "id": "ad-cpc-carbon-fibre-with-heart-and-soul",
+      "source": "Auto&Design",
+      "credit": "Auto&Design",
+      "paywalled": false,
+      "kind": "news",
+      "column": "News",
+      "title_en": "CPC, CARBON FIBRE WITH HEART AND SOUL",
+      "date": "2026-12-02",
+      "url": "https://autodesignmagazine.com/en/2026/12/cpc-carbon-fibre-with-heart-and-soul/",
+      "image": "https://autodesignmagazine.com/wp-content/uploads/2026/12/3-CPC-Group_Car-1.jpg?x58186",
+      "excerpt": "What do a hypercar costing more than two million euros and a self-driving robotaxi designed for urban mobility have in common? The expertise to shape carbon fibre, the speciality of CPC, a Modena-based company that has grown up at the heart of Italy’s Motor Valley. Founded in 1959 as a pattern-making workshop for the foundry industry, CPC now works with 19 international automotive brands, supporting manufacturers in the development and industrialisation of their most exclusive products. Although CPC’s activities do not encompass design in the strictest sense, industrialising models with extrem",
+      "added": "2026-12-03",
+      "used": false
+    },
+    "cdn-2777927": {
+      "id": "cdn-2777927",
+      "source": "Car Design News",
+      "credit": "Car Design News",
+      "paywalled": true,
+      "kind": "interview",
+      "column": "Interview",
+      "title_en": "Top car design people moves in 2026",
+      "date": "2026-12-02",
+      "url": "https://www.cardesignnews.com/designers/top-car-design-people-moves-in-2026/2777927",
+      "image": "https://image.cardesignnews.com/2777977.jpg?imageId=2777977&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "Car Design News rounds up the most notable moves in car design this year as part of our monthly focus on careers and skills",
+      "added": "2026-12-03",
+      "used": false
+    },
+    "mf-1691977": {
+      "id": "mf-1691977",
+      "source": "CAR STYLING / Motor-Fan",
+      "credit": "CAR STYLING / Motor-Fan",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "CAR STYLING",
+      "title_en": "クルマとバイクの色を表彰するオートカラーアウォード2026、ノミネートの11カラーデザインを紹介。12月12日にグランプリが決定",
+      "date": "2026-12-02",
+      "url": "https://motor-fan.jp/article/1691977/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/11/ACA2026.jpg?v=1796017878",
+      "excerpt": "審査の対象はボディ色から内装の素材まで。今年は10社13台がエントリー 一般社団法人日本流行色協会（JAFCA）が主催するオートカラーアウォードは、自動車やオートバイのカラーデザインを顕彰する制度で、1998年に始まり今 […]",
+      "added": "2026-12-03",
       "used": false,
       "language": "ja"
     }
