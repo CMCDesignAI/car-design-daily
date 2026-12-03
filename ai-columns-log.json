@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-02",
-  "key": "col-t8-bluepixel",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=55Jwm8G6TQQ",
-  "topic": "vivo BluePixel 4K 改圖 ComfyUI 節點"
- },
- {
   "date": "2026-11-03",
   "key": "col-t8-apt-replace",
   "creator_key": "t8star-aix",
@@ -208,5 +201,19 @@
   "creator_key": "t8star-aix",
   "url": "https://www.youtube.com/watch?v=ye-ooRh4FPI",
   "topic": "hyperframes-shotcraft-ffmpeg-skill-compare"
+ },
+ {
+  "date": "2026-12-03",
+  "key": "col-dseditor-BuyPbzJl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02veQKCLcQsy8cFKE8obkMW9UJRB6Hcowen2zUxwppySRHur2bzZUGkg4ZmBuyPbzJl",
+  "topic": "flow-automation-antigravity-gflow-cli"
+ },
+ {
+  "date": "2026-12-03",
+  "key": "col-dseditor-DKAN6igl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02zELc4DdJVdL5UREmKx92shdr8sHFwteMqMhSrRZNWohP8WxuCN9aYzTQwDKAN6igl",
+  "topic": "comfyui-h3-fast-gen-sparkattn-nvenc-no-hyperflow"
  }
 ]
