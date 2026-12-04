@@ -1,0 +1,774 @@
+{
+ "date": "2026-12-04",
+ "weekday": "週五",
+ "issue_no": 58,
+ "lede": "Mistral 推出第一個車輛碰撞模擬 AI「Crashtral」，Black Forest Labs 發布 FLUX 3.1 Image 並直接擠進文生圖榜前 10；Grok Bot 新增 12 個小商家連接器，Meta 開賣 Muse Charm 隨身裝置。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "mistral-crashtral-1204",
+   "org": "Mistral AI",
+   "tag": "AI 汽車設計",
+   "date": "2026-12-03",
+   "title": "Mistral 發布物理 AI 模型 Crashtral：幾秒預測整車正面碰撞的車體變形，權重 2027 年 1 月開放",
+   "short_title": "Mistral 碰撞模擬 AI",
+   "one": "做車身結構、工程開發的人可以留意：原本要跑好幾小時的碰撞模擬，AI 幾秒就能先估出車體怎麼變形，用來先篩掉不好的方案。",
+   "orig": "Mistral Crash Dynamics, aka Crashtral, is a physics foundation model. It predicts in seconds how a vehicle structure deforms in a frontal impact and generalizes crash physics across vehicles.",
+   "summary": "【誰在做】法國 Mistral AI 12/3 發布 Mistral Crash Dynamics（暱稱 Crashtral），是它第一個物理基礎模型，屬於給企業用的「Forged」專業模型系列，目前為早期預覽版。\n【做法】用 8 款車、共 40,000 次整車碰撞模擬資料預訓練，最大版本 15 億參數；輸入車輛設計後，幾秒內預測正面碰撞全過程的結構變形，還能查詢各殼元素的 von Mises 應力與塑性應變（每 5 毫秒一格）。換新車型或更細網格時，只需較少模擬資料微調。\n【成效（官方說法）】結構變形預測達毫米級準確度，且能把在一款車學到的東西轉用到下一款；傳統有限元素（FEA）整車模擬每次要在數百到數千 CPU 核心上跑數小時，最細的模型可達 24 小時。Mistral 副總裁 Brandstetter 對 SiliconANGLE 表示，碰撞模擬約占車廠從設計到量產約 30% 時間，加速後開發週期有機會從 3 年縮到 2 年。\n【限制】目前只做正面碰撞；Mistral 說 AI 是用來縮小候選設計、減少模擬次數，最後仍要做實車撞擊測試。權重預計 2027 年 1 月在 Hugging Face 開放，讓車廠在自家機房微調、保護設計資料。",
+   "gloss": [
+    [
+     "物理基礎模型",
+     "用大量物理模擬資料訓練、能預測真實物理現象的大型 AI 模型"
+    ],
+    [
+     "FEA",
+     "有限元素分析，把車體切成小網格計算受力與變形的傳統模擬方法"
+    ]
+   ],
+   "links": [
+    [
+     "Mistral 官方介紹",
+     "https://mistral.ai/news/mistral-crash-dynamics/"
+    ],
+    [
+     "arXiv 論文",
+     "https://arxiv.org/abs/2612.04257"
+    ],
+    [
+     "SiliconANGLE 報導",
+     "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering/"
+    ]
+   ],
+   "image": {
+    "file": "crashtral.webp",
+    "alt": "Mistral Crash Dynamics 官方文章縮圖",
+    "credit": "Mistral AI",
+    "credit_url": "https://mistral.ai/news/mistral-crash-dynamics/"
+   }
+  },
+  {
+   "id": "flux-3-1-image-1204",
+   "org": "Black Forest Labs",
+   "tag": "模型升級",
+   "date": "2026-12-03",
+   "title": "FLUX 3.1 Image 發布：1MP 約 3 秒出圖、最高 4K，新增遮罩局部修改與框選放置，文生圖榜直接進前 10",
+   "short_title": "FLUX 3.1 Image 發布",
+   "one": "想用 API 大量生圖或改圖的人可以留意：新版更快、可以畫遮罩只改指定區域，上市前兩週價格打五折。",
+   "orig": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+   "summary": "【比上一版進步在哪（官方說法）】1MP 約 3 秒、16MP 15 秒內完成生成或編輯；在第三方 Elo 排名比 FLUX 3 Image 前進 14 名、分數高於 Nano Banana 2.1。新增畫筆遮罩編輯（遮罩外像素不變）、1–32 個框選位置控制、最多 10 張參考圖保持人物與商品一致、可指定 hex 色碼、文字修改與翻譯，最高 4K（16MP）。\n【價格與限制】分 fast 與 quality 兩種模式：1MP 每張 0.015／0.030 美元，4K 每張 0.11／0.28 美元；12/3–17 打五折、12/17–31 打 75 折。官方沒有提到開放權重下載，企業可另洽授權微調。\n【哪裡能用】BFL 的 Image Studio 與 BFL API（/v1/flux-3.1-image）。\n【實測比較（樣本小、屬初步）】Artificial Analysis 文生圖盲測榜今天 Quality 版 1185 分排第 7、Fast 版 1184 分排第 8，Nano Banana 2.1 為 1172 分排第 10；Fuser 5 題同提示比較的是上一版 FLUX.3 對 Nano Banana 2.1（FLUX.3 贏 3 題）；i10X 只做價格比較、說明自己尚未實測 3.1。",
+   "gloss": [
+    [
+     "遮罩編輯",
+     "在圖上塗出要改的區域，AI 只改那一塊，其他地方保持原樣"
+    ],
+    [
+     "Elo",
+     "讓使用者兩兩盲選比較後算出的分數，越高代表越常被選中"
+    ]
+   ],
+   "links": [
+    [
+     "BFL 官方部落格",
+     "https://bfl.ai/blog/flux-3-1"
+    ],
+    [
+     "BFL 發布說明與價格",
+     "https://docs.bfl.ai/release-notes"
+    ],
+    [
+     "Artificial Analysis 文生圖榜",
+     "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+    ],
+    [
+     "Fuser：FLUX.3 vs Nano Banana 2.1 同提示實測",
+     "https://fuser.studio/articles/flux-3-vs-nano-banana"
+    ],
+    [
+     "i10X：FLUX 3.1 與 Nano Banana 2.1 價格比較",
+     "https://i10x.ai/news/flux-3-1-image-price-nano-banana-2-1-comparison"
+    ]
+   ],
+   "image": {
+    "file": "flux31.webp",
+    "alt": "FLUX 3.1 Image 官方範例拼貼",
+    "credit": "Black Forest Labs",
+    "credit_url": "https://bfl.ai/blog/flux-3-1"
+   }
+  },
+  {
+   "id": "grok-bot-smb-connectors-1204",
+   "org": "SpaceXAI（xAI）",
+   "tag": "平台異動",
+   "date": "2026-12-02",
+   "title": "Grok Bot 推出 12 個小商家連接器（QuickBooks、Shopify、HubSpot、WhatsApp Business 等），12/3 再出 1.7.0 版",
+   "short_title": "Grok Bot 小商家連接器",
+   "one": "開店或接案的人可以留意：Grok Bot 能直接連進記帳、訂單、客戶與廣告工具幫忙開發票、回客戶，但要先想好哪些動作必須先問你。",
+   "orig": "Grok Bot can now work inside 12 apps that small businesses run on.",
+   "summary": "【新增什麼】依 DataNorth 整理官方 12/2 公告，連接器分四組：記帳與薪資（QuickBooks、Gusto）、業務與名單（GoHighLevel、HubSpot、Zoho、WhatsApp Business、Jobber）、商店（Shopify）、成長（Google Search Console、Google Analytics、Google Ads、TikTok Business）。可草擬發票、管理訂單、傳訊息給客戶。\n【怎麼控管】Auto Review 預設開啟，會在每個動作前檢查，只有符合「Ask first」規則時才跳出核准卡；背景工作寫的 email 會停在草稿等你按送出，成長類連接器變更上線前也要核准。公告沒寫方案、價格與開放國家。\n【1.7.0（12/3 官方更新紀錄）】routine 改用對話框顯示（標示啟用或暫停，有刪除、暫停／恢復、編輯按鈕），新增保存登入與更簡單的更新流程。",
+   "gloss": [
+    [
+     "連接器（connector）",
+     "讓 AI 代理登入並操作其他 App 的授權接口"
+    ]
+   ],
+   "links": [
+    [
+     "DataNorth 整理",
+     "https://datanorth.ai/news/grok-bot-small-business-connectors"
+    ],
+    [
+     "Grok 官方更新紀錄",
+     "https://grok.com/product/changelog"
+    ]
+   ],
+   "image": {
+    "file": "grokbot-smb.webp",
+    "alt": "Grok Bot 小商家連接器分類圖表",
+    "credit": "DataNorth",
+    "credit_url": "https://datanorth.ai/news/grok-bot-small-business-connectors"
+   }
+  },
+  {
+   "id": "meta-muse-charm-1204",
+   "org": "Meta",
+   "tag": "新產品",
+   "date": "2026-12-03",
+   "title": "Meta 開賣 Muse Charm：299 美元的 Muse AI 代理隨身裝置，含 12 個月 Verizon 5G（限美國）",
+   "short_title": "Meta Muse Charm 開賣",
+   "one": "Meta 把 AI 代理 Muse 做成口袋大小的專用裝置，按一下說話或拍照就能交代任務，不用掏手機；目前只在美國賣。",
+   "orig": "Starting today, Muse Charm is available at Meta Lab stores, while supplies last. It's $299 and this first run is limited.",
+   "summary": "【是什麼】Meta 12/3 在 Meta Lab 門市開賣（首批限量），售價 299 美元，可透過 Muse 下單。2 吋 OLED、指紋解鎖、前 5MP／後 9MP 相機（只在你要求時拍照）、喇叭、5G／Wi-Fi／藍牙，電池最長 24 小時，IP54 防潑防塵；相容 iPhone 與 Android。\n【能做什麼】把要辦的事用說的或拍給 Muse，由 Muse 代辦（例如訂位、加購物清單、追機票價格）；名字、外觀、聲音可自訂。\n【限制】限 18 歲以上、僅美國；附 12 個月 Verizon 5G，之後需付費方案。首批限量、售完為止。",
+   "gloss": [
+    [
+     "AI 代理（agent）",
+     "能自己分步驟去完成任務，而不只是回答問題的 AI"
+    ]
+   ],
+   "links": [
+    [
+     "Meta 官方介紹",
+     "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/"
+    ],
+    [
+     "The Verge 報導",
+     "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+    ],
+    [
+     "TechRadar 上手",
+     "https://www.techradar.com/ai-platforms-assistants/i-just-met-metas-muse-charm-this-pocket-sized-home-for-your-ai-avatar-is-fun-useful-and-not-at-all-weird"
+    ]
+   ],
+   "image": {
+    "file": "musecharm.webp",
+    "alt": "Muse Charm 發表時的舞台畫面",
+    "credit": "Sean Hollister / The Verge",
+    "credit_url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+   }
+  },
+  {
+   "id": "gemini-api-mid-conversation-1204",
+   "org": "Google",
+   "tag": "開發者",
+   "date": "2026-12-03",
+   "title": "Gemini API 預覽「對話中途改系統指示與工具」：長時間跑的代理可換規則，不讓提示快取失效",
+   "short_title": "Gemini API 中途換指示",
+   "one": "自己寫 AI 代理的人可以留意：對話跑到一半要換規則或增減工具時，不必整段重算，省錢也省時間。",
+   "orig": "Developers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.",
+   "summary": "【新增什麼】Gemini API 的 Interactions API（v1beta）新增 system_input 步驟，可在任一輪送出新的系統指示，權重等同最上層系統指示、優先於使用者訊息；用 added_tools／removed_tools 增減可呼叫的函式，先前的對話仍保留快取。\n【價格與範圍】沒有額外費用，system_input 的 token 按一般輸入價計費；所有 Gemini 4 模型公開預覽。\n【限制】目前只支援函式工具，不支援 MCP 伺服器工具；Gemini Enterprise Agent Platform 之後才支援。",
+   "gloss": [
+    [
+     "提示快取",
+     "把已處理過的對話內容存起來，下一輪不用重算，費用較低"
+    ]
+   ],
+   "links": [
+    [
+     "Google 官方部落格",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+    ]
+   ],
+   "image": {
+    "file": "gemini-midconv.webp",
+    "alt": "Gemini API 中途更新指示示意圖",
+    "credit": "Google",
+    "credit_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+   }
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "社群移植版 h3-ncnn-vulkan 推出 20261201 版，免 CUDA／PyTorch 用 Vulkan 跑 H3。",
+   "updates": [
+    {
+     "title": "h3-ncnn-vulkan 20261201 版：用 ncnn＋Vulkan 跑 MiniMax H3，N 卡、AMD、Mac 都能用",
+     "short_title": "H3 的 Vulkan 移植版",
+     "date": "2026-12-01",
+     "one": "沒有 NVIDIA 顯卡也想跑 H3 的人可以試：ncnn 作者 nihui 的獨立執行檔，不需 CUDA、PyTorch、Python。",
+     "summary": "GitHub README：BF16 文字編碼器與 DiT、Vulkan 加速、自動權重串流與分塊 VAE；支援文字、首尾幀、多模態參考生成影片與立體聲音訊，可掛 LoRA。README 測試（832×480、124 幀、14GiB RAM 預算）RTX 3060 每步 101.46 秒，比 stable-diffusion.cpp（Vulkan）的 375.59 秒快。T2VA 模型檔約 128 GB。屬社群專案，非 MiniMax 官方。",
+     "links": [
+      [
+       "GitHub：nihui/h3-ncnn-vulkan",
+       "https://github.com/nihui/h3-ncnn-vulkan"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "今天沒有新消息。",
+   "updates": []
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-t8-unlimited-svg",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-03",
+   "title": "百度開源 Unlimited SVG：任何圖片轉成可編輯向量圖，T8 做了 ComfyUI 整合包並講解參數",
+   "short_title": "Unlimited SVG 圖轉向量",
+   "orig": "百度开源万物均矢量图的Unlimited SVG，T8制作好用的整合包及参数详解",
+   "one": "想把插畫、圖示、圖表轉成能改的 SVG 向量檔的人可以參考：T8 示範百度新開源模型的本地整合包與參數設定。",
+   "points": [
+    "百度 12/1 開源 Unlimited SVG（GitHub README）：以 DeepSeek-OCR 為基礎，把 2048×2048 圖壓成 1024 個視覺 token，MoE 架構每個 token 只啟用約 0.5B 參數，能本地跑超過 10,000 token 的長 SVG。",
+    "README 建議：CAD、圖表這類要求細節一致的圖維持 temperature 0（預設貪婪解碼），其他類型再依圖調整取樣溫度。",
+    "T8 製作 ComfyUI 節點與本地整合包，模型放在 Hugging Face t8star/Unlimited-SVG-Comfy，影片講解各參數用法（作者說）。"
+   ],
+   "url": "https://www.youtube.com/watch?v=AAs-uxSyPTk",
+   "image": {
+    "file": "col-t8-unlimited-svg.webp",
+    "alt": "T8star-Aix Unlimited SVG 影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=AAs-uxSyPTk"
+   },
+   "links": [
+    [
+     "GitHub：baidu/Unlimited-SVG",
+     "https://github.com/baidu/Unlimited-SVG"
+    ],
+    [
+     "Hugging Face：baidu/Unlimited-SVG",
+     "https://huggingface.co/baidu/Unlimited-SVG"
+    ],
+    [
+     "Hugging Face：t8star/Unlimited-SVG-Comfy",
+     "https://huggingface.co/t8star/Unlimited-SVG-Comfy"
+    ]
+   ],
+   "gloss": [
+    [
+     "SVG",
+     "向量圖格式，放大不會糊，線條與顏色都能再編輯"
+    ],
+    [
+     "MoE",
+     "混合專家架構，每次只啟用一部分參數，跑得較省"
+    ]
+   ]
+  },
+  {
+   "id": "col-lingdu-h3-ncnn",
+   "creator": "零度解說",
+   "creator_key": "lingdujieshuo",
+   "platform": "YouTube",
+   "date": "2026-12-03",
+   "title": "零度解說實測 h3-ncnn-vulkan：不量化、不蒸餾跑 MiniMax H3，N 卡、AMD、Intel 內顯、Mac 都能用",
+   "short_title": "低顯存跑 H3 實測",
+   "orig": "太疯狂了！仅需 3GB 显存，满血运行 MiniMax H3！不量化、不蒸馏，N卡、AMD、Intel 核显、Mac 全平台通吃，还能生成立体声 AI 视频！|h3-ncnn-vulkan| 零度解说",
+   "one": "顯卡不夠力的人可以參考：作者用 ncnn 的 Vulkan 版跑 H3 文生影片含立體聲，並說只要約 3GB 顯存。",
+   "points": [
+    "作者說：用 h3-ncnn-vulkan 可在約 3GB 顯存下跑完整 H3，不需量化或蒸餾，支援 NVIDIA、AMD、Intel 內顯與 Mac。",
+    "專案 README：靠自動權重串流與分塊 VAE 降低顯存，記憶體預算以系統 RAM 計（測試用 14GiB），T2VA 模型檔約 128 GB，硬碟要先留空間。",
+    "README 數據：832×480、124 幀，RTX 3060 每步 101.46 秒、RX 9060 XT 51.15 秒，速度不快，適合沒有大顯存但能等的人。"
+   ],
+   "url": "https://www.youtube.com/watch?v=wG3glmFVzC4",
+   "image": {
+    "file": "col-lingdu-h3-ncnn.webp",
+    "alt": "零度解說 h3-ncnn-vulkan 影片縮圖",
+    "credit": "零度解說（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=wG3glmFVzC4"
+   },
+   "links": [
+    [
+     "GitHub：nihui/h3-ncnn-vulkan",
+     "https://github.com/nihui/h3-ncnn-vulkan"
+    ]
+   ],
+   "gloss": [
+    [
+     "Vulkan",
+     "跨廠牌的顯卡運算介面，AMD、Intel、Mac 都能用，不像 CUDA 只限 NVIDIA"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-qwen-image-2512",
+   "title": "ComfyUI 跑 Qwen-Image-2512：更寫實的人像與更準的文字",
+   "learn": "學會在本地用 Qwen-Image 12 月版出寫實圖，並用 Lightning LoRA 把 50 步縮成 4 步。",
+   "level": "入門",
+   "vram": "官方頁未列 VRAM；建議多數人用 fp8_e4m3fn 版，顯存夠再用 bf16，依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "Lightning LoRA",
+     "加速用的小模型，讓出圖步數大幅減少"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在範本庫搜尋「Qwen-Image-2512」載入工作流（內含 50 步標準版與 4 步加速版兩個子圖）。",
+    "下載 qwen_2.5_vl_7b_fp8_scaled（放 models/text_encoders）、qwen_image_2512_fp8_e4m3fn（放 models/diffusion_models）、qwen_image_vae（放 models/vae）。",
+    "想加速就下載 Qwen-Image-Lightning-4steps-V1.0 放 models/loras，改跑 4 步子圖。",
+    "官方支援 1:1（1328×1328）、16:9（1664×928）等 7 種比例；可對照官方 CFG／步數比較格調參數。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：Qwen-Image-2512",
+     "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2512"
+    ],
+    [
+     "Hugging Face：Qwen/Qwen-Image-2512",
+     "https://huggingface.co/Qwen/Qwen-Image-2512"
+    ]
+   ]
+  },
+  {
+   "id": "tut-hunyuan-video-1-5",
+   "title": "ComfyUI 跑 HunyuanVideo 1.5：消費級顯卡做 5–10 秒文生／圖生影片",
+   "learn": "學會用 8.3B 的 HunyuanVideo 1.5 在本地做 720p 影片，並用超解析節點放大到 1080p。",
+   "level": "中階",
+   "vram": "官方說可在 24GB 消費級顯卡上跑",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "I2V",
+     "圖生影片：給一張起始圖，讓 AI 讓它動起來"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，範本庫搜尋「Hunyuan Video 1.5 T2V」或「I2V」。",
+    "共用模型：qwen_2.5_vl_7b_fp8_scaled 與 byt5_small_glyphxl_fp16（models/text_encoders）、hunyuanvideo15_vae_fp16（models/vae）。",
+    "文生影片下載 hunyuanvideo1.5_720p_t2v_fp16 放 models/diffusion_models；圖生影片另需 sigclip_vision_patch14_384（models/clip_vision）與 I2V 模型。",
+    "確認 DualCLIPLoader 載入兩個文字編碼器後按 Queue；要 1080p 就啟用超解析節點並下載 1080p_sr_distilled 模型。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：HunyuanVideo 1.5",
+     "https://docs.comfy.org/tutorials/video/hunyuan/hunyuan-video-1-5"
+    ],
+    [
+     "Hugging Face：tencent/HunyuanVideo-1.5",
+     "https://huggingface.co/tencent/HunyuanVideo-1.5"
+    ],
+    [
+     "GitHub：Tencent-Hunyuan/HunyuanVideo-1.5",
+     "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "youtube_id": "mx3PYbXOKj8",
+  "url": "https://www.youtube.com/watch?v=mx3PYbXOKj8",
+  "title": "Introducing Mistral Crash Dynamics",
+  "channel": "Mistral",
+  "date": "2026-12-03",
+  "one": "約 3.5 分鐘官方介紹：Crashtral 怎麼用 AI 幾秒預測車輛正面碰撞的變形，搭配今天第一則新聞看。",
+  "thumb": {
+   "file": "vid-mistral-crashtral.webp",
+   "alt": "Introducing Mistral Crash Dynamics 影片縮圖",
+   "credit": "Mistral（YouTube 縮圖）"
+  }
+ },
+ "caveats": [
+  "Grok Bot 連接器依 DataNorth 轉述官方公告整理（官方更新紀錄頁擋抓取）；Muse Charm 官方頁擋抓取，規格依搜尋摘錄與 The Verge 報導；FLUX 3.1 尚無獨立同提示實測。",
+  "追蹤：Qwen Image 2.1、Krea 2、MOSS-Image 今天無官方新消息；Grok Bot 近 7 天教學多為空泛或已報主題，今天未收；forge-classic 無新 release。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-04",
+  "compared_to": "2026-12-03",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-04",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-12-03",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "as_of": "2026-12-04",
+    "fetched": "2026-12-04",
+    "metric": "Elo",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-03",
+    "status": "changed",
+    "compared_to": "2026-12-03",
+    "diff": {
+     "summary": [
+      "GPT Image 2.5 Sunburst (max): #2→#2 (0 名), 1230→1228 (-2)",
+      "MAI-Image-2.7: #4→#4 (0 名), 1216→1215 (-1)",
+      "GPT Image 2 (high): #6→#6 (0 名), 1197→1195 (-2)",
+      "NEW #7 FLUX 3.1 Image (Quality) (Black Forest Labs) 1185",
+      "NEW #8 FLUX 3.1 Image (Fast) (Black Forest Labs) 1184",
+      "Kling Image 4.0: #7→#9 (-2 名), 1181→1179 (-2)",
+      "Nano Banana 2.1: #8→#10 (-2 名), 1174→1172 (-2)",
+      "OUT Grok Imagine Image 2.0 (前次 #9 1169)",
+      "OUT MAI-Image-2.6 (前次 #10 1166)"
+     ],
+     "dropped": [
+      {
+       "model": "Grok Imagine Image 2.0",
+       "org": "SpaceXAI",
+       "rank": 9,
+       "score": 1169
+      },
+      {
+       "model": "MAI-Image-2.6",
+       "org": "Microsoft AI",
+       "rank": 10,
+       "score": 1166
+      }
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 1495
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 1095,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 1295
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1215,
+      "ci": 1395,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1212,
+      "ci": 1095
+     },
+     {
+      "rank": 6,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1195,
+      "ci": 1195,
+      "delta": -2
+     },
+     {
+      "rank": 7,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1184,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1179,
+      "ci": 1295,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "score": 1172,
+      "ci": 1195,
+      "move": -2,
+      "delta": -2
+     }
+    ],
+    "dropped": [
+     {
+      "model": "Grok Imagine Image 2.0",
+      "org": "SpaceXAI",
+      "rank": 9,
+      "score": 1169
+     },
+     {
+      "model": "MAI-Image-2.6",
+      "org": "Microsoft AI",
+      "rank": 10,
+      "score": 1166
+     }
+    ],
+    "analysis": "Black Forest Labs 12/3 發布的 FLUX 3.1 Image 兩個模式同時新進前 10：Quality 版 1185 分排第 7、Fast 版 1184 分排第 8。原本第 7、8 名的 Kling Image 4.0（1179）與 Nano Banana 2.1（1172）各掉 2 名到第 9、10，Grok Imagine Image 2.0 與 MAI-Image-2.6 跌出前 10。前 6 名不變，GPT Image 2.6 Sunburst（max）仍以 1266 分領先約 38 分。FLUX 3.1 雖未威脅 OpenAI 的前段，但印證了官方「分數高於 Nano Banana 2.1」的說法。",
+    "analysis_short": "FLUX 3.1 Image 兩種模式新進第 7、8 名，Kling Image 4.0 與 Nano Banana 2.1 各退 2 名；第 1 名仍是 GPT Image 2.6 Sunburst。"
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-03",
+    "fetched": "2026-12-04",
+    "metric": "Elo",
+    "carried_from": "2026-12-03",
+    "latest_as_of": "2026-12-04",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1175,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 2,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1175,
+      "ci": 12,
+      "released": "Aug 2026",
+      "move": -1
+     },
+     {
+      "rank": 3,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1164,
+      "ci": 12,
+      "released": "Jul 2026"
+     },
+     {
+      "rank": 4,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1159,
+      "ci": 13,
+      "released": "Sep 2026",
+      "delta": 3
+     },
+     {
+      "rank": 5,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1154,
+      "ci": 12,
+      "released": "Jul 2026"
+     },
+     {
+      "rank": 6,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1153,
+      "ci": 12,
+      "released": "Nov 2026",
+      "delta": 1
+     },
+     {
+      "rank": 7,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1152,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 8,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1151,
+      "ci": 13,
+      "released": "Nov 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 9,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1150,
+      "ci": 12,
+      "released": "Oct 2026"
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1148,
+      "ci": 13,
+      "released": "Aug 2026",
+      "delta": 3
+     }
+    ],
+    "compared_to": "2026-12-03",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   }
+  ]
+ }
+}

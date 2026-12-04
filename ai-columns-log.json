@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-03",
-  "key": "col-t8-apt-replace",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=mmaHUbG309g",
-  "topic": "MiniMax H3 換角復刻 Codex Skill（APT＋技能工廠 1.4.0）"
- },
- {
   "date": "2026-11-04",
   "key": "col-aisd-grokbot-advanced",
   "creator_key": "aisuperdomain",
@@ -215,5 +208,19 @@
   "creator_key": "dseditor",
   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02zELc4DdJVdL5UREmKx92shdr8sHFwteMqMhSrRZNWohP8WxuCN9aYzTQwDKAN6igl",
   "topic": "comfyui-h3-fast-gen-sparkattn-nvenc-no-hyperflow"
+ },
+ {
+  "date": "2026-12-04",
+  "key": "col-t8-unlimited-svg",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=AAs-uxSyPTk",
+  "topic": "baidu-unlimited-svg-comfyui-pack"
+ },
+ {
+  "date": "2026-12-04",
+  "key": "col-lingdu-h3-ncnn",
+  "creator_key": "lingdujieshuo",
+  "url": "https://www.youtube.com/watch?v=wG3glmFVzC4",
+  "topic": "minimax-h3-ncnn-vulkan-low-vram"
  }
 ]
