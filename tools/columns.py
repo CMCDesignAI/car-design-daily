@@ -9,6 +9,7 @@ from html.parser import HTMLParser
 import json
 import os
 import shutil
+import subprocess
 from pathlib import Path
 import re
 import sys
@@ -28,6 +29,9 @@ FEEDS = {'': 'News', 'category/meet-the-designer-en-2': 'Meet the Designer', 'ca
 def today(): return dt.datetime.now(ZoneInfo('Asia/Taipei')).date().isoformat()
 def get(url):
     url = urllib.parse.quote(url, safe="%:/?&=+#@;,!$'()*[]")
+    if urllib.parse.urlsplit(url).hostname in ('www.cardesigntv.com', 'cardesigntv.com'):
+        import subprocess
+        return subprocess.run(['curl', '-sfL', '-m', '15', '-A', UA['User-Agent'], url], check=True, capture_output=True, timeout=16).stdout
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15) as r:
             if r.status != 200: raise ValueError(f'HTTP {r.status}')
@@ -163,7 +167,12 @@ def item(source, prefix, url, title, date, kind, column, excerpt='', image=None,
     return dict(id=prefix + slug, source=source, credit=source, paywalled=paywalled, kind=kind, column=column,
                 title_en=text(title), date=date, url=url, image=image, excerpt=text(excerpt)[:600], added=today(), used=False)
 
+MACHINERY = r'\b(?:tractor|combine|harvester|wheel loader|excavator|farm machinery|agricultural|construction machinery|case ih|john deere|caterpillar|komatsu|jcb|fendt|kubota)\b|農機|拖拉機|收割機|工程機|裝載機|挖土機|久保田'
+
+def machinery(value): return bool(re.search(MACHINERY, value or '', re.I))
+
 def disegno_keep(value):
+    if machinery(value): return True
     if re.search(r'car|automotive|vehicle|mobility|jaguar|transport|bmw|porsche|ferrari|volvo|polestar|renault', value, re.I): return True
     return bool(re.search(r'design studio', value, re.I) and re.search(r'mercedes|audi|bentley|rolls.royce|ford|lincoln|toyota|lexus|honda|acura|nissan|infiniti|mazda|hyundai|kia|genesis|peugeot|citro[eë]n|fiat|alfa romeo|lamborghini|maserati|aston martin|mclaren|lotus|tesla|buick|cadillac|chevrolet|gmc|rivian|lucid|volkswagen|skoda|seat|cupra|bugatti|suzuki|subaru|mitsubishi|land rover|range rover', value, re.I))
 
@@ -206,7 +215,7 @@ def rss(url, source, prefix, label=None):
         image = re.search(r'<img[^>]+src=[\'"]([^\'"]+)', body)
         yield item(source, prefix, link, title, iso(it.findtext('pubDate')), kind, col, excerpt, html.unescape(image[1]) if image else None)
 
-# zley 11/4: 02 = car design craft (form language, sketching, ergonomics) shown on a specific car, not launch news.
+# 02: specific vehicles and lower-priority agricultural/construction machinery; design craft, not launch news.
 CRAFT = {
   '設計故事': r'design story|story behind|development story|before production|from concept to production|inspired by|inspiration|wanted (?:it )?to (?:feel|look|express)|feeling of|emotion|design theme|theme was|concept was|we didn.t want|開発ストーリー|開発秘話|コンセプトは|イメージ|狙い|ispirazion',
   '設計師專訪': r'designer|head of design|design director|chief designer|told us|explains|interview|デザイナー|インタビュー|語る',
@@ -244,7 +253,7 @@ HD = 'Honda Design'
 
 def core77_title(title): return re.sub(r'\s+- Core77$', '', title).strip()
 def core77_keep(title):
-    return bool(re.search(r'car|auto|vehicle|\bEV\b|concept|dashboard|cockpit|seat|truck|SUV|pillar|aerodynamic|design', title, re.I)) and not re.search(r'bicycle|\bbike\b|lamp|desk', title, re.I)
+    return bool(machinery(title) or re.search(r'car|auto|vehicle|\bEV\b|concept|dashboard|cockpit|seat|truck|SUV|pillar|aerodynamic|design', title, re.I)) and not re.search(r'bicycle|\bbike\b|lamp|desk', title, re.I)
 
 def public_article(source, prefix, url):
     p = page(url); title = p.meta.get('og:title', '')
@@ -292,13 +301,19 @@ def fetch(days):
              ('Disegno', 'https://disegnojournal.com/newsfeed?format=rss', 'dg-', 'Disegno'),
              ('The Autopian', 'https://www.theautopian.com/tag/car-design/feed/', 'ap-', 'Car Design'),
              ('Formtrends', 'https://www.formtrends.com/feed/', 'ft-', 'Formtrends')]
-    for source, url, prefix, label in jobs:
+    cdtv = [job for job in jobs if job[0] == 'Car Design TV']
+    jobs = [job for job in jobs if job[0] != 'Car Design TV']
+    def fetch_feed(source, url, prefix, label):
         for p in range(1, 6 if source == AD else (4 if label == 'Tutorial' else 2)):
             try:
                 batch = list(rss(url + (f'?paged={p}' if p > 1 else ''), source, prefix, label))
                 for x in batch: add(x)
                 if not batch or (label != 'Tutorial' and min(x['date'] for x in batch if x['date']) < cut) or len(batch) < 10: break
-            except Exception as e: print(f'{source}: {e}', file=sys.stderr); break
+            except Exception as e:
+                timeout = isinstance(e, (TimeoutError, subprocess.TimeoutExpired)) or (isinstance(e, subprocess.CalledProcessError) and e.returncode == 28)
+                message = 'timeout' if timeout else str(e)
+                print(f'{source}: {message}, skipped' if source == 'Car Design TV' else f'{source}: {e}', file=sys.stderr); break
+    for job in jobs: fetch_feed(*job)
     for source, base, pattern, prefix, limit in [
         ('Car Design News','https://www.cardesignnews.com/',r'/(?:cars|cmf|designers|interiors|lighting|ux)/[^/?#]+/\d+/?$', 'cdn-',25),
         ('Core77','https://www.core77.com/transportation',r'/posts/\d+/[^/?#]+/?$', 'c77-',25)]:
@@ -334,6 +349,7 @@ def fetch(days):
         for url in new[:limit]:
             try: add(public_article(source, prefix, url))
             except Exception as e: print(f'{source} {url}: {e}', file=sys.stderr)
+    for job in cdtv: fetch_feed(*job)
     save(Q,q); return count
 
 def expired(x,date):
@@ -382,7 +398,7 @@ def select(items, used, date, n=None, exclude=''):
     # zley: diversify. A source used yesterday sorts after other qualifying sources of the same rank.
     byid={y['id']:y for y in items}; prev=(dt.date.fromisoformat(date)-dt.timedelta(days=1)).isoformat()
     yesterday={byid[i]['source'] for i,d in used.items() if d==prev and i in byid}
-    pool.sort(key=lambda x:(tier(x)+(0 if tier(x)==0 else hint(x)),x['source'] in yesterday,x.get('due',x['date']),x['id']))
+    pool.sort(key=lambda x:(machinery(x['title_en']+' '+x.get('excerpt','')),tier(x)+(0 if tier(x)==0 else hint(x)),x['source'] in yesterday,x.get('due',x['date']),x['id']))
     result = []
     ad_used = any(used.get(x['id'])==date and x['source']==AD for x in items)
     for x in pool:

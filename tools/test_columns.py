@@ -257,6 +257,41 @@ class FileTests(unittest.TestCase):
             self.assertEqual(sum('/article/' in url for url in visited), 5)
             self.assertFalse(any('/design/interview/' in url for url in visited))
 
+    def test_cdtv_timeout_does_not_block_other_sources(self):
+        def fake_rss(url, source, prefix, label):
+            if source == 'Car Design TV': raise TimeoutError('timeout')
+            if source == 'The Autopian': return [entry('other', source, 'analysis', date='2026-11-04')]
+            return []
+        errors = io.StringIO()
+        with patch.object(c, 'rss', side_effect=fake_rss), patch.object(c, 'page', side_effect=RuntimeError('offline')), patch.object(c, 'today', return_value='2026-11-04'), contextlib.redirect_stderr(errors):
+            c.fetch(14)
+        self.assertIn('Car Design TV: timeout, skipped', errors.getvalue())
+        self.assertIn('other', c.load(c.Q, {})['items'])
+
+    def test_cdtv_subprocess_timeouts_log_exactly(self):
+        import subprocess
+        for exc in (subprocess.CalledProcessError(28, 'curl'), subprocess.TimeoutExpired('curl', 16)):
+            def fake_rss(url, source, prefix, label):
+                if source == 'Car Design TV': raise exc
+                return []
+            errors = io.StringIO()
+            with self.subTest(exc=exc), patch.object(c, 'rss', side_effect=fake_rss), patch.object(c, 'page', side_effect=RuntimeError('offline')), contextlib.redirect_stderr(errors):
+                c.fetch(14)
+            self.assertIn('Car Design TV: timeout, skipped', errors.getvalue().splitlines())
+
+    def test_machinery_craft_and_priority(self):
+        title = 'Case IH combine designer interview'
+        body = 'The designer explains early sketches, clay models, proportions, visibility and ergonomic design process.'
+        tractor = entry('tractor', 'Disegno', 'analysis', title_en=title, excerpt=body)
+        car = entry('car', 'The Autopian', 'analysis', title_en='Car designer interview', excerpt=body)
+        self.assertTrue(c.craft_ok(tractor, title + ' ' + body))
+        self.assertTrue(c.craft_ok(car, body))
+        self.assertTrue(c.disegno_keep(title)); self.assertTrue(c.core77_keep(title))
+        self.assertFalse(c.core77_keep('Bicycle lamp design'))
+        self.assertFalse(c.craft_ok(tractor, 'Combine price $500000, on sale with 400 hp and 20 kWh.'))
+        self.assertEqual(c.select([tractor, car], {}, '2026-11-04', 1)[0]['id'], 'car')
+        self.assertEqual(c.select([tractor], {}, '2026-11-04', 1)[0]['id'], 'tractor')
+
     def test_core77_existing_cleanup(self):
         c.save(c.Q, {'items': {x['id']: x for x in [entry('lamp', 'Core77', 'analysis', title_en='Lamp design - Core77'), entry('car', 'Core77', 'analysis', title_en='Car design - Core77')]}})
         with patch.object(c, 'rss', side_effect=RuntimeError('offline')), patch.object(c, 'page', side_effect=RuntimeError('offline')), contextlib.redirect_stderr(io.StringIO()):
