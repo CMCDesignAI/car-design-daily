@@ -1280,5 +1280,29 @@
   "angle": "FIAT Paints Italy：2027 年起每年一個取自義大利城鎮的新車色",
   "url": "https://www.media.stellantis.com/em-en/fiat/press/fiat-paints-italy-new-fiat-colors-inspired-by-italian-municipalities-from-2027-with-anci-patronage",
   "image": null
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "car",
+  "car_key": "car:bentley-barcelona",
+  "angle": "Mulliner 訂製 · 地中海",
+  "url": "https://www.bentleymedia.com/en/newsitem/1859",
+  "image": "cmf-car-bentley-barcelona.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "material",
+  "car_key": "material:tokai-rika-hidden-light",
+  "angle": "透光飾面 · 軟觸感",
+  "url": "https://response.jp/article/2026/11/30/419604.html",
+  "image": "cmf-material-tokai-rika-hidden-light.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "kind": "material",
+  "car_key": "material:antolin-headliner-audio",
+  "angle": "頂棚 · 聲學表面",
+  "url": "https://www.antolin.com/en/antolin-and-mobility-audio-innovations-announce-new-patent-headliner-integrated-automotive-audio",
+  "image": "cmf-material-antolin-headliner-audio.jpg"
  }
 ]

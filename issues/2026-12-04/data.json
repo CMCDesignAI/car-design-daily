@@ -1,0 +1,753 @@
+{
+ "date": "2026-12-04",
+ "weekday": "五",
+ "issue_no": 58,
+ "lede": "Hyundai 公布小改款 Santa Fe 預告，H 字燈換成直立燈條；Chevrolet Joy EV 在巴西首發，新款智己 LS9 內裝回到貫穿大屏。設計專欄讀 Automotive Design Planet 對 Case IH 首席設計師 James Lee 的專訪：AF10 收割機怎麼用摺紙手法處理一人高的薄鈑件。",
+ "design_news": [
+  {
+   "id": "hyundai-santa-fe-facelift",
+   "tag": "小改款預告 · 韓國",
+   "date": "2026-12-03",
+   "brand": "Hyundai",
+   "title": "Hyundai Santa Fe 小改款預告：告別 H 字燈，向新 Tucson 的家族臉靠攏",
+   "orig": "Hyundai's Santa Fe Is Getting A Tucson Makeover",
+   "summary": "Hyundai 公布小改款 Santa Fe 的頭尾預告圖：2024 年上市時最有辨識度的 H 字日行燈被拿掉，換成和全新 Tucson 同一路線的直立燈條。美規可能要到 2028 年式才登場，完整外觀與配備預計本月公布。",
+   "analysis": [
+    [
+     "直立燈條取代 H 字",
+     "車頭兩側改成直立 LED 燈條，橫向燈帶往上移，更貼近引擎蓋前緣。"
+    ],
+    [
+     "家族化而非複製",
+     "新 Tucson 的直立燈微微向後傾，Santa Fe 則維持垂直，看得出是兄弟但不是同一張臉。"
+    ],
+    [
+     "修正過低的尾燈",
+     "尾部原本 H 字尾燈裝得太低，改款換成直立燈條，中間以橫向燈帶連接。"
+    ],
+    [
+     "橫向燈帶上移",
+     "車尾紅色燈帶移到尾門 Hyundai 廠徽正下方、Santa Fe 字樣之上，不再壓在兩者下面。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/3）",
+     "https://www.carscoops.com/2334948/hyunda-santa-fe-facelift-teaser/"
+    ]
+   ],
+   "image": {
+    "file": "news-hyundai-santa-fe.jpg",
+    "alt": "小改款 Hyundai Santa Fe 預告圖：車頭直立燈條與上移的橫向燈帶",
+    "credit": "Hyundai (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2334948/hyunda-santa-fe-facelift-teaser/"
+   },
+   "more_images": [
+    {
+     "file": "news-hyundai-santa-fe-2.jpg",
+     "alt": "小改款 Santa Fe 車尾預告：直立尾燈條與廠徽下方的橫向燈帶",
+     "credit": "Hyundai (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2334948/hyunda-santa-fe-facelift-teaser/"
+    }
+   ]
+  },
+  {
+   "id": "chevrolet-joy-ev",
+   "tag": "全新車型 · 巴西",
+   "date": "2026-12-03",
+   "brand": "Chevrolet",
+   "title": "Chevrolet Joy EV 巴西首發：南美自產的入門電動掀背，底子是五菱繽果 S",
+   "orig": "Chevy's newest EV is an entry-level hatch called Joy",
+   "summary": "Chevrolet 在巴西發表 Joy EV，讓 Joy 車名以入門電動掀背身分回歸，2027 年在巴西 Ceará 的 PACE 工廠和 Spark EUV、Captiva EV 一起生產。GM Authority 指出它以上汽通用五菱的繽果 S 為基礎。",
+   "analysis": [
+    [
+     "Joy 車名回歸",
+     "Joy 名稱重新啟用，這次是五座小型電動掀背，預計 2027 年在南美開賣。"
+    ],
+    [
+     "五座掀背比例",
+     "定位五座小型電動掀背，瞄準佔南美電動車銷量四成的小車級距。"
+    ],
+    [
+     "中國平台在地化",
+     "繽果 S 車長 4,265 mm，配 12.8 吋 2K 中控與 8.88 吋儀表；Chevrolet 版的規格尚未公布。"
+    ],
+    [
+     "補足入門陣容",
+     "在 Spark EUV、Captiva EV 之下再補一款入門車，回應比亞迪等中國品牌在南美的攻勢。"
+    ]
+   ],
+   "sources": [
+    [
+     "Electrek（12/3）",
+     "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/"
+    ]
+   ],
+   "image": {
+    "file": "news-chevrolet-joy-ev.jpg",
+    "alt": "Chevrolet Joy EV 在巴西發表會舞台上的前側方",
+    "credit": "GM (via Electrek)",
+    "credit_url": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/"
+   },
+   "more_images": [
+    {
+     "file": "news-chevrolet-joy-ev-2.jpg",
+     "alt": "Chevrolet Joy EV 後側方：米白車身與貫穿式尾燈",
+     "credit": "GM (via Electrek)",
+     "credit_url": "https://electrek.co/2026/12/03/chevys-newest-ev-entry-level-hatch-called-joy-images/"
+    }
+   ]
+  },
+  {
+   "id": "nissan-frontier-d23-2027",
+   "tag": "大改款 · 墨西哥",
+   "date": "2026-12-03",
+   "brand": "Nissan",
+   "title": "Nissan Frontier（Navara）D23 大改：只留車門與車頂，看起來像新一代",
+   "orig": "Nissan Keeps Its 12-Year-Old Global Frontier Alive With A Major Facelift",
+   "summary": "Nissan 在墨西哥推出大幅改款的 Frontier，其他市場會用 Navara 名稱。它是 2014 年 D23 世代的第二次改款，除了車門、車窗與車頂沿用，外觀幾乎全換，內裝也重新設計，對手是 Hilux、Ranger 與 Mitsubishi L200。",
+   "analysis": [
+    [
+     "直立堆疊頭燈",
+     "更銳利的上下堆疊頭燈配橫向格柵，格柵三道開口和澳洲 D27 Navara 有親戚感。"
+    ],
+    [
+     "方正輪拱與護板",
+     "方正的輪拱、獨立設計的保桿與明顯的底盤護板，強化硬派皮卡姿態。"
+    ],
+    [
+     "重塑車尾",
+     "後葉子板更方、換上新 LED 尾燈，尾門也加了更多雕塑面。"
+    ],
+    [
+     "座艙重做",
+     "儀表板改成更簡潔的設計，座椅更舒適、隔音提升，標配六氣囊。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/3）",
+     "https://www.carscoops.com/2335693/nissan-frontier-mexico/"
+    ]
+   ],
+   "image": {
+    "file": "news-nissan-frontier.jpg",
+    "alt": "2027 Nissan Frontier 前側方：堆疊頭燈與橫向格柵",
+    "credit": "Nissan (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2335693/nissan-frontier-mexico/"
+   },
+   "more_images": [
+    {
+     "file": "news-nissan-frontier-2.jpg",
+     "alt": "黑色 Nissan Frontier 前側方：方正輪拱與底盤護板",
+     "credit": "Nissan (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2335693/nissan-frontier-mexico/"
+    }
+   ]
+  },
+  {
+   "id": "im-ls9-2027",
+   "tag": "內飾官圖 · 中國",
+   "date": "2026-12-03",
+   "brand": "IM 智己",
+   "title": "新款智己 LS9 內飾官圖：放棄階梯式螢幕，回到 30 吋貫穿屏與圓形方向盘",
+   "summary": "智己公布全新 LS9 內飾官圖，12 月 10 日亮相並開啟預售。外觀延續 2.4 米貫穿頭燈的家族設計，內裝取消原本的階梯式螢幕布局，改成主流的一體式貫穿大屏，方向盤也回到傳統圓形。",
+   "analysis": [
+    [
+     "回歸主流布局",
+     "中控與副駕螢幕合成 30 吋 6K 全景貫穿屏，保留 10.17 吋儀表，氛圍燈貫穿整個中控台。"
+    ],
+    [
+     "菱格與木紋",
+     "座椅用菱形紋理，二排懸浮座椅新增懸浮層，搭雙絎縫打孔皮紋與木紋點綴。"
+    ],
+    [
+     "光毯迎賓",
+     "車頭 2.4 米一體式貫穿燈組，尾部星際線矩陣尾燈，照地迎賓燈可投出光毯效果。"
+    ],
+    [
+     "大型六座 SUV",
+     "車長 5,279 mm、軸距 3,160 mm；前翼子板新增光達，全系三光達感知。"
+    ]
+   ],
+   "sources": [
+    [
+     "IT之家（12/3）",
+     "https://www.ithome.com/1/036/604.htm"
+    ],
+    [
+     "鳳凰網汽車（12/3）",
+     "https://auto.ifeng.com/c/8yZ3CNtQIQ7"
+    ]
+   ],
+   "image": {
+    "file": "news-im-ls9.jpg",
+    "alt": "新款智己 LS9 座艙：貫穿式大屏與棕色菱格座椅",
+    "credit": "智己 (via IT之家)",
+    "credit_url": "https://www.ithome.com/1/036/604.htm"
+   },
+   "more_images": [
+    {
+     "file": "news-im-ls9-2.jpg",
+     "alt": "新款智己 LS9 車尾：星際線矩陣尾燈",
+     "credit": "智己 (via IT之家)",
+     "credit_url": "https://www.ithome.com/1/036/604.htm"
+    },
+    {
+     "file": "news-im-ls9-3.jpg",
+     "alt": "新款智己 LS9 二排懸浮座椅與菱格絎縫",
+     "credit": "智己 (via IT之家)",
+     "credit_url": "https://www.ithome.com/1/036/604.htm"
+    }
+   ],
+   "orig": "全新智己 LS9 内饰官图公布：30 英寸 6K 全景座舱屏，12 月 10 日亮相"
+  },
+  {
+   "id": "alfa-romeo-my27",
+   "tag": "年式更新 · 義大利",
+   "date": "2026-12-03",
+   "brand": "Alfa Romeo",
+   "title": "Alfa Romeo 2027 年式全線更新：Junior 換新內裝，Giulia、Stelvio 加陽極藍",
+   "orig": "Alfa Romeo Giulia, Junior, Stelvio and Tonale all get a revamp for 2027",
+   "summary": "Alfa Romeo 公布 2027 年式更新，改最多的是 Junior：新輪圈、更多車色、新門板與更多軟質包覆，並新增 Super Ti 車型。Giulia 與 Stelvio 則加上黑白雙色廠徽與 Anodised Blue 新車色。",
+   "analysis": [
+    [
+     "Junior 內裝重做",
+     "門板改成對比縫線並加更多軟質包覆，儀表板與中控的飾面、座椅布料也一併更新。"
+    ],
+    [
+     "Super Ti 的潛水衣布料",
+     "黑色 Scuba 座椅採潛水衣靈感的技術布料，搭碳纖紋飾板與紅色點綴。"
+    ],
+    [
+     "單色廠徽與新藍",
+     "Giulia、Stelvio 引擎蓋與尾門換黑白 Alfa Romeo 廠徽，新增 Anodised Blue 車色。"
+    ],
+    [
+     "新輪圈",
+     "Junior 有新的 18、19 吋輪圈，Stelvio Quadrifoglio 標配 21 吋，Tonale Luna Rossa 換 20 吋亮黑切削圈。"
+    ]
+   ],
+   "sources": [
+    [
+     "Auto Express（12/3）",
+     "https://www.autoexpress.co.uk/news/371057/alfa-romeo-giulia-junior-stelvio-and-tonale-all-get-revamp-2027"
+    ]
+   ],
+   "image": {
+    "file": "news-alfa-romeo-2027.jpg",
+    "alt": "紅色 Alfa Romeo Giulia Quadrifoglio 行駛中前側方",
+    "credit": "Alfa Romeo (via Auto Express)",
+    "credit_url": "https://www.autoexpress.co.uk/news/371057/alfa-romeo-giulia-junior-stelvio-and-tonale-all-get-revamp-2027"
+   }
+  },
+  {
+   "id": "vw-lamando-l-gts-mexico",
+   "tag": "中國製外銷 · 墨西哥",
+   "date": "2026-12-03",
+   "brand": "Volkswagen",
+   "title": "中國製 VW Lamando L GTS 登陸墨西哥：無框車門的五門掀背轎跑",
+   "orig": "GTI-Powered VW Sedan From China Lands In North America, Just Not In The U.S.",
+   "summary": "上汽大眾在中國開發生產的 Lamando L（凌渡 L）出口到墨西哥，只引進運動化的 GTS 版本，搭和 GTI 同源的 2.0 TSI 引擎。這是中國製 VW 首度進入北美洲市場，但美國買不到。",
+   "analysis": [
+    [
+     "掀背轎跑輪廓",
+     "無框車門配 fastback 車頂，尾門連同後擋風玻璃一起掀起，做法類似 VW Arteon。"
+    ],
+    [
+     "GTS 黑化套件",
+     "亮黑飾件、19 吋黑色輪圈、紅色徽章與雙出排氣，是和一般版的主要區別。"
+    ],
+    [
+     "燈光細節",
+     "標配 Matrix LED 頭燈與發光 VW 廠徽。"
+    ],
+    [
+     "拉長的 MQB Evo",
+     "車長 4,791 mm、軸距 2,731 mm，比美規 Jetta 長 53 mm。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/3）",
+     "https://www.carscoops.com/2335368/mexico-vw-sedan/"
+    ]
+   ],
+   "image": {
+    "file": "news-vw-lamando-l.jpg",
+    "alt": "紅色 VW Lamando L GTS 前側方與車尾",
+    "credit": "Volkswagen (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2335368/mexico-vw-sedan/"
+   },
+   "more_images": [
+    {
+     "file": "news-vw-lamando-l-2.jpg",
+     "alt": "白色 VW Lamando L 側面：fastback 車頂線",
+     "credit": "Volkswagen (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2335368/mexico-vw-sedan/"
+    }
+   ]
+  },
+  {
+   "id": "icaur-v27-uk",
+   "tag": "新品牌登陸 · 英國",
+   "date": "2026-12-03",
+   "brand": "iCaur（奇瑞）",
+   "title": "iCaur V27 明年登陸英國：Defender 尺寸的方盒子增程越野車",
+   "orig": "New iCaur V27 4x4 brings 449bhp and 81-mile electric range",
+   "summary": "奇瑞旗下越野品牌 iCaur 明年初進軍英國，首款車是 V27，成為奇瑞在英國的第五個品牌。車長 4.9 米，比 Toyota Land Cruiser 略短，懸吊由奇瑞在英國 Millbrook 試車場的新研發基地重新調校。",
+   "analysis": [
+    [
+     "Defender 尺寸",
+     "車長 4.9 米，Autocar 拿它和 Defender、Land Cruiser 比較，定位大型方正越野車。"
+    ],
+    [
+     "為露營而設計",
+     "後座可完全放平鋪床墊，露營模式能整夜用電池供應空調與車機。"
+    ],
+    [
+     "對外供電",
+     "露營時可用電池供電，對外放電最高 6 kW，可以帶動戶外電器。"
+    ],
+    [
+     "增程動力",
+     "前後各一具馬達共 449 匹，34.3 kWh 電池純電可跑 81 英里，1.5 升汽油引擎負責發電。"
+    ]
+   ],
+   "sources": [
+    [
+     "Autocar（12/3）",
+     "https://www.autocar.co.uk/car-news/new-cars/new-icaur-v27-4x4-brings-449bhp-and-81-mile-electric-range"
+    ]
+   ],
+   "image": {
+    "file": "news-icaur-v27.jpg",
+    "alt": "黑色 iCaur V27 前側方：方正車身與圓形頭燈",
+    "credit": "iCaur (via Autocar)",
+    "credit_url": "https://www.autocar.co.uk/car-news/new-cars/new-icaur-v27-4x4-brings-449bhp-and-81-mile-electric-range"
+   },
+   "more_images": [
+    {
+     "file": "news-icaur-v27-2.jpg",
+     "alt": "iCaur V27 正面：圓形頭燈與方正格柵",
+     "credit": "iCaur (via Autocar)",
+     "credit_url": "https://www.autocar.co.uk/car-news/new-cars/new-icaur-v27-4x4-brings-449bhp-and-81-mile-electric-range"
+    },
+    {
+     "file": "news-icaur-v27-3.jpg",
+     "alt": "iCaur V27 座艙：棕色皮椅與大型中控螢幕",
+     "credit": "iCaur (via Autocar)",
+     "credit_url": "https://www.autocar.co.uk/car-news/new-cars/new-icaur-v27-4x4-brings-449bhp-and-81-mile-electric-range"
+    }
+   ]
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "adp-1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment",
+   "source": "Automotive Design Planet",
+   "credit": "Automotive Design Planet",
+   "kind": "interview",
+   "column": "Design Story",
+   "date": "2024-09-22",
+   "url": "https://automotivedesignplanet.com/stories/1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment",
+   "paywalled": false,
+   "orig": "Interview with James Lee on the design of new Case IH AF10 combine harvester & next-gen agricultural equipment",
+   "design_tag": "設計師專訪",
+   "title": "Case IH AF10 聯合收割機：用摺紙手法，讓一人高的薄鈑件長出雕塑感",
+   "points": [
+    "AF10 側板只有 40–80 mm 深卻有一人高，車用的飽滿曲面做不出來，只會變得平淡無力。",
+    "James Lee 借用摺紙與機車整流罩，用刻意的摺線與斷面製造立體感，摺痕同時加強大面板剛性。",
+    "鈑件深度較多的車尾才用汽車造型手法，主體保持動態姿態，全車刻意不出現平行線。",
+    "他強調先找真問題：接到工程變更不照單全收，看完整 3D 狀況常能找到不犧牲造型的解法。"
+   ],
+   "image": {
+    "file": "col-case-ih-af10.jpg",
+    "alt": "Case IH AF10 聯合收割機在田間作業的側前方",
+    "credit": "Case IH (via Automotive Design Planet)",
+    "credit_url": "https://automotivedesignplanet.com/stories/1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment"
+   },
+   "more_images": [
+    {
+     "file": "col-case-ih-af10-3.jpg",
+     "alt": "Case IH AF10 後側方：側板摺線延伸到車尾",
+     "credit": "Case IH (via Automotive Design Planet)",
+     "credit_url": "https://automotivedesignplanet.com/stories/1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment"
+    }
+   ],
+   "sources": [
+    [
+     "Automotive Design Planet（2024/9/22）",
+     "https://automotivedesignplanet.com/stories/1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment"
+    ]
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景",
+      "p": [
+       "James Lee 是 CNH 旗下 Case IH 的首席設計師，早年做建築，後來在日本 MIM Design、Subaru 設計工作室 TUG 畫車，參與過 HondaJet，再到 Honda R&D 做了 10 年北美量產車。轉到農機業，是因為他看到收割機和曳引機多半還是「過時的箱子」，像早年的噴射機產業一樣，有很大的設計空間。"
+      ]
+     },
+     {
+      "h": "薄鈑件的難題",
+      "p": [
+       "AF10 是旗艦級聯合收割機。最大的限制是鈑件深度：部分區域只有 40 到 80 mm，但機身高度跟人一樣高。汽車常用的厚實、飽滿曲面放在這種比例上，只會變得平淡無力。他把造型比喻成魔術，工作是把工程上不好看的部分藏起來，目標是讓一台笨重機器看起來動感又輕盈。"
+      ]
+     },
+     {
+      "h": "摺紙與機車的借鏡",
+      "p": [
+       "他從摺紙找到解法：在大面板上加入有目的的摺線與斷面，製造雕塑感，摺痕同時強化大面板的剛性。機車雖小，但垂直比例和整流罩造型很有張力，這也成為參考。只有鈑件深度較多的車尾，才套用汽車的造型原則。"
+      ]
+     },
+     {
+      "h": "不留妥協的細節",
+      "p": [
+       "團隊把可能造成設計妥協的工程問題逐一解決，例如面板開孔或平板面，全車刻意沒有平行線，讓它看起來是動態而非靜態。從後四分之三視角看，側板轉進車尾的雕塑面最能看出這套語言。AF10 也獲得 Red Dot 評審肯定，他相信這個造型 20 年後仍不過時。"
+      ]
+     },
+     {
+      "h": "重點收穫",
+      "p": [
+       "他處理工程變更時不照單全收，會追問背景：單一斷面只代表一個瞬間，看完整 3D 常能找到替代方案。他也提醒年輕設計師，畫草圖的樂趣只佔開發約 15%，真正的價值在於把構想一路守到量產。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-case-ih-af10.jpg",
+      "alt": "Case IH AF10 在田間作業",
+      "credit": "Case IH (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment",
+      "section": 0
+     },
+     {
+      "file": "col-case-ih-af10-3.jpg",
+      "alt": "AF10 後側方，側板摺線轉進車尾",
+      "credit": "Case IH (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment",
+      "section": 2
+     },
+     {
+      "file": "col-case-ih-af10-2.jpg",
+      "alt": "AF10 車尾，以汽車造型手法處理的尾部",
+      "credit": "Case IH (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1726916288-interview-with-james-lee-on-the-design-of-new-case-ih-af10-combine-harvester-and-next-gen-agricultural-equipment",
+      "section": 3
+     }
+    ],
+    "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-bentley-barcelona",
+   "kind": "car",
+   "car": "Bentley Continental GT / GTC Azure",
+   "tag": "Mulliner 訂製 · 地中海",
+   "title": "Bentley 巴塞隆納系列：把高第與地中海縫進座艙",
+   "points": [
+    "Mulliner 為 Bentley Barcelona 打造 GT 與 GTC Azure 各一台，紀念高第逝世百年。",
+    "外觀用 Aegean Blue，呼應地中海海水隨光線變化的顏色，配 Pale Brodgar 緞面輪圈。",
+    "座艙以 Portland、Brunel、Linen 三色皮革取材沙灘與石灰岩建築，Aegean Blue 點綴貫穿全車。",
+    "專屬絎縫與打孔圖案取自巴塞隆納街道的幾何鋪面，中控飾板還放上城市天際線。"
+   ],
+   "sources": [
+    [
+     "Bentley Media（12/2）",
+     "https://www.bentleymedia.com/en/newsitem/1859"
+    ]
+   ],
+   "image": {
+    "file": "cmf-car-bentley-barcelona.jpg",
+    "alt": "Bentley 巴塞隆納系列座艙：淺色絎縫皮椅與藍色刺繡靠枕",
+    "credit": "Bentley (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/817614/bentley-barcelona-mediterranean-collection/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-bentley-barcelona-2.jpg",
+     "alt": "中控飾板上的巴塞隆納天際線圖案與圓形儀錶",
+     "credit": "Bentley (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/817614/bentley-barcelona-mediterranean-collection/"
+    },
+    {
+     "file": "cmf-car-bentley-barcelona-3.jpg",
+     "alt": "GTC Azure 門板與座椅：淺色皮革配藍色滾邊",
+     "credit": "Bentley (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/817614/bentley-barcelona-mediterranean-collection/"
+    }
+   ]
+  },
+  {
+   "id": "cmf-material-tokai-rika-hidden-light",
+   "kind": "material",
+   "car": "東海理化 × 豐田鐵工",
+   "tag": "透光飾面 · 軟觸感",
+   "title": "東海理化新版 Hidden Light Effect：軟觸面板裡藏開關",
+   "deep": true,
+   "points": [
+    "Hidden Light Effect 是東海理化的透光加飾技術：光從飾材背面透出，平時看不見的圖示需要時才浮現。",
+    "新版結合豐田鐵工的「とよとつ」（Toyototsu）彈性體，用微細凸層射出成形，靠彈性變形做出軟觸感。",
+    "面板和開關之間看不出分界，形成無縫外觀；不再需要包覆表皮與緩衝材，也能降低成本。",
+    "除儀表板與扶手外，目標擴大到門飾板等內裝件，12/1–5 在幕張 IPF Japan 2026 展出。"
+   ],
+   "sources": [
+    [
+     "Response（11/30）",
+     "https://response.jp/article/2026/11/30/419604.html"
+    ],
+    [
+     "東海理化新聞稿（11/25）",
+     "https://www.tokai-rika.co.jp/release/file/20261125.pdf"
+    ]
+   ],
+   "image": {
+    "file": "cmf-material-tokai-rika-hidden-light.jpg",
+    "alt": "米白色座艙示意：儀表板與門板的金色飾條中浮現發光開關圖示",
+    "credit": "東海理化 (via Response)",
+    "credit_url": "https://response.jp/article/2026/11/30/419604.html"
+   }
+  },
+  {
+   "id": "cmf-material-antolin-headliner-audio",
+   "kind": "material",
+   "car": "Antolin × Mobility Audio Innovations",
+   "tag": "頂棚 · 聲學表面",
+   "title": "Antolin 頂棚發聲技術取得專利：內飾板直接當喇叭",
+   "points": [
+    "Antolin 與 MAI 宣布首項頂棚整合音響專利，把頂棚與飾材變成會發聲的聲學表面。",
+    "在頂棚背面整合激振器，不用傳統喇叭網孔，頂棚外觀維持完整乾淨。",
+    "可單獨做成無喇叭音響，也能和傳統喇叭混搭，讓車廠在內裝配置上更有彈性。",
+    "省下喇叭與安裝工序，減輕重量，也讓座艙騰出更多空間。"
+   ],
+   "sources": [
+    [
+     "Antolin（12/3）",
+     "https://www.antolin.com/en/antolin-and-mobility-audio-innovations-announce-new-patent-headliner-integrated-automotive-audio"
+    ]
+   ],
+   "image": {
+    "file": "cmf-material-antolin-headliner-audio.jpg",
+    "alt": "座艙頂棚示意：兩處發聲區與頂棚背面的激振器特寫",
+    "credit": "Antolin",
+    "credit_url": "https://www.antolin.com/en/antolin-and-mobility-audio-innovations-announce-new-patent-headliner-integrated-automotive-audio"
+   }
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-tesla-app-supercharger-voting",
+   "kind": "case",
+   "brand": "Tesla",
+   "tag": "介面與 HMI",
+   "title": "Tesla App 內建超充站投票：徽章頁一鍵進地圖",
+   "date": "2026-12-03",
+   "points": [
+    "超充站投票從網站搬進 Tesla App 4.63.0，已登入就能直接投，不用再另外登入。",
+    "入口放在充電頁的徽章（Badges）裡的 2026 里程碑，和收集徽章的遊戲化設計放在一起。",
+    "點進後是地圖介面，白色圖釘代表候選站點，也能從排行榜投票或自行提議地點。",
+    "投票頁實際是內嵌網頁，操作和網站版一致，每三個月最多五票、每個地點一票。"
+   ],
+   "image": {
+    "file": "hmi-tesla-app-supercharger-voting.jpg",
+    "alt": "Tesla App 示意：徽章頁的投票入口與超充站候選地圖",
+    "credit": "Not a Tesla App 示意圖",
+    "credit_url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app"
+   },
+   "sources": [
+    [
+     "Not a Tesla App（12/3）",
+     "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "召回 · 日本",
+   "date": "2026-12-03",
+   "title": "三菱 eK 與日產 DAYZ 合計約 22 萬台召回：發電機皮帶輪恐破損",
+   "summary": "三菱汽車向國土交通省申報召回輕型車 eK 與日產品牌的 DAYZ，共 220,075 台（2019 年 3 月到 2024 年 10 月生產），已有 514 件不良報告。發電機的離合器皮帶輪耐久性不足，磨損破損後可能發電不良、引擎熄火，皮帶輪甚至可能脫落；處置方式為更換對策品。",
+   "sources": [
+    [
+     "産経新聞（12/3）",
+     "https://www.sankei.com/article/20261203-C4IQA2ZTANK2FFPY3KELEDJATQ/"
+    ],
+    [
+     "三菱汽車召回公告",
+     "https://recall.mitsubishi-motors.co.jp/Recall/displayselect.do?orderno=15912"
+    ]
+   ]
+  },
+  {
+   "tag": "工廠與投資 · 美國",
+   "date": "2026-12-03",
+   "title": "報導：喬治亞廠沒過關，Audi 可能考慮退出美國市場",
+   "summary": "德國 Bild 取得的內部文件顯示，Audi 只會在能爭取到較低進口關稅時才批准美國新廠，另有一套退出美國的備案。喬治亞廠預計投資約 40 億美元、年產 20 萬台 Q9 等大型 SUV、2031 年投產；VW 董事會已同意，Audi 監事會與集團最終表決在下週。",
+   "sources": [
+    [
+     "Car and Driver（12/3）",
+     "https://www.caranddriver.com/news/a74604282/audi-report-us-market-withdrawal-georgia-factory-approval/"
+    ]
+   ]
+  },
+  {
+   "tag": "召回 · 美國",
+   "date": "2026-12-03",
+   "title": "Ford 召回 70.4 萬台 Escape 與 Bronco Sport：一氧化碳恐滲入車內",
+   "summary": "Ford 在美國召回 704,152 台 Escape 與 Bronco Sport，約 18% 的觸媒轉換器入口錐可能因熱機械疲勞而龜裂，長時間怠速時一氧化碳可能進入車廂，已知有兩起死亡可能與此有關。Ford 目前還沒有修復方案，要到明年才會提供。",
+   "sources": [
+    [
+     "Carscoops（12/3）",
+     "https://www.carscoops.com/2334528/ford-carbon-monoxide-recall/"
+    ]
+   ]
+  },
+  {
+   "tag": "銷量 · 中國",
+   "date": "2026-12-03",
+   "title": "中國 11 月新能源車零售年減 10%，滲透率首度突破 70%",
+   "summary": "乘聯會初步數據顯示，中國 11 月乘用新能源車零售 118.9 萬台，年減 10%、月增 7%，連續第 11 個月年減，但降幅比 10 月收斂。批發量年增 8% 至 185.1 萬台；零售與批發滲透率同為 70.2%，首度超過七成，打破 10 月 67.5% 的紀錄。",
+   "sources": [
+    [
+     "CnEVPost（12/3）",
+     "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/"
+    ]
+   ]
+  },
+  {
+   "tag": "工廠與產能 · 中國／歐洲",
+   "date": "2026-12-03",
+   "title": "比亞迪匈牙利廠再延後：2027 年投產，目標年產 30 萬台",
+   "summary": "匈牙利總理 Péter Magyar 會見比亞迪董事長王傳福後宣布，位於塞格德的電動車廠將在 2027 年投產，年產能目標 30 萬台。這是工廠時程再次延後：原定 2025 年底投產，今年 6 月還說 2026 年第四季開始組裝。匈方強調必須遵守當地與歐盟的環境與勞動法規，比亞迪已與 200 多家當地供應商合作。",
+   "sources": [
+    [
+     "CnEVPost（12/3）",
+     "https://cnevpost.com/2026/12/03/byd-ev-plant-hungary-begin-operations-2027/"
+    ]
+   ]
+  },
+  {
+   "tag": "海外布局 · 台灣",
+   "date": "2026-12-03",
+   "title": "和泰車日本布局啟動：五家日野經銷商、57 個據點瞄準商用車售後",
+   "summary": "和泰車今年取得南關東、北海道、東北海道、宮城、福島五家日野經銷商各 80% 股權，旗下 57 個銷售與服務據點、員工逾 3,000 人，年銷 1.2 萬台以上、年營業規模超過 2,000 億日圓。11/25 東京辦公室與斥資逾 30 億日圓的板橋新據點開業；經濟日報分析，台灣車市逐漸觸頂，日本龐大的商用車保有量與維修、零件、車隊管理生意才是和泰的第二成長曲線。",
+   "sources": [
+    [
+     "經濟日報（12/3）",
+     "https://money.udn.com/money/story/5612/9918051"
+    ],
+    [
+     "和泰汽車新聞稿（11/26）",
+     "https://www.hotaimotor.com.tw/News/Details/596"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Light bar",
+  "zh": "Light bar（橫向燈條）",
+  "body": "Light bar 指橫跨車頭或車尾、把左右兩側燈組連成一條的細長燈帶。今天新車快訊的小改款 Hyundai Santa Fe，把車頭橫向燈條往上移到貼近引擎蓋前緣，兩側改用直立燈條；車尾的紅色橫向燈條也移到尾門廠徽正下方。Hyundai 設計主管 Simon Loasby 曾說燈條已經被用得太氾濫，暗示品牌準備改用其他燈光圖像。",
+  "source": [
+   [
+    "Carscoops：Hyundai's Santa Fe Is Getting A Tucson Makeover",
+    "https://www.carscoops.com/2334948/hyunda-santa-fe-facelift-teaser/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Aegean Blue, Linen Hide & Hidden Gold",
+   "zh": "愛琴海藍配亞麻白皮革與隱藏金飾條：地中海光線下的明亮座艙示意",
+   "intro": "每日一組內裝配色示例：上儀表板與門板上緣取 Bentley 巴塞隆納系列 Linen 亞麻白皮革的明亮感，門板嵌飾換成 Aegean Blue 愛琴海藍，飾條借用東海理化 Hidden Light Effect 示意圖裡的金色透光飾條；扶手用 Portland 暖灰，下門板壓深色。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 真皮",
+     "Linen 亞麻白（示意）",
+     "#E6DCCB",
+     false,
+     "ip-upper",
+     {
+      "src": "Bentley 巴塞隆納系列",
+      "url": "https://www.bentleymedia.com/en/newsitem/1859"
+     }
+    ],
+    [
+     "儀表板飾條 · 透光飾面",
+     "Hidden Gold 隱藏金（示意）",
+     "#B59A3A",
+     false,
+     "ip-decor",
+     {
+      "src": "東海理化 Hidden Light Effect",
+      "url": "https://response.jp/article/2026/11/30/419604.html"
+     }
+    ],
+    [
+     "門板嵌飾 · 真皮",
+     "Aegean Blue 愛琴海藍（示意）",
+     "#1F5C6E",
+     false,
+     "door-insert",
+     {
+      "src": "Bentley 巴塞隆納系列",
+      "url": "https://www.bentleymedia.com/en/newsitem/1859"
+     }
+    ],
+    [
+     "門扶手 · 真皮",
+     "Portland 暖灰（示意）",
+     "#B9AFA2",
+     false,
+     "armrest",
+     {
+      "src": "Bentley 巴塞隆納系列",
+      "url": "https://www.bentleymedia.com/en/newsitem/1859"
+     }
+    ],
+    [
+     "縫線",
+     "Aegean Stitch 藍色縫線（示意）",
+     "#2E6F80",
+     false,
+     "stitch"
+    ],
+    [
+     "下門板 · 深色",
+     "Harbour Navy 港灣深藍（示意）",
+     "#1C2A33",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "Bentley Media：Barcelona Mediterranean Collection",
+     "https://www.bentleymedia.com/en/newsitem/1859"
+    ],
+    [
+     "Response：東海理化新版 Hidden Light Effect",
+     "https://response.jp/article/2026/11/30/419604.html"
+    ]
+   ],
+   "mood": "mediterranean light airy coastal calm",
+   "mood_text": "亞麻白與暖灰讓座艙像午後的石灰岩建築一樣明亮，愛琴海藍嵌飾帶進海水的清涼，金色飾條在需要時才亮起。",
+   "vars": {
+    "headliner": "light",
+    "seat": "#D8CCB8",
+    "seat-bolster": "#B9AFA2",
+    "seat-center": "#1F5C6E",
+    "console": "#2A3A44",
+    "console-arm": "#E6DCCB",
+    "steering": "#1C2A33",
+    "ip-lower": "#2A3A44",
+    "accent-pod": "#B59A3A",
+    "accent-pod2": "#1F5C6E"
+   }
+  }
+ }
+}

@@ -268,5 +268,11 @@
   "key": "hmi-gemini-android-auto-gmail",
   "url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
   "image": "hmi-gemini-android-auto-gmail.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "key": "hmi-tesla-app-supercharger-voting",
+  "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
+  "image": "hmi-tesla-app-supercharger-voting.jpg"
  }
 ]

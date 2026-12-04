@@ -1,0 +1,25 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" width="100%" role="img" aria-label="Light bar 橫向燈條示意：SUV 正面，橫跨車頭的細長燈帶連接兩側直立燈條" fill="none" stroke="currentColor" stroke-width="2" font-family="sans-serif">
+  <text x="260" y="26" font-size="15" stroke="none" fill="currentColor" text-anchor="middle">SUV 正面（小改款 Santa Fe 示意）</text>
+  <path d="M150 70 Q260 58 370 70 L392 128 L128 128 Z"/>
+  <path d="M168 78 Q260 68 352 78 L368 122 L152 122 Z"/>
+  <path d="M110 136 L128 128 L392 128 L410 136 L422 230 L98 230 Z"/>
+  <path d="M120 134 L400 134" stroke="#f08a5d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M124 146 L124 196" stroke="#f08a5d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M396 146 L396 196" stroke="#f08a5d" stroke-width="5" stroke-linecap="round"/>
+  <rect x="180" y="160" width="160" height="44" rx="6"/>
+  <path d="M190 172 L330 172 M190 184 L330 184 M190 196 L330 196" stroke-width="1"/>
+  <path d="M98 230 L422 230 L418 252 L102 252 Z"/>
+  <rect x="104" y="252" width="44" height="34" rx="5"/>
+  <rect x="372" y="252" width="44" height="34" rx="5"/>
+  <path d="M60 286 L460 286" stroke-width="1" stroke-dasharray="4 4"/>
+  <path d="M300 134 L330 100 L430 100" stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="434" y="96" font-size="15" stroke="none" fill="currentColor">① 橫向燈條</text>
+  <text x="434" y="114" font-size="12" stroke="none" fill="currentColor">上移貼近</text>
+  <text x="434" y="128" font-size="12" stroke="none" fill="currentColor">引擎蓋前緣</text>
+  <path d="M396 196 L440 210 L446 210" stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="430" y="228" font-size="15" stroke="none" fill="currentColor">② 直立燈條</text>
+  <path d="M124 170 L70 170" stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="8" y="160" font-size="15" stroke="none" fill="currentColor">② 直立</text>
+  <text x="8" y="178" font-size="15" stroke="none" fill="currentColor">燈條</text>
+  <text x="260" y="316" font-size="13" stroke="none" fill="currentColor" text-anchor="middle">一條細長燈帶把左右燈組連起來，就是 light bar</text>
+</svg>

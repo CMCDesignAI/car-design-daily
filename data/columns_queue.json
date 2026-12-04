@@ -1974,7 +1974,8 @@
       "craft": 8,
       "craft_news": 5,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-steenstra-gcm-styletto-renewed-interest-in-limited-production-of-the-electric-supercar-in-california": {
       "id": "cdtv-steenstra-gcm-styletto-renewed-interest-in-limited-production-of-the-electric-supercar-in-california",
@@ -1993,7 +1994,8 @@
       "craft": 10,
       "craft_news": 0,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-tesla-roadster-when-the-sports-car-learns-to-fly": {
       "id": "cdtv-tesla-roadster-when-the-sports-car-learns-to-fly",
@@ -2012,7 +2014,8 @@
       "craft": 11,
       "craft_news": 2,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-car-design-and-the-almost-lost-art-of-seduction": {
       "id": "cdtv-car-design-and-the-almost-lost-art-of-seduction",
@@ -2031,7 +2034,8 @@
       "craft": 17,
       "craft_news": 0,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-mercedes-amg-gt-suv-bringing-supercar-performance-to-the-electric-suv": {
       "id": "cdtv-mercedes-amg-gt-suv-bringing-supercar-performance-to-the-electric-suv",
@@ -2088,7 +2092,8 @@
       "craft": 13,
       "craft_news": 0,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-alpine-a310-vision-reinterpreting-a-french-sports-car-icon": {
       "id": "cdtv-alpine-a310-vision-reinterpreting-a-french-sports-car-icon",
@@ -2107,7 +2112,8 @@
       "craft": 14,
       "craft_news": 1,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-peugeot-rcz-vision-the-return-of-the-french-sports-coupe": {
       "id": "cdtv-peugeot-rcz-vision-the-return-of-the-french-sports-coupe",
@@ -2126,7 +2132,8 @@
       "craft": 16,
       "craft_news": 4,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-citroen-2-cv-fourgonnette-concept-bringing-character-back-to-the-small-delivery-van": {
       "id": "cdtv-citroen-2-cv-fourgonnette-concept-bringing-character-back-to-the-small-delivery-van",
@@ -2145,7 +2152,8 @@
       "craft": 6,
       "craft_news": 2,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-citroen-2-cv-concept-reinventing-simplicity-for-the-electric-age": {
       "id": "cdtv-citroen-2-cv-concept-reinventing-simplicity-for-the-electric-age",
@@ -2164,7 +2172,8 @@
       "craft": 8,
       "craft_news": 3,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-peugeot-e-t16-concept-the-legendary-205-t16-reborn-for-the-electric-era": {
       "id": "cdtv-peugeot-e-t16-concept-the-legendary-205-t16-reborn-for-the-electric-era",
@@ -2183,7 +2192,8 @@
       "craft": 15,
       "craft_news": 7,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-fiat-multiplay-concept-one-car-three-personalities": {
       "id": "cdtv-fiat-multiplay-concept-one-car-three-personalities",
@@ -2202,7 +2212,8 @@
       "craft": 8,
       "craft_news": 1,
       "craft_ok": true,
-      "design_tag": "設計故事"
+      "design_tag": "設計故事",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-vauxhall-stx-concept-reinventing-the-electric-estate-car": {
       "id": "cdtv-vauxhall-stx-concept-reinventing-the-electric-estate-car",
@@ -4322,7 +4333,7 @@
       "image": "https://automotivedesignplanet.com/assets/content/interview-with-james-lee.webp",
       "excerpt": "Read our exclusive interview with James Lee as he unveils the groundbreaking design of the Case IH AF10 Combine Harvester and the future of agricultural equipment innovation.",
       "added": "2026-11-04",
-      "used": false,
+      "used": true,
       "craft": 16,
       "craft_news": 1,
       "craft_ok": true,
@@ -5432,7 +5443,8 @@
       "image": null,
       "excerpt": "Polestar’s Formula 2030 concept marks an important evolution in the Swedish performance brand’s design philosophy.... The post Polestar Formula 2030 Concept: A Bold New Design Direction That Puts the Driver Back in Control appeared first on Car Design TV .",
       "added": "2026-11-18",
-      "used": false
+      "used": false,
+      "skipped_reason": "fetch_failed"
     },
     "wp-the-aston-martin-dreadnought-goes-from-video-game-sidekick-to-competitive-dune-basher": {
       "id": "wp-the-aston-martin-dreadnought-goes-from-video-game-sidekick-to-competitive-dune-basher",
@@ -5569,7 +5581,8 @@
       "image": null,
       "excerpt": "By Cor Steenstra I’m looking for 10–20 people in the Netherlands and the United States... The post Is your business idea worth more time and money? Join the Foresee Venture Intelligence pilot appeared first on Car Design TV .",
       "added": "2026-11-20",
-      "used": false
+      "used": false,
+      "skipped_reason": "fetch_failed"
     },
     "cdn-2771080": {
       "id": "cdn-2771080",
@@ -6077,7 +6090,9 @@
       "image": "http://www.carbodydesign.com/media/2026/11/Volkswagen-Multivan-and-Caddy-Design-Sketches-Cover-180x135.jpg",
       "excerpt": "Volkswagen Commercial Vehicles announced on November 10, 2026, that Martin Pohanka will lead the brand’s design team in Hanover, Germany.",
       "added": "2026-11-28",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "wp-volkswagen-golf-gti-1976-limited-edition-reveal": {
       "id": "wp-volkswagen-golf-gti-1976-limited-edition-reveal",
@@ -6184,7 +6199,8 @@
       "image": null,
       "excerpt": "Photography: Chris Jones Kia’s presence at the 2026 Los Angeles Auto Show demonstrated how rapidly the... The post Kia at the 2026 Los Angeles Auto Show: Bold SUV Design, Hybrid Efficiency and a Growing Electric Identity appeared first on Car Design TV .",
       "added": "2026-11-29",
-      "used": false
+      "used": false,
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-hyundai-at-the-2026-los-angeles-auto-show-the-all-new-elantra-brings-ambitious-design-back-to-the-compact-sedan": {
       "id": "cdtv-hyundai-at-the-2026-los-angeles-auto-show-the-all-new-elantra-brings-ambitious-design-back-to-the-compact-sedan",
@@ -6199,7 +6215,8 @@
       "image": null,
       "excerpt": "Photography: Chris Jones Hyundai’s unveiling of the eighth-generation Elantra was one of the most significant world... The post Hyundai at the 2026 Los Angeles Auto Show: The All-New Elantra Brings Ambitious Design Back to the Compact Sedan appeared first on Car Design TV .",
       "added": "2026-11-29",
-      "used": false
+      "used": false,
+      "skipped_reason": "fetch_failed"
     },
     "wp-micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale": {
       "id": "wp-micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale",
@@ -6260,7 +6277,8 @@
       "image": "http://www.carbodydesign.com/media/2026/11/Yukinoko-Concept-Design-Panel-by-Tatsuyoshi-Ohmiya-01-180x135.jpg",
       "excerpt": "Tatsuyoshi Ohmiya, a fourth-year industrial design student at Kanazawa College of Art and Design, received the World Car Design Student Award on November 3, 2026, at the college’s campus in Ishikawa Prefecture, Japan.",
       "added": "2026-11-30",
-      "used": false
+      "used": false,
+      "skipped_reason": "fetch_failed"
     },
     "mf-1691632": {
       "id": "mf-1691632",
@@ -6321,7 +6339,8 @@
       "image": null,
       "excerpt": "As Europe postpones stricter plug-in hybrid emissions rules until 2030 and the United States continues... The post Buying Time or Buying Obsolescence? The Dangerous Illusion of Automotive Protectionism appeared first on Car Design TV .",
       "added": "2026-12-01",
-      "used": false
+      "used": false,
+      "skipped_reason": "fetch_failed"
     },
     "cdn-2776755": {
       "id": "cdn-2776755",
@@ -6488,6 +6507,82 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/11/ACA2026.jpg?v=1796017878",
       "excerpt": "審査の対象はボディ色から内装の素材まで。今年は10社13台がエントリー 一般社団法人日本流行色協会（JAFCA）が主催するオートカラーアウォードは、自動車やオートバイのカラーデザインを顕彰する制度で、1998年に始まり今 […]",
       "added": "2026-12-03",
+      "used": false,
+      "language": "ja"
+    },
+    "dg-the-crit-axel-goulee": {
+      "id": "dg-the-crit-axel-goulee",
+      "source": "Disegno",
+      "credit": "Disegno",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Disegno",
+      "title_en": "The Crit #48: Axel Goulée",
+      "date": "2026-12-03",
+      "url": "https://disegnojournal.com/newsfeed/the-crit-axel-goulee",
+      "image": "https://images.squarespace-cdn.com/content/v1/5fc559512cf09257bd89330d/15ea8fdc-0b13-496e-ac5a-b632c0d14de3/the_crit_redesign.jpg?format=1000w",
+      "excerpt": "The Crit , a fortnightly podcast from Disegno , invites designers to reflect on their careers to date, sharing both their triumphs and setbacks. For those new to the show, each episode sees Disegno’s editor-in-chief Oli Stratford invite a guest to Kef Music Gallery to look back on their past projects. Our guest reveals what worked best; what failed; what pushed their career to new heights; what feedback most shaped their practice; and what they feel needs to be redesigned. At the end of each episode, to complete their crit, they’ll be asked to give themselves a grade for their career to date:",
+      "added": "2026-12-04",
+      "used": false
+    },
+    "cdn-2774231": {
+      "id": "cdn-2774231",
+      "source": "Car Design News",
+      "credit": "Car Design News",
+      "paywalled": true,
+      "kind": "interview",
+      "column": "Interview",
+      "title_en": "Winners of the 2026 CDN People Awards",
+      "date": "2026-12-03",
+      "url": "https://www.cardesignnews.com/designers/winners-of-the-2026-cdn-people-awards/2774231",
+      "image": "https://image.cardesignnews.com/2774234.jpg?imageId=2774234&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "Discover the winners for each category at the fifth edition of the CDN People Awards",
+      "added": "2026-12-04",
+      "used": false
+    },
+    "c77-Another-Attempt-at-Designing-a-Dog-Friendly-Vehicle": {
+      "id": "c77-Another-Attempt-at-Designing-a-Dog-Friendly-Vehicle",
+      "source": "Core77",
+      "credit": "Core77",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Analysis",
+      "title_en": "Another Attempt at Designing a Dog-Friendly Vehicle",
+      "date": "2026-12-04",
+      "url": "https://www.core77.com/posts/146070/Another-Attempt-at-Designing-a-Dog-Friendly-Vehicle",
+      "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858961_lead_400_146070_.jpg",
+      "excerpt": "Germany might not seem particularly dog friendly; just 21% of German households own a dog, versus 25% for Europe overall, 36% in the UK and 53% in the US. But one thing Germans love is traveling with their dogs. A survey by Dogorama, an app for dog owners in Germany,",
+      "added": "2026-12-04",
+      "used": false
+    },
+    "c77-Industrial-Designers-Experimenting-With-a-Cast-Concrete-Clock": {
+      "id": "c77-Industrial-Designers-Experimenting-With-a-Cast-Concrete-Clock",
+      "source": "Core77",
+      "credit": "Core77",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Analysis",
+      "title_en": "Industrial Designers Experimenting With a Cast Concrete Clock",
+      "date": "2026-12-04",
+      "url": "https://www.core77.com/posts/146062/Industrial-Designers-Experimenting-With-a-Cast-Concrete-Clock",
+      "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858837_lead_400_146062_.jpg",
+      "excerpt": "This Oren clock is a self-directed project by two industrial designers, Basque-Spanish Ander Lizaso and Basque-French Jean Louis Iratzoki, done purely for the sake of material exploration. Concrete in this case. This self-initiated project helped with the understanding of a completely new material and informed the way of approaching future",
+      "added": "2026-12-04",
+      "used": false
+    },
+    "mft-1694241": {
+      "id": "mft-1694241",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "エネルギー密度450Wh/kgの硫化物系全固体電池。Factorialがトップ10自動車メーカーと挑む「Solstice」実車パック統合の構造",
+      "date": "2026-12-03",
+      "url": "https://motor-fan.jp/article/1694241/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/factorial-jda-1028x1120-1_webp.jpg?v=1796253158",
+      "excerpt": "リチウムイオン電池の電解液を固体に置き換える「全固体電池」は、高エネルギー密度化と発火リスク低減の本命とされる。中でも「硫化物系電解質」はイオン伝導度が高く急速充放電に適する反面、大気中の水分と反応して有害な硫化水素ガス […]",
+      "added": "2026-12-04",
       "used": false,
       "language": "ja"
     }
