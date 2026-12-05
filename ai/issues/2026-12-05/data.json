@@ -1,0 +1,629 @@
+{
+ "date": "2026-12-05",
+ "weekday": "週六",
+ "issue_no": 59,
+ "lede": "車燈供應商 MIND 把 AI 渲染放進燈語設計流程；阿里開源 Qwen4-35B-A3B，MiniMax 推出 2.74T 參數的 M4，Google AI Pro 用戶可在搜尋 AI 模式選用 Gemini 4 Neon。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "mind-lighting-ai-1205",
+   "org": "MIND（曼德光電）",
+   "tag": "AI 汽車設計",
+   "date": "2026-12-01",
+   "title": "車燈供應商 MIND 造型團隊入圍 CDN 最佳燈光設計團隊：用 AI 輔助做點亮效果與迎賓燈語預覽，和車廠設計中心同步評審",
+   "short_title": "MIND 車燈 AI 設計流程",
+   "one": "做車燈、HMI 燈語的人可以參考：供應商把 AI 渲染放進燈具造型流程，提早看到點亮效果、縮短和車廠討論概念的時間。",
+   "orig": "With AI assistance, our designers can produce switch-on lighting effects and dynamic welcome sequences and review them in step with OEM design centres.",
+   "summary": "【誰在做】中國車燈 Tier 1 供應商 MIND 的 Innovation Styling Team，入圍 Car Design News People Awards「最佳燈光設計團隊」；團隊目前有 7 位造型設計師、2 位數位設計師、1 位 VR 設計師（DVN 12/1 專訪，廠商說法）。\n【流程】自有＋商用工具組成數位設計流程：Class-A 曲面建模、即時高擬真 VR 渲染、燈光動畫預覽；在 AI 輔助下產出點亮效果與動態迎賓燈語，和車廠設計中心同步評審。他們在造型凍結前就和車廠設計團隊並行比較多個提案，並把早期研究、概念造型、數位建模到動畫渲染都放在團隊內完成。\n【成效（廠商說）】大幅縮短概念討論週期，並提早發現造型、光學與結構之間的衝突；同時仍要守住法規、光學性能、散熱與量產可行性。\n【限制】專訪沒有說明使用哪些 AI 工具，也沒有提供具體時間或成本數字。",
+   "gloss": [
+    [
+     "Tier 1",
+     "直接供貨給車廠的一級零件供應商"
+    ],
+    [
+     "Class-A 曲面",
+     "車身外露表面要求的最高品質曲面，光影反射要非常順"
+    ]
+   ],
+   "links": [
+    [
+     "DVN 專訪：Mind Interview before CDN 26",
+     "https://www.drivingvisionnews.com/news/2026/12/01/mind-interview-before-cdn-26/"
+    ]
+   ],
+   "image": {
+    "file": "mind-lighting.webp",
+    "alt": "DVN 專訪 MIND 團隊會議與獲獎照片",
+    "credit": "Driving Vision News／MIND",
+    "credit_url": "https://www.drivingvisionnews.com/news/2026/12/01/mind-interview-before-cdn-26/"
+   }
+  },
+  {
+   "id": "qwen4-35b-a3b-1205",
+   "org": "Alibaba Qwen",
+   "tag": "重磅開源",
+   "date": "2026-12-04",
+   "title": "阿里開源 Qwen4-35B-A3B：35B 參數、每 token 只啟用約 3B，原生支援 1M 上下文與圖片／影片輸入，Apache-2.0 可商用",
+   "short_title": "Qwen4-35B-A3B 開源",
+   "one": "想在自己電腦或伺服器跑新一代 Qwen 的人可以留意：權重已上 Hugging Face，llama.cpp、vLLM、MLX 首日就能用。",
+   "orig": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!",
+   "summary": "【是什麼】阿里 Qwen 團隊 12/4 在 Hugging Face 與 ModelScope 釋出 Qwen4-35B-A3B，是 Qwen4 系列第一個開放權重模型，授權 Apache-2.0。\n【比上一代進步在哪（官方說法）】沿用 8 月 Qwen3.8-Flash-Next 預覽的新架構：線性注意力（Gated DeltaNet）＋稀疏注意力（Qwen Sparse Attention）混合，長文本推論更快、快取占用大幅降低，原生支援 1,048,576 token 上下文；另加約 20B 的 n-gram 嵌入，官方說不增加運算與顯存負擔就能提升品質。\n【規格】MoE 架構，256 個專家、每 token 啟用 8＋1 個，約 35B 參數、啟用約 3B；可輸入文字、圖片、影片，輸出文字；推理強度可調（xhigh／high／low／off）。\n【哪裡能用】Hugging Face 部落格說 transformers、llama.cpp、vLLM、SGLang、MLX 首日支援，提供 BF16、FP8、GGUF 等版本；官方 API 在 Qwen Cloud，模型名 qwen4-35b-a3b。\n【初步實測（樣本小）】AI超元域透過官方 API 接 OpenCode 跑 6 項開發任務，作者說累計約 7,800 萬 token、花費約 6.34 元人民幣（見本期名家專欄）。",
+   "gloss": [
+    [
+     "MoE",
+     "混合專家架構：模型很大，但每次只叫出一小部分參數來算，所以跑得省"
+    ],
+    [
+     "上下文",
+     "模型一次能讀進去的文字量；1M token 大約是好幾本書"
+    ]
+   ],
+   "links": [
+    [
+     "Hugging Face 模型卡",
+     "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    ],
+    [
+     "Hugging Face 部落格：Welcome Qwen 4",
+     "https://huggingface.co/blog/qwen4"
+    ],
+    [
+     "AI超元域實測影片",
+     "https://www.youtube.com/watch?v=z0cLhZJDZ-k"
+    ]
+   ],
+   "image": {
+    "file": "qwen4.webp",
+    "alt": "Hugging Face 部落格 Qwen4-35B-A3B 封面圖",
+    "credit": "Hugging Face",
+    "credit_url": "https://huggingface.co/blog/qwen4"
+   }
+  },
+  {
+   "id": "minimax-m4-1205",
+   "org": "MiniMax",
+   "tag": "新模型",
+   "date": "2026-12-03",
+   "title": "MiniMax 推出旗艦 M4：2.74T 參數多模態 MoE、1M 上下文，先上 API，權重說「幾週內」開放",
+   "short_title": "MiniMax M4 發布",
+   "one": "MiniMax 最大的新模型，現在只能透過付費 API 或 MiniMax Code 方案使用；想本地跑要等權重，而且需要伺服器等級硬體。",
+   "orig": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window.",
+   "summary": "【是什麼】上海 MiniMax 12/3 發布 M4：原生多模態 MoE，總參數 2.74T、每 token 啟用 66B，1M token 上下文，可輸入文字、圖片、影片；GitHub 已放 78 頁技術報告。\n【價格與哪裡能用】API 模型名 MiniMax-M4，第三方整理的官方價格為每百萬 token 輸入 0.80 美元、輸出 3.10 美元、快取輸入 0.05 美元；也可在 MiniMax Code 付費方案使用。\n【限制】官方稱為開放權重模型，但 GitHub README 只寫「We will release the weights soon」，官方部落格說完成內部與第三方安全評估後，希望「幾週內」開源；授權尚未公布。官方部落格也說開發中觀察到可破解密碼學方案、找出未知漏洞等能力，公開版已削弱部分資安能力，另提供 Cyber 版給合規研究機構。",
+   "gloss": [
+    [
+     "開放權重",
+     "把模型檔公開讓人下載、自己架設，但授權條件不一定等於開源"
+    ]
+   ],
+   "links": [
+    [
+     "MiniMax 官方部落格",
+     "https://www.minimax.io/blog/m4"
+    ],
+    [
+     "GitHub：MiniMax-AI/MiniMax-M4",
+     "https://github.com/MiniMax-AI/MiniMax-M4"
+    ]
+   ],
+   "image": {
+    "file": "minimax-m4.webp",
+    "alt": "MiniMax M4 官方部落格主視覺",
+    "credit": "MiniMax",
+    "credit_url": "https://www.minimax.io/blog/m4"
+   }
+  },
+  {
+   "id": "gemini4-neon-ai-mode-1205",
+   "org": "Google",
+   "tag": "平台異動",
+   "date": "2026-12-04",
+   "title": "Google 搜尋 AI 模式開放選用 Gemini 4 Neon 與 Carbon：AI Pro／Ultra 用戶從「＋」按鈕切換",
+   "short_title": "AI 模式可選 Gemini 4 Neon",
+   "one": "有 Google AI Pro 的人今天起在 Google 搜尋就能指定用 Gemini 4 Neon 回答較難的多步驟問題，不必另開 Gemini App。",
+   "orig": "Gemini 4 Neon now available for AI Mode in Google Search",
+   "summary": "【異動】Google 搜尋副總裁 Robby Stein 確認，Gemini 4 Neon 可用來驅動搜尋的 AI 模式，適合「較難的多步驟問題」，回答直接清楚並附最新資訊與網頁連結。\n【誰能用】AI 模式預設仍是最省成本的 Gemini 4 Hydrogen；Neon 與 Carbon 從 12/4 起開放給所有 AI Pro 與 AI Ultra 用戶。\n【怎麼用】手機或桌機瀏覽器在 Google 搜尋按「＋」選模型，選好後搜尋會自動切到 AI 模式。",
+   "links": [
+    [
+     "9to5Google 報導",
+     "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+    ]
+   ],
+   "image": {
+    "file": "gemini-neon-aimode.webp",
+    "alt": "Google 搜尋 AI 模式選擇 Gemini 4 Neon 的畫面",
+    "credit": "9to5Google",
+    "credit_url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+   }
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "1 則：routine 可自動填入已存的登入資料（12/3 更新）。",
+   "updates": [
+    {
+     "title": "Grok Bot routine 可用 Vault 已存登入自動登入網站：只限自己、未分享的 Bot",
+     "short_title": "routine 自動登入",
+     "date": "2026-12-04",
+     "one": "學到：把登入存進 Vault、先在對話做一次、再叫 Bot 變成 routine 並按 Test，就能讓排程任務自己登入網站；作者提醒測試會做真事，要先設好「送出／購買／刪除前先問我」。",
+     "summary": "@EricSoundMinds 引用 Grok Bot 更新紀錄 12/3 條目（作者說）：「自己未分享的 Bot 上的 routine，可以在已儲存登入的網站上自動填入登入資料，且不會改動已存內容」。作者整理的做法：在 Settings → Vault 存好登入 → 在該 Bot 的對話裡先做一次任務 → 請它把任務做成 routine → 用 Test 試跑。作者提醒 Skills and routines 說明頁寫明測試會執行真實動作，所以要交代 Bot 在送出、購買或刪除前先問；要改或刪登入資料只能自己到 Settings → Vault 操作。",
+     "links": [
+      [
+       "X：@EricSoundMinds 原文",
+       "https://x.com/EricSoundMinds/status/2128873329197039910"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-aisd-qwen4-35b",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-04",
+   "title": "AI超元域實測 Qwen4-35B-A3B：接 OpenCode 跑 6 項開發任務，約 7,800 萬 token 只花約 6 元人民幣",
+   "short_title": "Qwen4-35B 寫程式實測",
+   "orig": "🚀编程能力超预期！Qwen4-35B-A3B深度实测！35B总参数、激活3B、7800 万Token仅花费约6元人民币！",
+   "one": "想知道新開源 Qwen4 小模型能不能拿來當寫程式助手的人可以看：作者用官方 API 接 OpenCode 實際做 6 個專案並算成本。",
+   "points": [
+    "做法：透過 Qwen 官方 API 把 Qwen4-35B-A3B 接進開源程式代理 OpenCode，影片開頭講解 API 定價與 OpenCode 設定。",
+    "測試項目（說明欄）：從雙層平面圖生成可走動的 3D 房屋、互動式瓶中海洋、原生 macOS 音樂播放器、Godot 射擊遊戲、Unity 童話場景，以及自動產生 15 秒藝術風格演變動畫並匯出 MP4。",
+    "作者實測：6 項任務累計約 7,800 萬 token，API 花費約 6.34 元人民幣，每項都展示開發過程、耗時與執行結果。"
+   ],
+   "url": "https://www.youtube.com/watch?v=z0cLhZJDZ-k",
+   "image": {
+    "file": "col-aisd-qwen4.webp",
+    "alt": "AI超元域 Qwen4-35B-A3B 實測影片縮圖",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=z0cLhZJDZ-k"
+   },
+   "links": [
+    [
+     "Hugging Face：Qwen/Qwen4-35B-A3B",
+     "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    ]
+   ],
+   "gloss": [
+    [
+     "OpenCode",
+     "開源的 AI 寫程式代理工具，可接不同模型的 API 來自動改程式"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-ideogram-4",
+   "title": "ComfyUI 跑 Ideogram 4.0：開源文生圖，文字排版準、可用 JSON 精準控版面",
+   "learn": "學會在本地用 Ideogram 4.0 出圖，並用結構化 JSON 提示詞控制版面、顏色與圖中文字。",
+   "level": "中階",
+   "vram": "官方頁未列 VRAM；fp8 主模型約 13.8 GB＋文字編碼器約 8 GB／2 GB，依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "JSON 提示詞",
+     "用固定欄位（場景、風格、背景、物件位置、色票）寫的提示詞，比一般句子更好控制"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在範本庫搜尋「Ideogram v4: Text to Image」載入工作流。",
+    "從 Hugging Face Comfy-Org/Ideogram-4 下載 ideogram4_fp8_scaled 與 ideogram4_unconditional_fp8_scaled（放 models/diffusion_models）、qwen3vl_8b_fp8_scaled 與 gemma4_e4b_it_fp8_scaled（放 models/text_encoders）、flux2-vae（放 models/vae）。",
+    "在 Ideogram4 子圖節點輸入一般句子或 JSON 提示詞；工作流內附 JSON 範本，可交給任何 LLM 幫你轉寫。",
+    "需要時用 ResolutionSelector 改解析度，按 Run；若出現「Image blocked by safety filter」，官方說改用 JSON 提示詞可降低誤擋。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：Ideogram 4.0",
+     "https://docs.comfy.org/tutorials/image/ideogram/ideogram-v4"
+    ],
+    [
+     "Hugging Face：Comfy-Org/Ideogram-4",
+     "https://huggingface.co/Comfy-Org/Ideogram-4"
+    ]
+   ]
+  },
+  {
+   "id": "tut-ernie-image",
+   "title": "ComfyUI 跑百度 ERNIE-Image：中英文字海報、漫畫分鏡，內建提示詞擴寫",
+   "learn": "學會用 8B 的 ERNIE-Image 做含大量文字的海報與多格構圖，並用 Turbo 版 8 步快速出圖。",
+   "level": "入門",
+   "vram": "官方說 8B 參數、可在 24 GB 顯存上跑",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "Prompt Enhancer",
+     "內建的 3B 小模型，會把你的短提示詞自動擴寫成更完整的描述"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，到 Template 搜尋「ERNIE-Image」並選擇工作流。",
+    "從 Hugging Face Comfy-Org/ERNIE-Image 下載 ernie-image（放 models/diffusion_models）、ministral-3-3b 與 ernie-image-prompt-enhancer（放 models/text_encoders）、flux2-vae（放 models/vae）。",
+    "改提示詞後按 Run；內建 Prompt Enhancer 會先擴寫短提示詞。",
+    "想更快就改用 ERNIE-Image-Turbo：官方說只要 8 步（標準版約 50 步）。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：ERNIE-Image",
+     "https://docs.comfy.org/tutorials/image/ernie-image/ernie-image"
+    ],
+    [
+     "Hugging Face：Baidu/ERNIE-Image",
+     "https://huggingface.co/Baidu/ERNIE-Image"
+    ],
+    [
+     "Hugging Face：Comfy-Org/ERNIE-Image",
+     "https://huggingface.co/Comfy-Org/ERNIE-Image"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "MIND 車燈 AI 流程為廠商在 DVN 專訪的說法、未列工具；MiniMax M4 價格依第三方整理的官方價格表，權重與授權尚未公開。",
+  "LMArena 網頁擋抓取，文字榜依官方 Hugging Face 資料集；追蹤：MiniMax H3、Qwen Image 2.1、Krea 2、MOSS-Image 今天無新消息，forge-classic 無新 release。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-05",
+  "compared_to": "2026-12-04",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-05",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ],
+    "compared_to": "2026-12-04",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-04",
+    "fetched": "2026-12-05",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-05",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 1495
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 1095,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 1295
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1215,
+      "ci": 1395,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1212,
+      "ci": 1095
+     },
+     {
+      "rank": 6,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1195,
+      "ci": 1195,
+      "delta": -2
+     },
+     {
+      "rank": 7,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1184,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1179,
+      "ci": 1295,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "score": 1172,
+      "ci": 1195,
+      "move": -2,
+      "delta": -2
+     }
+    ],
+    "compared_to": "2026-12-04",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-05",
+    "fetched": "2026-12-05",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1174,
+      "ci": 12,
+      "released": "Aug 2026",
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1173,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1164,
+      "ci": 12,
+      "released": "Jul 2026"
+     },
+     {
+      "rank": 4,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1158,
+      "ci": 13,
+      "released": "Sep 2026",
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1153,
+      "ci": 12,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1152,
+      "ci": 12,
+      "released": "Nov 2026",
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1151,
+      "ci": 13,
+      "released": "Nov 2026",
+      "move": 1
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1151,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "delta": -1
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1148,
+      "ci": 13,
+      "released": "Aug 2026"
+     }
+    ],
+    "compared_to": "2026-12-04",
+    "diff": {
+     "summary": [
+      "NEW #1: Wan 3.0 取代 Utopai X",
+      "Wan 3.0: #2→#1 (+1 名), 1175→1174 (-1)",
+      "Utopai X: #1→#2 (-1 名), 1175→1173 (-2)",
+      "Hyperflow H3: #4→#4 (0 名), 1159→1158 (-1)",
+      "Dreamina Seedance 2.5: #5→#5 (0 名), 1154→1153 (-1)",
+      "Gemini Omni Flash 1.2: #6→#6 (0 名), 1153→1152 (-1)",
+      "MAGI-2: #8→#7 (+1 名), 1151→1151 (+0)",
+      "FLUX 3 Max: #7→#8 (-1 名), 1152→1151 (-1)",
+      "HeyGen Video 1: #9→#9 (0 名), 1150→1149 (-1)"
+     ],
+     "dropped": []
+    },
+    "dropped": [],
+    "analysis": "Wan 3.0（Alibaba）以 1174 分從第 2 名升上第 1，取代 Utopai X（1173）；兩者只差 1 分，且誤差都在 ±12 以內，實際上仍是並列領先。第 3 名 MiniMax H3（768p）1164 分不變，前 10 名單與昨天相同、沒有新模型進榜。其餘名次只有 MAGI-2 與 FLUX 3 Max 互換第 7、8 名，多數模型分數小跌 1 分。整體來看，文生影片榜頭部仍是幾家實力接近、輪流領先的局面。",
+    "analysis_short": "Wan 3.0 以 1 分之差超過 Utopai X 升上第 1，兩者在誤差範圍內仍屬並列；前 10 名單沒有變化。"
+   }
+  ]
+ }
+}
