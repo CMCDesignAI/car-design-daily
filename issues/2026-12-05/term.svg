@@ -1,0 +1,20 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="100%" role="img" aria-label="B 柱示意：SUV 側面，前後門之間的 B 柱，以及取消 B 柱改成對開門的寫法" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <text x="260" y="24" font-size="15" stroke="none" fill="currentColor" text-anchor="middle">SUV 側面（A／B／C 柱位置示意）</text>
+  <path d="M40 200 L44 160 Q60 142 110 136 L160 92 Q180 80 220 78 L400 78 Q430 80 448 100 L476 150 Q484 162 484 180 L482 200 Z"/>
+  <path d="M168 96 L212 86 L250 86 L250 134 L150 136 Z"/>
+  <path d="M262 86 L392 86 Q420 88 434 108 L446 134 L262 134 Z"/>
+  <path d="M250 86 L262 86 L262 134 L250 134 Z" stroke="#f08a5d" stroke-width="5"/>
+  <path d="M256 136 L256 196" stroke-width="1.5"/>
+  <path d="M150 136 L148 196 M374 134 L380 196" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="126" cy="204" r="34"/><circle cx="126" cy="204" r="16"/>
+  <circle cx="404" cy="204" r="34"/><circle cx="404" cy="204" r="16"/>
+  <path d="M44 160 L70 160" stroke-width="3"/>
+  <path d="M256 110 L300 52 L330 52" stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="334" y="50" font-size="15" stroke="none" fill="currentColor">① B 柱（前後門之間）</text>
+  <text x="150" y="70" font-size="13" stroke="none" fill="currentColor">A 柱</text>
+  <text x="430" y="70" font-size="13" stroke="none" fill="currentColor">C 柱</text>
+  <path d="M60 252 L248 252 M60 246 L60 258" stroke="#f08a5d" stroke-width="1.5"/>
+  <path d="M264 252 L470 252 M470 246 L470 258" stroke="#f08a5d" stroke-width="1.5"/>
+  <text x="80" y="276" font-size="13" stroke="none" fill="currentColor">② 取消 B 柱：前門往前開、後門往後開</text>
+  <text x="260" y="296" font-size="12" stroke="none" fill="currentColor" text-anchor="middle">NEVO X 概念車拿掉 B 柱，兩扇門打開後側面整個敞開</text>
+</svg>

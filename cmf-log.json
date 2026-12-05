@@ -1304,5 +1304,29 @@
   "angle": "頂棚 · 聲學表面",
   "url": "https://www.antolin.com/en/antolin-and-mobility-audio-innovations-announce-new-patent-headliner-integrated-automotive-audio",
   "image": "cmf-material-antolin-headliner-audio.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "car",
+  "car_key": "car:bmw-x5-natural-slate",
+  "angle": "天然石材 · 韓國上市",
+  "url": "https://www.koreaherald.com/article/10959666",
+  "image": "cmf-car-bmw-x5-slate.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "paint",
+  "car_key": "paint:firefly-thai-tea",
+  "angle": "在地色名 · 泰國",
+  "url": "https://bangkokmotorhaus.com/news/firefly-booth-motor-expo-2026-never-boring/",
+  "image": "cmf-paint-firefly-thai-tea.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "trend",
+  "car_key": "trend:jafca-auto-color-award-2026",
+  "angle": "色彩獎 · 日本",
+  "url": "https://motor-fan.jp/article/1691977/",
+  "image": "cmf-trend-auto-color-award.jpg"
  }
 ]

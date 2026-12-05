@@ -274,5 +274,11 @@
   "key": "hmi-tesla-app-supercharger-voting",
   "url": "https://www.notateslaapp.com/news/5123/you-can-now-vote-for-superchargers-in-the-tesla-app",
   "image": "hmi-tesla-app-supercharger-voting.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "key": "hmi-youtube-android-auto-parked",
+  "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
+  "image": "hmi-youtube-android-auto.jpg"
  }
 ]

@@ -6058,7 +6058,7 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/11/TOYOTA_CAMRY_11th_1.jpg?v=1795603222",
       "excerpt": "ホイールベースはそのままにフロントを延長。ルーフ後端を絞り込み、引き締まったプロポーションに トヨタ自動車は、新型カムリの受注を11月25日に開始した。生産は米国ケンタッキー州のトヨタ・モーター・マニュファクチャリング・ […]",
       "added": "2026-11-27",
-      "used": false,
+      "used": true,
       "language": "ja"
     },
     "mft-1689127": {
@@ -6585,6 +6585,82 @@
       "added": "2026-12-04",
       "used": false,
       "language": "ja"
+    },
+    "ad-kia-seltos-the-suv-that-reinvents-space": {
+      "id": "ad-kia-seltos-the-suv-that-reinvents-space",
+      "source": "Auto&Design",
+      "credit": "Auto&Design",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Extra",
+      "title_en": "KIA SELTOS, THE SUV THAT REINVENTS SPACE",
+      "date": "2026-12-04",
+      "url": "https://autodesignmagazine.com/en/2026/12/kia-seltos-the-suv-that-reinvents-space/",
+      "image": "https://autodesignmagazine.com/wp-content/uploads/2026/12/kia-all-new-seltos-digital-1920x1080-04-1.jpg?x58186",
+      "excerpt": "The Kia Seltos is a new SUV only in Europe. In Asia, Korea included, it has been around since 2019 and has proved it can appeal to a broad audience. It positions itself as a strong alternative in the compact segment, the most profitable one: almost one in three new cars sold in Europe falls into this category. The Seltos is 11 cm shorter than the Sportage yet matches its interior space. In fact it does slightly better, since its wheelbase is 1 cm longer than that of its bigger sibling. This comes from clever use of space, outside and in, through the “Opposite United” design philosophy, which t",
+      "added": "2026-12-05",
+      "used": false
+    },
+    "wp-the-morgan-supersport-400-is-one-of-the-purest-modern-sports-cars-on-the-market": {
+      "id": "wp-the-morgan-supersport-400-is-one-of-the-purest-modern-sports-cars-on-the-market",
+      "source": "Wallpaper*",
+      "credit": "Wallpaper*",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Transportation",
+      "title_en": "The Morgan Supersport 400 is one of the purest modern sports cars on the market",
+      "date": "2026-12-04",
+      "url": "https://www.wallpaper.com/transportation/the-morgan-supersport-400-is-one-of-the-purest-modern-sports-cars-on-the-market",
+      "image": "https://cdn.mos.cms.futurecdn.net/PRZY6b9WyQykrVXSzR2yAg-1920-80.jpg",
+      "excerpt": "Looking back on a year of new cars, from the outlandish to the quotidian, one machine stands out. Out of the 50-plus new cars Wallpaper* drove in 2026, top of the tree has to be the Morgan Supersport 400 . A lighter, more powerful and more dynamically refined variant of the excellent Morgan Supersport , the 400 was always going to be something to look forward to. The Supersport 400 with hard top removed (Image credit: Morgan Motor Company) And so it proved. The 400 takes the Supersport – already by quite some margin the most refined and capable Morgan ever built – and turns up the wick, tuning",
+      "added": "2026-12-05",
+      "used": false
+    },
+    "c77-Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering": {
+      "id": "c77-Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "source": "Core77",
+      "credit": "Core77",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Analysis",
+      "title_en": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "date": "2026-12-05",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859187_lead_400_146083_.jpg",
+      "excerpt": "Omnifixo is a \"third hand\" system, like the \"helping hands\" many of us use for soldering. It was designed by Swedish mechanical engineer Johann Zita. \"The original product was born out of frustration with current offerings,\" Zita writes, \"and was originally only made for private use in my",
+      "added": "2026-12-05",
+      "used": false
+    },
+    "mft-1695361": {
+      "id": "mft-1695361",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "帯の中に電熱線を織り込み40℃で密着。ZF LIFETECが量産化した世界初の加熱式シートベルト「Heat Belt」の構造",
+      "date": "2026-12-04",
+      "url": "https://motor-fan.jp/article/1695361/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/https___cdn.zf-lifetec.com_uploads_ZF_LIFETEC_Heat_Belt_Production_Order.jpeg?v=1796343826",
+      "excerpt": "BEVにおいて、冬場の車室内暖房（PTCヒーターやヒートポンプ）は航続距離を大きく削る最大のエネルギー消費要因のひとつとなっている。そのため、車内空間全体を暖めるのではなく、乗員の身体に直接熱を伝える「シートヒーター」「 […]",
+      "added": "2026-12-05",
+      "used": false,
+      "language": "ja"
+    },
+    "cdtv-2026-los-angeles-auto-show-a-changing-automotive-landscape-between-innovation-electrification-and-design-identity": {
+      "id": "cdtv-2026-los-angeles-auto-show-a-changing-automotive-landscape-between-innovation-electrification-and-design-identity",
+      "source": "Car Design TV",
+      "credit": "Car Design TV",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design Analysis",
+      "title_en": "2026 Los Angeles Auto Show: A Changing Automotive Landscape Between Innovation, Electrification and Design Identity",
+      "date": "2026-12-04",
+      "url": "https://www.cardesigntv.com/2026-los-angeles-auto-show-a-changing-automotive-landscape-between-innovation-electrification-and-design-identity/",
+      "image": null,
+      "excerpt": "The 2026 Los Angeles Auto Show reveals an automotive industry undergoing a profound transformation. While... The post 2026 Los Angeles Auto Show: A Changing Automotive Landscape Between Innovation, Electrification and Design Identity appeared first on Car Design TV .",
+      "added": "2026-12-05",
+      "used": false
     }
   }
 }
