@@ -1,0 +1,660 @@
+{
+ "date": "2026-12-06",
+ "weekday": "星期日",
+ "issue_no": 60,
+ "lede": "Suzuki 把 Ignis 之名用在 3.57 米的純電小車，帶著輕自動車經驗進軍歐洲；VW 在 Essen 車展端出 ID. Polo GTI Clubsport 賽道概念，Dodge 則以 Charger SRT 重返 NASCAR。設計專欄聽 Audi 設計長 Frascella 談：為什麼寧可引發兩極評價，也不玩安全牌。",
+ "design_news": [
+  {
+   "id": "suzuki-ignis-ev",
+   "tag": "全新純電小車 · 日本／歐洲",
+   "date": "2026-12-05",
+   "brand": "Suzuki",
+   "title": "Suzuki Ignis 變身純電小車：3.57 米四人座，明夏登陸歐洲",
+   "orig": "Suzuki Revives Ignis Nameplate with 3.57-Metre Electric City Car for Europe",
+   "summary": "Suzuki 把 Ignis 車名用在一台全新純電小車上，車長 3.57 米、四人座，是 Suzuki 第一台面向全球的小型電動車。它以日本 e Sky 輕自動車為基礎，但尺寸超出輕自動車規格，預計 2027 年夏天在德國交車。",
+   "analysis": [
+    [
+     "輕自動車基因",
+     "設計取材 Suzuki 開發輕自動車的經驗，車長 3.57 米、寬 1.57 米、高 1.64 米。"
+    ],
+    [
+     "短懸吊站姿",
+     "前後懸極短、離地 150 mm，轉彎半徑 9 米，強調市區視野與靈活度。"
+    ],
+    [
+     "小而不擠",
+     "電池平鋪在地板下，3.57 米車身仍能坐四個人。"
+    ],
+    [
+     "雙螢幕座艙",
+     "儀表台上有獨立的中控螢幕與駕駛儀表螢幕。"
+    ],
+    [
+     "小少輕短美",
+     "社長鈴木俊宏以「Sho-Sho-Kei-Tan-Bi」（小、少、輕、短、美）概括這台車的造車哲學。"
+    ]
+   ],
+   "sources": [
+    [
+     "EVMagz（12/5）",
+     "https://evmagz.com/suzuki-revives-ignis-nameplate-with-3-57-metre-electric-city-car-for-europe/"
+    ]
+   ],
+   "image": {
+    "file": "news-suzuki-ignis.webp",
+    "alt": "藍色 Suzuki Ignis 純電小車前側方",
+    "credit": "Suzuki (via EVMagz)",
+    "credit_url": "https://evmagz.com/suzuki-revives-ignis-nameplate-with-3-57-metre-electric-city-car-for-europe/"
+   }
+  },
+  {
+   "id": "vw-id-polo-gti-clubsport",
+   "tag": "概念車 · 德國 Essen 車展",
+   "date": "2026-12-05",
+   "brand": "Volkswagen",
+   "title": "VW ID. Polo GTI Clubsport 概念：加寬翼子板與碳纖尾翼的純電賽道小鋼砲",
+   "orig": "Volkswagen ID. Polo GTI Clubsport Concept Debuts as a Track-Ready Electric Hot Hatch",
+   "summary": "為慶祝 GTI 50 週年，VW 在 Essen Motor Show 公開 ID. Polo GTI Clubsport Concept。它把 ID.7 的 APP550 馬達塞進 Polo 車體，輸出 270 kW，0–100 km/h 4.7 秒；外觀與座艙都改成賽道取向。",
+   "analysis": [
+    [
+     "兩門車身",
+     "改成兩門造型，翼子板每側加寬 50 mm，車尾也一起加寬。"
+    ],
+    [
+     "外露空力",
+     "前下巴大型擾流、專屬擴散器，碳纖尾翼伸出車頂線之外。"
+    ],
+    [
+     "拆光的座艙",
+     "拿掉娛樂系統，前座換 Recaro 桶椅配紅色五點式安全帶。"
+    ],
+    [
+     "紅色防滾架",
+     "後座與行李廂清空，放入 GTI Tornado Red 紅色防滾架。"
+    ],
+    [
+     "學徒手作飾面",
+     "儀表與側飾包深色 ArtVelours 超細纖維，配紅色縫線，由 VW 學徒參與製作。"
+    ]
+   ],
+   "sources": [
+    [
+     "MotorHub（12/5）",
+     "https://motorhub.news/en/industry-news/volkswagen-id-polo-gti-clubsport-concept-debuts-as-a-track-ready/"
+    ]
+   ],
+   "image": {
+    "file": "news-vw-id-polo-gti-clubsport.webp",
+    "alt": "白色 VW ID. Polo GTI Clubsport 概念車前側方與大尾翼",
+    "credit": "Volkswagen (via MotorHub)",
+    "credit_url": "https://motorhub.news/en/industry-news/volkswagen-id-polo-gti-clubsport-concept-debuts-as-a-track-ready/"
+   }
+  },
+  {
+   "id": "bmw-ix3-lwb-india",
+   "tag": "新車預覽 · 印度",
+   "date": "2026-12-05",
+   "brand": "BMW",
+   "title": "BMW iX3 長軸版印度預覽：Neue Klasse 首次登陸，軸距多 108 mm",
+   "orig": "BMW iX3 LWB previewed ahead of Auto Expo debut",
+   "summary": "BMW iX3 長軸版將是第一台進入印度的 Neue Klasse 車型，在清奈廠在地生產，預計 2027 年 2 月 Bharat Mobility Global Expo 首發。印度只賣長軸版，軸距 3,006 mm，比標準版多 108 mm。",
+   "analysis": [
+    [
+     "直立雙腎",
+     "較小的直立式雙腎格柵帶發光外框，呼應 1960 年代 Neue Klasse 轎車。"
+    ],
+    [
+     "匕首形日行燈",
+     "頭燈內的匕首形 DRL 組成辨識度高的燈號。"
+    ],
+    [
+     "乾淨大面",
+     "車身大面少線條、站姿直立；長軸距主要拉長在後門區。"
+    ],
+    [
+     "L 形尾燈",
+     "細長 L 形 LED 尾燈，搭配明顯的車頂擾流與立體保桿。"
+    ],
+    [
+     "全景儀表",
+     "取消傳統儀表，改用擋風玻璃下緣整條的 Panoramic Vision 顯示。"
+    ]
+   ],
+   "sources": [
+    [
+     "Autocar India（12/5）",
+     "https://www.autocarindia.com/car-news/bmw-ix3-lwb-previewed-ahead-of-auto-expo-debut-441509"
+    ]
+   ],
+   "image": {
+    "file": "news-bmw-ix3-lwb-india.webp",
+    "alt": "藍灰色 BMW iX3 長軸版正面與發光雙腎格柵",
+    "credit": "BMW (via Autocar India)",
+    "credit_url": "https://www.autocarindia.com/car-news/bmw-ix3-lwb-previewed-ahead-of-auto-expo-debut-441509"
+   }
+  },
+  {
+   "id": "dodge-charger-srt-nascar",
+   "tag": "賽車 · 美國",
+   "date": "2026-12-04",
+   "brand": "Dodge",
+   "title": "Dodge Charger SRT NASCAR 賽車亮相：睽違 15 年重返 Cup 系列",
+   "orig": "Dodge Returns To NASCAR Series With 2027 Charger SRT",
+   "summary": "Dodge 在佛州 Pensacola 的 Snowball Derby 公開 Charger SRT NASCAR Cup 賽車，由 AJ Allmendinger 跑展示圈。Dodge 自 2012 年奪冠後退出，2027 年 2 月 Daytona 500 期間正式復出，NASCAR 車廠數回到四家。",
+   "analysis": [
+    [
+     "量產臉移植",
+     "賽車車身取材新一代 Charger 的車頭造型，讓觀眾一眼認出品牌。"
+    ],
+    [
+     "紅黑塗裝",
+     "首發車以紅黑配色搭配 16 號，延續 Dodge 性能形象。"
+    ],
+    [
+     "加速開發",
+     "Dodge 表示一般 NASCAR 車身開發約需 18 個月。"
+    ],
+    [
+     "四廠同場",
+     "加入 Chevrolet、Ford、Toyota，Cup 系列車廠增為四家。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/4）",
+     "https://www.carscoops.com/2336915/2027-dodge-charger-srt-nascar-cup-car/"
+    ]
+   ],
+   "image": {
+    "file": "news-dodge-charger-srt-nascar.webp",
+    "alt": "紅黑塗裝的 Dodge Charger SRT NASCAR Cup 賽車",
+    "credit": "Dodge (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2336915/2027-dodge-charger-srt-nascar-cup-car/"
+   }
+  },
+  {
+   "id": "geely-galaxy-m8",
+   "tag": "新車上市 · 中國",
+   "date": "2026-12-04",
+   "brand": "Geely Galaxy",
+   "title": "吉利銀河 M8 12/9 上市：5.2 米五座休旅，藍白雙色車身",
+   "orig": "Geely Galaxy M8 will launch in China on December 9 with 859 hp",
+   "summary": "吉利銀河 M8 全尺寸五座休旅 11/24 開始預售，12/9 正式在中國上市，預售價 19.98–23.58 萬元人民幣。它採 GEA Evo 架構，車長 5,205 mm、軸距 3,030 mm，比 BMW X7 還長 24 mm。",
+   "analysis": [
+    [
+     "大尺寸五座",
+     "5,205／1,999／1,800 mm 車身只配五座，換來 924 公升行李廂。"
+    ],
+    [
+     "藍白雙色",
+     "提供 Blue & White 雙色車身，用配色拉高質感。"
+    ],
+    [
+     "車頂光達",
+     "可選空氣懸吊與車頂光達，輪圈有 20、21 吋兩款。"
+    ],
+    [
+     "座艙配備",
+     "後座可躺到 142 度，車頂 17.3 吋吸頂螢幕與 9.1 公升冰箱。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/4）",
+     "https://carnewschina.com/2026/12/04/geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp/"
+    ]
+   ],
+   "image": {
+    "file": "news-geely-galaxy-m8.webp",
+    "alt": "白色吉利銀河 M8 休旅前側方",
+    "credit": "Geely (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/04/geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp/"
+   }
+  },
+  {
+   "id": "renault-twingo-best-design",
+   "tag": "設計獎 · 法國",
+   "date": "2026-12-04",
+   "brand": "Renault",
+   "title": "Renault Twingo 獲 Motor1 年度最佳設計：讀者投票近半數",
+   "orig": "Renault Twingo: The Best Car Design Of 2026",
+   "summary": "Motor1 2026 年度最佳設計由新 Renault Twingo 拿下，讀者在 X、Facebook、Instagram 的票數接近一半。設計由 Twingo 設計專案負責人 Frédéric Aparici 主導，Design Projects Director Paula Fabregat-Andreu 督導。",
+   "analysis": [
+    [
+     "單廂輪廓",
+     "保留初代一眼認得的單廂式（one-box）車身與短前後懸。"
+    ],
+    [
+     "圓燈與笑臉",
+     "圓形頭燈、日行燈與像笑臉的下保桿，給車子親切個性。"
+    ],
+    [
+     "現代化細節",
+     "改用 LED 燈組與更立體的車身面，站姿比初代更穩。"
+    ],
+    [
+     "座艙也有趣",
+     "內裝用鮮豔色彩與貼心小設計，入門車也有個性。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/4）",
+     "https://www.motor1.com/news/817855/best-car-design-2026-renault-twingo/"
+    ]
+   ],
+   "image": {
+    "file": "news-renault-twingo-design.webp",
+    "alt": "綠色新 Renault Twingo 前側方",
+    "credit": "Renault (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/817855/best-car-design-2026-renault-twingo/"
+   }
+  },
+  {
+   "id": "lynk-co-900l",
+   "tag": "新車上市 · 中國",
+   "date": "2026-12-04",
+   "brand": "Lynk & Co",
+   "title": "Lynk & Co 900L 12/12 上市：2+2+3 七座，車身再加長 40 mm",
+   "orig": "Lynk & Co to officially launch 900L 7-seat SUV on December 12",
+   "summary": "Lynk & Co 旗艦休旅 900L 在廣州車展開始預售，12 月 12 日正式上市，預售價 32.98–38.98 萬元人民幣。它在 900 系列中加入 2+2+3 七座配置，與六座、五座版並存。",
+   "analysis": [
+    [
+     "加長車身",
+     "車長 5,280 mm、軸距 3,170 mm，比現行 900 長 40 mm，軸距與車高各多 10 mm。"
+    ],
+    [
+     "七座配置",
+     "2+2+3 座椅布局，補齊 900 系列的六座、五座版本。"
+    ],
+    [
+     "SPA Evo 架構",
+     "整個 900 系列建在 SPA Evo 大型電動／油電架構上。"
+    ],
+    [
+     "對手鎖定",
+     "主要對手是理想 L9、騰勢 N9 與問界 M9。"
+    ]
+   ],
+   "sources": [
+    [
+     "CnEVPost（12/4）",
+     "https://cnevpost.com/2026/12/04/lynk-co-launch-900l-dec-12/"
+    ]
+   ],
+   "image": {
+    "file": "news-lynk-co-900l.webp",
+    "alt": "香檳色 Lynk & Co 900L 七座休旅側前方",
+    "credit": "Lynk & Co (via CnEVPost)",
+    "credit_url": "https://cnevpost.com/2026/12/04/lynk-co-launch-900l-dec-12/"
+   }
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "m1-817740-audi-frascella",
+   "source": "Motor1",
+   "credit": "Audi (via Motor1)",
+   "kind": "interview",
+   "column": "設計師專訪",
+   "date": "2026-12-04",
+   "url": "https://www.motor1.com/news/817740/audi-design-will-not-play-safe/",
+   "orig": "Audi Design Boss Won't Play It Safe, Even If It Leads To Mixed Reactions",
+   "design_tag": "設計師專訪",
+   "title": "Audi Concept C：設計長 Frascella 談直立格柵與不玩安全牌",
+   "points": [
+    "Frascella 認為從不引發兩極評價，代表推得不夠用力。",
+    "直立式 Vertical Frame 格柵由 Concept C 與 Nuvolari 開路。",
+    "格柵靈感來自 2000 年 Rosemeyer 概念車與 1930 年代 Auto Union 賽車。",
+    "未來每台 Audi 都有直立格柵，但比例與詮釋依車款定位而不同。"
+   ],
+   "image": {
+    "file": "col-audi-frascella.jpg",
+    "alt": "Audi Concept C 概念車與直立格柵",
+    "credit": "Audi (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/817740/audi-design-will-not-play-safe/"
+   },
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景",
+      "p": [
+       "Audi 新的設計方向推出後評價兩極。曾任 JLR 設計主管、現為 Audi Chief Creative Officer 的 Massimo Frascella，在英格施塔特設計中心錄製的 Audi Club North America「All-Wheel Driven」podcast 中正面回應這件事。他的態度很直接：如果作品從來不會分化意見，代表推得還不夠用力。"
+      ]
+     },
+     {
+      "h": "為什麼不玩安全牌",
+      "p": [
+       "他的論點來自 Audi 自己的歷史：品牌最好的時候，都是敢冒險、願意和別人不一樣的時候。不同做法必然同時帶來接受與不接受，而他認為後者最終會轉為前者。「玩安全牌就是在跟隨；當你求穩的時候，你已經在跟隨了。」",
+       "他以 Singleframe 格柵為例：身為 Audi 迷，他第一次看到時也嚇了一跳，花了一段時間才習慣，最後才理解那個設計。"
+      ]
+     },
+     {
+      "h": "直立格柵：新時代的臉",
+      "p": [
+       "往後唯一不變的視覺元素，是由 Concept C 與 Nuvolari 開路的 Vertical Frame 直立格柵，帶有 2000 年 Rosemeyer 概念車與 1930 年代 Auto Union 賽車的影子。Frascella 稱它是新時代 Audi 的識別與臉孔，讓掛四環的車不會被誤認。",
+       "每台車都會有直立格柵，但比例與執行方式會依車款在產品線中的位置，各自表現不同性格。"
+      ]
+     },
+     {
+      "h": "品質與工藝不打折",
+      "p": [
+       "談到成本，Frascella 承認價格與產量會讓這套設計往下放時遇到挑戰，但他強調 Audi 一直以品質與工藝著稱，「我們決定 Audi 必須具備某些東西，這點不會妥協」。Motor1 也提醒，Audi 先前曾承認部分新車內裝用了硬塑料與噴漆面，品質有所下滑。"
+      ]
+     },
+     {
+      "h": "接下來看量產車",
+      "p": [
+       "第一批展現新設計語言與品質目標的量產車，是 2027 年上市的 Concept C 量產版與 Nuvolari；第一台採用這套設計哲學的大量產車型，則是本十年稍後推出的電動 A4。真正的考驗在於量產車能否兌現簡潔、品質與個性的承諾。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-audi-frascella-2.jpg",
+      "alt": "Audi Nuvolari 前側方與直立格柵",
+      "credit": "Audi (via Carscoops)",
+      "credit_url": "https://www.carscoops.com/2315315/audi-nuvolari-coming-to-us-2028/",
+      "section": 2
+     },
+     {
+      "file": "col-audi-frascella-3.jpg",
+      "alt": "Audi Nuvolari 車尾造型",
+      "credit": "Audi (via Carscoops)",
+      "credit_url": "https://www.carscoops.com/2315315/audi-nuvolari-coming-to-us-2028/",
+      "section": 4
+     },
+     {
+      "file": "col-audi-frascella.jpg",
+      "alt": "Audi Concept C 概念車",
+      "credit": "Audi (via Motor1)",
+      "credit_url": "https://www.motor1.com/news/817740/audi-design-will-not-play-safe/",
+      "section": 0
+     }
+    ],
+    "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+   }
+  }
+ ],
+ "design_fallback": {
+  "reason": "設計專欄佇列今日沒有合格的新文章（ADP 快取無待用全文、OverDrive 無新刊；佇列候選多為已用車款、人事新聞或正文無法讀取），改用 Motor1 整理的 Audi 設計長 Frascella podcast 訪談重點，屬二手整理而非原始專訪"
+ },
+ "cmf": [
+  {
+   "id": "cmf-car-acura-mdx",
+   "kind": "car",
+   "car": "Acura MDX A-Spec Advance",
+   "tag": "座艙材質 · 美國",
+   "title": "MDX 將木飾與 Ultrasuede 帶入座艙",
+   "points": [
+    "A-Spec Advance 前座採 Milano 皮革。",
+    "座椅側翼加入 Ultrasuede 包覆。",
+    "Black Metallic 開孔木飾用於儀表台與門板。",
+    "Advance 首次提供 Azurite Blue 皮革。"
+   ],
+   "image": {
+    "file": "cmf-car-acura-mdx.jpg",
+    "alt": "Acura MDX 座艙門板上的深色木飾與藍色皮革",
+    "credit": "Acura (via AutoTech Plus)",
+    "credit_url": "https://autotech-plus.com/2027-acura-mdx-interior-and-exterior-picture-gallery/"
+   },
+   "sources": [
+    [
+     "AutoTech Plus（12/4）",
+     "https://autotech-plus.com/2027-acura-mdx-interior-and-exterior-picture-gallery/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-toyota-legender",
+   "kind": "paint",
+   "car": "Toyota Legender Limited Edition",
+   "tag": "特仕車色 · 印度",
+   "title": "Legender 特仕版：Attitude Black",
+   "points": [
+    "特仕版車色為 Attitude Black。",
+    "引擎蓋上的 LEGENDER 字樣採鍍鉻處理。",
+    "黑色輪圈換上新的輪圈中心飾件。",
+    "座艙保留黑紅雙色與銀色點綴。"
+   ],
+   "image": {
+    "file": "cmf-paint-toyota-legender.jpg",
+    "alt": "Attitude Black 車色的 Toyota Legender Limited Edition",
+    "credit": "Toyota (via Motor Bridge)",
+    "credit_url": "https://motorbridge.com/toyota-legender-limited-edition-launched/"
+   },
+   "sources": [
+    [
+     "Motor Bridge（12/3）",
+     "https://motorbridge.com/toyota-legender-limited-edition-launched/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-maserati-mezzanotte",
+   "kind": "paint",
+   "car": "Maserati Grecale MEZZANOTTE",
+   "tag": "深色塗裝 · 歐洲",
+   "title": "MEZZANOTTE：黑色金屬漆配墨藍",
+   "points": [
+    "車身採 Nero Tempesta 金屬漆。",
+    "Blu Inchiostro 色標誌點綴車身。",
+    "側窗飾框為亮黑，後車窗採深色玻璃。",
+    "黑色皮革運動座椅配藍色對比縫線。"
+   ],
+   "image": {
+    "file": "cmf-paint-maserati-mezzanotte.jpg",
+    "alt": "Maserati Grecale MEZZANOTTE 深色車身側面",
+    "credit": "Maserati (via Bespoke)",
+    "credit_url": "https://bespoke.hr/2026/12/04/maserati-grecale-mezzanotte-talijanska-elegancija-u-nijansama-ponoci-i-limitiranom-izdanju-od-200-primjeraka/"
+   },
+   "sources": [
+    [
+     "Bespoke（12/4）",
+     "https://bespoke.hr/2026/12/04/maserati-grecale-mezzanotte-talijanska-elegancija-u-nijansama-ponoci-i-limitiranom-izdanju-od-200-primjeraka/"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-tesla-service-lighting",
+   "kind": "case",
+   "brand": "Tesla",
+   "tag": "介面與 HMI",
+   "title": "Tesla 維修介面：燈光狀態與車輛視圖",
+   "date": "2026-12-05",
+   "points": [
+    "維修介面以俯視車輛圖呈現燈光位置。",
+    "側欄圖示切換維修系統，測試按鈕置底。",
+    "更新加入前行李廂燈的連接狀態提示。",
+    "連接顯示綠色，未連接則顯示紅色。"
+   ],
+   "image": {
+    "file": "hmi-tesla-service-lighting.jpg",
+    "alt": "Tesla Service Mode 燈光檢測畫面，中央顯示車輛俯視圖",
+    "credit": "Tesla (via Not a Tesla App)",
+    "credit_url": "https://www.notateslaapp.com/software-updates/version/2026.44.2.1/release-notes"
+   },
+   "sources": [
+    [
+     "Not a Tesla App（12/5）",
+     "https://www.notateslaapp.com/software-updates/version/2026.44.2.1/release-notes"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "製造 · 韓國",
+   "date": "2026-12-05",
+   "title": "現代蔚山電動車專用廠啟用，年產能上看 20 萬輛",
+   "summary": "現代汽車啟用投資 2.6 兆韓元的蔚山電動車專用廠，規劃年產能達 20 萬輛，Genesis GV90 已於 10 月開始生產。新廠運用 AI 檢測、自動物流與共線生產技術，IONIQ 5 和增程式 GV70 預定於 2027 年加入生產。",
+   "sources": [
+    [
+     "GoAuto（12/5）",
+     "https://www.goauto.com.au/news/hyundai/hyundai-opens-a3b-korean-ev-plant/2026-12-05/101271.html"
+    ]
+   ]
+  },
+  {
+   "tag": "製造 · 中國",
+   "date": "2026-12-04",
+   "title": "比亞迪巴西廠累計生產 16 萬輛，員工突破萬人",
+   "summary": "比亞迪表示，巴西卡馬薩里工廠截至 12 月 2 日員工超過 1 萬人，新能源車累計產量達 16 萬輛。工廠已增加第三班、全天運轉；擴建計畫第二期年產能目標為 30 萬輛，第三期可望提升至 60 萬輛。",
+   "sources": [
+    [
+     "CnEVPost（12/4）",
+     "https://cnevpost.com/2026/12/04/byd-brazil-plant-10000-employees-cumulative-production-160000/"
+    ]
+   ]
+  },
+  {
+   "tag": "銷量 · 美國",
+   "date": "2026-12-04",
+   "title": "美國 11 月車市年減 6.5%，高車貸利率影響買氣",
+   "summary": "MarkLines 指出，美國 11 月汽車銷量年減 6.5%，原因包括銷售天數較去年同期減少及車貸利率偏高。主要車廠中，通用汽車銷量年減 10.5%、Toyota 集團減少 8.1%，Honda 則成長 3.1%。",
+   "sources": [
+    [
+     "MarkLines（12/4）",
+     "https://www.marklines.com/en/e-newsletter/latest-contents-20261204"
+    ]
+   ]
+  },
+  {
+   "tag": "EV · 美國",
+   "date": "2026-12-05",
+   "title": "Audi Q4 e-tron 退出美國 2027 年式車系，Q6 接任入門純電休旅",
+   "summary": "Audi 美國確認，Q4 e-tron 與 Q4 Sportback e-tron 不再列入 2027 年式車系，理由包括市場環境變化及精簡電動車產品陣容。較大的 Q6 e-tron 將成為當地入門純電休旅；德國、奧地利與瑞士市場目前未宣布跟進。",
+   "sources": [
+    [
+     "Latest EV News（12/5）",
+     "https://www.latestevnews.com/articles/audi-q4-e-tron-dropped-from-us-lineup"
+    ]
+   ]
+  },
+  {
+   "tag": "供應鏈 · 台灣",
+   "date": "2026-12-05",
+   "title": "車用電子廠怡利電前 11 月營收創高，擴大在地採購布局",
+   "summary": "怡利電整合統亞電子後，11 月合併營收 6.05 億元、年增 47.64%，前 11 月累計 51.52 億元、年增 25.35%。公司布局擴增實境抬頭顯示器、車載主機與環景鏡頭，並與一階供應商合作推動台灣及泰國在地採購與生產。",
+   "sources": [
+    [
+     "時報新聞（12/5）",
+     "https://www.moneylink.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6381236001"
+    ]
+   ]
+  },
+  {
+   "tag": "電池 · 日本",
+   "date": "2026-12-04",
+   "title": "Vehicle Energy Japan 新電池模組與管理系統供應 Nissan Elgrand",
+   "summary": "Vehicle Energy Japan 宣布，新開發的鋰電池模組及電池管理系統獲日規 Nissan Elgrand 採用。公司表示，新電芯針對油電車的高輸出與低溫啟動需求設計，模組也透過發熱與冷卻配置，支援 e-POWER 系統運作。",
+   "sources": [
+    [
+     "Vehicle Energy Japan（12/4）",
+     "https://www.ve-j.co.jp/en/news-release_all.html"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "One-box",
+  "zh": "One-box（單廂式造型）",
+  "body": "單廂式造型是指引擎蓋、擋風玻璃和車頂幾乎連成一條線，從側面看整台車像一個盒子，沒有明顯分出引擎室和車廂。今天新車快訊的新 Renault Twingo 就保留初代的單廂輪廓：短短的車頭直接順著擋風玻璃往上接到車頂，前後懸都很短。設計師這樣做，是為了在很短的車身裡留出最多的乘坐空間。",
+  "source": [
+   [
+    "Motor1：Renault Twingo 獲 2026 最佳設計",
+    "https://www.motor1.com/news/817855/best-car-design-2026-renault-twingo/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Tornado Red, ArtVelours Graphite & Galaxy Blue",
+   "zh": "龍捲風紅配石墨絨面與銀河藍：運動與家用之間的日常座艙示意",
+   "intro": "每日一組內裝配色示例：門板嵌飾借 VW ID. Polo GTI Clubsport 的深色 ArtVelours 超細纖維，縫線與點綴用 GTI Tornado Red，上儀表板取吉利銀河 M8 藍白雙色車身的藍，壓成低彩度深藍。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 軟質",
+     "Galaxy Blue 銀河深藍（示意）",
+     "#26344A",
+     false,
+     "ip-upper",
+     {
+      "src": "吉利銀河 M8 藍白雙色",
+      "url": "https://carnewschina.com/2026/12/04/geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp/"
+     }
+    ],
+    [
+     "儀表板飾條 · 絨面",
+     "ArtVelours Graphite 石墨絨面（示意）",
+     "#3B3D42",
+     false,
+     "ip-decor",
+     {
+      "src": "VW ID. Polo GTI Clubsport",
+      "url": "https://motorhub.news/en/industry-news/volkswagen-id-polo-gti-clubsport-concept-debuts-as-a-track-ready/"
+     }
+    ],
+    [
+     "門板嵌飾 · 超細纖維",
+     "ArtVelours Graphite 石墨絨面（示意）",
+     "#45474D",
+     false,
+     "door-insert",
+     {
+      "src": "VW ID. Polo GTI Clubsport",
+      "url": "https://motorhub.news/en/industry-news/volkswagen-id-polo-gti-clubsport-concept-debuts-as-a-track-ready/"
+     }
+    ],
+    [
+     "門扶手 · 合成皮",
+     "Cloud White 雲白（示意）",
+     "#D9D9D4",
+     false,
+     "armrest"
+    ],
+    [
+     "縫線",
+     "Tornado Red Stitch 龍捲風紅縫線（示意）",
+     "#C8102E",
+     false,
+     "stitch"
+    ],
+    [
+     "下門板 · 深色",
+     "Charcoal 炭黑（示意）",
+     "#1D1F22",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "MotorHub：ID. Polo GTI Clubsport 的 ArtVelours 與 Tornado Red",
+     "https://motorhub.news/en/industry-news/volkswagen-id-polo-gti-clubsport-concept-debuts-as-a-track-ready/"
+    ],
+    [
+     "CarNewsChina：吉利銀河 M8 藍白雙色車身",
+     "https://carnewschina.com/2026/12/04/geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp/"
+    ]
+   ],
+   "mood": "sporty calm graphite red accent",
+   "mood_text": "深藍上儀表板讓座艙沉穩，石墨絨面摸起來柔軟，一道龍捲風紅縫線提醒這是一台有點運動感的家用車。",
+   "vars": {
+    "headliner": "dark",
+    "seat": "#3B3D42",
+    "seat-bolster": "#26344A",
+    "seat-center": "#45474D",
+    "console": "#2A2C30",
+    "console-arm": "#D9D9D4",
+    "steering": "#1D1F22",
+    "ip-lower": "#2A2C30",
+    "accent-pod": "#C8102E",
+    "accent-pod2": "#26344A"
+   }
+  }
+ }
+}

@@ -280,5 +280,11 @@
   "key": "hmi-youtube-android-auto-parked",
   "url": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
   "image": "hmi-youtube-android-auto.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "hmi-tesla-service-lighting",
+  "url": "https://www.notateslaapp.com/software-updates/version/2026.44.2.1/release-notes",
+  "image": "hmi-tesla-service-lighting.jpg"
  }
 ]

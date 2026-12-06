@@ -1328,5 +1328,29 @@
   "angle": "色彩獎 · 日本",
   "url": "https://motor-fan.jp/article/1691977/",
   "image": "cmf-trend-auto-color-award.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "car",
+  "car_key": "acura-mdx-2027",
+  "angle": "座艙材質 · 美國",
+  "url": "https://autotech-plus.com/2027-acura-mdx-interior-and-exterior-picture-gallery/",
+  "image": "cmf-car-acura-mdx.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "paint",
+  "car_key": "paint:toyota-legender-limited",
+  "angle": "特仕車色 · 印度",
+  "url": "https://motorbridge.com/toyota-legender-limited-edition-launched/",
+  "image": "cmf-paint-toyota-legender.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "kind": "paint",
+  "car_key": "paint:maserati-grecale-mezzanotte",
+  "angle": "深色塗裝 · 歐洲",
+  "url": "https://bespoke.hr/2026/12/04/maserati-grecale-mezzanotte-talijanska-elegancija-u-nijansama-ponoci-i-limitiranom-izdanju-od-200-primjeraka/",
+  "image": "cmf-paint-maserati-mezzanotte.jpg"
  }
 ]
