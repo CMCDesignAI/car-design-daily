@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-06",
+ "weekday": "週日",
+ "issue_no": 60,
+ "lede": "Anthropic 讓 Claude Max／Ultra／Team 訂閱每月附送 API 額度；生數 Vidu S3 預告 12/7 開放權重，主打消費級顯卡即時出 1080p 影片；三張榜單今天都無重大變化。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "claude-api-credits-1206",
+   "org": "Anthropic",
+   "tag": "方案權益",
+   "date": "2026-12-01",
+   "title": "Claude Max／Ultra／Team 訂閱每月附送 API 額度：Max 100 美元、Ultra 200 美元，不必綁付款方式",
+   "short_title": "Claude 訂閱送 API 額度",
+   "one": "有 Claude Max／Ultra 的人每月多一筆可自己寫程式、跑代理的 API 額度，不用另外綁卡；但不能拿來抵 Claude Code。",
+   "orig": "Max, Ultra, and Team plans include monthly credits for the Claude Platform, so you can now run apps and agents of your own without adding a payment method.",
+   "summary": "【是什麼】Anthropic 更新紀錄：Max、Ultra、Team 方案每月附 Claude Platform 額度，Max 每月 100 美元、Ultra 200 美元；Team 每個 Standard 席位 20 美元、Premium 席位 100 美元，合併計算、上限每月 500 美元。\n【可以用在哪】官方文件寫明涵蓋 Claude API、Claude Managed Agents、Claude Agent SDK 與 Console Playground；**不涵蓋 Claude Code 與 Claude App 的額外用量**。\n【限制】每個計費週期重新發放、期末到期不累積；新訂戶要在方案上滿 7 天才能領；Free、Pro、Enterprise 不適用；從 iOS／Android 買的方案也可以。\n【怎麼領】Max／Ultra 在 claude.ai 網頁版 Settings → Billing 連結一個 Claude Console 組織；Team 由擁有者在 Organization settings → Billing 領，官方說額度會在幾天內陸續到帳。",
+   "gloss": [
+    [
+     "API 額度",
+     "讓你用程式呼叫模型的預付金額，用完才會另外收費"
+    ]
+   ],
+   "links": [
+    [
+     "Claude 更新紀錄",
+     "https://claude.com/changelog/monthly-api-credits-max-team"
+    ],
+    [
+     "Claude 官方文件：訂閱附送 API 額度",
+     "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers"
+    ]
+   ],
+   "image": {
+    "file": "claude-api-credits.webp",
+    "alt": "Claude 更新紀錄：Max、Ultra、Team 方案附送每月 API 額度的官方圖",
+    "credit": "Anthropic",
+    "credit_url": "https://claude.com/changelog/monthly-api-credits-max-team"
+   }
+  },
+  {
+   "id": "vidu-s3-1206",
+   "org": "生數科技 Shengshu（Vidu）",
+   "tag": "重磅開源（預告）",
+   "date": "2026-12-03",
+   "title": "Vidu S3 論文發表：即時互動角色、直播改片、程式驅動遊戲三種模型，官方說消費級顯卡可即時輸出 1080p，權重 12/7 上 Hugging Face",
+   "short_title": "Vidu S3 預告開源",
+   "one": "想玩「邊看邊改」即時影片的人可以留意 12/7：官方說權重與程式會同步開放，但目前還沒有顯卡型號、幀率與授權細節。",
+   "orig": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+   "summary": "【是什麼】生數團隊 12/3 在 arXiv 發表 Vidu S3，是一組三個模型，都用大型 MoE 骨幹，官方摘要說能在消費級 GPU 上即時輸出 1080p 影片。\n【三種用法（論文摘要）】S3-Avatar：用語音、文字指令與參考圖生成角色影片，直播中可要角色移動、拿東西、換衣服或換背景；S3-Editing：對串流畫面即時換裝、風格轉換、換背景／主體、局部修改與特效；S3-Game：代理寫遊戲程式、串流影片模型用指定畫風即時渲染（作者自己說畫面是低保真）。三者都支援左右眼同步畫面。\n【何時能用】摘要寫明 2026/12/7 起權重放 Hugging Face、程式碼放 GitHub。\n【還不知道的】摘要沒有列 GPU 型號、實測幀率、延遲、參數量、評測分數與授權條款，要等 12/7 釋出才能確認。",
+   "gloss": [
+    [
+     "串流影片模型",
+     "不是一次生成整段，而是一邊生成一邊播放、可以中途接受指令的模型"
+    ]
+   ],
+   "links": [
+    [
+     "arXiv：Vidu S3 論文",
+     "https://arxiv.org/abs/2612.05429"
+    ],
+    [
+     "alfw.ai 整理（第三方）",
+     "https://alfw.ai/article/vidu-s3-real-time-1080p-weights-dec-7/"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "ming-layer-0-2-1206",
+   "org": "螞蟻 inclusionAI",
+   "tag": "延伸 · 開源",
+   "date": "2026-12-01",
+   "title": "Ming-Image-0.2-Design-Layer 開源：把一張海報拆回可編輯的透明圖層，新增角色拆件與框選拆圖，MIT 授權",
+   "short_title": "Ming 0.2 拆圖層",
+   "one": "做平面設計或角色動畫的人可以留意：丟一張完成圖，它會拆成一層層透明 PNG，方便改字、換物件或拿去做 2D 骨架動畫。",
+   "orig": "Ming-Image-0.2-Design-Layer upgrades editable RGBA layer decomposition from Ming-Image-0.1-Design-Layer with two major new capabilities",
+   "summary": "【是什麼】inclusionAI 繼 11/28 開源的 Ming-Image-0.2-Design（文生圖）之後，釋出同系列的圖層拆解模型，6B DiT，MIT 授權，Hugging Face 與 ModelScope 都有權重。\n【比 0.1 版進步在哪（官方說法）】新增兩項：2D 角色拆件（把角色插畫依語意與前後遮擋順序拆成身體、衣物部件，方便後續編輯與做動畫）、框選拆圖（直接用座標框指定要拆出的前景物件，不必改寫提示詞）；推論程式與取樣設定和 0.1 相同。\n【怎麼跑】用官方 Ming-Image GitHub 套件的 infer.py，task 選 layer-decompose；第三方整理（kombitz）提到官方驗證配置為 80 GiB 顯卡，一般使用者可能要等社群量化版。\n【注意】目前沒有獨立評測。",
+   "gloss": [
+    [
+     "RGBA 圖層",
+     "帶透明度的圖片圖層，可以像 Photoshop 一樣疊起來、單獨移動或修改"
+    ]
+   ],
+   "links": [
+    [
+     "Hugging Face 模型卡",
+     "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer"
+    ],
+    [
+     "GitHub：inclusionAI/Ming-Image",
+     "https://github.com/inclusionAI/Ming-Image"
+    ],
+    [
+     "kombitz 每週整理（第三方）",
+     "https://www.kombitz.com/2026/12/05/ai-image-video-model-news-roundup-december-5-2026/"
+    ]
+   ],
+   "image": {
+    "file": "ming-layer.webp",
+    "alt": "Ming-Image-0.2-Design-Layer 官方示例：海報拆成多個透明圖層",
+    "credit": "inclusionAI（Hugging Face 模型卡）",
+    "credit_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer"
+   }
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "1 則：pi-H3 1.5 加速轉接器更新。",
+   "updates": [
+    {
+     "title": "pi-H3 1.5：MiniMax H3 只要 2 或 4 步出片，圖生影片更貼近原圖、閃爍減少",
+     "short_title": "pi-H3 1.5 加速版",
+     "date": "2026-12-02",
+     "one": "用 MiniMax H3 嫌太慢的人可以換這組 2／4 步轉接器，這版主要修正圖生影片「越跑越不像原圖」的問題。",
+     "summary": "Hugging Face 模型卡（Lakonik/pi-H3，史丹佛團隊）：pi-H3 1.5 更新 pi-Flow v2 與 DWD 訓練，官方說圖生影片偏離輸入圖的情況大幅減少、閃爍略降。提供 4 個轉接器：2 步／4 步 DWD 版（官方推薦，另有 ComfyUI 專用 INT8 ConvRot 版）與 2 步／4 步一般 VAE 版，都支援文字、首幀、尾幀條件。ComfyUI 用法見 ComfyUI-piFlow 的 piH3 文件；授權沿用 MiniMax H3 社群授權。",
+     "gloss": [
+      [
+       "蒸餾轉接器",
+       "把原本要跑幾十步的模型壓成幾步就能出結果的小外掛"
+      ]
+     ],
+     "links": [
+      [
+       "Hugging Face：Lakonik/pi-H3",
+       "https://huggingface.co/Lakonik/pi-H3"
+      ],
+      [
+       "ComfyUI-piFlow：piH3 文件",
+       "https://github.com/Lakonik/ComfyUI-piFlow/blob/main/docs/piH3.md"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "1 則：信箱改用即時喚醒，不必讓 Bot 定時查信。",
+   "updates": [
+    {
+     "title": "Grok Bot 省用量：信箱改設「即時喚醒」webhook routine，有新信才叫醒 Bot",
+     "short_title": "信箱即時喚醒",
+     "date": "2026-12-02",
+     "one": "學到：與其排程讓 Bot 每隔一段時間查信，不如請它設一個有新信才觸發的 routine，作者說更省用量、反應也更快。",
+     "summary": "@AgentMsgr（作者說）：不要讓 Grok Bot 手動定時檢查收件匣，那會浪費用量；改成設定「instant wake」，讓新信通知自動喚醒 Bot。作者附的提示詞：「Grok Bot, set up an instant wake webhook routine for the email address you have connected to this chat.」此則為作者經驗分享，沒有附實測數字；與 12/3 官方介紹的事件觸發 routine 方向一致。",
+     "links": [
+      [
+       "X：@AgentMsgr 原文",
+       "https://x.com/AgentMsgr/status/2127853206461989317"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-t8-kandinsky-sr2",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-05",
+   "title": "T8 做了 Kandinsky ImageSR 2.0 的 ComfyUI 優化節點：新版支援 1x 修復、加速模式與多種量化，最低 4G 顯存可玩",
+   "short_title": "Kandinsky 超分放大",
+   "orig": "神级高清放大项目，吊打开源闭源：Kandinsky ImageSR 2.0，T8优化版节点，新版模型支持1x修复，加速模式，多种量化支持，最低4G可玩",
+   "one": "想把舊圖、小圖放大或修清楚的人可以看：開源超分模型加上 T8 包好的 ComfyUI 節點，低顯存也能跑。",
+   "points": [
+    "工具：原專案 kandinskylab/kandinsky-image-sr，T8 另做 ComfyUI 節點 Comfyui-Kandinsky-ImageSR-2.0-T8，並把整套模型放上 Hugging Face（t8star/Kandinsky-ImageSR-2.0-Comfy）。",
+    "新版模型支援 1x 修復（不放大、只修清楚）；說明欄提醒以前下載過舊版的要重下，舊版不支援 1x。",
+    "量化有多種選擇，作者推薦 Kandinsky-ImageSR-2.0-x1-Q8_0.gguf；標題說最低 4G 顯存可玩（作者說）。"
+   ],
+   "url": "https://www.youtube.com/watch?v=OY7pX4Ilpn4",
+   "image": {
+    "file": "col-t8-kandinsky-sr2.webp",
+    "alt": "T8star-Aix Kandinsky ImageSR 2.0 影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=OY7pX4Ilpn4"
+   },
+   "links": [
+    [
+     "GitHub：kandinsky-image-sr",
+     "https://github.com/kandinskylab/kandinsky-image-sr"
+    ],
+    [
+     "GitHub：T8 ComfyUI 節點",
+     "https://github.com/T8mars/Comfyui-Kandinsky-ImageSR-2.0-T8"
+    ],
+    [
+     "Hugging Face：t8star/Kandinsky-ImageSR-2.0-Comfy",
+     "https://huggingface.co/t8star/Kandinsky-ImageSR-2.0-Comfy"
+    ]
+   ],
+   "gloss": [
+    [
+     "超分（超解析度）",
+     "用 AI 把低解析度圖片放大並補出細節"
+    ],
+    [
+     "GGUF 量化",
+     "把模型壓小的格式，數字越小越省顯存、畫質可能略降"
+    ]
+   ]
+  },
+  {
+   "id": "col-aisd-qwen4-local",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-05",
+   "title": "AI超元域用 5 種消費級顯卡本地跑 Qwen4-35B-A3B：從 12GB 的 RTX 3060 到 32GB 的 RTX 5090 比顯存、速度與程式品質",
+   "short_title": "Qwen4 本地顯卡實測",
+   "orig": "🚀用5种消费级显卡本地部署Qwen4-35B-A3B！RTX 3060、3090、5060 Ti、5090！实测llama.cpp、SGLang，不同量化版本、显存占用、推理速度与真实代码质量！",
+   "one": "想知道自己的顯卡能不能在本地跑新開源 Qwen4 的人可以看：作者把同一套任務放到 5 種顯卡配置上比較。",
+   "points": [
+    "測試配置（說明欄）：RTX 3060 12GB、RTX 5060 Ti 16GB、雙 RTX 3060（24GB）、RTX 3090 24GB、RTX 5090 32GB。",
+    "做法：消費級顯卡用 llama.cpp、RTX 5090 用 SGLang，搭配不同量化版本，並用同一套 DeepSeek Harness 讓測試任務一致。",
+    "測試題目：寫 Python 質數演算法，以及用 SVG 做鵜鶘、渡渡鳥、奇異鳥在黑洞吸積盤上騎腳踏車的動畫；各卡顯存占用、速度與結果在影片中展示（作者實測）。"
+   ],
+   "url": "https://www.youtube.com/watch?v=36ypaT9Q4Ac",
+   "image": {
+    "file": "col-aisd-qwen4-local.webp",
+    "alt": "AI超元域 Qwen4-35B-A3B 五種顯卡本地部署影片縮圖",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=36ypaT9Q4Ac"
+   },
+   "links": [
+    [
+     "Hugging Face：Qwen/Qwen4-35B-A3B",
+     "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    ],
+    [
+     "GitHub：llama.cpp",
+     "https://github.com/ggml-org/llama.cpp"
+    ]
+   ],
+   "gloss": [
+    [
+     "llama.cpp",
+     "在一般電腦上跑大型語言模型的開源程式，支援 GGUF 量化檔"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-hidream-o1",
+   "title": "ComfyUI 跑 HiDream-O1-Image：一個模型做文生圖、指令改圖與主體保持，最高 2048×2048",
+   "learn": "學會在本地用 HiDream-O1-Image 出高解析圖，並用同一個工作流做指令改圖與參考圖人物／物件保持。",
+   "level": "中階",
+   "vram": "官方頁未列 VRAM；有 FP8、MXFP8、BF16 三種權重可選，依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "主體保持（personalization）",
+     "上傳一張參考圖，讓新圖裡的人物或物件長得一樣"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在範本庫搜尋「HiDream O1 Full」（或 Dev 版）載入工作流。",
+    "從 Hugging Face Comfy-Org/HiDream-O1-Image 下載 checkpoint（fp8_scaled、mxfp8 或 bf16 擇一，bf16 最大），文字編碼器用 gemma4_e4b_it_fp8_scaled。",
+    "Full 版 50 步、Dev 版 28 步；官方說 Dev 的蒸餾也能當 LoRA 套在 Full 上調強度（Kijai 提供）。",
+    "輸入提示詞，需要改圖或主體保持時上傳參考圖，按 Run。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：HiDream-O1-Image",
+     "https://docs.comfy.org/tutorials/image/hidream/hidream-o1"
+    ],
+    [
+     "GitHub：HiDream-O1-Image",
+     "https://github.com/HiDream-ai/HiDream-O1-Image"
+    ]
+   ]
+  },
+  {
+   "id": "tut-ltx-2-5-dfr",
+   "title": "ComfyUI 跑 LTX-2.5 DFR：一張圖生成帶同步音效的影片，三段式提升畫質",
+   "learn": "學會 LTX-2.5 的 DFR 三段流程（生成 → 空間放大 → 補幀），知道哪一段可以先關掉加快試錯。",
+   "level": "進階",
+   "vram": "官方頁未列 VRAM；主模型為 22B 蒸餾版 int8，依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "IC-LoRA",
+     "用參考畫面引導細節的 LoRA，這裡用來在放大時補細節"
+    ]
+   ],
+   "steps": [
+    "在範本庫搜尋「LTX-2.5 DFR」載入工作流；開啟「Switch to T2V」可改成純文字生影片。",
+    "從 Hugging Face Lightricks/LTX-2.5 下載 22B 蒸餾 transformer（int8 convrot）、gemma4-12b 文字編碼器、像素空間放大 IC-LoRA 與時間放大模型，依頁面放到對應資料夾。",
+    "第 1 段半解析度 8 步一起生成畫面與音訊、第 2 段放大到輸出尺寸 3 步、第 3 段補到 48 fps 4 步；步數與排程是配方的一部分，官方提醒不要亂改。",
+    "先關掉「Run 3rd stage - Temporal Upscale」調提示詞與 seed，最後再開；暗、低對比畫面第 3 段容易抖動殘影，官方建議直接跳過。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方：LTX-2.5 DFR",
+     "https://docs.comfy.org/tutorials/video/ltx/ltx-2-5-dfr"
+    ],
+    [
+     "Hugging Face：Lightricks/LTX-2.5",
+     "https://huggingface.co/Lightricks/LTX-2.5"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "今天沒有找到近 7 天的 AI 輔助汽車設計新案例（搜到的 GM、Škoda、Stellantis 都是舊聞或已報過）；Vidu S3 的即時、消費級顯卡說法只來自論文摘要，尚無實測。",
+  "LMArena 網頁擋抓取，文字榜依官方 Hugging Face 資料集；追蹤：Qwen Image 2.1、Krea 2、MOSS-Image 今天無新消息；forge-classic 出了 2.33.1 小版（QoL 修正），非重大功能未列。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-06",
+  "compared_to": "2026-12-05",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-06",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ],
+    "compared_to": "2026-12-05",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-04",
+    "fetched": "2026-12-06",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-06",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 1495
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 1095,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 1295
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1215,
+      "ci": 1395,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1212,
+      "ci": 1095
+     },
+     {
+      "rank": 6,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1195,
+      "ci": 1195,
+      "delta": -2
+     },
+     {
+      "rank": 7,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1184,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1179,
+      "ci": 1295,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "score": 1172,
+      "ci": 1195,
+      "move": -2,
+      "delta": -2
+     }
+    ],
+    "compared_to": "2026-12-05",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-05",
+    "fetched": "2026-12-06",
+    "metric": "Elo",
+    "carried_from": "2026-12-05",
+    "latest_as_of": "2026-12-06",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1174,
+      "ci": 12,
+      "released": "Aug 2026",
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1173,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1164,
+      "ci": 12,
+      "released": "Jul 2026"
+     },
+     {
+      "rank": 4,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1158,
+      "ci": 13,
+      "released": "Sep 2026",
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1153,
+      "ci": 12,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1152,
+      "ci": 12,
+      "released": "Nov 2026",
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1151,
+      "ci": 13,
+      "released": "Nov 2026",
+      "move": 1
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1151,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "delta": -1
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1148,
+      "ci": 13,
+      "released": "Aug 2026"
+     }
+    ],
+    "compared_to": "2026-12-05",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   }
+  ]
+ }
+}

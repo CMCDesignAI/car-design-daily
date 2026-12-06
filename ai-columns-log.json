@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-05",
-  "key": "col-t8-troublemaker-v11",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=G40et2yTs78",
-  "topic": "TroubleMaker 換角複刻 Skill 優化版 1.1.0（RunningHub、兩張參考圖換男女主角）"
- },
- {
   "date": "2026-11-06",
   "key": "col-t8-ph3-vs-qwen",
   "creator_key": "t8star-aix",
@@ -222,5 +215,19 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=z0cLhZJDZ-k",
   "topic": "qwen4-35b-a3b-opencode-coding-test"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "col-t8-kandinsky-sr2",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=OY7pX4Ilpn4",
+  "topic": "kandinsky-imagesr-2.0-comfyui-t8-node"
+ },
+ {
+  "date": "2026-12-06",
+  "key": "col-aisd-qwen4-local",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/watch?v=36ypaT9Q4Ac",
+  "topic": "qwen4-35b-a3b-local-5-gpus-llamacpp-sglang"
  }
 ]
