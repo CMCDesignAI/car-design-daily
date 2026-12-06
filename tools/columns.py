@@ -66,11 +66,12 @@ def migrate():
 
 class Page(HTMLParser):
     def __init__(self, raw):
-        super().__init__(); self.meta = {}; self.links = []; self.scripts = []; self.script = None; self.feed(raw)
+        super().__init__(); self.meta = {}; self.links = []; self.scripts = []; self.times = []; self.script = None; self.feed(raw)
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == 'meta': self.meta[a.get('property', a.get('name', ''))] = a.get('content', '')
         if tag == 'a' and a.get('href'): self.links.append(a['href'])
+        if tag == 'time' and a.get('datetime'): self.times.append(a['datetime'])
         if tag == 'script' and a.get('type') == 'application/ld+json': self.script = ''
     def handle_data(self, data):
         if self.script is not None: self.script += data
@@ -201,7 +202,9 @@ def rss(url, source, prefix, label=None):
                 link = urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode([(k,v) for k,v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True) if not k.lower().startswith('utm_')])))
                 kind = 'concept' if re.search(r'concept|vision', title, re.I) else 'analysis'
             else: kind = 'analysis'
-            if source == 'The Autopian' and re.search(r'bicycle|tandem|car show', title, re.I): continue
+            if source == 'The Autopian':
+                if re.search(r'bicycle|tandem|car show', title, re.I): continue
+                if not re.search(r'\b(?:design\w*|styl(?:e|ing)|sketch\w*|clay|concept\w*|proportion\w*|aerodynam\w*|bodywork)\b', title + ' ' + text(body), re.I): continue
             if source == 'Wallpaper*' and re.search(r'yacht|boat|bike|watch|review', title+' '+link, re.I): continue
             if source == 'Disegno' and not disegno_keep(title+' '+text(it.findtext('description'))+' '+link): continue
         elif source == 'Dezeen':
@@ -237,6 +240,7 @@ def design_tag(t):
     return max(c, key=c.get) if any(c.values()) else ''
 def craft_ok(x, body):
     # Full-body test: enough distinct craft terms and not dominated by spec/price/launch talk.
+    if re.search(r'人事|就任|任命|退任|顔ぶれが交代|appointed|joins as|steps down|auto show', x.get('title_en', ''), re.I): return False
     c=craft_score(body); n=news_score(body)
     if x.get('kind')=='issue_sample': return c>=2 and n<=c
     # zley 11/4 bar (ADP Capri interview type): Auto&Design pages must tell the design story —
@@ -296,10 +300,9 @@ def fetch(days):
     jobs = [(AD, f'https://autodesignmagazine.com/en/{path+"/" if path else ""}feed/', 'ad-', col) for path,col in FEEDS.items()]
     jobs += [('Dezeen','https://www.dezeen.com/tag/cars/feed/','dz-',None), ('Car Body Design','https://www.carbodydesign.com/feed/','cbd-',None)]
     jobs += [('Car Design TV', 'https://www.cardesigntv.com/feed/', 'cdtv-', 'Design Analysis'),
-             ('The Autopian', 'https://www.theautopian.com/category/damn-good-design/feed/', 'ap-', 'Damn Good Design (Adrian Clarke)'),
+             ('The Autopian', 'https://www.theautopian.com/feed/', 'ap-', 'Design stories'),
              ('Wallpaper*', 'https://www.wallpaper.com/feeds/tag/transportation', 'wp-', 'Transportation'),
              ('Disegno', 'https://disegnojournal.com/newsfeed?format=rss', 'dg-', 'Disegno'),
-             ('The Autopian', 'https://www.theautopian.com/tag/car-design/feed/', 'ap-', 'Car Design'),
              ('Formtrends', 'https://www.formtrends.com/feed/', 'ft-', 'Formtrends')]
     cdtv = [job for job in jobs if job[0] == 'Car Design TV']
     jobs = [job for job in jobs if job[0] != 'Car Design TV']
@@ -330,11 +333,11 @@ def fetch(days):
                 if source == 'Core77':
                     title = core77_title(title)
                     if not core77_keep(title): continue
-                date = iso(next(values(p.scripts,'datePublished'), None) or p.meta.get('article:published_time'))
-                if not date and source != 'Core77': continue
+                date = iso(p.meta.get('article:published_time') or next(values(p.scripts,'datePublished'), None) or next(iter(p.times), None))
+                if not date: continue
                 kind = 'interview' if source == 'Car Design News' and re.search(r'/designers/|on-|vp-|head-of-design|talks', slug+' '+title, re.I) else 'analysis'
                 free = next(values(p.scripts,'isAccessibleForFree'), True)
-                add(item(source,prefix,url,title,date or today(),kind,kind.title(),p.meta.get('og:description') or p.meta.get('description',''),p.meta.get('og:image'),free is False or str(free).lower() == 'false'))
+                add(item(source,prefix,url,title,date,kind,kind.title(),p.meta.get('og:description') or p.meta.get('description',''),p.meta.get('og:image'),free is False or str(free).lower() == 'false'))
             except Exception as e: print(f'{source} {url}: {e}', file=sys.stderr)
     for source, base, pattern, prefix, limit in [
         (MF, 'https://motor-fan.jp/publisher/carstyling-jp/', r'^/article/\d+/?$', 'mf-', 15),
@@ -502,7 +505,10 @@ def rescore(fetch_body=False, limit=None):
         if fetch_body and (limit is None or n<limit) and x.get('craft') is None:
             n+=1
             try:
-                body=x.get('notes','') if x['kind']=='issue_sample' else extract_article(get(x['url']).decode('utf-8','replace'),x['url'])[0]
+                if x['kind']=='issue_sample': body=x.get('notes','')
+                else:
+                    body, _, paywalled = extract_article(get(x['url']).decode('utf-8','replace'),x['url'])
+                    if paywalled: x['paywalled']=True; x['skipped_reason']='paywalled'; continue
                 if x['kind']!='issue_sample' and len(body)<800 and not x.get('needs_browser'): x['craft_ok']=False; x['craft']=0; x['skipped_reason']='body_too_short'; continue
                 if x.get('needs_browser'): x['craft']=craft_score(body+' '+x['title_en']); x['craft_ok']=True; x['design_tag']=design_tag(body+' '+x['title_en']); continue
                 x['craft']=craft_score(body+' '+x['title_en']); x['craft_news']=news_score(body); x['craft_ok']=craft_ok(x, body+' '+x['title_en']); x['design_tag']=design_tag(body+' '+x['title_en'])

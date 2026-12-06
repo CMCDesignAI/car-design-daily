@@ -72,6 +72,9 @@ class SelectionTests(unittest.TestCase):
         news = 'The new model goes on sale in March with a price of $34,000, a 77 kWh battery, 300 hp and a range of 500 km. Deliveries start soon.'
         craft = 'The designer explains how the proportions, short overhangs and the DLO graphic were refined in clay; early sketches set the stance and the H-point packaging.'
         self.assertFalse(c.craft_ok({'kind': 'analysis'}, news))
+        self.assertFalse(c.craft_ok({'kind': 'analysis', 'title_en': '欧州デザイン部門の人事を発表'}, craft))
+        self.assertFalse(c.craft_ok({'kind': 'analysis', 'title_en': 'The Auto Show Design Roundup'}, craft))
+        self.assertFalse(c.craft_ok({'kind': 'analysis', 'title_en': 'Designer appointed'}, craft))
         self.assertTrue(c.craft_ok({'kind': 'analysis'}, craft))
         self.assertIn(c.design_tag(craft), ('造型手法', '人因工程', '草圖與流程'))
 
@@ -101,13 +104,19 @@ class SourceTests(unittest.TestCase):
             self.assertEqual(tv[0]['kind'], 'concept')
             self.assertEqual(tv[1]['kind'], 'analysis')
             ap = list(c.rss('fixture', 'The Autopian', 'ap-', 'Damn Good Design (Adrian Clarke)'))
-            self.assertEqual([x['id'] for x in ap], ['ap-car', 'ap-lamp'])
+            self.assertEqual([x['id'] for x in ap], ['ap-car'])
             wp = list(c.rss('fixture', 'Wallpaper*', 'wp-', 'Transportation'))
             self.assertEqual([x['id'] for x in wp], ['wp-car', 'wp-bicycle', 'wp-lamp'])
             dg = list(c.rss('fixture', 'Disegno', 'dg-', 'Disegno'))
             self.assertEqual([x['id'] for x in dg], ['dg-car', 'dg-review'])
             self.assertEqual(dg[0]['excerpt'], 'Public automotive teaser')
             self.assertEqual(dg[0]['date'], '2026-11-01')
+
+    def test_page_publication_dates(self):
+        for raw in ('<meta property="article:published_time" content="2026-11-30T01:00:00Z">', '<script type="application/ld+json">{"datePublished":"2026-11-30"}</script>', '<time datetime="2026-11-30">today</time>'):
+            p = c.Page(raw)
+            self.assertEqual(c.iso(p.meta.get('article:published_time') or next(c.values(p.scripts, 'datePublished'), None) or next(iter(p.times), None)), '2026-11-30')
+        self.assertEqual(c.Page('<time>today</time>').times, [])
 
     def test_public_article_metadata_and_honda_slug_date(self):
         with patch.object(c, 'get', return_value=(self.fixtures/'article.html').read_bytes()):

@@ -1529,7 +1529,8 @@
       "excerpt": "You probably know of RED, Bono's organization that raises fund to fight preventable diseases, through their many collaborations with Apple and Jony Ive; there were special RED iPod Nanos, iPhones and even a Mac Pro. Now RED's moved into the motorsports space, partnering with motorcycle designer Daryl Villanueva.",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-An-Italian-Folding-Bicycle-Design-that-Fits-Into-a-Suitcase": {
       "id": "c77-An-Italian-Folding-Bicycle-Design-that-Fits-Into-a-Suitcase",
@@ -1545,7 +1546,8 @@
       "excerpt": "This T&C Pocket Bici is a folding bicycle made by Tresoldi & Casiraghi, an Italian metalworking firm, in 1963. Unlike the folding bicycles of today that split in half, the components here all fold into the racetrack-shaped frame. The whole thing then fits within its own suitcase. (Brompton bike in",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-This-Sideways-Telescoping-Camper-Triples-Its-Footprint": {
       "id": "c77-This-Sideways-Telescoping-Camper-Triples-Its-Footprint",
@@ -1561,7 +1563,8 @@
       "excerpt": "In 2010, French inventor Eric Beau developed a towable caravan that could telescope sideways to expand its footprint. Sixteen years later Beau runs Beauer, a company that manufactures several iterations of his unique design. Their latest model is the X8, which uses electric motors to triple the caravan's footprint:",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-A-Good-Idea-for-a-Lamp-for-Ferrari-Fanatics": {
       "id": "c77-A-Good-Idea-for-a-Lamp-for-Ferrari-Fanatics",
@@ -1577,7 +1580,8 @@
       "excerpt": "This vintage desk lamp is by VEB Zweckleuchtenbau, a state-owned East German lamp manufacturer of the 1970s. It's a pretty basic Communist-era design, with no mistaking where the switch is. You can adjust the lamp's tilt by moving the stalk in the little channel in the base.",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Tesla-Unveils-Bonkers-Flying-Car": {
       "id": "c77-Tesla-Unveils-Bonkers-Flying-Car",
@@ -1596,7 +1600,9 @@
       "craft": 1,
       "craft_news": 7,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-The-Wild-Looking-Seating-in-Renaults-E-Space-Concept": {
       "id": "c77-The-Wild-Looking-Seating-in-Renaults-E-Space-Concept",
@@ -1615,7 +1621,9 @@
       "craft": 1,
       "craft_news": 1,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Hinterhers-Flexible-Bike-Cargo-Trailers": {
       "id": "c77-Hinterhers-Flexible-Bike-Cargo-Trailers",
@@ -1631,7 +1639,8 @@
       "excerpt": "German company Hinterher makes bicycle cargo trailers that can be stored flat. The company was founded by architect and furniture builder Peter Hornung, who designed the first Hinterher trailer as an alternative to his delivery van. The design is simple and versatile: It's essentially an aluminum tray,",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Fiats-Strange-Transforming-Multiplay-Concept-Vehicle": {
       "id": "c77-Fiats-Strange-Transforming-Multiplay-Concept-Vehicle",
@@ -1650,7 +1659,9 @@
       "craft": 1,
       "craft_news": 1,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Researchers-Develop-a-Tire-Prototype-with-Replaceable-Treads": {
       "id": "c77-Researchers-Develop-a-Tire-Prototype-with-Replaceable-Treads",
@@ -1666,7 +1677,8 @@
       "excerpt": "Once upon a time, if the soles of your shoes wore out, a cobbler could attach fresh soles. Nowadays, once your sneaker soles wear out, you junk them. Tires are the same. It's insane that we have to throw out a tire because that tiny percentage of material around the",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-BMW-Unveils-Radical-New-3-Series-Cockpit": {
       "id": "c77-BMW-Unveils-Radical-New-3-Series-Cockpit",
@@ -1685,7 +1697,9 @@
       "craft": 6,
       "craft_news": 1,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-These-Ignition-Button-Covers-for-Cars-Will-Surely-Fill-the-Hole-in-Your-Life": {
       "id": "c77-These-Ignition-Button-Covers-for-Cars-Will-Surely-Fill-the-Hole-in-Your-Life",
@@ -1704,7 +1718,9 @@
       "craft": 1,
       "craft_news": 1,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-UTV-Decks-How-to-Transport-a-UTV-Without-a-Trailer": {
       "id": "c77-UTV-Decks-How-to-Transport-a-UTV-Without-a-Trailer",
@@ -1720,7 +1736,8 @@
       "excerpt": "UTVs, or Utility Terrain Vehicles, are popular in rural America. Also called side-by-sides, they're essentially ATVs that can seat two or four people, and some 420,000 were sold in America last year. Farmers, ranchers, rural property owners, and hunters use them. So do individuals and families going on trail-riding vacations.",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-To-Build-a-Low-Cost-EV-Citröen-Dusts-Off-the-2CV": {
       "id": "c77-To-Build-a-Low-Cost-EV-Citröen-Dusts-Off-the-2CV",
@@ -1739,7 +1756,9 @@
       "craft": 4,
       "craft_news": 4,
       "craft_ok": false,
-      "design_tag": "設計故事"
+      "design_tag": "設計故事",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Saudi-Arabia-is-Making…EVs": {
       "id": "c77-Saudi-Arabia-is-Making…EVs",
@@ -1755,7 +1774,8 @@
       "excerpt": "For a while now, Saudi Arabia has been seeking to pivot away from fossil fuels as their main source of revenue. Even so, I did not see this coming. Ceer is a new Saudi Arabian auto manufacturer, the country's first. And they're going to produce vehicles that don't even run",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Cost-Cutting-Disguised-as-Minimalism-Volvos-EX30-Dashboard-Goes-Too-Far": {
       "id": "c77-Cost-Cutting-Disguised-as-Minimalism-Volvos-EX30-Dashboard-Goes-Too-Far",
@@ -1774,7 +1794,9 @@
       "craft": 4,
       "craft_news": 2,
       "craft_ok": true,
-      "design_tag": "設計故事"
+      "design_tag": "設計故事",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Motomorphosis-MSCHFs-Radically-Modified-Lexuses": {
       "id": "c77-Motomorphosis-MSCHFs-Radically-Modified-Lexuses",
@@ -1790,7 +1812,8 @@
       "excerpt": "Art collective MSCHF is at it again, this time with Lexus. For their Motomorphosis exhibit, which opens tomorrow at NYC's Armory Week art fair, they've stretched two real cars into unlikely forms. Motomorphosis presents sculptural transformations of two Lexus vehicles, altered into impossible shapes through a recurring MSCHF",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-A-1973-Fiat-Pickup-Truck": {
       "id": "c77-A-1973-Fiat-Pickup-Truck",
@@ -1809,7 +1832,9 @@
       "craft": 1,
       "craft_news": 1,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Why-Did-the-Aerodynamic-Look-Go-Away-and-Will-It-Come-Back": {
       "id": "c77-Why-Did-the-Aerodynamic-Look-Go-Away-and-Will-It-Come-Back",
@@ -1828,7 +1853,9 @@
       "craft": 10,
       "craft_news": 2,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Chinese-Cars-are-Now-Achieving-5-Star-Safety-Ratings": {
       "id": "c77-Chinese-Cars-are-Now-Achieving-5-Star-Safety-Ratings",
@@ -1847,7 +1874,9 @@
       "craft": 2,
       "craft_news": 2,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Americans-Invent-Yet-Another-Crazy-Ass-Racing-Style-King-of-the-Hill": {
       "id": "c77-Americans-Invent-Yet-Another-Crazy-Ass-Racing-Style-King-of-the-Hill",
@@ -1863,7 +1892,8 @@
       "excerpt": "Cars have to chase a moving trailer and park on it",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Clever-Improvisation-How-to-Keep-Your-Car-Going-on-Just-Three-Wheels": {
       "id": "c77-Clever-Improvisation-How-to-Keep-Your-Car-Going-on-Just-Three-Wheels",
@@ -1882,7 +1912,9 @@
       "craft": 1,
       "craft_news": 1,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Which-Folding-Bicycle-Design-has-the-Best-UX": {
       "id": "c77-Which-Folding-Bicycle-Design-has-the-Best-UX",
@@ -1898,7 +1930,8 @@
       "excerpt": "In addition to the well-known Brompton, there's been a bunch of innovation happening in the folding bicycle space. These have varying degrees of folding difficulty. Architect Il Hoon Roh's Mikalon design asks a lot of the user: Analog Machine Works' Tetra seems a bit easier: This",
       "added": "2026-11-04",
       "used": false,
-      "removed": true
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Genesis-New-Luxury-Electric-SUV-has-No-B-Pillar-No-Start-Button-Radiant-Floor-Heating": {
       "id": "c77-Genesis-New-Luxury-Electric-SUV-has-No-B-Pillar-No-Start-Button-Radiant-Floor-Heating",
@@ -1917,7 +1950,9 @@
       "craft": 1,
       "craft_news": 3,
       "craft_ok": false,
-      "design_tag": "人因工程"
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-An-Historical-Industrial-Design-Beef-Raymond-Loewy-vs-Virgil-Exner": {
       "id": "c77-An-Historical-Industrial-Design-Beef-Raymond-Loewy-vs-Virgil-Exner",
@@ -1936,7 +1971,9 @@
       "craft": 4,
       "craft_news": 2,
       "craft_ok": true,
-      "design_tag": "設計師專訪"
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-The-Summertime-Temperature-Differences-of-a-Black-Car-vs-a-White-Car": {
       "id": "c77-The-Summertime-Temperature-Differences-of-a-Black-Car-vs-a-White-Car",
@@ -1955,7 +1992,9 @@
       "craft": 2,
       "craft_news": 4,
       "craft_ok": false,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "cdtv-chinas-automotive-industry-being-cheaper-is-not-the-same-as-being-better": {
       "id": "cdtv-chinas-automotive-industry-being-cheaper-is-not-the-same-as-being-better",
@@ -2934,7 +2973,9 @@
       "craft": 2,
       "craft_news": 2,
       "craft_ok": false,
-      "design_tag": "設計師專訪"
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Xiaomis-Shocking-45000-Luxury-Hybrid-SUV": {
       "id": "c77-Xiaomis-Shocking-45000-Luxury-Hybrid-SUV",
@@ -2953,7 +2994,9 @@
       "craft": 1,
       "craft_news": 2,
       "craft_ok": false,
-      "design_tag": "設計師專訪"
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Londons-Olympics-needs-a-torch-design-quickly": {
       "id": "c77-Londons-Olympics-needs-a-torch-design-quickly",
@@ -2972,7 +3015,9 @@
       "craft": 2,
       "craft_news": 1,
       "craft_ok": false,
-      "design_tag": "設計師專訪"
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mf-1669102": {
       "id": "mf-1669102",
@@ -4414,7 +4459,11 @@
       "excerpt": "フォードの第一世代のV2Hシステム（F-150 Lightning等に採用）では、高価な壁掛けインバーター（Home Integration System）と充電器（Charge Station Pro）の双方が必要であ […]",
       "added": "2026-11-05",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mft-1665305": {
       "id": "mft-1665305",
@@ -4430,7 +4479,10 @@
       "excerpt": "Tulaが提供するDMDとは、モーター駆動時において、最適な運転条件下で戦略的に「トルクパルス（torque pulses）」を印加する純ソフトウェア技術。モーターやインバーターの損失低減を図るのが狙いだ。Tulaにとっ […]",
       "added": "2026-11-05",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft_ok": false,
+      "craft": 0,
+      "skipped_reason": "body_too_short"
     },
     "mft-1664180": {
       "id": "mft-1664180",
@@ -4446,7 +4498,11 @@
       "excerpt": "両社が目指すのは、車両の電子制御を機能ごとの分散ECUから「ゾーンコントローラー（Zonal Controller）」へと統合するゾーンE/Eアーキテクチャ。S32K5 MCUが各ゾーンコントローラーの中核を担い、特定エ […]",
       "added": "2026-11-05",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mft-1660077": {
       "id": "mft-1660077",
@@ -4462,7 +4518,10 @@
       "excerpt": "「エンジンのホンダ」の魂をディーゼルでも ディーゼルのダウンサイジングという世界の技術トレンドのなかでホンダが出した意欲作が、この1.6 i-DTECだ。この1.6リッターディーゼルはアルミのオープンデッキ構造がポイント […]",
       "added": "2026-11-05",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft_ok": false,
+      "craft": 0,
+      "skipped_reason": "body_too_short"
     },
     "mft-1662935": {
       "id": "mft-1662935",
@@ -4478,7 +4537,11 @@
       "excerpt": "MOBIUSは、従来のバッチ式（回分式）製造ラインとは異なり、同社が「世界初」とする硫化物系固体電解質の「連続製造プロセス（continuous manufacturing process）」を採用したパイロット製造ライ […]",
       "added": "2026-11-05",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "ad-bmw-m3-tribute-to-zanardi-borromeodesilvas-design-blends-pineapple-and-alcantara": {
       "id": "ad-bmw-m3-tribute-to-zanardi-borromeodesilvas-design-blends-pineapple-and-alcantara",
@@ -4493,7 +4556,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/DI26_000476152.jpg?x11123",
       "excerpt": "A livery that tells the story of a person, and a cabin that revisits a legend. The BMW M3 “Tribute to Alex Zanardi” is a one-off created by BMW Italia on the basis of the current M3. It arrives in the year the model turns 40 and in which the champion from Bologna, who died on 1 May, would have turned 60. The styling concept is by design studio BorromeoDeSilva, which approached the project as a visual narrative dedicated to Zanardi and the values he embodied. The starting point is the BMW M colours. The studio reinterprets them in a contemporary key, taking as its reference the liveries worn by",
       "added": "2026-11-06",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "ad-citroen-2cv-concept-heritage-e-desiderio": {
       "id": "ad-citroen-2cv-concept-heritage-e-desiderio",
@@ -4525,7 +4592,10 @@
       "added": "2026-11-06",
       "used": false,
       "craft_ok": false,
-      "skipped_reason": "not_design_craft"
+      "skipped_reason": "not_design_craft",
+      "craft": 10,
+      "craft_news": 0,
+      "design_tag": "造型手法"
     },
     "ad-jeep-design-cambiare-senza-tradire": {
       "id": "ad-jeep-design-cambiare-senza-tradire",
@@ -4542,7 +4612,10 @@
       "added": "2026-11-06",
       "used": false,
       "craft_ok": false,
-      "skipped_reason": "not_design_craft"
+      "skipped_reason": "not_design_craft",
+      "craft": 5,
+      "craft_news": 0,
+      "design_tag": "設計師專訪"
     },
     "ad-faw-trucks-tl-x-inside-out": {
       "id": "ad-faw-trucks-tl-x-inside-out",
@@ -4587,7 +4660,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/32NXzMbeMQR9kHSftmnnph-1920-80.jpg",
       "excerpt": "Few objects encapsulate the glory and hubris of human creation as well as Concorde, the supersonic airliner developed jointly by Britain and France, which was in service from 1976 to 2003. The culmination of decades of research and a joint development programme that ran throughout the 1960s, Concorde was a stunning technical achievement but also a commercial disaster; it took decades for the aircraft to break even and just 20 were built against projected orders of over 100. Concorde 002 (G-BSST), the first British-built prototype, is unveiled to British Aircraft Corporation staff at Filton, Br",
       "added": "2026-11-06",
-      "used": false
+      "used": false,
+      "craft": 5,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "設計故事"
     },
     "cdn-2763358": {
       "id": "cdn-2763358",
@@ -4633,7 +4710,11 @@
       "excerpt": "日本の美意識と先進性、審美性の融合。3つの受賞理由でデザインが評価された 日産自動車は11月4日、特定非営利活動法人日本自動車殿堂（JAHFA）が主催する「2026-2027 日本自動車殿堂カーオブザイヤー」で、日産リー […]",
       "added": "2026-11-06",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 2,
+      "craft_news": 9,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "mft-1661512": {
       "id": "mft-1661512",
@@ -4649,7 +4730,11 @@
       "excerpt": "2025年のコンセプトカーが走り出した！ 次世代BEVの技術検証車に試乗 スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。この […]",
       "added": "2026-11-06",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 6,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "空力與工程"
     },
     "mft-1661377": {
       "id": "mft-1661377",
@@ -4667,7 +4752,10 @@
       "used": false,
       "language": "ja",
       "craft_ok": false,
-      "skipped_reason": "not_design_craft"
+      "skipped_reason": "not_design_craft",
+      "craft": 1,
+      "craft_news": 0,
+      "design_tag": "設計故事"
     },
     "mft-1659712": {
       "id": "mft-1659712",
@@ -4685,7 +4773,10 @@
       "used": false,
       "language": "ja",
       "craft_ok": false,
-      "skipped_reason": "not_design_craft"
+      "skipped_reason": "not_design_craft",
+      "craft": 1,
+      "craft_news": 0,
+      "design_tag": "空力與工程"
     },
     "mft-1659765": {
       "id": "mft-1659765",
@@ -4703,7 +4794,10 @@
       "used": false,
       "language": "ja",
       "craft_ok": false,
-      "skipped_reason": "not_design_craft"
+      "skipped_reason": "not_design_craft",
+      "craft": 0,
+      "craft_news": 0,
+      "design_tag": ""
     },
     "od-281-s1": {
       "id": "od-281-s1",
@@ -4765,7 +4859,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/qVdLhFNvh7JXBfAQeUaJJk-1920-80.jpg",
       "excerpt": "By the summer of 1970, the world was in flux. Paul McCartney had walked out on the Beatles in April; the Woodstock documentary was in cinemas, cementing the summer of ’69 as pure spectacle; and the World Cup was beaming out of Mexico, the first tournament broadcast in colour. That same energy reached motor racing at precisely four o’clock on the afternoon of Saturday 13 June, when a psychedelic Porsche 917, shaped like a spaceship and hand-painted days earlier, rolled onto the start line of the 24 Hours of Le Mans. The 917 on the track in its heyday (Image credit: Porsche) The car was chassis",
       "added": "2026-11-07",
-      "used": false
+      "used": false,
+      "craft": 4,
+      "craft_news": 1,
+      "craft_ok": true,
+      "design_tag": "設計故事"
     },
     "cdn-2763951": {
       "id": "cdn-2763951",
@@ -4795,7 +4893,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/HxBdzGN7VuZ99GkFDUH3EU-1920-80.jpg",
       "excerpt": "‘The problem with normal fixed-wing aircraft is that they need a long runway to get into the air. And it’s very hard to place that runway anywhere near where people want to go,’ says Diana Siegel, vice president of commercial programmes at Electra. That’s a Virginia-based company, established in 2019, that reckons it has a solution: it has revisited a technology first proposed in the 1950s to create an aircraft with what it calls ‘Ultra Short’ capabilities, which means it can take off or land within around 60 metres. That opens up many more places where it might operate from, with minimal infr",
       "added": "2026-11-08",
-      "used": false
+      "used": false,
+      "craft": 4,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "wp-cupra-raval-ev-jorge-diez-interview": {
       "id": "wp-cupra-raval-ev-jorge-diez-interview",
@@ -4826,7 +4928,11 @@
       "excerpt": "熱効率50％への挑戦。水平対向エンジンならではの難しさ スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。この場では自社開発BE […]",
       "added": "2026-11-08",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 2,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "wp-lepas-aura-concept-car": {
       "id": "wp-lepas-aura-concept-car",
@@ -4841,7 +4947,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/xCUQwagu7uakRzxkfbRPyX-1920-80.jpg",
       "excerpt": "A leopard commands attention through stillness. Its presence lies in its poise, controlled movements and the suggestion of power. This is what we’re told is the inspiration behind new Chinese brand Lepas , which has drawn on all these qualities for the Aura, its very first concept car. The Aura is designed to translate the animal’s muscular tension into a design that shapes and previews the company’s future range. Lepas Aura Concept Car (Image credit: Lepas) Presented at Global Elegance Night during the inaugural Lepas Global Elegant Lifestyle Week in Wuhu, China, Aura develops the company’s ‘",
       "added": "2026-11-09",
-      "used": false
+      "used": false,
+      "craft": 12,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "wp-gta6-real-world-cars": {
       "id": "wp-gta6-real-world-cars",
@@ -4856,7 +4966,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/hNHRnZKBFaQNdpcjzqXdmk-1920-80.jpg",
       "excerpt": "In Martin Amis’ satirical paean to 80s excess, Money , his antihero John Self drives a large, self-regarding, and overbearing purple car. Its name? The Fiasco, ‘a vintage-style coupe with oodles of dash and heft and twang.’ Along the way, Self encounters various other car brands – Farragos, Tomahawks, Boomerangs and Autocrats. The opening image, as rendered in game (Image credit: Rockstar Games) They’re exactly the kind of names that would tickle the creatives at Rockstar Games, who have long populated their Grand Theft Auto series with a variety of outlandish – but not entirely improbably nam",
       "added": "2026-11-09",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "c77-Industrial-Design-Case-Study-Pentagram-Designs-a-New-Type-of-Camera": {
       "id": "c77-Industrial-Design-Case-Study-Pentagram-Designs-a-New-Type-of-Camera",
@@ -4871,7 +4985,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1855390_lead_400_145763_.jpg",
       "excerpt": "Pentagram partner and industrial designer Jon Marshall recently headed up a demanding project: Design a form for an entirely new type of camera. Marshall and his team started fresh, studying the new hyperspectral technology pioneered by client Living Optics. Living Optics Hyperspectral Camera Jon Marshall and team have designed",
       "added": "2026-11-09",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mft-1674259": {
       "id": "mft-1674259",
@@ -4887,7 +5007,11 @@
       "excerpt": "センサー構成は現行アイサイトXと同じ。ソフトウェアで高度運転支援を進化させる スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。 […]",
       "added": "2026-11-09",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 1,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "mft-1674229": {
       "id": "mft-1674229",
@@ -4903,7 +5027,11 @@
       "excerpt": "SGPの次へ。次世代プラットフォームは100kg軽量化を目指す スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。この場では自社 […]",
       "added": "2026-11-09",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "mft-1674532": {
       "id": "mft-1674532",
@@ -4919,7 +5047,11 @@
       "excerpt": "従来のガソリン内燃機関パワートレーンでは長年突破が困難とされていた「500km/hの壁」がついに実現した。BEVの高電圧システムとモーター技術によって初めて量産ベース車で突破した格好で「U9 Xtreme」では、時速50 […]",
       "added": "2026-11-10",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 1,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "空力與工程"
     },
     "mft-1674454": {
       "id": "mft-1674454",
@@ -4935,7 +5067,11 @@
       "excerpt": "車両制御とアイサイトを初めて同時開発。スバルが制御統合ECUをつくる理由 スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。この […]",
       "added": "2026-11-10",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 2,
+      "craft_news": 3,
+      "craft_ok": false,
+      "design_tag": "設計師專訪"
     },
     "ad-lepas-aura-feline-elegance": {
       "id": "ad-lepas-aura-feline-elegance",
@@ -4950,7 +5086,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/Lepas-Aura-2.jpg?x11123",
       "excerpt": "Available for just a few months in selected European markets, including Italy, Lepas has finally revealed its identity. It did so with the Aura, a concept car we saw for the first time in Wuhu. The vehicle, which previews a shooting brake, was presented by Iván Dulanović, Chief Designer at the Chery Group brand. He explained how it serves as a manifesto for the brand’s vision and offers a preview of its future models. The starting point is the “natural energy design” philosophy. “Nature has been evolving for eons and has had all the time it needs to perfect itself, refining every shape and eve",
       "added": "2026-11-11",
-      "used": false
+      "used": false,
+      "craft": 15,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "wp-yangwang-altior-and-u9-xtreme-launch-byd-abu-dhabi": {
       "id": "wp-yangwang-altior-and-u9-xtreme-launch-byd-abu-dhabi",
@@ -4965,7 +5105,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/Ktx2cjj4pKrNirsdMK2FzH-1920-80.jpg",
       "excerpt": "BYD assembled the world’s media in Abu Dhabi to make a one-stop-shop play at capturing every facet of the luxury automotive experience – speed, ruggedness and sybaritic splendour. Hoping to knock Range Rover, Rolls Royce and Bugatti down in one fell swoop, BYD – and sub-brands Denza and Yangwang – debuted a new competitor in the superluxury sector, claimed a world speed record and demonstrated its off-road supremacy in a territory that really knows its 4x4s. Not so much a rumble in the jungle, but an upset in the desert, was spread thinly across a four-day event, which, it transpired, was abou",
       "added": "2026-11-11",
-      "used": false
+      "used": false,
+      "craft": 10,
+      "craft_news": 3,
+      "craft_ok": true,
+      "design_tag": "設計故事"
     },
     "wp-priestmangoode-guan-private-jet-concept": {
       "id": "wp-priestmangoode-guan-private-jet-concept",
@@ -4980,7 +5124,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/bDcjv3oCAdmUQeXzfyi2qg-1920-80.jpg",
       "excerpt": "Chinese ultra-luxury is having a moment. Mindful of the buying power, cultural sensitivities and tastes of a new generation of wealthy Chinese family and elite corporate buyers, London-based design studio PriestmanGoode has created a private jet concept to explore new facets of aviation design. Ways of Seeing / 观 Guān is the name of this new cabin concept, one that has grown organically out of local research and needs, instead of just being ‘a generic template with local dressing applied’. Shown here in renders based on the Boeing 737’s narrow-bodied long-range jet platform, the studio reckons",
       "added": "2026-11-11",
-      "used": false
+      "used": false,
+      "craft": 7,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "wp-a-stylish-low-slung-concept-sports-car-the-polestar-formula-2030-is-a-mobile-manifesto": {
       "id": "wp-a-stylish-low-slung-concept-sports-car-the-polestar-formula-2030-is-a-mobile-manifesto",
@@ -4995,7 +5143,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/rKjxyPcBJ7QeNLYdfvicg9-1920-80.jpg",
       "excerpt": "Polestar’s new show car, the Formula 2030 concept, isn’t just a taste of stylistic things to come from the Sweden-based brand, but a wheeled manifesto for the next generation of Polestar design. Back at the start of 2025, former Audi exterior designer Philipp Römers took the reigns as Head of Polestar Design, following on from Maximilian Missoni . Polestar Formula 2030 concept (Image credit: Polestar) ‘I had spent some time thinking about my plans for Polestar, a strategy,’ Römers tells us, explaining how the Polestar 4 SUV model was his first priority. ‘The work on the concept started back in",
       "added": "2026-11-11",
-      "used": false
+      "used": false,
+      "craft": 6,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "設計故事"
     },
     "cdn-2765219": {
       "id": "cdn-2765219",
@@ -5040,7 +5192,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1856533_lead_400_145866_.jpg",
       "excerpt": "\"I was out for dinner with my mom, and she was struggling to read the menu in the dark,\" says Canadian industrial designer Andrew Ferrier, of MK-11 Studio. She pulled out her phone to use the flashlight feature, as many of us have had to do; Ferrier then observed another",
       "added": "2026-11-11",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mf-1675547": {
       "id": "mf-1675547",
@@ -5056,7 +5214,11 @@
       "excerpt": "足さずに削る。すっきりした線と面、バランスの良いプロポーションで構成した新世代モト・グッツィのスタイル モト・グッツィのザ・トリップは、ブランドの新しい世代の最初の1台となる500ccクラスのロードスターだ。デザインには […]",
       "added": "2026-11-11",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 4,
+      "craft_news": 1,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "ad-polestar-formula-2030-a-glimpse-into-the-future": {
       "id": "ad-polestar-formula-2030-a-glimpse-into-the-future",
@@ -5071,7 +5233,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/polestar-formula-2030_10.jpg?x11123",
       "excerpt": "At 4,680 mm long, 2,021 mm wide and just 1,350 mm tall, lower even than the Polestar 5 Grand Tourer, the Formula 2030 is the first show car created under Head of Design Philipp Römers and gives physical form to the Swedish brand’s strategy of the same name. “A bold evolution of our already established design DNA,” is how Römers describes it. Several elements will reach the next Polestar 2, due in 2027, and the Polestar 7. The profile reinterprets the classic cab-rearward layout: long bonnet, short overhangs, 22-inch wheels and muscular rear haunches. Seen from above, the “Coke bottle” silhouet",
       "added": "2026-11-12",
-      "used": false
+      "used": false,
+      "craft": 7,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "設計師專訪"
     },
     "cdn-2766055": {
       "id": "cdn-2766055",
@@ -5101,7 +5267,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1856185_lead_400_145838_.png",
       "excerpt": "Nine standout designs, from a closed-loop snail farm to an eye-gaze wheelchair retrofit, all built in Autodesk Fusion",
       "added": "2026-11-12",
-      "used": false
+      "used": false,
+      "craft": 8,
+      "craft_news": 5,
+      "craft_ok": true,
+      "design_tag": "造型手法",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mf-1677216": {
       "id": "mf-1677216",
@@ -5117,7 +5289,11 @@
       "excerpt": "アウディ、ポルシェ、ジャガー・ランドローバーを経て、インテリア担当からデザイン部門全体の責任者へ フォルクスワーゲン商用車（VWCV）のデザイン部門を、マルティン・ポハンカ氏が率いることになった。ポハンカ氏はプフォルツハ […]",
       "added": "2026-11-12",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 3,
+      "craft_news": 5,
+      "craft_ok": false,
+      "design_tag": "設計師專訪"
     },
     "mft-1676182": {
       "id": "mft-1676182",
@@ -5133,7 +5309,11 @@
       "excerpt": "一般的に、電気自動車のバッテリーパック内部には、数百個におよぶセルの電圧・温度を監視するため、各セルモジュールから中央BMSへ伸びる膨大な数の信号線（低圧ワイヤーハーネス）とコネクターが張り巡らされている。この専用通信配 […]",
       "added": "2026-11-12",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "c77-Sony-Brings-Back-1979-Wired-Walkman-Headphones-Design": {
       "id": "c77-Sony-Brings-Back-1979-Wired-Walkman-Headphones-Design",
@@ -5148,7 +5328,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1856616_lead_400_145875_.jpeg",
       "excerpt": "In 2016, Apple released the first AirPods. This seemed to be the futuristic pinnacle of headphone evolution. Surprisingly, in the subsequent ten years, things have started sliding the other way. A subset of consumers don't like having to deal with an additional thing to charge. Small",
       "added": "2026-11-13",
-      "used": false
+      "used": false,
+      "craft": 2,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mf-1677702": {
       "id": "mf-1677702",
@@ -5164,7 +5350,11 @@
       "excerpt": "ボルボのパフォーマンス部門から独立したEVブランド。新デザイン責任者のもとで生まれた最初のショーカー ポールスター（Polestar）の起源は、1996年からボルボとともにモータースポーツに取り組んできたスウェーデンのチ […]",
       "added": "2026-11-13",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 4,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "mft-1677427": {
       "id": "mft-1677427",
@@ -5180,7 +5370,11 @@
       "excerpt": "デジタルと実車を分業しない。スバルが導入した「一気通貫」の開発手法 スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。この場では […]",
       "added": "2026-11-13",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 3,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "空力與工程"
     },
     "mft-1676652": {
       "id": "mft-1676652",
@@ -5196,7 +5390,11 @@
       "excerpt": "従来のインバーターで用いられる「ハードスイッチング」は、半導体素子に電圧と電流が同時にかかった状態で高速ON/OFFを行うため、スイッチング損失（熱）が大きく、急峻な電圧変動（dV/dt）によってモーター端子に有害なサー […]",
       "added": "2026-11-13",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 1,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "空力與工程"
     },
     "mft-1677245": {
       "id": "mft-1677245",
@@ -5212,7 +5410,11 @@
       "excerpt": "イベントでは、次世代パワートレーン・バッテリー、自動運転、ソフトウェア定義車両（SDV）、AI・ロボティクスに関する最新の技術進捗が示された。 注目は新型角形リチウムイオン電池。電極端子を水平方向に配置する設計を採用する […]",
       "added": "2026-11-13",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mft-1677356": {
       "id": "mft-1677356",
@@ -5228,7 +5430,11 @@
       "excerpt": "次世代BEVのパワーソースは小型・軽量化と高密度化を追求 スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。この場では自社開発B […]",
       "added": "2026-11-13",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 2,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "ad-meet-the-designer-laurens-van-den-acker-creativita-e-precisione": {
       "id": "ad-meet-the-designer-laurens-van-den-acker-creativita-e-precisione",
@@ -5245,7 +5451,10 @@
       "added": "2026-11-14",
       "used": false,
       "craft_ok": false,
-      "skipped_reason": "not_design_craft"
+      "skipped_reason": "not_design_craft",
+      "craft": 3,
+      "craft_news": 0,
+      "design_tag": "設計師專訪"
     },
     "ad-paul-bracq-joins-the-automotive-hall-of-fame": {
       "id": "ad-paul-bracq-joins-the-automotive-hall-of-fame",
@@ -5260,7 +5469,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/mercedes-280-sl-1968.jpg?x11123",
       "excerpt": "Paul Bracq has been named to the Automotive Hall of Fame. The French designer, born in Bordeaux in 1933, is one of five members of the Class of 2027 announced on November 12 in Berlin, at the Automobilwoche Kongress, alongside Sir Ron Dennis, Rodney O’Neal, John Fitch and Les Kelley. The induction ceremony will take place in Detroit on September 23, 2027. In its citation, the American institution credits him with helping to shape the visual identity of some of Europe’s best-known brands, pointing to the Mercedes-Benz W 113 “Pagoda” SL and the BMW Turbo concept. Two milestones in a career that,",
       "added": "2026-11-14",
-      "used": false
+      "used": false,
+      "craft": 4,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "設計師專訪"
     },
     "dz-polestar-formula-2030-concept-car": {
       "id": "dz-polestar-formula-2030-concept-car",
@@ -5275,7 +5488,11 @@
       "image": "https://static-2026.dezeen.com/uploads/2026/11/polestar-formula-2030-concept-car-sq_dezeen_2364_col_1-1024x1024.jpg",
       "excerpt": "Swedish electric-vehicle brand Polestar has unveiled the Formula 2030 concept car featuring interchangeable, customisable dashboard buttons. The first Polestar concept created under the direction of head of design Philipp Römers, the Formula 2030 is intended to herald the design direction of the company's production cars in the coming years. Formula 2030 was created under the direction of head of design Philipp Römers It takes the form of a low-slung sports car with proportions that Römers said \"scream performance\". With signature \"Dual Blade\" headlights, the front of the car previews the face",
       "added": "2026-11-14",
-      "used": false
+      "used": false,
+      "craft": 4,
+      "craft_news": 2,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "wp-theon-design-classic-air-cooled-porsche-911-restomods": {
       "id": "wp-theon-design-classic-air-cooled-porsche-911-restomods",
@@ -5290,7 +5507,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/cjuJaURZ8bBfy5WXCc8Q73-1920-80.jpg",
       "excerpt": "It’s ten years since Theon Design set up its workshop to rejuvenate and transform the classic air-cooled Porsche 911. Over the past decade, the Oxfordshire-based outfit has built a series of bespoke customer cars, taking the iconic 964 series 911 as the base for each uniquely personalised car. Theon Design Coupe (Image credit: Theon Design) Founded by designer Adam Hawley and Lucinda Argy, the business brought together a host of experience across luxury automotive design, with each and every build based on a precise customer specification. Models like the GBR002 , which started life as a 1992",
       "added": "2026-11-14",
-      "used": false
+      "used": false,
+      "craft": 6,
+      "craft_news": 1,
+      "craft_ok": true,
+      "design_tag": "設計故事"
     },
     "cdn-2766802": {
       "id": "cdn-2766802",
@@ -5320,7 +5541,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1856776_lead_400_145885_.png",
       "excerpt": "This week Polestar unveiled their new concept car, the Formula 2030. It's their first concept under new-ish design chief Philipp Römers, who took over last year; Römers calls the 2030 \"a bold evolution of our already well-established design DNA\" rather than an entirely new design direction.",
       "added": "2026-11-14",
-      "used": false
+      "used": false,
+      "craft": 2,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mf-1673080": {
       "id": "mf-1673080",
@@ -5336,7 +5563,11 @@
       "excerpt": "創業120周年を前に、ランチアのデザインの遺産を歴代の名車と現役デザイナーの仕事で見せる ステランティス傘下のランチアは11月4日、イタリア・トリノのヘリテージ・ハブで「Lancia Design Days」を開幕。会期 […]",
       "added": "2026-11-14",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "草圖與流程"
     },
     "mft-1678107": {
       "id": "mft-1678107",
@@ -5352,7 +5583,11 @@
       "excerpt": "家庭用や充電スタンドの交流（AC）を直流（DC）に変換して駆動用バッテリーへ充電するOBCは、従来「PFC（力率改善回路）段」と「DC/DCコンバーター段」の2つのステージ（2段構成）で構成されるのが一般的である。このふ […]",
       "added": "2026-11-14",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "wp-the-sanrivatti-one-is-a-hypercar-built-for-one-complete-with-a-daring-driving-position": {
       "id": "wp-the-sanrivatti-one-is-a-hypercar-built-for-one-complete-with-a-daring-driving-position",
@@ -5382,7 +5617,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/DSC7908.jpg?x11123",
       "excerpt": "Can the third generation of the electric car that ushered in a new era be considered something of a small revolution? Yes and no. No, because the new Nissan Leaf remains faithful to its mission as an everyday electric car, while keeping pace with changing times and tastes, particularly those of European customers. Its transformation does not take it all the way into SUV territory, stopping one step short with a compact crossover silhouette. Yes, because it introduces greater versatility, a more dynamic appearance and an even stronger emphasis on practicality. Overall length has been reduced, w",
       "added": "2026-11-17",
-      "used": false
+      "used": false,
+      "craft": 2,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "wp-the-reo-trucks-runabout-is-a-non-nonsense-truck-for-an-over-complicated-world": {
       "id": "wp-the-reo-trucks-runabout-is-a-non-nonsense-truck-for-an-over-complicated-world",
@@ -5397,7 +5636,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/YmLRfeCE9jYkvgdYo3fSoQ-1920-80.jpg",
       "excerpt": "The American truck sits at the fraught intersection of personal identity and geopolitics. Americans buy hundreds of thousands of pick-up trucks every year – Ford’s F-Series trucks were by some margin the best-selling vehicles in the US in 2025, followed by the Chevrolet Silverado. American born and American made have become defining qualities for finding favour with buyers, as does a certain macho physicality that, regardless of your politics, just wasn’t present in the late, unlamented Cybertruck. T4X Pick-up from REO Trucks (Image credit: REO Trucks) The new REO Runabout wants to get in on t",
       "added": "2026-11-17",
-      "used": false
+      "used": false,
+      "craft": 6,
+      "craft_news": 3,
+      "craft_ok": true,
+      "design_tag": "設計故事"
     },
     "mft-1680292": {
       "id": "mft-1680292",
@@ -5413,7 +5656,11 @@
       "excerpt": "商用トラックを30分程度で急速充電するには、数百kW級の「DC急速充電スタンド」を事業所（デポ）に設置する必要がある。しかし、メガワット級・数百kW級の高出力DC充電器は、充電器本体の設備費が極めて高価であり、設置工事や […]",
       "added": "2026-11-17",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "ad-gwm-h7-personality-and-balance": {
       "id": "ad-gwm-h7-personality-and-balance",
@@ -5428,7 +5675,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/H2V7127.jpg?x11123",
       "excerpt": "Squared-off lines, vertical surfaces, wheel arches and side protection. The GWM H7, presented at the GWM Tech Day in Milan, takes the route of the pure, uncompromising SUV, full of character and far removed from the soft shapes of urban crossovers. Its proportions say a lot about the model: 4.68 metres long, 1.95 wide and 1.84 tall on a 2.74-metre wheelbase, with 210 mm of ground clearance. The tailgate is side-hinged, and the spare wheel (in some European markets) has made way for an external box with an integrated backpack, watertight against car washes and driving rain. LED headlights, roof",
       "added": "2026-11-18",
-      "used": false
+      "used": false,
+      "craft": 7,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "cdtv-polestar-formula-2030-concept-a-bold-new-design-direction-that-puts-the-driver-back-in-control": {
       "id": "cdtv-polestar-formula-2030-concept-a-bold-new-design-direction-that-puts-the-driver-back-in-control",
@@ -5444,7 +5695,11 @@
       "excerpt": "Polestar’s Formula 2030 concept marks an important evolution in the Swedish performance brand’s design philosophy.... The post Polestar Formula 2030 Concept: A Bold New Design Direction That Puts the Driver Back in Control appeared first on Car Design TV .",
       "added": "2026-11-18",
       "used": false,
-      "skipped_reason": "fetch_failed"
+      "skipped_reason": "fetch_failed",
+      "craft": 32,
+      "craft_news": 2,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "wp-the-aston-martin-dreadnought-goes-from-video-game-sidekick-to-competitive-dune-basher": {
       "id": "wp-the-aston-martin-dreadnought-goes-from-video-game-sidekick-to-competitive-dune-basher",
@@ -5459,7 +5714,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/E4kWyiX7vjGNpo6nMjKFP7-1920-80.jpg",
       "excerpt": "When Aston Martin announced the Dreadnought concept back in July , the bottom line was that this angular brutish machine was only going to exist in the virtual world; the unforgiving landscape of Call of Duty: Modern Warfare 4 , no less. Now, however, Aston Martin has announced that the Dreadnought will be manifested in the real world, and in a competitive environment at that. The original Aston Martin Dreadnought concept (Image credit: Aston Martin) For the very first time, Aston Martin Racing will be tackling the Dakar rally, one of the world’s most gruelling off-road endurance races. The co",
       "added": "2026-11-18",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "cdn-2769540": {
       "id": "cdn-2769540",
@@ -5535,7 +5794,11 @@
       "excerpt": "明快な形と親しみやすい表情、そして意外性のあるディテール。全長4053mmの小型BEVが示すVWデザインの新しい方向 フォルクスワーゲンのID.ポロが、ドイツの自動車誌『auto motor und sport』の読者投 […]",
       "added": "2026-11-18",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 4,
+      "craft_news": 8,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "mft-1681333": {
       "id": "mft-1681333",
@@ -5551,7 +5814,11 @@
       "excerpt": "高輝度LEDやマトリクスLED、レーザーなどの高度なヘッドランプ用電源回路（DC-DCコンバーター）は、従来のシリコン（Si）パワー半導体を使用する場合、スイッチング周波数を高くできず、コイル（インダクタ）や平滑コンデン […]",
       "added": "2026-11-18",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "cdn-2770522": {
       "id": "cdn-2770522",
@@ -5582,7 +5849,11 @@
       "excerpt": "By Cor Steenstra I’m looking for 10–20 people in the Netherlands and the United States... The post Is your business idea worth more time and money? Join the Foresee Venture Intelligence pilot appeared first on Car Design TV .",
       "added": "2026-11-20",
       "used": false,
-      "skipped_reason": "fetch_failed"
+      "skipped_reason": "fetch_failed",
+      "craft": 0,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "cdn-2771080": {
       "id": "cdn-2771080",
@@ -5627,7 +5898,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/2WmwJq7MNNgsbaKs8GU484-1920-80.jpg",
       "excerpt": "This is the first look at Volkswagen’s new ID. Polo GTI Clubsport Concept, a track-focused variant of the new ID.Polo compact city car. Awash with enhancements to bodywork, suspension and powertrain, VW reckons this pocket-sized performance car will have a top speed of 150mph (240 km/h) and a power out of 367 PS. Revealed at the Essen Motor Show, the Clubsport Concept is compact but densely packed with go-faster accoutrements. VW ID. Polo GTI Clubsport Concept (Image credit: Volkswagen) These start with the aero kit, which builds on the elegantly simple shape off the new ID.Polo – which in tur",
       "added": "2026-11-21",
-      "used": false
+      "used": false,
+      "craft": 6,
+      "craft_news": 1,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "cdn-2772395": {
       "id": "cdn-2772395",
@@ -5673,7 +5948,11 @@
       "excerpt": "長距離移動を上質に過ごすための「グランドジャーニー」。先進的で上質な室内を、照明の演出とともにつくり込む ホンダが世界初公開した新型アヴァンシアは、新開発のプラットフォームと次世代ハイブリッドシステム「Honda Hyb […]",
       "added": "2026-11-21",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 8,
+      "craft_news": 8,
+      "craft_ok": false,
+      "design_tag": "人因工程"
     },
     "mf-1684435": {
       "id": "mf-1684435",
@@ -5705,7 +5984,11 @@
       "excerpt": "一般的に、自動車安全拘束システム（シートベルトとエアバッグ）は、乗員が直立（アップライト）して前方を向いて座っている姿勢を前提に衝突荷重を受け止めるよう車体側に最適化されている。しかし、BEVのフラットフロア化や自動運転 […]",
       "added": "2026-11-21",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mft-1684343": {
       "id": "mft-1684343",
@@ -5721,7 +6004,11 @@
       "excerpt": "FWDを主体とする安価な大衆車（B/Cセグメント）において、後輪をモーターで駆動する電動4WD（e-4WD）を導入する場合、400V等の高電圧バッテリーや太い高圧配線、重いインバーターが必要となり、車両価格が高騰するのが […]",
       "added": "2026-11-21",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mft-1684432": {
       "id": "mft-1684432",
@@ -5737,7 +6024,11 @@
       "excerpt": "バッテリーパックのアルミ製エンクロージャー（外枠トレイ）を深絞りプレス加工や押出材の溶接で成形する際、材料の割れやシワを防ぐために、四隅のコーナー部分にはどうしても大きめの丸み（R：曲率半径）をつける必要がある。しかし、 […]",
       "added": "2026-11-21",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mft-1685058": {
       "id": "mft-1685058",
@@ -5753,7 +6044,11 @@
       "excerpt": "ドアやトランクの開口部に装着されるウェザーストリップ（ボディシール）は、車体鉄板のフランジにしっかり挟み込んで固定するため、EPDM（エチレンプロピレンジエンゴム）の内部に「金属製の骨格（アルミや鋼板のインサート芯材）」 […]",
       "added": "2026-11-22",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mf-1686075": {
       "id": "mf-1686075",
@@ -5769,7 +6064,11 @@
       "excerpt": "装飾を抑え、細部で見せる。FRGMTの美意識をトルカル初のビスポークコミッションに反映 英国のベントレーモーターズは11月19日、藤原ヒロシ氏がデザインしたトルカルの特別仕様「FRGMTコミッション」を発表した。製作はベ […]",
       "added": "2026-11-23",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "ad-ferrari-296-challenge-stradale-the-style-of-performance": {
       "id": "ad-ferrari-296-challenge-stradale-the-style-of-performance",
@@ -5784,7 +6083,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/Ferrari_20261121_PIC_16_9_006.jpg?x11123",
       "excerpt": "The Ferrari in the current range that is closest to a race car is recognisable even before its 670 cv twin-turbo V6, with no hybrid assistance, is started. The 296 Challenge Stradale was unveiled at Montmeló during the Ferrari Finali Mondiali, alongside the 296 Challenge Evo that will race in the 2027 one-make series. It was developed in close continuity with its track sister, to keep as much of that car’s identity as possible. The Ferrari Design Studio, led by Flavio Manzoni, worked by subtraction. It stripped volumes and surfaces of anything superfluous to reduce the car’s visual mass and ma",
       "added": "2026-11-24",
-      "used": false
+      "used": false,
+      "craft": 5,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "cdn-2773047": {
       "id": "cdn-2773047",
@@ -5814,7 +6117,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857921_lead_400_145987_.jpg",
       "excerpt": "Fang Cheng Bao is a subsidiary of Chinese automaker BYD, something like what GMC is to General Motors. This month they released their flagship Tai 9, a six-seat luxury plug-in hybrid SUV. Its interior features something we've not seen before: A steering wheel that folds out of the way.",
       "added": "2026-11-24",
-      "used": false
+      "used": false,
+      "craft": 2,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-An-Industrial-Designer-with-Synesthesia-Reimagines-the-Clock": {
       "id": "c77-An-Industrial-Designer-with-Synesthesia-Reimagines-the-Clock",
@@ -5829,7 +6138,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1857976_lead_400_145991_.png",
       "excerpt": "This Geometry Clock is a self-directed project by industrial designer Mauricio Romano. Romano has synesthesia, \"a phenomenon that causes sensory crossovers,\" according to the Cleveland Clinic. Here he's put it to good use in reimagining the clock: Time is a human concept. We create it, we follow it, and we",
       "added": "2026-11-24",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mf-1686506": {
       "id": "mf-1686506",
@@ -5845,7 +6160,11 @@
       "excerpt": "ノスタルジーではなく、ポップで生き生きとしたクルマへ。レトロフューチャーを掲げたデザイン ルノー・ジャポンが日本に導入した新型ルノー5（サンク）は、2024年2月のジュネーブ国際モーターショーで初公開されたBEVだ。ルノ […]",
       "added": "2026-11-24",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 5,
+      "craft_news": 3,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "wp-lotus-cars-hq-tour-emira-420-sport-on-the-track": {
       "id": "wp-lotus-cars-hq-tour-emira-420-sport-on-the-track",
@@ -5860,7 +6179,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/PFncBFUYLrbzV8sRVwpVtA-1920-80.jpg",
       "excerpt": "There’s a vibe shift underway at Lotus. A place of perpetual reinvention, you could never accuse Lotus of standing still and letting itself be swept into the mainstream. At the same time, the company is also awash with ambition it can’t always afford. Given the parlous state of today’s auto industry, buffeted by shifting political priorities and fickle consumers, the ability to pivot is perhaps Lotus’ greatest strength. The visitor centre at Lotus in Hethel, Norfolk (Image credit: Lotus Cars) That’s why Wallpaper* is here in Hethel, a guest of the brand at its longstanding UK factory and HQ, e",
       "added": "2026-11-25",
-      "used": false
+      "used": false,
+      "craft": 6,
+      "craft_news": 3,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "dg-the-crit-oscar-diaz": {
       "id": "dg-the-crit-oscar-diaz",
@@ -5875,7 +6198,11 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5fc559512cf09257bd89330d/15ea8fdc-0b13-496e-ac5a-b632c0d14de3/the_crit_redesign.jpg?format=1000w",
       "excerpt": "The Crit , a fortnightly podcast from Disegno , is the show that encourages designers to look back on their career, sharing both their highlights and lowlights. For those new to the show, each episode sees Disegno’s editor-in-chief Oli Stratford invite a guest to Kef Music Gallery to look back on their past projects. Our guest reveals what worked best; what failed; what pushed their career to new heights; what feedback most shaped their practice; and what they feel needs to be redesigned. At the end of each episode, to complete their crit, they’ll be asked to give themselves a grade for their",
       "added": "2026-11-25",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪"
     },
     "cdn-2773743": {
       "id": "cdn-2773743",
@@ -5937,7 +6264,11 @@
       "excerpt": "BEVやPHEVでは、400V/800Vの高電圧トラクションバッテリーから、車載マイコン、照明、アクチュエーター等の12V/48V補機系へ電力を降圧供給するためにDC/DCコンバーターが用いられている。しかし従来の車載D […]",
       "added": "2026-11-25",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "mft-1687371": {
       "id": "mft-1687371",
@@ -5953,7 +6284,11 @@
       "excerpt": "ステアリングホイールと前輪の機械的連結（ステアリングシャフト）を物理的に切り離す「ステアバイワイヤ（SbW）」では、車室側に反力モーター（ハンドホイールアクチュエーター）を置く必要がある。従来のコラムアシスト式EPSを流 […]",
       "added": "2026-11-25",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 1,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "人因工程"
     },
     "ad-hyundai-open-design-lab-design-for-the-common-good": {
       "id": "ad-hyundai-open-design-lab-design-for-the-common-good",
@@ -5968,7 +6303,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/2026112302_HyundaiOpenLab.jpg?x58186",
       "excerpt": "To mark Frankfurt’s designation as World Design Capital 2026, Hyundai opened its design centre to the public through the Open Design Lab, located in the heart of the German city. The initiative transformed the brand’s creative space into a meeting point for designers, students, researchers and visitors. “The idea behind the Open Design Lab is to create a space where we can showcase some of our thinking and ideas, but also receive feedback and learn from people’s reactions,” explains Eduardo Ramirez, Chief Designer at Hyundai Design Europe. “We don’t want to simply present something, but to sha",
       "added": "2026-11-26",
-      "used": false
+      "used": false,
+      "craft": 6,
+      "craft_news": 2,
+      "craft_ok": true,
+      "design_tag": "設計師專訪"
     },
     "cdn-2715972": {
       "id": "cdn-2715972",
@@ -6013,7 +6352,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/11/csa16-new-ignis-image-2-.jpg?x58186",
       "excerpt": "The new Suzuki Ignis goes electric and gets a fresh look. Unveiled online as a world premiere on 25 November, the Japanese city car will reach the European market from summer 2027. In the words of president Toshihiro Suzuki, it is “Suzuki’s first compact electric vehicle for global markets”: a debut the brand entrusts largely to its styling. The project was built around three keywords, “Smart”, “Iconic” and “Cozy”, with the aim of combining elements of the Suzuki family feeling with a more modern, technological image. On the outside, the quest for lightness comes through a flowing shoulder lin",
       "added": "2026-11-27",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "ad-designers-on-the-move-alessandro-dambrosio-lascia-mitsubishi": {
       "id": "ad-designers-on-the-move-alessandro-dambrosio-lascia-mitsubishi",
@@ -6028,7 +6371,11 @@
       "image": null,
       "excerpt": "Alessandro Dambrosio, Executive Design Director at Mitsubishi Motors, concludes by personal choice his tenure with the Japanese marque at the end of 2026, having worked alongside colleagues and top management to define the stylistic vision behind the brand’s global relaunch. Overseeing the design teams, he coordinated the development of production models including the New Triton, X-Force, Destinator, Delica Mini, and the new Pajero, alongside concepts such as the Engelberg, Mi-Tech, XFC, DST, D:X, and Elevance, leading the company to win historic and double national and international design aw",
       "added": "2026-11-27",
-      "used": false
+      "used": false,
+      "craft": 2,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計師專訪"
     },
     "wp-yodezeen-gulfstream-g550-private-jet-interior-design": {
       "id": "wp-yodezeen-gulfstream-g550-private-jet-interior-design",
@@ -6043,7 +6390,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/PiMRa5Gr9QYr3oNz8NDmdS-1920-80.jpg",
       "excerpt": "The interior of this Gulfstream G550 doesn’t exactly reflect a new age of austerity, but it certainly marks a move towards a more refined and less ostentatious approach to private jet interior design. Gulfstream G550 refurbishment by Yodezeen (Image credit: Gabriel Volpi) The project was overseen by architecture and interior design firm Yodezeen , founded in Ukraine with offices in Kyiv, Warsaw, London, Milan, Miami, and Dubai. Set up by Artur Sharf and Artem Zverev, Yodezeen specialises in projects for the hospitality sector, alongside private residences, superyachts and aviation design. Gabr",
       "added": "2026-11-27",
-      "used": false
+      "used": false,
+      "craft": 4,
+      "craft_news": 0,
+      "craft_ok": true,
+      "design_tag": "設計故事"
     },
     "mf-1688924": {
       "id": "mf-1688924",
@@ -6075,7 +6426,11 @@
       "excerpt": "自動運転において注目される「世界モデル（空間と時間の物理変化を予測・生成するAI）」やEnd-to-Endモデルは、膨大な動画像シーケンスを処理するため計算量が極めて大きく、車載SoC（チップ）の演算能力や消費電力、放熱 […]",
       "added": "2026-11-27",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "cbd-volkswagen-commercial-vehicles-names-martin-pohanka-new-head-of-design": {
       "id": "cbd-volkswagen-commercial-vehicles-names-martin-pohanka-new-head-of-design",
@@ -6092,7 +6447,10 @@
       "added": "2026-11-28",
       "used": false,
       "craft_ok": false,
-      "skipped_reason": "not_design_craft"
+      "skipped_reason": "not_design_craft",
+      "craft": 3,
+      "craft_news": 0,
+      "design_tag": "設計師專訪"
     },
     "wp-volkswagen-golf-gti-1976-limited-edition-reveal": {
       "id": "wp-volkswagen-golf-gti-1976-limited-edition-reveal",
@@ -6107,7 +6465,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/BBKGwbAvVhxrAjFdWp3nKC-1920-80.jpg",
       "excerpt": "Following on from the conceptual vision of a future track-focused electric Polo , VW continues a sporting streak with the reveal of the new Golf GTI 1976. This special limited-edition variant of the Golf GTI is essentially the 50th anniversary model, with production restricted to 1,976 units. Volkswagen Golf GTI 1976 Limited Edition (Image credit: Volkswagen) What transforms it from a car with flashy badging and a unique trim job is the addition of a six-speed manual gearbox. In fact, it’ll be the only current GTI supplied with a manual, making it an instant collectable and a fitting 50th birt",
       "added": "2026-11-28",
-      "used": false
+      "used": false,
+      "craft": 2,
+      "craft_news": 3,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "cdn-2776207": {
       "id": "cdn-2776207",
@@ -6168,7 +6530,11 @@
       "excerpt": "SAVらしいプロポーションを強調し、一体感のある力強いフォルムにまとめる BMW X5は1999年、同社初のSAV（スポーツ・アクティビティ・ビークル。BMWによるSUVの呼び方）として登場し、Xシリーズの始まりとなった […]",
       "added": "2026-11-28",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 3,
+      "craft_news": 5,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "mft-1690190": {
       "id": "mft-1690190",
@@ -6184,7 +6550,11 @@
       "excerpt": "これまでの一般的なADAS用ミリ波レーダーは、バンパー内に配置されるセンサーモジュール内部にDSPやマイコン、大容量メモリを抱え込み、センサー側でFFT（高速フーリエ変換）や物体認識を行って「抽出した物体リスト」だけをC […]",
       "added": "2026-11-28",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 1,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "人因工程"
     },
     "cdtv-kia-at-the-2026-los-angeles-auto-show-bold-suv-design-hybrid-efficiency-and-a-growing-electric-identity": {
       "id": "cdtv-kia-at-the-2026-los-angeles-auto-show-bold-suv-design-hybrid-efficiency-and-a-growing-electric-identity",
@@ -6200,7 +6570,11 @@
       "excerpt": "Photography: Chris Jones Kia’s presence at the 2026 Los Angeles Auto Show demonstrated how rapidly the... The post Kia at the 2026 Los Angeles Auto Show: Bold SUV Design, Hybrid Efficiency and a Growing Electric Identity appeared first on Car Design TV .",
       "added": "2026-11-29",
       "used": false,
-      "skipped_reason": "fetch_failed"
+      "skipped_reason": "fetch_failed",
+      "craft": 11,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "cdtv-hyundai-at-the-2026-los-angeles-auto-show-the-all-new-elantra-brings-ambitious-design-back-to-the-compact-sedan": {
       "id": "cdtv-hyundai-at-the-2026-los-angeles-auto-show-the-all-new-elantra-brings-ambitious-design-back-to-the-compact-sedan",
@@ -6216,7 +6590,11 @@
       "excerpt": "Photography: Chris Jones Hyundai’s unveiling of the eighth-generation Elantra was one of the most significant world... The post Hyundai at the 2026 Los Angeles Auto Show: The All-New Elantra Brings Ambitious Design Back to the Compact Sedan appeared first on Car Design TV .",
       "added": "2026-11-29",
       "used": false,
-      "skipped_reason": "fetch_failed"
+      "skipped_reason": "fetch_failed",
+      "craft": 11,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "wp-micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale": {
       "id": "wp-micro-mobility-pioneers-a-rare-collection-of-vintage-microcars-is-up-for-sale",
@@ -6231,7 +6609,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/aZb82Cbw2RPJpyhJPYTxe3-1920-80.jpg",
       "excerpt": "Micro-mobility is having a moment in the modern era , thanks to electrification, congestion and shifting urban priorities. There are countless start-ups in the field, as well as major players like Citroën , Fiat , Toyota , and many more. Teilhol Citadine, c.1975 (Image credit: Collector Cars Auction) France has always been ahead of the game in this field, with fluid licensing laws that let 14-year-olds behind the wheel of certain vehicle classes as well as a burgeoning market for tiny two-stroke-engined cars pitched at the elderly and the temporarily license-less. Car collector Jean-Claude Jol",
       "added": "2026-11-29",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "c77-Audi-Reveals-Shape-Shifting-Skysphere-Concept": {
       "id": "c77-Audi-Reveals-Shape-Shifting-Skysphere-Concept",
@@ -6246,7 +6628,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1205421_lead_400_109692_.jpg",
       "excerpt": "The car changes length, depending on whether you're driving it or going autonomous",
       "added": "2026-11-29",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 3,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mft-1691101": {
       "id": "mft-1691101",
@@ -6262,7 +6650,10 @@
       "excerpt": "一般的に、BEV用バッテリーは走行時の高い出力密度・エネルギー密度を優先して三元系（NMC等）や専用構造セルで設計されることが多く、車両廃車後の定置型蓄電池への転用は、パック解体工数、セルごとの劣化度のばらつき、BMS通 […]",
       "added": "2026-11-29",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft_ok": false,
+      "craft": 0,
+      "skipped_reason": "body_too_short"
     },
     "cbd-tatsuyoshi-ohmiya-wins-world-car-design-student-award": {
       "id": "cbd-tatsuyoshi-ohmiya-wins-world-car-design-student-award",
@@ -6278,7 +6669,11 @@
       "excerpt": "Tatsuyoshi Ohmiya, a fourth-year industrial design student at Kanazawa College of Art and Design, received the World Car Design Student Award on November 3, 2026, at the college’s campus in Ishikawa Prefecture, Japan.",
       "added": "2026-11-30",
       "used": false,
-      "skipped_reason": "fetch_failed"
+      "skipped_reason": "fetch_failed",
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計師專訪"
     },
     "mf-1691632": {
       "id": "mf-1691632",
@@ -6294,7 +6689,11 @@
       "excerpt": "水星の速い公転をモチーフにしたシルエット。デザインの基本は「Lead, don’t follow」 ヒョンデは、11月27日に開幕した広州モーターショー2026で、BEVブランドのアイオニック（IONIQ）が […]",
       "added": "2026-11-30",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 2,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "ad-vtm-2026-design-remains-at-the-heart-of-tomorrows-car": {
       "id": "ad-vtm-2026-design-remains-at-the-heart-of-tomorrows-car",
@@ -6309,7 +6708,11 @@
       "image": null,
       "excerpt": "From left to right: Fabrizio Giugiaro, CEO and Founder GFG Style; Paolo Garella, CEO Manifattura Automobili Torino; Dave Amantea, Chief Creative Officer Pininfarina; Michael Robinson, Design Director Blue Engineering; Paolo D’Errico, Mindustrio (Moderator), Maria Paola Stola, Co-Founder StudioTorino New competitors, ever more advanced technologies, artificial intelligence: the automotive world is facing challenges that are demanding, to say the least. These scenarios raise plenty of questions. What is the role of the designer? How can design once again become a differentiator in an industry th",
       "added": "2026-12-01",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪"
     },
     "dz-byd-tai-9-fangchengbao": {
       "id": "dz-byd-tai-9-fangchengbao",
@@ -6324,7 +6727,11 @@
       "image": "https://static-2026.dezeen.com/uploads/2026/11/b-byd-fang-cheng-bao-tai-9_dezeen_2364_col_1-1024x1024.jpg",
       "excerpt": "Chinese carmaker BYD has launched a hybrid SUV with a collapsible steering wheel that disappears into the dashboard, marking a potential first for the car industry. At the press of a button, the wheel's rim folds in half and back on itself before retracting into a hidden compartment, leaving visible only the central airbag. The whole process takes around 10 seconds, according to BYD. Carmakers, including Hyundai and Tensor , have been showing concepts for folding steering wheels for years. And Ford famously launched a steering wheel that folds upwards to become a table. But car journalists are",
       "added": "2026-12-01",
-      "used": false
+      "used": false,
+      "craft": 0,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "cdtv-buying-time-or-buying-obsolescence-the-dangerous-illusion-of-automotive-protectionism": {
       "id": "cdtv-buying-time-or-buying-obsolescence-the-dangerous-illusion-of-automotive-protectionism",
@@ -6340,7 +6747,11 @@
       "excerpt": "As Europe postpones stricter plug-in hybrid emissions rules until 2030 and the United States continues... The post Buying Time or Buying Obsolescence? The Dangerous Illusion of Automotive Protectionism appeared first on Car Design TV .",
       "added": "2026-12-01",
       "used": false,
-      "skipped_reason": "fetch_failed"
+      "skipped_reason": "fetch_failed",
+      "craft": 6,
+      "craft_news": 4,
+      "craft_ok": true,
+      "design_tag": "造型手法"
     },
     "cdn-2776755": {
       "id": "cdn-2776755",
@@ -6386,7 +6797,11 @@
       "excerpt": "従来の車両制御は、ブレーキ（ESC）、ステアリング（EPS）、電子制御ダンパー（サスペンション）がそれぞれ別個のサプライヤー製ECUで独立制御されており、滑りやすい路面での挙動変化や段差通過時のいなしにおいて、各アクチュ […]",
       "added": "2026-12-01",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "ad-saic-mg-07-a-new-creative-hub": {
       "id": "ad-saic-mg-07-a-new-creative-hub",
@@ -6416,7 +6831,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/12/sabelt-closeup-01.jpg?x58186",
       "excerpt": "There is Italian technology inside the new KTM X-Bow Arrow, the first side-by-side developed by the Austrian brand. X-Bow Arrow turned to Sabelt for its seats and restraint systems, and the company brings more than fifty years of motorsport experience to the project. The Arrow was unveiled in recent days and marks the brand’s entry into the premium off-road segment. It brings know-how from high-performance automotive and racing to side-by-sides, the off-road vehicles with seats placed next to each other. The project brings together leading partners in their fields: KTM Components for its exper",
       "added": "2026-12-02",
-      "used": false
+      "used": false,
+      "craft": 0,
+      "craft_news": 3,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "c77-Industrial-Design-Case-Study-Alessandro-Stabiles-More-Humanist-Exoskeleton": {
       "id": "c77-Industrial-Design-Case-Study-Alessandro-Stabiles-More-Humanist-Exoskeleton",
@@ -6431,7 +6850,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858603_lead_400_146043_.jpg",
       "excerpt": "\"Over the past three years,\" writes Italian industrial designer Alessandro Stabile, \"I have worked with the Istituto Italiano di Tecnologia to develop, on behalf of INAIL, the new design of the XoTrunk Vest exoskeleton. Tackling this design challenge was a privilege for me, because it allowed me to reflect on",
       "added": "2026-12-02",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Industrial-Designer-Duncan-Crosse-Rethinks-the-Coffee-Mug": {
       "id": "c77-Industrial-Designer-Duncan-Crosse-Rethinks-the-Coffee-Mug",
@@ -6446,7 +6871,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858694_lead_400_146048_.jpg",
       "excerpt": "Does the coffee mug need re-thinking? British industrial designer Duncan Crosse thought so. Crosse reasoned that the handle is there to prevent you from touching the hot body of the mug, but that this arrangement makes it awkward to hand a full mug to someone. He also wanted a mug",
       "added": "2026-12-02",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mft-1692546": {
       "id": "mft-1692546",
@@ -6462,7 +6893,11 @@
       "excerpt": "自動車の車体溶接工程において、アンダーフロア、左右サイドパネル、ルーフを正確に位置決めして仮留め・本溶接する「メインフレーミングステーション」は、寸法精度を出すために巨大な鉄骨の中央固定台座を床面に固定して設置するのが一 […]",
       "added": "2026-12-02",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "ad-cpc-carbon-fibre-with-heart-and-soul": {
       "id": "ad-cpc-carbon-fibre-with-heart-and-soul",
@@ -6477,7 +6912,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/12/3-CPC-Group_Car-1.jpg?x58186",
       "excerpt": "What do a hypercar costing more than two million euros and a self-driving robotaxi designed for urban mobility have in common? The expertise to shape carbon fibre, the speciality of CPC, a Modena-based company that has grown up at the heart of Italy’s Motor Valley. Founded in 1959 as a pattern-making workshop for the foundry industry, CPC now works with 19 international automotive brands, supporting manufacturers in the development and industrialisation of their most exclusive products. Although CPC’s activities do not encompass design in the strictest sense, industrialising models with extrem",
       "added": "2026-12-03",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 2,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "cdn-2777927": {
       "id": "cdn-2777927",
@@ -6508,7 +6947,11 @@
       "excerpt": "審査の対象はボディ色から内装の素材まで。今年は10社13台がエントリー 一般社団法人日本流行色協会（JAFCA）が主催するオートカラーアウォードは、自動車やオートバイのカラーデザインを顕彰する制度で、1998年に始まり今 […]",
       "added": "2026-12-03",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 4,
+      "craft_news": 5,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "dg-the-crit-axel-goulee": {
       "id": "dg-the-crit-axel-goulee",
@@ -6523,7 +6966,11 @@
       "image": "https://images.squarespace-cdn.com/content/v1/5fc559512cf09257bd89330d/15ea8fdc-0b13-496e-ac5a-b632c0d14de3/the_crit_redesign.jpg?format=1000w",
       "excerpt": "The Crit , a fortnightly podcast from Disegno , invites designers to reflect on their careers to date, sharing both their triumphs and setbacks. For those new to the show, each episode sees Disegno’s editor-in-chief Oli Stratford invite a guest to Kef Music Gallery to look back on their past projects. Our guest reveals what worked best; what failed; what pushed their career to new heights; what feedback most shaped their practice; and what they feel needs to be redesigned. At the end of each episode, to complete their crit, they’ll be asked to give themselves a grade for their career to date:",
       "added": "2026-12-04",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     },
     "cdn-2774231": {
       "id": "cdn-2774231",
@@ -6553,7 +7000,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858961_lead_400_146070_.jpg",
       "excerpt": "Germany might not seem particularly dog friendly; just 21% of German households own a dog, versus 25% for Europe overall, 36% in the UK and 53% in the US. But one thing Germans love is traveling with their dogs. A survey by Dogorama, an app for dog owners in Germany,",
       "added": "2026-12-04",
-      "used": false
+      "used": false,
+      "craft": 6,
+      "craft_news": 1,
+      "craft_ok": true,
+      "design_tag": "人因工程",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "c77-Industrial-Designers-Experimenting-With-a-Cast-Concrete-Clock": {
       "id": "c77-Industrial-Designers-Experimenting-With-a-Cast-Concrete-Clock",
@@ -6568,7 +7021,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858837_lead_400_146062_.jpg",
       "excerpt": "This Oren clock is a self-directed project by two industrial designers, Basque-Spanish Ander Lizaso and Basque-French Jean Louis Iratzoki, done purely for the sake of material exploration. Concrete in this case. This self-initiated project helped with the understanding of a completely new material and informed the way of approaching future",
       "added": "2026-12-04",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mft-1694241": {
       "id": "mft-1694241",
@@ -6584,7 +7043,11 @@
       "excerpt": "リチウムイオン電池の電解液を固体に置き換える「全固体電池」は、高エネルギー密度化と発火リスク低減の本命とされる。中でも「硫化物系電解質」はイオン伝導度が高く急速充放電に適する反面、大気中の水分と反応して有害な硫化水素ガス […]",
       "added": "2026-12-04",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 1,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "空力與工程"
     },
     "ad-kia-seltos-the-suv-that-reinvents-space": {
       "id": "ad-kia-seltos-the-suv-that-reinvents-space",
@@ -6599,7 +7062,11 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/12/kia-all-new-seltos-digital-1920x1080-04-1.jpg?x58186",
       "excerpt": "The Kia Seltos is a new SUV only in Europe. In Asia, Korea included, it has been around since 2019 and has proved it can appeal to a broad audience. It positions itself as a strong alternative in the compact segment, the most profitable one: almost one in three new cars sold in Europe falls into this category. The Seltos is 11 cm shorter than the Sportage yet matches its interior space. In fact it does slightly better, since its wheelbase is 1 cm longer than that of its bigger sibling. This comes from clever use of space, outside and in, through the “Opposite United” design philosophy, which t",
       "added": "2026-12-05",
-      "used": false
+      "used": false,
+      "craft": 2,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "人因工程"
     },
     "wp-the-morgan-supersport-400-is-one-of-the-purest-modern-sports-cars-on-the-market": {
       "id": "wp-the-morgan-supersport-400-is-one-of-the-purest-modern-sports-cars-on-the-market",
@@ -6614,7 +7081,11 @@
       "image": "https://cdn.mos.cms.futurecdn.net/PRZY6b9WyQykrVXSzR2yAg-1920-80.jpg",
       "excerpt": "Looking back on a year of new cars, from the outlandish to the quotidian, one machine stands out. Out of the 50-plus new cars Wallpaper* drove in 2026, top of the tree has to be the Morgan Supersport 400 . A lighter, more powerful and more dynamically refined variant of the excellent Morgan Supersport , the 400 was always going to be something to look forward to. The Supersport 400 with hard top removed (Image credit: Morgan Motor Company) And so it proved. The 400 takes the Supersport – already by quite some margin the most refined and capable Morgan ever built – and turns up the wick, tuning",
       "added": "2026-12-05",
-      "used": false
+      "used": false,
+      "craft": 3,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": "設計故事"
     },
     "c77-Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering": {
       "id": "c77-Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
@@ -6629,7 +7100,13 @@
       "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1859187_lead_400_146083_.jpg",
       "excerpt": "Omnifixo is a \"third hand\" system, like the \"helping hands\" many of us use for soldering. It was designed by Swedish mechanical engineer Johann Zita. \"The original product was born out of frustration with current offerings,\" Zita writes, \"and was originally only made for private use in my",
       "added": "2026-12-05",
-      "used": false
+      "used": false,
+      "craft": 1,
+      "craft_news": 4,
+      "craft_ok": false,
+      "design_tag": "設計師專訪",
+      "removed": true,
+      "skipped_reason": "publication_date_unverified"
     },
     "mft-1695361": {
       "id": "mft-1695361",
@@ -6645,7 +7122,11 @@
       "excerpt": "BEVにおいて、冬場の車室内暖房（PTCヒーターやヒートポンプ）は航続距離を大きく削る最大のエネルギー消費要因のひとつとなっている。そのため、車内空間全体を暖めるのではなく、乗員の身体に直接熱を伝える「シートヒーター」「 […]",
       "added": "2026-12-05",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "craft": 0,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": ""
     },
     "cdtv-2026-los-angeles-auto-show-a-changing-automotive-landscape-between-innovation-electrification-and-design-identity": {
       "id": "cdtv-2026-los-angeles-auto-show-a-changing-automotive-landscape-between-innovation-electrification-and-design-identity",
@@ -6660,7 +7141,163 @@
       "image": null,
       "excerpt": "The 2026 Los Angeles Auto Show reveals an automotive industry undergoing a profound transformation. While... The post 2026 Los Angeles Auto Show: A Changing Automotive Landscape Between Innovation, Electrification and Design Identity appeared first on Car Design TV .",
       "added": "2026-12-05",
-      "used": false
+      "used": false,
+      "craft": 23,
+      "craft_news": 11,
+      "craft_ok": false,
+      "design_tag": "造型手法"
+    },
+    "ap-our-readers-have-the-weirdest-sense-of-humor-cotd": {
+      "id": "ap-our-readers-have-the-weirdest-sense-of-humor-cotd",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Our Readers Have The Weirdest Sense Of Humor: COTD",
+      "date": "2026-12-05",
+      "url": "https://www.theautopian.com/our-readers-have-the-weirdest-sense-of-humor-cotd/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261204122437/cb_autopian_partner_top.jpg",
+      "excerpt": "Some folks say laughter is the best medicine. When I’m feeling down, I like to come to our comments for a great giggle. This week, our readers really delivered. I had a somewhat hard time this week, as I finally got my first round of dental implants installed. As it turns out, the implant installation — which actually involved the world’s cutest torque wrench — was entirely painless. But oh my, going through each day with the pain was rough, to say the least. So, you lovely readers cheered me up. One of the comment threads that made me laugh so much came from V10omous in Matt’s Morning Dump ab",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 0,
+      "craft_news": 1,
+      "craft_ok": false,
+      "design_tag": ""
+    },
+    "ap-this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome": {
+      "id": "ap-this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "This Unfortunate-Looking Fiberglass Shell Once Turned The Old Toyota Prius Into A 42 MPG Motorhome",
+      "date": "2026-12-05",
+      "url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261204182928/sleepingprius.jpg",
+      "excerpt": "Motorhomes are among some of the least fuel-efficient vehicles that you can drive. There are motorhomes out there that get single-digit gas mileage, and even some vans might struggle to break 20 mpg. Back in the 2010s, a Japanese company thought it had the cure. This is the Carinterior Takahashi Relax Cabin, and it turned the third-generation Toyota Prius into a motorhome that didn’t make you cry every time you stopped at a gas pump. I was reminded of the existence of the Relax Cabin by “ comrade.intl ” on Instagram, who occasionally posts images of weird motorhomes alongside architectural won",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 5,
+      "craft_news": 4,
+      "craft_ok": true,
+      "design_tag": "設計師專訪"
+    },
+    "ap-i-think-its-time-to-remind-all-you-autopian-members-just-how-much-youre-appreciated": {
+      "id": "ap-i-think-its-time-to-remind-all-you-autopian-members-just-how-much-youre-appreciated",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "I Think It’s Time To Remind All You Autopian Members Just How Much You’re Appreciated",
+      "date": "2026-12-04",
+      "url": "https://www.theautopian.com/i-think-its-time-to-remind-all-you-autopian-members-just-how-much-youre-appreciated/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/cs_galpcarshow_top.jpg",
+      "excerpt": "The world now, is, I think we can comfortably say, kinda weird. I mean, it’s been pretty weird for a good while now, but lately it’s been feeling like the weirdness is not just amping up, but feels like maybe we’re on a big, strange roller coaster and we’re just now approaching a massive peak, and very soon we’ll be hurtling down at breakneck speed into who the hell knows what manner of fresh AI-generated nightmare? That’s just the sort of vibe going on right now. And it’s unsettling. Lately I’ve also found myself having less and less patience for the things I’m bombarded with via social media",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 1,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "設計師專訪"
+    },
+    "ap-vin-diesel-wrote-and-directed-a-mostly-unseen-short-film-in-the-fast-and-the-furious-universe-and-yall-its-actually-pretty-good": {
+      "id": "ap-vin-diesel-wrote-and-directed-a-mostly-unseen-short-film-in-the-fast-and-the-furious-universe-and-yall-its-actually-pretty-good",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Vin Diesel Wrote And Directed A Mostly Unseen Short Film In The Fast And The Furious Universe And, Y’all, It’s Actually Pretty Good",
+      "date": "2026-12-04",
+      "url": "https://www.theautopian.com/vin-diesel-wrote-and-directed-a-mostly-unseen-short-film-in-the-fast-and-the-furious-universe-and-yall-its-actually-pretty-good/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261204140313/Los_Bandoleros_5-1024x454.jpeg",
+      "excerpt": "One of the ongoing observations about Vin Diesel is his profound racial ambiguity. He knows this, and one of the reasons why Vin Diesel is a global movie star is because he made a short film called Mutli-Facial about his difficulty getting roles because casting directors couldn’t quite place him neatly in a box. That film got him invited to Cannes, was noticed by Steven Spielberg, and the rest is history. That’s all to say that I shouldn’t have been surprised that Vin Diesel wrote and directed a short film, in the Fast and the Furious universe, that’s arguably better than at least one of the m",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 1,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "造型手法"
+    },
+    "ap-canadas-hot-rod-business-jet-is-now-officially-the-fastest-passenger-plane-since-the-concorde": {
+      "id": "ap-canadas-hot-rod-business-jet-is-now-officially-the-fastest-passenger-plane-since-the-concorde",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Canada’s Hot Rod Business Jet Is Now Officially The Fastest Passenger Plane Since The Concorde",
+      "date": "2026-12-04",
+      "url": "https://www.theautopian.com/canadas-hot-rod-business-jet-is-now-officially-the-fastest-passenger-plane-since-the-concorde/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261204150206/Inflight-Bombardier-Global-8000_PurAir-scaled.jpg",
+      "excerpt": "Speed is one of the great wonders of aviation, and there was once a time when civil aircraft manufacturers took pride in how their fast machines made the world feel a little smaller. For decades, the iconic Concorde has been the standard to beat, and today, there’s a renewed push for speed in civil aviation. Canada’s Bombardier has been claiming to have the fastest civil jet since the Concorde with its Global 8000 business jet . Now, it finally has the records to back those claims up. Back in 2022, Bombardier announced a new business jet. The Global 8000, an evolution of the Global 7500, isn’t",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 3,
+      "craft_news": 10,
+      "craft_ok": false,
+      "design_tag": "人因工程"
+    },
+    "ap-four-decades-ago-the-soviets-built-a-wild-24-wheel-drive-twin-1250-hp-gas-turbine-engine-truck-that-carried-a-330700-pound-load": {
+      "id": "ap-four-decades-ago-the-soviets-built-a-wild-24-wheel-drive-twin-1250-hp-gas-turbine-engine-truck-that-carried-a-330700-pound-load",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Four Decades Ago, The Soviets Built A Wild 24-Wheel-Drive Twin 1,250 HP Gas Turbine Engine Truck That Carried A 330,700-Pound Load",
+      "date": "2026-12-04",
+      "url": "https://www.theautopian.com/four-decades-ago-the-soviets-built-a-wild-24-wheel-drive-twin-1250-hp-gas-turbine-engine-truck-that-carried-a-330700-pound-load/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261203171707/giantlockheed.png",
+      "excerpt": "Some of history’s wildest planes, trains, automobiles, trucks, and ships were built to serve a specific role when a regular vehicle just wouldn’t work. The Soviets created some of the strangest vehicles of all, like the ekranoplan, the Mil V-12, a jet-powered train, and the iconic Antonov An-225 Mriya. Then there’s this, the MAZ-7907. Originally built to haul 330,700-pound intercontinental ballistic missiles, this 24-wheel-drive, dual gas turbine engine beast of a truck wields 2,500 HP, moves through traction motors, and weighs 145,000 pounds all on its own. Yet, it would end up mothballed and",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 8,
+      "craft_news": 16,
+      "craft_ok": false,
+      "design_tag": "造型手法"
+    },
+    "ap-no-audi-probably-isnt-going-to-leave-the-us-if-its-plant-deal-falls-through": {
+      "id": "ap-no-audi-probably-isnt-going-to-leave-the-us-if-its-plant-deal-falls-through",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "No, Audi Probably Isn’t Going To Leave The US If Its Plant Deal Falls Through",
+      "date": "2026-12-04",
+      "url": "https://www.theautopian.com/no-audi-probably-isnt-going-to-leave-the-us-if-its-plant-deal-falls-through/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261026080558/Dollner_And_Trump-1024x570.jpeg",
+      "excerpt": "Audi reportedly has what translates to an “Attack Plan” that’ll see the brand expanding in the United States. If that doesn’t work? Plan B is Audi calling for a general retreat. This has been reported a lot of places, and I think everyone is taking it too seriously. I doubt Audi is going to leave the US, for reasons I will explain below. Stellantis is in a bad way, which is a frequent topic of discussion at The Morning Dump, and it can’t seem to get its stock price off the carpet. The most likely outcome? More cost-cutting. Tesla may be adding costs onto its bottom line as it faces lawsuits al",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 2,
+      "craft_news": 8,
+      "craft_ok": false,
+      "design_tag": "造型手法"
+    },
+    "ap-lets-identify-the-cars-in-the-first-15-seconds-of-the-1979-police-message-in-a-bottle-video": {
+      "id": "ap-lets-identify-the-cars-in-the-first-15-seconds-of-the-1979-police-message-in-a-bottle-video",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Let’s Identify The Cars In The First 15 Seconds Of The 1979 Police ‘Message In A Bottle’ Video",
+      "date": "2026-12-04",
+      "url": "https://www.theautopian.com/lets-identify-the-cars-in-the-first-15-seconds-of-the-1979-police-message-in-a-bottle-video/",
+      "image": "https://www.artforum.com/wp-content/uploads/2023/09/3_Put_One_Box_on_Top_of_Another_Box___.jpg",
+      "excerpt": "I’m not sure what’s going on in my head at the moment, but I seem to be on a kick of useless or meaningless work. I don’t think I’m doing meaningless work, but there’s been some odd through-lines lately: yesterday, for example, two of my posts were about Chevy’s 47 millionth car (a Corvair) and a list of worst gifts for gearheads . If those posts entertained and educated even a little I don’t think they were useless, but their subjects arguably sort of are? Who celebrates the 47 millionth of something? Why does Bugatti make a tic-tac-toe board ? And even the other post I wrote yesterday, about",
+      "added": "2026-12-06",
+      "used": false,
+      "craft": 3,
+      "craft_news": 0,
+      "craft_ok": false,
+      "design_tag": "造型手法"
     }
   }
 }
