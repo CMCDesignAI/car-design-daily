@@ -1,26 +1,5 @@
 [
  {
-  "date": "2026-11-06",
-  "key": "col-t8-ph3-vs-qwen",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=fRl903el3n4",
-  "topic": "col-t8-ph3-vs-qwen"
- },
- {
-  "date": "2026-11-06",
-  "key": "col-wf-dsh-tutorial",
-  "creator_key": "work-fisher",
-  "url": "https://www.youtube.com/watch?v=CSTQSkLlTNc",
-  "topic": "col-wf-dsh-tutorial"
- },
- {
-  "date": "2026-11-06",
-  "key": "col-aisd-chatgpt-images26",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=9fGwwQaaLSQ",
-  "topic": "col-aisd-chatgpt-images26"
- },
- {
   "date": "2026-11-09",
   "key": "col-aisd-grokbot-skills",
   "creator_key": "aisuperdomain",
@@ -229,5 +208,26 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=36ypaT9Q4Ac",
   "topic": "qwen4-35b-a3b-local-5-gpus-llamacpp-sglang"
+ },
+ {
+  "date": "2026-12-07",
+  "key": "col-dseditor-vqhQwmXl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid0XXxhJC6Jhhnde5aKkLE54oLxqVWhaJcxcYNP86ruov6Raz11WJqgt7c2HvqhQwmXl",
+  "topic": "tela-minimax-h3-rtxspark-92s"
+ },
+ {
+  "date": "2026-12-07",
+  "key": "col-dseditor-kaaKSAdl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02vJ6FjanjZSVqj9hBVEkYaDNtt8H7sieSGTcUAdhdCuo69TnEpEidRChqCkaaKSAdl",
+  "topic": "qwen4-35b-a3b-strata-rtxspark"
+ },
+ {
+  "date": "2026-12-07",
+  "key": "col-aisd-strata-3090",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/watch?v=lm7lVl6AHts",
+  "topic": "qwen4-35b-a3b-strata-3090"
  }
 ]
