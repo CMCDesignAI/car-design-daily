@@ -1,0 +1,749 @@
+{
+ "date": "2026-12-07",
+ "weekday": "星期一",
+ "issue_no": 61,
+ "lede": "Nissan 執行長在 NISMO Festival 親自開出偽裝的新一代 Skyline，四顆圓尾燈先曝光；奇瑞公布五米溜背旗艦 Arrizo 9 官圖，吉利星越 L PLUS 以加大車身上市。設計專欄回顧日本露營車廠如何用一個玻璃纖維殼，把 Prius 變成全家能睡的露營車。",
+ "design_news": [
+  {
+   "id": "nissan-skyline-prototype",
+   "tag": "原型車首曝 · 日本",
+   "date": "2026-12-06",
+   "brand": "Nissan",
+   "title": "新一代 Nissan Skyline 偽裝車現身 NISMO Festival：四顆圓尾燈呼應 GT-R",
+   "orig": "Next-Gen Nissan Skyline Sedan Makes Surprise Appearance With GT-R Taillights",
+   "summary": "Nissan 執行長 Ivan Espinosa 在富士賽道的 NISMO Festival 親自駕駛第 14 代 Skyline 偽裝原型車上場，這是新車第一次公開露面。新 Skyline 預定本月稍晚正式發表，將在栃木工廠生產。",
+   "analysis": [
+    [
+     "Hakosuka 靈感",
+     "延續 4 月官方預告，造型元素取材初代「Hakosuka」Skyline，原型車讓輪廓更清楚。"
+    ],
+    [
+     "四圓尾燈",
+     "車尾保留招牌的四顆圓形尾燈，讓人聯想到 R34 GT-R。"
+    ],
+    [
+     "傳統四門轎車",
+     "偽裝下仍看得出凌厲頭燈與格柵、結實肩線與傳統四門轎車輪廓。"
+    ],
+    [
+     "細節",
+     "原型車為右駕，配四輻輪圈與雙出排氣。"
+    ],
+    [
+     "開發提速",
+     "開發期約 26 個月，不到上一代 55 個月的一半，大量使用數位模擬。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/6）",
+     "https://www.carscoops.com/2337385/nissan-skyline-prototype/"
+    ]
+   ],
+   "image": {
+    "file": "news-nissan-skyline.webp",
+    "alt": "黑白偽裝的新一代 Nissan Skyline 原型車前側方",
+    "credit": "Ivan Espinosa/Instagram (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2337385/nissan-skyline-prototype/"
+   },
+   "more_images": [
+    {
+     "file": "nissan-skyline-2.jpg",
+     "alt": "Skyline 原型車在富士賽道維修區前駛過觀眾",
+     "credit": "Nissan (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2337385/nissan-skyline-prototype/"
+    }
+   ]
+  },
+  {
+   "id": "chery-arrizo-9",
+   "tag": "全新轎車官圖 · 中國",
+   "date": "2026-12-05",
+   "brand": "Chery",
+   "title": "Chery Arrizo 9 官圖公開：五米溜背旗艦搭六角網狀格柵",
+   "orig": "Chery unveils Arrizo 9 official photos, showing 5-meter Audi A7-inspired fastback",
+   "summary": "奇瑞公布全新旗艦轎車 Arrizo 9 正式照片，量產造型延續 Arrizo S 概念車的溜背輪廓。中國工信部先前已公開申報資料，這次官圖展示 2.0T 汽油及 1.5T 油電版本，內裝與價格尚未公布。",
+   "analysis": [
+    [
+     "修長比例",
+     "油電版車長 5,000 mm、軸距 2,900 mm，車頂向車尾緩降。"
+    ],
+    [
+     "六角車頭",
+     "大型六角形黑色網狀格柵配銳利 LED 頭燈與突出的前下擾流板。"
+    ],
+    [
+     "側面減法",
+     "半隱藏式門把搭配 18 或 19 吋多輻輪圈，延續流線側影。"
+    ],
+    [
+     "燻黑尾燈",
+     "橫貫車尾的燻黑燈條下方配置黑色飾板與四出排氣口。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/5）",
+     "https://carnewschina.com/2026/12/05/chery-unveils-arrizo-9-official-photos-showing-5-meter-audi-a7-inspired-fastback/"
+    ]
+   ],
+   "image": {
+    "file": "news-chery-arrizo-9.webp",
+    "alt": "紅色 Chery Arrizo 9 轎車前側方官圖",
+    "credit": "Chery (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/05/chery-unveils-arrizo-9-official-photos-showing-5-meter-audi-a7-inspired-fastback/"
+   }
+  },
+  {
+   "id": "geely-xingyue-l-plus",
+   "tag": "全新旗艦 SUV · 中國",
+   "date": "2026-12-06",
+   "brand": "Geely",
+   "title": "吉利星越 L PLUS 上市：加大五座車身，直瀑格柵配三聯屏",
+   "orig": "限时14.77万起 吉利星越L PLUS正式上市 搭i-HEV智擎混动",
+   "summary": "吉利星越 L PLUS 在中國上市，定位中大型五座混合動力 SUV，共推出五款車型。新車比現款星越 L 更大，搭載 i-HEV 油電系統，並提供大師典藏版專屬雙色車身。",
+   "analysis": [
+    [
+     "加大比例",
+     "車身長 4,955 mm、軸距 2,900 mm，比現款星越 L 更大。"
+    ],
+    [
+     "直瀑車頭",
+     "盾形直瀑格柵搭配大量鍍鉻，狹長燈組與格柵橫向相接。"
+    ],
+    [
+     "典藏雙色",
+     "大師典藏版以霽紅車身搭配銀色車頂，另有大餅式輪圈與 D 柱標識。"
+    ],
+    [
+     "橫向座艙",
+     "儀表、中控與副駕螢幕連成一體，座艙採 T 字形環抱布局。"
+    ],
+    [
+     "材質配色",
+     "內裝提供栗煙紅真皮、丹霞棕環保麂皮與雲舒米皮質三種選擇。"
+    ]
+   ],
+   "sources": [
+    [
+     "搜狐汽車（12/6）",
+     "https://www.sohu.com/a/1111134264_430526"
+    ]
+   ],
+   "image": {
+    "file": "news-geely-xingyue-l-plus.webp",
+    "alt": "深紅與銀色雙色吉利星越 L PLUS 前側方",
+    "credit": "搜狐汽車",
+    "credit_url": "https://www.sohu.com/a/1111134264_430526"
+   }
+  },
+  {
+   "id": "kia-sportage-nq6-interior",
+   "tag": "偽裝車內裝 · 美國",
+   "date": "2026-12-05",
+   "brand": "Kia",
+   "title": "報導：新一代 Kia Sportage 內裝曝光，排檔移到轉向柱、方向盤取材 PV5",
+   "orig": "Next-Gen Kia Sportage Interior Spied With Column Shifter And PV5-Inspired Steering Wheel",
+   "summary": "代號 NQ6 的新一代 Kia Sportage 在加州 Irvine 測試時被拍到內裝，換上大型平板式螢幕、轉向柱排檔與全新方向盤。這是媒體偵察照報導，Kia 尚未公開新車或證實任何細節。",
+   "analysis": [
+    [
+     "平板大螢幕",
+     "儀表台由大型平板式螢幕主導，執行集團新的 Pleos Connect 車機。"
+    ],
+    [
+     "柱式排檔",
+     "轉向柱右側撥桿末端有 P 鍵，取代現款中央鞍座的旋鈕排檔。"
+    ],
+    [
+     "PV5 方向盤",
+     "全新方向盤取材 Kia PV5 電動廂型車，輻條上配實體按鍵。"
+    ],
+    [
+     "抬高快捷鍵",
+     "螢幕下方的浮動台座把實體快捷鍵抬高、靠近螢幕，配置與 Hyundai 不同。"
+    ]
+   ],
+   "sources": [
+    [
+     "The Korean Car Blog（12/5）",
+     "https://thekoreancarblog.com/next-gen-kia-sportage-nq6-interior-spied-column-shifter-pv5-steering-wheel/"
+    ],
+    [
+     "HyundaiHQ（12/5）",
+     "https://hyundaihq.com/2026/12/next-kia-sportage-trades-its-console-dial-for-a-stalk/"
+    ]
+   ],
+   "image": {
+    "file": "news-kia-sportage-nq6.webp",
+    "alt": "隔著車窗拍到的新一代 Kia Sportage 偽裝車座艙與大螢幕",
+    "credit": "The Korean Car Blog (via Autospy)",
+    "credit_url": "https://www.autospy.net/spyshot/71171"
+   },
+   "more_images": [
+    {
+     "file": "kia-sportage-nq6-2.jpg",
+     "alt": "新一代 Kia Sportage 偽裝車的中控螢幕與浮動台座",
+     "credit": "The Korean Car Blog (via Autospy)",
+     "credit_url": "https://www.autospy.net/spyshot/71171"
+    }
+   ]
+  },
+  {
+   "id": "buick-zhijing-shijia",
+   "tag": "旗艦 MPV 改款 · 中國",
+   "date": "2026-12-04",
+   "brand": "Buick",
+   "title": "別克全新至境世家上市：金色徽飾與半隱藏門把更新旗艦 MPV",
+   "orig": "别克全新至境世家上市 售价36.99-46.99万元",
+   "summary": "別克全新至境世家在上海上市，共推出三款車型，外觀細節、座艙與動力均有調整。新車新增 2.0T 插電式油電版本，座艙提供兩套新配色與三排電動滑移座椅。",
+   "analysis": [
+    [
+     "大尺度車身",
+     "車長 5,260 mm、軸距 3,160 mm，延續線條收斂的 MPV 車身。"
+    ],
+    [
+     "活動格柵",
+     "隱藏式氣動格柵可依散熱需求開閉，更新車頭細節。"
+    ],
+    [
+     "發光門把",
+     "半隱藏門把加入解鎖燈光，同時保留機械開啟支點。"
+    ],
+    [
+     "金色點綴",
+     "金色徽飾與字牌搭配 19 吋拋光輪圈，建立改款辨識度。"
+    ],
+    [
+     "座艙色彩",
+     "新內裝提供棕色「喀納斯秋」與米白暖金主題，三排使用 Nappa 真皮電滑座椅。"
+    ]
+   ],
+   "sources": [
+    [
+     "新浪汽車（12/4）",
+     "https://auto.sina.com.cn/newcar/2026-12-04/detail-inkayqiq8667708.shtml"
+    ],
+    [
+     "搜狐汽車（12/4）",
+     "https://www.sohu.com/a/1110391157_430526"
+    ]
+   ],
+   "image": {
+    "file": "news-buick-zhijing-shijia.webp",
+    "alt": "銀色別克全新至境世家 MPV 前側方",
+    "credit": "搜狐汽車",
+    "credit_url": "https://www.sohu.com/a/1110391157_430526"
+   }
+  },
+  {
+   "id": "jsw-combat",
+   "tag": "品牌首款 SUV · 印度",
+   "date": "2026-12-04",
+   "brand": "JSW Motors",
+   "title": "JSW Combat 印度上市：Jetour T2 基礎換上方正插混越野風格",
+   "orig": "JSW’s first SUV is built square",
+   "summary": "印度新品牌 JSW Motors 在 12 月 3 日發表首款乘用車 Combat，這台五座插電式油電 SUV 以 Jetour T2 為基礎。車身保留方正越野風格，並採用側開尾門與外掛備胎。",
+   "analysis": [
+    [
+     "方盒輪廓",
+     "平直車側與近乎垂直的車頭延續 T2 的方正造型。"
+    ],
+    [
+     "字母車頭",
+     "黑色格柵中央排列 COMBAT 字樣，兩側是方形 LED 燈組。"
+    ],
+    [
+     "外掛備胎",
+     "側開尾門配置外掛備胎，並有可在坡道固定開啟位置的機械鎖。"
+    ],
+    [
+     "雙色座艙",
+     "雙色內裝配置 15.6 吋中控觸控螢幕與 10.25 吋駕駛顯示器。"
+    ],
+    [
+     "實體操作",
+     "空調出風口下保留一排實體按鍵，常用控制無須全部進入螢幕。"
+    ]
+   ],
+   "sources": [
+    [
+     "Design Duniya（12/4）",
+     "https://www.designduniya.in/jsw-combat-launch.html"
+    ]
+   ],
+   "image": {
+    "file": "news-jsw-combat.webp",
+    "alt": "淺綠色 JSW Combat 休旅車前側方官圖",
+    "credit": "JSW Motors (via Team-BHP)",
+    "credit_url": "https://www.team-bhp.com/sites/default/files/pictures/2026-12/2026%20JSW%20Combat%20Brochure-2941967.pdf"
+   }
+  },
+  {
+   "id": "mini-cooper-white",
+   "tag": "限定配色 · 中國",
+   "date": "2026-12-04",
+   "brand": "MINI",
+   "title": "MINI COOPER「開場白」限定配色上市：車身車頂統一北極熊白",
+   "orig": "MINI COOPER 开场白限定配色上市，限时礼遇价 20.98 万元起",
+   "summary": "MINI 在中國推出 COOPER「開場白」限定配色，提供三門與五門版。車身與車頂統一採用北極熊白，座艙也改以淺色為主題，座椅加上藍色縫線。",
+   "analysis": [
+    [
+     "單色車身",
+     "北極熊白從車身延伸到車頂，形成統一的淺色外觀。"
+    ],
+    [
+     "兩種車身",
+     "三門版長 3,875 mm、四座；五門版長 4,036 mm、五座。"
+    ],
+    [
+     "淺色座艙",
+     "座椅以藍色縫線點綴，與外觀淺色主題呼應。"
+    ],
+    [
+     "圓形介面",
+     "中控保留直徑 240 mm 圓形 OLED 觸控螢幕與撥桿實體按鍵。"
+    ]
+   ],
+   "sources": [
+    [
+     "IT之家（12/4）",
+     "https://www.ithome.com/1/037/116.htm"
+    ],
+    [
+     "汽車之家（12/4）",
+     "https://www.autohome.com.cn/article?id=xjrOHUGdbVo%3D"
+    ]
+   ],
+   "image": {
+    "file": "news-mini-cooper-white.webp",
+    "alt": "白色 MINI COOPER 開場白限定配色三門與五門車型",
+    "credit": "MINI (via 汽車之家)",
+    "credit_url": "https://www.autohome.com.cn/article?id=xjrOHUGdbVo%3D"
+   }
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "ap-this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome",
+   "source": "The Autopian",
+   "credit": "Carinterior Takahashi (via The Autopian)",
+   "kind": "analysis",
+   "column": "Design stories",
+   "date": "2026-12-05",
+   "url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/",
+   "orig": "This Unfortunate-Looking Fiberglass Shell Once Turned The Old Toyota Prius Into A 42 MPG Motorhome",
+   "design_tag": "人因工程",
+   "title": "Toyota Prius Relax Cabin：一個玻璃纖維殼，把油電小車變成全家露營車",
+   "points": [
+    "設計師高橋信之想讓只有週末假期的小家庭，用一台車就能開車旅行過夜。",
+    "玻璃纖維艙取代 Prius 尾門直接卡上，原車結構完全不用改，另配強化後懸吊。",
+    "車寬只多約 51 公分、車高壓在約 2 米內，仍停得進一般車位、立體停車場與自家車庫。",
+    "上層床加上後座放倒的下層床，最多睡五人；PHV 版還能從高壓電池取 1500W 交流電。"
+   ],
+   "image": {
+    "file": "col-prius-relax-cabin.jpg",
+    "alt": "淺藍色 Toyota Prius 加裝 Relax Cabin 露營艙的側面",
+    "credit": "Carinterior Takahashi (via The Autopian)",
+    "credit_url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/"
+   },
+   "image2": {
+    "file": "col-prius-relax-cabin-2.jpg",
+    "alt": "Relax Cabin 露營艙從車尾延伸到車頂的另一側側面",
+    "credit": "Carinterior Takahashi (via The Autopian)",
+    "credit_url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/"
+   },
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景",
+      "p": [
+       "Relax Cabin 是日本露營車廠 Carinterior Takahashi（1983 年創立）的作品，設計者是當時的負責人高橋信之（Nobuyuki Takahashi）。他觀察到日本露營車主多半是時間充裕的族群，而帶著小孩的上班族一年只有週休二日和黃金週、暑假、年假這幾段長假，也很難同時養兩台車。",
+       "公司原本有旅行車改裝的 Relax Wagon，但年輕家庭的回饋是：希望車子更安全、更省油、另一半也能放心開，而且一台就能搞定日常和旅行。於是他選了第三代 Toyota Prius 當基礎，目標是不需要完整露營車設備、能讓 4–5 人安全出遊並躺平睡覺、油耗出色，尺寸又跟一般轎車差不多、能在市區開。"
+      ]
+     },
+     {
+      "h": "造型與結構：不改車的外掛艙",
+      "p": [
+       "Relax Cabin 本體是一個玻璃纖維單元，安裝時拆掉 Prius 的尾門，把艙體塞進開口，再扣上卡榫固定。高橋強調基本款不需要對車體做任何結構改造，這讓車主保有原本的 Prius。",
+       "艙體重量約等於「兩個人」，因此套件附帶強化後懸吊，避免車尾下沉。造型上，艙體從車頂延伸出一段懸在擋風玻璃上方的上層床，再向後包住車尾，外觀雖然被文章作者形容為「不太好看」，但形狀本身被認為對油耗有利。"
+      ]
+     },
+     {
+      "h": "人因與空間配置",
+      "p": [
+       "基本款配有擋風玻璃上方的上層床、隔熱內襯、LED 照明、放倒後座後鋪成的下層床、桌板、玻璃天窗、倒車鏡頭與 350W 逆變器，車身同色烤漆，最多可讓五個人在硬殼空間裡過夜。",
+       "尺寸是這個案子的關鍵限制：裝上艙體後車寬增加約 20 英吋（約 51 公分），車高則刻意壓在 6.6 英尺（約 2 米）以內，讓車子仍能停進一般停車格、立體停車場和自家車庫——這是把露營車縮回日常用車尺度的核心手法。"
+      ]
+     },
+     {
+      "h": "2015 年 PHV 版：把油電系統變成電源",
+      "p": [
+       "高橋在 2012 年東京改裝車展（Tokyo Auto Salon）首次展出，2015 年再推出專為 Prius 插電式油電版設計的版本。它用名為 Libacs 的電力系統接上原車高壓電池，提供 100V、1500W 交流電，可以帶動微波爐、電爐、電鍋、冰箱、吹風機等家電。",
+       "他的說法是，Prius 本來就會在電池電量低時自動啟動引擎補電，所以只要油箱有油就有電：日規 Prius 的 11.8 加侖油箱約相當於 63.6 kWh 能量，足夠讓電鍋連續煮 63 小時。實測油耗則宣稱達到 42 mpg。"
+      ]
+     },
+     {
+      "h": "重點收穫",
+      "p": [
+       "Relax Cabin 在日本實際量產販售，但從未外銷，產量不明；高橋原本希望「以轎車為底的露營車」能成為潮流，最後沒有成真，公司現在專注於露營廂型車改裝。",
+       "這個案例的設計價值在於先定下日常使用的尺寸邊界（停車格、車庫高度），再在邊界內塞進睡眠空間；同時把原車的油電系統當成移動電源，用「不改結構、可拆裝」的外掛艙，讓一台家用車兼顧通勤和露營。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-prius-relax-cabin-d1.jpg",
+      "alt": "Relax Cabin 車尾的艙門與白色玻璃纖維艙體",
+      "credit": "Carinterior Takahashi (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/",
+      "section": 1
+     },
+     {
+      "file": "col-prius-relax-cabin-d2.jpg",
+      "alt": "從艙內望向前座：上層床開口與桌板",
+      "credit": "Carinterior Takahashi (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/",
+      "section": 2
+     },
+     {
+      "file": "col-prius-relax-cabin-d3.jpg",
+      "alt": "艙內全景：上層床、天窗與兩側小窗",
+      "credit": "Carinterior Takahashi (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/",
+      "section": 2
+     },
+     {
+      "file": "col-prius-relax-cabin-d4.jpg",
+      "alt": "後座放倒後與艙體連成的下層床鋪",
+      "credit": "Carinterior Takahashi (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/",
+      "section": 2
+     },
+     {
+      "file": "col-prius-relax-cabin-d5.jpg",
+      "alt": "白色 Prius 搭配 2015 年版 Relax Cabin",
+      "credit": "Carinterior Takahashi (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/this-unfortunate-looking-fiberglass-shell-once-turned-the-old-toyota-prius-into-a-42-mpg-motorhome/",
+      "section": 3
+     }
+    ],
+    "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+   }
+  }
+ ],
+ "design_fallback": {
+  "reason": "今日沒有設計師專訪／草圖製程類的新文章：設計專欄來源抓取連續兩天 0 篇新候選，ADP 快取無待用全文（近 7 天額度已用完）、OverDrive 無新刊；改用 The Autopian 回顧 Prius Relax Cabin 露營殼的設計故事，有設計者說法與空間配置，但屬媒體回顧而非原始專訪"
+ },
+ "cmf": [
+  {
+   "id": "cmf-car-mahindra-stiluxe",
+   "kind": "car",
+   "car": "Mahindra XEV 9e Stiluxe",
+   "tag": "座艙色彩 · 印度",
+   "title": "Stiluxe 以棕黑雙色重塑座艙",
+   "points": [
+    "座椅以棕褐色包覆，搭配黑色表面。",
+    "棕色延伸至儀表台、門板與方向盤。",
+    "全景玻璃車頂採新的點狀燈光圖案。",
+    "預告片展示電動 Boss Mode 副駕座椅。"
+   ],
+   "image": {
+    "file": "cmf-car-mahindra-stiluxe.jpg",
+    "alt": "Mahindra XEV 9e Stiluxe 棕色前座椅及縫線",
+    "credit": "Mahindra (via V3Cars)",
+    "credit_url": "https://www.v3cars.com/news/mahindra-xev-9e-stiluxe-edition-teased"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-mahindra-stiluxe-2.jpg",
+     "alt": "Stiluxe 棕黑雙色儀表台及座艙",
+     "credit": "Mahindra (via V3Cars)",
+     "credit_url": "https://www.v3cars.com/news/mahindra-xev-9e-stiluxe-edition-teased"
+    },
+    {
+     "file": "cmf-car-mahindra-stiluxe-3.jpg",
+     "alt": "Stiluxe 玻璃車頂的點狀燈光",
+     "credit": "Mahindra (via V3Cars)",
+     "credit_url": "https://www.v3cars.com/news/mahindra-xev-9e-stiluxe-edition-teased"
+    }
+   ],
+   "sources": [
+    [
+     "Fuelprice（12/4）",
+     "https://fuelprice.co.in/news/mahindra-xev-9e-stiluxe-teaser-december-2026"
+    ],
+    [
+     "V3Cars（12/3）",
+     "https://www.v3cars.com/news/mahindra-xev-9e-stiluxe-edition-teased"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-trend-behr-grounded",
+   "kind": "trend",
+   "car": "BEHR",
+   "tag": "色彩趨勢 · 2027",
+   "title": "Grounded：苔蘚橄欖綠的配色延伸",
+   "points": [
+    "Grounded 是帶棕色底調的橄欖綠。",
+    "2027 趨勢色盤共收錄 21 色。",
+    "Environmental 是較淺的綠色搭配。",
+    "Sedona Pink 與 Grounded 形成暖色對比。"
+   ],
+   "image": {
+    "file": "cmf-trend-behr-grounded.jpg",
+    "alt": "BEHR Grounded 色牆面與書櫃",
+    "credit": "BEHR (via Homes & Gardens)",
+    "credit_url": "https://www.homesandgardens.com/decor/paint/behr-color-of-the-year-2027"
+   },
+   "sources": [
+    [
+     "Waycolor（12/4）",
+     "https://waycolor.benjaminbrumfield.com/behr-2027-color-trends-palette-grounded/"
+    ],
+    [
+     "Homes & Gardens（9/4）",
+     "https://www.homesandgardens.com/decor/paint/behr-color-of-the-year-2027"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-trend-stellantis-color-studio",
+   "kind": "trend",
+   "car": "Stellantis",
+   "tag": "車用色彩 · 設計觀察",
+   "title": "Stellantis 色材團隊：從縫線到烤漆",
+   "points": [
+    "色材團隊涵蓋外漆、輪圈與飾件。",
+    "內裝工作範圍包括頂篷與地毯。",
+    "團隊從鞋款、自然景色與 CD 找靈感。",
+    "Turner 指出紅色縫線能改變內裝印象。"
+   ],
+   "image": {
+    "file": "cmf-trend-stellantis-color-studio.jpg",
+    "alt": "Stellantis 色材主管 La Shirl Turner 與身後色樣牆",
+    "credit": "David Bush / Car and Driver (via Yahoo Autos)",
+    "credit_url": "https://autos.yahoo.com/people-and-culture/articles/meet-stellantis-materials-maven-170100023.html"
+   },
+   "sources": [
+    [
+     "Car and Driver via Yahoo Autos（12/6）",
+     "https://autos.yahoo.com/people-and-culture/articles/meet-stellantis-materials-maven-170100023.html"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-cvs-carplay-checkin",
+   "kind": "case",
+   "brand": "CVS Pharmacy",
+   "tag": "介面與 HMI",
+   "title": "CVS CarPlay：用到店提示聚焦報到",
+   "date": "2026-12-04",
+   "points": [
+    "主畫面以提問提示駕駛是否已到店。",
+    "接著引導使用 QR code 或條碼報到。",
+    "站外畫面沒有報到按鈕或可掃描碼。",
+    "到店後是否出現其他操作尚未確認。"
+   ],
+   "image": {
+    "file": "hmi-cvs-carplay-checkin.jpg",
+    "alt": "CVS Pharmacy 的 CarPlay 到店報到提示畫面",
+    "credit": "CVS Pharmacy (via 9to5Mac)",
+    "credit_url": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/"
+   },
+   "sources": [
+    [
+     "9to5Mac（12/4）",
+     "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "自駕 · 日本",
+   "date": "2026-12-05",
+   "title": "報導：Honda 擬由自駕技術出身的四竈真人接任社長",
+   "summary": "路透引述日經報導，Honda 計畫由董事四竈真人於明年 4 月接任社長，預計最快本月提交董事會正式核准。四竈曾領導 Level 3 條件式自駕車上市；Honda 發言人表示，相關人事並非公司已公布的資訊。",
+   "sources": [
+    [
+     "Reuters／The Straits Times（12/5）",
+     "https://www.straitstimes.com/business/companies-markets/honda-set-to-name-mahito-shikama-49-as-president-nikkei-reports"
+    ]
+   ]
+  },
+  {
+   "tag": "銷量 · 中國",
+   "date": "2026-12-06",
+   "title": "廣汽 11 月總銷年減三成，新能源車銷量逆勢成長",
+   "summary": "廣汽集團公布 11 月汽車銷量約 12.56 萬輛，年減 30.11%；新能源車銷量約 6.89 萬輛，年增 22.05%。前 11 月集團累計銷量約 141.05 萬輛、年減 8.05%，上述產銷數據尚未經審計。",
+   "sources": [
+    [
+     "Hamster U-CAR（12/6）",
+     "https://www.usedcarcn.cn/en/news/161"
+    ]
+   ]
+  },
+  {
+   "tag": "供應鏈 · 韓國",
+   "date": "2026-12-06",
+   "title": "LX Semicon 車身控制晶片量產，供應現代與起亞",
+   "summary": "韓國晶片設計商 LX Semicon 的 LX61101 車身微控制器已量產，並於今年下半年導入現代與起亞的車輛產線。晶片用於防夾車窗及主動空力翼片等馬達控制，報導稱預計擴大供應更多車型等級。",
+   "sources": [
+    [
+     "East Asia Brief（12/6）",
+     "https://eastasiabrief.com/semiconductors/lx-semicon-accelerates-auto-chip-shift-ease-86-display-2082"
+    ]
+   ]
+  },
+  {
+   "tag": "EV · 中國",
+   "date": "2026-12-06",
+   "title": "比亞迪漠河閃充站啟用，公開近零下 30 度充電測試",
+   "summary": "比亞迪在黑龍江漠河啟用其中國最北閃充站，並公布四款搭載第二代刀片電池車型的戶外極寒測試。車輛經結冰與低溫冷卻後，在接近零下 30 度的環境下，從 20% 充至 97% 各約需 12 分鐘。",
+   "sources": [
+    [
+     "CnEVPost（12/6）",
+     "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/"
+    ]
+   ]
+  },
+  {
+   "tag": "EV · 美國",
+   "date": "2026-12-05",
+   "title": "奧克蘭港電動卡車充電站啟用，規劃引進 300 輛 Tesla Semi",
+   "summary": "WattEV 在加州奧克蘭港啟用重型電動卡車充電站，港方並確認 300 輛 Tesla Semi 訂單。充電站對港區及附近營運的電動卡車開放，首批車輛預計年底前抵達，其餘安排於 2027 年交付。",
+   "sources": [
+    [
+     "Electrek（12/5）",
+     "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/"
+    ]
+   ]
+  },
+  {
+   "tag": "市場 · 台灣",
+   "date": "2026-12-06",
+   "title": "Kia EV3 現身消防署救援手冊，台灣導入仍未確認",
+   "summary": "內政部消防署近期釋出 Kia EV3 電動車緊急救援手冊，內容列有 58.3 kWh 電池與 369 伏電壓。報導指出 EV3 曾因成本與售價考量放棄導入，台灣總代理目前未透露是否引進，手冊也可能來自先前規劃。",
+   "sources": [
+    [
+     "自由時報汽車頻道／Yahoo（12/6）",
+     "https://autos.yahoo.com.tw/kia-%E5%85%A5%E9%96%80%E4%BC%91%E6%97%85-ev3-%E5%B0%8E%E5%85%A5%E5%9C%8B%E5%85%A7%E6%9B%99%E5%85%89%E5%86%8D%E7%8F%BE-%E5%85%A7%E6%94%BF%E9%83%A8%E8%B3%87%E8%A8%8A%E9%9C%B2%E7%AB%AF%E5%80%AA-070500881.html"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Fastback",
+  "zh": "Fastback（溜背式造型）",
+  "body": "溜背是指車頂從前座上方開始，以一道平緩的斜線一路降到車尾，後擋風玻璃和車頂連成同一個斜面，中間沒有獨立的行李廂台階。本期新車快訊的 Chery Arrizo 9 就是例子：5 米長的車身，車頂在後座上方就開始向後滑落，一直接到橫貫車尾的燈條。設計師這樣做，是為了讓大型轎車從側面看更修長、更有速度感。",
+  "source": [
+   [
+    "Wikipedia：Fastback 定義",
+    "https://en.wikipedia.org/wiki/Fastback"
+   ],
+   [
+    "CarNewsChina：Chery Arrizo 9 官圖",
+    "https://carnewschina.com/2026/12/05/chery-unveils-arrizo-9-official-photos-showing-5-meter-audi-a7-inspired-fastback/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Stiluxe Tan, Grounded Olive & Red Stitch",
+   "zh": "棕褐皮配苔蘚橄欖綠與紅縫線：沉穩的大地色座艙示意",
+   "intro": "每日內裝配色示例：門板嵌飾與座椅借 Mahindra XEV 9e Stiluxe 的棕褐色包覆，上儀表板與下門板用同車的黑色表面；儀表板飾條取 BEHR 2027 年度色 Grounded 的橄欖綠，再以 Stellantis 色材團隊提到的紅色縫線點出精神。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 軟質",
+     "Jet Black 黑（示意）",
+     "#1F2022",
+     false,
+     "ip-upper",
+     {
+      "src": "Mahindra XEV 9e Stiluxe",
+      "url": "https://fuelprice.co.in/news/mahindra-xev-9e-stiluxe-teaser-december-2026"
+     }
+    ],
+    [
+     "儀表板飾條 · 霧面",
+     "Grounded 苔蘚橄欖綠（示意）",
+     "#6B6A4A",
+     false,
+     "ip-decor",
+     {
+      "src": "BEHR Grounded",
+      "url": "https://www.homesandgardens.com/decor/paint/behr-color-of-the-year-2027"
+     }
+    ],
+    [
+     "門板嵌飾 · 皮革",
+     "Stiluxe Tan 棕褐皮（示意）",
+     "#8A5A3C",
+     false,
+     "door-insert",
+     {
+      "src": "Mahindra XEV 9e Stiluxe",
+      "url": "https://fuelprice.co.in/news/mahindra-xev-9e-stiluxe-teaser-december-2026"
+     }
+    ],
+    [
+     "門扶手 · 合成皮",
+     "Light Tan 淺棕（示意）",
+     "#A87A55",
+     false,
+     "armrest"
+    ],
+    [
+     "縫線",
+     "Red Stitch 紅縫線（示意）",
+     "#B3262E",
+     false,
+     "stitch",
+     {
+      "src": "Stellantis 色材團隊",
+      "url": "https://autos.yahoo.com/people-and-culture/articles/meet-stellantis-materials-maven-170100023.html"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "Charcoal 炭黑（示意）",
+     "#232426",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "Fuelprice：XEV 9e Stiluxe 棕黑座艙",
+     "https://fuelprice.co.in/news/mahindra-xev-9e-stiluxe-teaser-december-2026"
+    ],
+    [
+     "Homes & Gardens：BEHR 2027 年度色 Grounded",
+     "https://www.homesandgardens.com/decor/paint/behr-color-of-the-year-2027"
+    ],
+    [
+     "Car and Driver：Stellantis 色材團隊談紅色縫線",
+     "https://autos.yahoo.com/people-and-culture/articles/meet-stellantis-materials-maven-170100023.html"
+    ]
+   ],
+   "mood": "earthy warm olive tan red accent",
+   "mood_text": "棕褐皮革和橄欖綠讓座艙像走進森林小屋般溫暖沉穩，一道紅縫線讓人感覺這台車仍有一點個性。",
+   "vars": {
+    "headliner": "dark",
+    "seat": "#8A5A3C",
+    "seat-bolster": "#1F2022",
+    "seat-center": "#8A5A3C",
+    "console": "#2A2B2D",
+    "console-arm": "#A87A55",
+    "steering": "#1F2022",
+    "ip-lower": "#2A2B2D",
+    "accent-pod": "#6B6A4A",
+    "accent-pod2": "#B3262E"
+   }
+  }
+ }
+}

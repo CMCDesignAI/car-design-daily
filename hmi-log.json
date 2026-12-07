@@ -286,5 +286,11 @@
   "key": "hmi-tesla-service-lighting",
   "url": "https://www.notateslaapp.com/software-updates/version/2026.44.2.1/release-notes",
   "image": "hmi-tesla-service-lighting.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "key": "hmi-cvs-carplay-checkin",
+  "url": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/",
+  "image": "hmi-cvs-carplay-checkin.jpg"
  }
 ]

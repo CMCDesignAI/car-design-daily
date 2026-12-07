@@ -1352,5 +1352,29 @@
   "angle": "深色塗裝 · 歐洲",
   "url": "https://bespoke.hr/2026/12/04/maserati-grecale-mezzanotte-talijanska-elegancija-u-nijansama-ponoci-i-limitiranom-izdanju-od-200-primjeraka/",
   "image": "cmf-paint-maserati-mezzanotte.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "car",
+  "car_key": "car:mahindra-xev-9e-stiluxe",
+  "angle": "Stiluxe 以棕黑雙色重塑座艙",
+  "url": "https://fuelprice.co.in/news/mahindra-xev-9e-stiluxe-teaser-december-2026",
+  "image": "cmf-car-mahindra-stiluxe.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "trend",
+  "car_key": "trend:behr-grounded-2027",
+  "angle": "Grounded：苔蘚橄欖綠的配色延伸",
+  "url": "https://waycolor.benjaminbrumfield.com/behr-2027-color-trends-palette-grounded/",
+  "image": "cmf-trend-behr-grounded.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "trend",
+  "car_key": "trend:stellantis-color-materials-studio",
+  "angle": "Stellantis 色材團隊：從縫線到烤漆",
+  "url": "https://autos.yahoo.com/people-and-culture/articles/meet-stellantis-materials-maven-170100023.html",
+  "image": "cmf-trend-stellantis-color-studio.jpg"
  }
 ]

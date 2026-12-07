@@ -2073,8 +2073,7 @@
       "craft": 17,
       "craft_news": 0,
       "craft_ok": true,
-      "design_tag": "造型手法",
-      "skipped_reason": "fetch_failed"
+      "design_tag": "造型手法"
     },
     "cdtv-mercedes-amg-gt-suv-bringing-supercar-performance-to-the-electric-suv": {
       "id": "cdtv-mercedes-amg-gt-suv-bringing-supercar-performance-to-the-electric-suv",
@@ -3036,8 +3035,9 @@
       "language": "ja",
       "craft": 4,
       "craft_news": 1,
-      "craft_ok": true,
-      "design_tag": "設計故事"
+      "craft_ok": false,
+      "design_tag": "設計故事",
+      "skipped_reason": "not_design_craft"
     },
     "mf-1667548": {
       "id": "mf-1667548",
@@ -7179,7 +7179,7 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261204182928/sleepingprius.jpg",
       "excerpt": "Motorhomes are among some of the least fuel-efficient vehicles that you can drive. There are motorhomes out there that get single-digit gas mileage, and even some vans might struggle to break 20 mpg. Back in the 2010s, a Japanese company thought it had the cure. This is the Carinterior Takahashi Relax Cabin, and it turned the third-generation Toyota Prius into a motorhome that didn’t make you cry every time you stopped at a gas pump. I was reminded of the existence of the Relax Cabin by “ comrade.intl ” on Instagram, who occasionally posts images of weird motorhomes alongside architectural won",
       "added": "2026-12-06",
-      "used": false,
+      "used": true,
       "craft": 5,
       "craft_news": 4,
       "craft_ok": true,

@@ -1,0 +1,28 @@
+<svg class="diagram" viewBox="0 0 520 300" width="100%" role="img" aria-label="溜背式造型示意：五米轎車側面線稿，車頂從前座上方以一道斜線降到車尾" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M28 196 L28 178 Q30 162 52 158 L150 150"/>
+    <path d="M150 150 L205 104"/>
+    <path d="M478 168 L486 172 L488 196"/>
+    <path d="M28 196 L82 196 M162 196 L360 196 M440 196 L488 196"/>
+    <path d="M178 150 L216 112 L300 108 L300 150 Z"/>
+    <path d="M308 108 L330 110 L392 148 L308 150 Z"/>
+    <path d="M172 154 L460 158"/>
+    <circle cx="122" cy="196" r="34"/><circle cx="122" cy="196" r="15"/>
+    <circle cx="400" cy="196" r="34"/><circle cx="400" cy="196" r="15"/>
+    <path d="M34 166 L62 162 L60 172 L36 175 Z"/>
+    <path d="M462 164 L486 166"/>
+    <path d="M300 152 L300 194 M182 152 L182 194"/>
+  </g>
+  <path d="M205 104 Q240 90 290 92 Q330 96 380 124 Q430 150 480 166" fill="none" stroke="#f08a5d" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <line x1="270" y1="92" x2="230" y2="36"/>
+    <line x1="370" y1="118" x2="420" y2="60"/>
+    <line x1="470" y1="162" x2="480" y2="250"/>
+  </g>
+  <g fill="currentColor" font-size="15">
+    <text x="120" y="30">① 車頂從前座上方開始下降</text>
+    <text x="330" y="54">② 後窗與車頂連成同一斜面</text>
+    <text x="300" y="268">③ 斜線直達車尾，沒有台階</text>
+  </g>
+  <text x="18" y="292" fill="currentColor" font-size="12">側面看只有一道從車頂滑到車尾的斜線，例：Chery Arrizo 9</text>
+</svg>
