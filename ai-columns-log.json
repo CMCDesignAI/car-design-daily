@@ -229,5 +229,19 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=lm7lVl6AHts",
   "topic": "qwen4-35b-a3b-strata-3090"
+ },
+ {
+  "date": "2026-12-08",
+  "key": "col-dseditor-46kJnWsl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02Y73sP9EkixNYMFdHsRiTEbHZYQtvKbc4h1MQuEb2gSMPsDawZo5DcGegS46kJnWsl",
+  "topic": "rtxspark-comfyui-setup-tips"
+ },
+ {
+  "date": "2026-12-08",
+  "key": "col-dseditor-oS2YYt9l",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02vn3qAhe94dodfwHgqkwAcHfRDTYdS1aSYxhpLiovTzYvx5U2QjK3HdcggoS2YYt9l",
+  "topic": "google-flow-automation-gflow-cli"
  }
 ]

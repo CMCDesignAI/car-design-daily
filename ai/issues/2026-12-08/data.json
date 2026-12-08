@@ -1,0 +1,677 @@
+{
+ "date": "2026-12-08",
+ "weekday": "週二",
+ "issue_no": 62,
+ "lede": "Toyota 北美設計中心 CALTY 總裁說明設計師「先手繪、再交給 AI 擴充」的做法；OpenAI 宣稱 AI 推翻四維龐加萊猜想、待數學家審查，NSA 則要 AI 大廠暫停破密研究。文生影片榜換成 Utopai X 居首。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "ai-car-design-calty-1208",
+   "org": "Toyota CALTY",
+   "tag": "AI 汽車設計",
+   "date": "2026-12-07",
+   "title": "Toyota 北美設計中心 CALTY 總裁談 AI：設計師回到手繪草圖，再丟進 AI 工具擴充變化、做會動的簡報，但「不讓 AI 做設計」",
+   "short_title": "CALTY：AI 輔助、不代筆",
+   "one": "Toyota／Lexus 北美先進設計中心的做法是：先手繪，再用 AI 工具快速長出更多變化和動態展示，最後的設計決定仍在設計師手上。",
+   "orig": "Over the past two years, our designers have essentially gone back to sketching by hand and then feeding it into AI-powered tools, which allows them to explore more variety and refine their vision faster.",
+   "summary": "【誰在做】CALTY 是 Toyota 在北美的先進設計工作室，負責 Toyota、Lexus、GR 與 Century 的概念車到量產車設計。總裁 Ian Cartabiano 在 Car Design News（Car Design Review 13 訪談，12/7 刊出）說明 AI 怎麼進入他們的流程。\n【流程怎麼走（作者說）】AI 剛出現時，團隊先把它當成「設計迭代工具」試用，但這種用法已經消失；近兩年設計師回到手繪草圖，再把草圖餵進 AI 工具，用來探索更多變化、更快收斂；簡報也變成會動、能「互動」的畫面。工作室仍用油土模型，另加 VR、AR 與全尺寸泡棉銑削模型做驗證。\n【原則】Cartabiano 說他們「用 AI 增強，而不是讓 AI 做設計」，設計仍由設計師完成。CALTY 也把 CMF 擴大成 CSD（Colour and Sensory Design），把燈光、氣味、UX／UI 一起納入。\n【限制】訪談沒有點名使用哪些 AI 工具或模型，也沒有提供時程或成效數字。",
+   "gloss": [
+    [
+     "CMF",
+     "Color、Material、Finish：顏色、材質、表面處理，決定車子內外觀的質感"
+    ],
+    [
+     "油土模型",
+     "用工業油土雕出的實體車模，設計師用來看真實比例與光影"
+    ]
+   ],
+   "links": [
+    [
+     "Car Design News：Ian Cartabiano 談 AI 與設計（2026-12-07）",
+     "https://www.cardesignnews.com/designers/youve-got-to-keep-the-soul-of-artistry-alive-within-your-team-ian-cartabiano/2780061"
+    ]
+   ],
+   "image": {
+    "file": "cdn-calty.webp",
+    "alt": "CALTY 總裁 Ian Cartabiano",
+    "credit": "Car Design News（文章附圖）",
+    "credit_url": "https://www.cardesignnews.com/designers/youve-got-to-keep-the-soul-of-artistry-alive-within-your-team-ian-cartabiano/2780061"
+   }
+  },
+  {
+   "id": "openai-poincare-4d-1208",
+   "org": "OpenAI",
+   "tag": "研究",
+   "date": "2026-12-07",
+   "title": "OpenAI 宣稱自家 AI 模型推翻「光滑四維龐加萊猜想」：六篇論文＋Lean 形式化證明，第三方已重建證明核心，但數學家審查仍未完成",
+   "short_title": "AI 挑戰四維龐加萊猜想",
+   "one": "OpenAI 說它的模型找到四維「怪異球面」，等於推翻百年數學難題的最後一塊；電腦驗證過一部分，但還要數學家把關。",
+   "orig": "We disprove the smooth four-dimensional Poincaré conjecture.",
+   "summary": "【發生什麼】OpenAI 在 GitHub openai/math 公開六篇日期為 12/4 的論文（主論文也上 alphaXiv），宣稱其 AI 模型構造出「同胚於 S⁴、但不微分同胚」的四維流形，推翻光滑四維龐加萊猜想（一般化龐加萊猜想最後一個未解情形）；Nature、The Decoder 於 12/6–7 報導。\n【驗證進度】OpenAI 同時放出 Lean 形式化證明，但說明形式化版本的論證與論文不同。第三方 Go Check Yourself（GCY）12/6 稽核：在 Mathlib 上獨立重建 Lean 證明，三個核心檢查器都接受「至少存在一個怪異四維球面」這個較窄的敘述；「無限多個」等其他論文主張沒有形式化。\n【學界反應】Paul Wedrich 告訴 Nature 其中一條論證似乎已用 Lean 驗證；Ciprian Manolescu 說工作部分建立在他的研究上，但也有新想法。正式同儕審查仍在進行中。\n【說明】這不是產品更新，但是 AI 做原創數學研究的重要案例；結論以審查結果為準。",
+   "gloss": [
+    [
+     "Lean",
+     "一種讓電腦逐步檢查數學證明是否正確的程式語言"
+    ]
+   ],
+   "links": [
+    [
+     "Nature：OpenAI 宣稱龐加萊猜想被 AI 攻破",
+     "https://www.nature.com/articles/d41586-026-03994-0"
+    ],
+    [
+     "The Decoder：若證明成立將了結百年難題",
+     "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+    ],
+    [
+     "GCY：Lean 證明第三方稽核",
+     "https://gocheckyourself.org/open-problems/poincare/gcy-audit/"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "nsa-ai-crypto-1208",
+   "org": "OpenAI／Anthropic／Google",
+   "tag": "延伸 · 資安政策",
+   "date": "2026-12-07",
+   "title": "延伸 · 路透：NSA 考慮限制 AI 公司的密碼學研究，Google、OpenAI、Anthropic 已應要求暫停相關工作",
+   "short_title": "NSA 要 AI 公司暫停破密研究",
+   "one": "昨天報過兩家大廠找到加密弱點；新進展是美國國安局要它們先停手，還考慮要求安全許可與「先看結果」，之後模型在資安題目上的限制可能更嚴。",
+   "orig": "The U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter.",
+   "summary": "【新內容】路透（CNBC 轉載，美東 12/6）引兩名知情人士：NSA 正考慮對 AI 公司的密碼學研究加上限制，包括敏感工作需政府安全許可、限制商用 AI 使用者找出加密演算法弱點的能力，以及重大破密發現要先給 NSA 過目。\n【暫停情況】消息人士說 Google、OpenAI、Anthropic 已應 NSA 要求暫停 AI 密碼學研究：Anthropic 自 10 月起、Google 在 11 月停擺；OpenAI 的暫停先前由 The Information 報導。路透無法確認這些規則會不會成為正式要求、由誰執行。\n【反應】消息人士說研究者對暫停感到不滿；OpenAI 與 Anthropic 的聯合聲明則說已對內外模型加上限制。NSA、三家公司未立即回應路透。\n【說明】屬匿名消息來源報導，尚無官方規則公布。",
+   "links": [
+    [
+     "CNBC（路透）：NSA 考慮限制 AI 密碼學研究",
+     "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "grok-build-multiplayer-1208",
+   "org": "xAI／Grok Build",
+   "tag": "平台異動",
+   "date": "2026-12-07",
+   "title": "Grok Build 雲端代理改成「多人協作」：在 Slack、Teams、Linear、GitHub、Jira 標記 @Build，隊友都能中途補充或改方向",
+   "short_title": "Grok Build 多人遙控代理",
+   "one": "團隊在聊天室就能一起指揮同一個寫程式代理；誰在下指令，就用誰的權限、署名和額度，個人密鑰不會掛到代理身上。",
+   "orig": "Cloud Agents are now built for multiplayer teamwork and steering by default.",
+   "summary": "【改了什麼（官方 changelog，12/7）】在 Slack 或 Microsoft Teams 標記 @Build、在 GitHub PR 標記 @cursor 啟動雲端代理後，隊友可以在同一串裡補充內容或改方向，不必打斷它；@Build 會即時確認並貼進度，只在相關訊息時回應；需要授權或澄清時會在串裡問對的人。\n【權限與計費】共享平台上啟動的代理改用團隊擁有的服務帳號執行，個人密鑰、檔案不會掛上雲端 VM；但每一輪以「正在指揮的那位隊友」的身分執行：用他的授權、把核准請求私下傳給他、PR 與 commit 掛他的名字、用量計在他帳上。只有同團隊且有該 repo 存取權的人能看或指揮。\n【注意】要在 Cloud Agents 設定開啟 Team Followups；Automation 與 API 服務帳號仍用各自設定的團隊憑證與 MCP 連線。",
+   "gloss": [
+    [
+     "雲端代理",
+     "在雲端虛擬機上自己跑的 AI 程式助手，可以長時間做事再回報"
+    ]
+   ],
+   "links": [
+    [
+     "官方 changelog：Multiplayer Agents Everywhere you Work",
+     "https://cursor.com/changelog/multiplayer-slack"
+    ],
+    [
+     "Grok Build 文件：雲端代理設定",
+     "https://docs.grok.com/build/agents-window/cloud-agent/settings"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "claude-computer-toolset-1208",
+   "org": "Anthropic",
+   "tag": "開發者",
+   "date": "2026-12-06",
+   "title": "Claude Computer Use 改用 computer_toolset_20260801 工具組：在 tools 裡宣告一筆即可讓 Claude 操作桌面",
+   "short_title": "Claude 操作電腦更好接",
+   "one": "想讓 Claude 幫你點滑鼠、打字、看螢幕的開發者，現在設定更簡單；適合自動化沒有 API 的舊桌面軟體。",
+   "orig": "Give Claude screenshot, mouse, and keyboard control of a desktop environment with the computer use tool, the computer_toolset_20260801 client toolset.",
+   "summary": "【是什麼】Anthropic 官方文件把 Computer Use 寫成 computer_toolset_20260801「客戶端工具組」：讓 Claude 取得螢幕截圖、滑鼠與鍵盤控制；支援 Messages API（Managed Agents 不支援），Python／TypeScript SDK 有對應的 toolset 類別（beta）。\n【怎麼變簡單】依 Communeify 12/7 整理 Anthropic 開發者關係人員的 X 貼文：只要在 tools 陣列加一筆宣告、不再需要 beta header；Claude 可一次送出一小批桌面動作依序執行。文件也註明：搭配 toolset 時送出 fine-grained-tool-streaming beta header 會回 400，要改在工具上設 eager_input_streaming。\n【注意】官方文件提醒網頁或圖片裡的指令可能讓 Claude 偏離你的要求（提示注入），建議隔離敏感資料、重要動作要人工確認。",
+   "gloss": [
+    [
+     "提示注入",
+     "把惡意指令藏在網頁或圖片裡，騙 AI 去做使用者沒要求的事"
+    ]
+   ],
+   "links": [
+    [
+     "Claude 文件：Computer use tool",
+     "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool"
+    ],
+    [
+     "Communeify：AI Daily 12/7 整理",
+     "https://www.communeify.com/en/blog/ai-daily-2026-12-07/"
+    ]
+   ],
+   "image": null
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "1 則：用「暫停」讓 Bot 停 routine 省用量。",
+   "updates": [
+    {
+     "title": "額度快用完又不想刪 Bot：在對話打「pause until we get more usage」，Bot 會暫停自己的 routine 並設提醒，額度重置後再恢復",
+     "short_title": "一句話暫停 Bot 省用量",
+     "date": "2026-12-06",
+     "one": "學到：不用刪 Bot，在對話裡叫它暫停就能停掉排程、不再耗用量，記憶和設定都保留；作者實測打「resume」就能接著用。",
+     "summary": "@CarolinaDill（12/6 21:00 台北時間）分享：週末前用量偏低、離重置還有一天，她在幾個 Bot 的對話裡打「pause until we get more usage」，作者實測每個 Bot 都暫停了自己的 routines，並建立「用量歸零後恢復」的提醒。作者說：暫停中的 routine 不會執行、所以不花用量；Bot 的記憶、對話與 routines 都保留；重置前若需要，在同一個對話打「resume」即可，原本的內容都還在。她用這方法保留很多 Bot，只在某週啟用需要的幾個。",
+     "links": [
+      [
+       "X：@CarolinaDill 貼文",
+       "https://x.com/CarolinaDill/status/2129561627536003457"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-dseditor-46kJnWsl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-04",
+   "title": "松音的 RTX Spark（ARM）ComfyUI 省事設定：用桌面版當環境，W4A8 提速、SolAttn 節點加速，附 AI 代編譯踩坑提醒",
+   "short_title": "RTX Spark 跑 ComfyUI 心得",
+   "orig": "RTXSpark。",
+   "one": "在 ARM 架構的 RTX Spark 上跑 ComfyUI 的一份實用清單：哪些設定別動、哪些開關能提速，以及叫 AI 幫你裝環境時要提醒它什麼。",
+   "points": [
+    "作者說：最省事的做法是用 ComfyUI 桌面版把環境配好、更新也方便；要讓 AI 自動化時，直接指向這個環境就好。",
+    "作者實測：記憶體分配不要動，否則 ComfyUIAimdo 會掛；品質要求不高時 W4A8 可以提速，但影片提速有限；接上 SolAttn（Sol）節點速度會好很多，Windows 版 Triton 本身有 ARM 包。",
+    "作者提醒 AI 代編譯常見的坑：它可能跑去編舊的非 CUDA ARM 環境，要叫它只留 CUDA；說不確定 torch 能不能用時，叫它直接用 ComfyUI 環境裡的。",
+    "作者說 WSL 可用、問題不大，但能原生還是較好；部分 128GB 才能跑的大型 LLM 項目作者沒法實測，64GB 應該跑不起來。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02Y73sP9EkixNYMFdHsRiTEbHZYQtvKbc4h1MQuEb2gSMPsDawZo5DcGegS46kJnWsl",
+   "image": {
+    "file": "col-dseditor-46kJnWsl.webp",
+    "alt": "筆電上開著 ComfyUI 桌面版的畫面",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid02Y73sP9EkixNYMFdHsRiTEbHZYQtvKbc4h1MQuEb2gSMPsDawZo5DcGegS46kJnWsl"
+   },
+   "links": [],
+   "gloss": [
+    [
+     "W4A8",
+     "權重用 4 位元、運算用 8 位元的量化方式，用一點品質換速度與省記憶體"
+    ]
+   ]
+  },
+  {
+   "id": "col-dseditor-oS2YYt9l",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-01",
+   "title": "松音教 Google Flow 自動化兩條路：Antigravity 內建瀏覽器讓 AI 代理操作介面（較保險），或用 gflow-cli 命令列（介面一改就可能壞）",
+   "short_title": "Flow 影片生成自動化",
+   "orig": "最近好像大家都在玩FlowCLI/MCP了吼，那就提一下好了。",
+   "one": "不想在 Flow 網頁一直複製貼上？可以讓 AI 代理幫你操作瀏覽器，或用社群維護的命令列工具批次送任務。",
+   "points": [
+    "作者說：Flow 是目前最後的免費影音生成堡壘，雖然只有 50 點，以 360P 來說夠學生現場練習。",
+    "較保險的方式：開 Antigravity，點 Open Browser 手動登入 Flow 一次並保持頁面開著，AI 代理就會學會操作介面；作者建議用目前最新的 Hydrogen 模型，操作很快。",
+    "不太推薦但最省事的方式：FlowCLI。作者說搜尋常找到星數很少又不支援的專案，目前有在維護的是 ffroliva/gflow-cli；介面改版就可能失效。",
+    "安裝後在 PowerShell 執行 gflow auth login --browser chrome 登入，就能用瀏覽器自動化使用額度。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02vn3qAhe94dodfwHgqkwAcHfRDTYdS1aSYxhpLiovTzYvx5U2QjK3HdcggoS2YYt9l",
+   "image": {
+    "file": "col-dseditor-oS2YYt9l.webp",
+    "alt": "Antigravity 瀏覽器自動化操作 Flow 的畫面",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid02vn3qAhe94dodfwHgqkwAcHfRDTYdS1aSYxhpLiovTzYvx5U2QjK3HdcggoS2YYt9l"
+   },
+   "links": [
+    [
+     "GitHub：ffroliva/gflow-cli",
+     "https://github.com/ffroliva/gflow-cli"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-kandinsky-imagesr-2",
+   "title": "ComfyUI 用 Kandinsky ImageSR 2.0 放大圖片",
+   "learn": "安裝官方節點並使用範例工作流，試用原尺寸增強及兩倍、四倍放大。",
+   "level": "入門",
+   "vram": "官方數據：1024×1024 輸入、×4 放大（編譯版）峰值約 9.35 GiB（H100 實測）；其他情況依原頁為準",
+   "kind": "追蹤模型教學",
+   "gloss": [
+    [
+     "超解析度",
+     "用模型把圖片放大並補回細節"
+    ],
+    [
+     "創意度",
+     "控制放大時補細節的自由度，官方範圍 0–8、預設 4"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在 Manager 搜尋並安裝 Kandinsky ImageSR 2.0 節點。",
+    "重新啟動 ComfyUI，依模型卡連結開啟設定指南中的範例工作流。",
+    "第一次使用時，載入器會下載 BF16 模型；載入要處理的圖片。",
+    "選擇原尺寸增強、兩倍或四倍放大，從預設創意度開始。",
+    "執行工作流，檢查結果並視需要調整創意度。"
+   ],
+   "links": [
+    [
+     "Hugging Face：Kandinsky ImageSR 2.0 模型卡",
+     "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    ],
+    [
+     "GitHub：kandinsky-image-sr ComfyUI 設定指南",
+     "https://github.com/kandinskylab/kandinsky-image-sr/tree/main/comfyui"
+    ]
+   ]
+  },
+  {
+   "id": "tut-ipadapter-reference",
+   "title": "ComfyUI IPAdapter：用參考圖引導生成風格",
+   "learn": "安裝 IPAdapter Plus，使用範例工作流以圖片引導生成的主體或風格。（注意：作者 2025-04 起已把這個專案設為「僅維護」模式，新底模不一定支援）",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "IPAdapter",
+     "讓生成模型參考圖片內容或風格的輔助模型。"
+    ],
+    [
+     "CLIP Vision",
+     "將參考圖片轉成模型可使用的視覺資訊。"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，用 Manager 安裝 IPAdapter Plus，或將專案複製到 custom_nodes。",
+    "依 README 下載對應的 CLIP Vision 與 IPAdapter 權重，分別放入 models/clip_vision 和 models/ipadapter。",
+    "選擇與既有底模相容的 SD 1.5 或 SDXL 權重，並依 README 的名稱命名。",
+    "重新啟動 ComfyUI，從專案 examples 載入適合的工作流並放入參考圖。",
+    "執行生成，視結果調整 IPAdapter 的 weight 與提示詞。"
+   ],
+   "links": [
+    [
+     "GitHub：ComfyUI IPAdapter Plus README",
+     "https://github.com/cubiq/ComfyUI_IPAdapter_plus"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "影片榜第 1、2 名同為 1172 分（誤差約 ±12），名次差距在誤差範圍內；文字、文生圖榜無重大變化，沿用前次快照。",
+  "追蹤清單四個模型近 48 小時沒有新的官方消息；Anthropic Computer Use「免 beta header」一說依 Communeify 轉述開發者貼文，細節以官方文件為準。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-08",
+  "compared_to": "2026-12-07",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-08",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ],
+    "compared_to": "2026-12-07",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-04",
+    "fetched": "2026-12-08",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-08",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 1495
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 1095,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 1295
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1215,
+      "ci": 1395,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1212,
+      "ci": 1095
+     },
+     {
+      "rank": 6,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1195,
+      "ci": 1195,
+      "delta": -2
+     },
+     {
+      "rank": 7,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1184,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1179,
+      "ci": 1295,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "score": 1172,
+      "ci": 1195,
+      "move": -2,
+      "delta": -2
+     }
+    ],
+    "compared_to": "2026-12-07",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1266→1265 (-1)",
+      "MAI-Image-2.7: #4→#4 (0 名), 1215→1214 (-1)",
+      "GPT Image 2 (high): #6→#6 (0 名), 1195→1197 (+2)",
+      "FLUX 3.1 Image (Fast): #8→#8 (0 名), 1184→1183 (-1)",
+      "Nano Banana 2.1: #10→#10 (0 名), 1172→1173 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-08",
+    "fetched": "2026-12-08",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1172,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1163,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "delta": -2
+     },
+     {
+      "rank": 5,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -2
+     },
+     {
+      "rank": 6,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1151,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": 2
+     },
+     {
+      "rank": 7,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1150,
+      "ci": 12,
+      "released": "Nov 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 8,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1149,
+      "ci": 13,
+      "released": "Nov 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 9,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1147,
+      "ci": 13,
+      "released": "Aug 2026",
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 10,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1147,
+      "ci": 11,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": -2
+     }
+    ],
+    "compared_to": "2026-12-07",
+    "diff": {
+     "summary": [
+      "NEW #1: Utopai X 取代 Wan 3.0",
+      "Utopai X: #2→#1 (+1 名), 1173→1172 (-1)",
+      "Wan 3.0: #1→#2 (-1 名), 1174→1172 (-2)",
+      "MiniMax H3 (768p): #3→#3 (0 名), 1164→1163 (-1)",
+      "Hyperflow H3: #4→#4 (0 名), 1158→1156 (-2)",
+      "Dreamina Seedance 2.5: #5→#5 (0 名), 1153→1151 (-2)",
+      "FLUX 3 Max: #8→#6 (+2 名), 1151→1151 (+0)",
+      "Gemini Omni Flash 1.2: #6→#7 (-1 名), 1152→1150 (-2)",
+      "MAGI-2: #7→#8 (-1 名), 1151→1149 (-2)",
+      "MiniMax H3 Max: #10→#9 (+1 名), 1148→1147 (-1)",
+      "HeyGen Video 1: #9→#10 (-1 名), 1149→1147 (-2)"
+     ],
+     "dropped": []
+    },
+    "dropped": [],
+    "analysis": "Utopai Studios 的 Utopai X 從第 2 名升上第 1（1172 分），原第 1 的阿里 Wan 3.0 掉 2 分到 1172、退居第 2，兩者同分且誤差約 ±12，實際差距在誤差內。Fal 的 FLUX 3 Max 分數持平 1151，但因其他模型小幅下滑，從第 8 升到第 6。前 10 名單沒有新面孔、也沒有模型跌出，多數模型只是 1–2 分的微幅下修。整體看是頂端換位，不是新模型突破。",
+    "analysis_short": "Utopai X 以 1172 分與 Wan 3.0 同分、名次互換登上第 1（差距在誤差內）；FLUX 3 Max 升 2 名到第 6，前 10 無新進。"
+   }
+  ]
+ }
+}
