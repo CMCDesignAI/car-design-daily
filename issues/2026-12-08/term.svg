@@ -1,0 +1,27 @@
+<svg class="diagram" viewBox="0 0 520 300" width="100%" role="img" aria-label="獵裝車示意：低矮車身側面線稿，車頂平直延伸到接近垂直的車尾" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M26 200 L26 182 Q28 166 50 162 L160 152"/>
+    <path d="M160 152 L222 110"/>
+    <path d="M470 120 L474 170 L476 200"/>
+    <path d="M26 200 L80 200 M164 200 L356 200 M440 200 L476 200"/>
+    <path d="M188 152 L230 116 L318 112 L318 152 Z"/>
+    <path d="M326 112 L452 116 L456 150 L326 152 Z"/>
+    <path d="M176 156 L470 158"/>
+    <circle cx="122" cy="200" r="34"/><circle cx="122" cy="200" r="15"/>
+    <circle cx="398" cy="200" r="34"/><circle cx="398" cy="200" r="15"/>
+    <path d="M32 170 L60 166 L58 176 L34 179 Z"/>
+    <path d="M318 154 L318 198"/>
+  </g>
+  <path d="M222 110 Q260 98 320 100 L462 104 Q470 106 470 120" fill="none" stroke="#f08a5d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M470 120 L474 170" fill="none" stroke="#f08a5d" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <line x1="300" y1="100" x2="270" y2="42"/>
+    <line x1="472" y1="146" x2="490" y2="250"/>
+    <line x1="90" y1="168" x2="70" y2="250"/>
+  </g>
+  <g fill="currentColor" font-size="15">
+    <text x="150" y="34">① 車頂從前座一路平直延伸到車尾</text>
+    <text x="330" y="268">② 車尾接近垂直切下</text>
+    <text x="20" y="268">③ 低矮車頭與短懸伸</text>
+  </g>
+</svg>

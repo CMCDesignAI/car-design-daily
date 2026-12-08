@@ -1376,5 +1376,29 @@
   "angle": "Stellantis 色材團隊：從縫線到烤漆",
   "url": "https://autos.yahoo.com/people-and-culture/articles/meet-stellantis-materials-maven-170100023.html",
   "image": "cmf-trend-stellantis-color-studio.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "car",
+  "car_key": "car:range-rover-sv-aura",
+  "angle": "SV Aura：紅寶石紅線與玫瑰金的刺繡座艙",
+  "url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami",
+  "image": "cmf-car-rr-sv-aura.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "paint",
+  "car_key": "paint:bmw-korea-online-editions-2026-12",
+  "angle": "BMW Korea 線上限量：投票選出 Java Green 等車色",
+  "url": "https://www.starnewskorea.com/en/business-life/2026/12/07/2026120709374551995",
+  "image": "cmf-paint-bmw-korea-editions.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "kind": "material",
+  "car_key": "material:honda-alpha-art-stone",
+  "angle": "Honda Alpha 環保藝術石紋：取代鋼琴黑的中央通道飾板",
+  "url": "https://www.bitauto.my/zh/news/honda-alpha-electric-suv-interior-revealed-in-official-image-1006190/",
+  "image": "cmf-material-honda-alpha-stone.jpg"
  }
 ]

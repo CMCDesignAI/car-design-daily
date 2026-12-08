@@ -1,0 +1,791 @@
+{
+ "date": "2026-12-08",
+ "weekday": "星期二",
+ "issue_no": 62,
+ "lede": "Avatr 公布 5.3 米大型休旅 T09 內外裝，362 顆點陣 Logo 組成浮雕格柵；Maserati 預告「Emotional Modernity」新設計語言，12 月 10 日揭曉；東風日產 NX7 把格柵壓到保桿最下緣。設計專欄拆解 Peugeot Concept 6 與 Concept 8 如何用比例與大面做減法。",
+ "design_news": [
+  {
+   "id": "avatr-t09",
+   "tag": "官方發表 · 中國",
+   "date": "2026-12-07",
+   "brand": "Avatr",
+   "title": "Avatr T09 公布內外裝：362 顆點陣 Logo 組成浮雕格柵的 5.3 米大型休旅",
+   "orig": "Avatr unveils interior of its upcoming 5.3 meter T09 SUV, launch set for Q1 2027",
+   "summary": "長安旗下 Avatr 正式公布大型休旅 T09 的內裝，同時展示新的車頭設計語言。車長 5,285 mm、軸距 3,150 mm，採 2+2+2 六座配置，提供純電與增程兩種動力，預定 2027 年第一季上市。",
+   "analysis": [
+    [
+     "點陣浮雕格柵",
+     "車頭由 362 個高低不同的 Avatr Logo 點陣單元組成立體浮雕格柵，是品牌新的前臉語言。"
+    ],
+    [
+     "晶鑽燈組",
+     "頭燈與一體式尾燈都用雙層鑽石切割工藝，從不同角度看會有不同光影。"
+    ],
+    [
+     "延續概念車",
+     "蚌殼式引擎蓋保留 Vision Xpectra 概念車的「島式隆起」，側面是雕塑感的漸收曲面。"
+    ],
+    [
+     "Vortex 光環",
+     "中控台頂部 360° 雙段曲面結構內有 118 顆可獨立控制的 LED，與 6 層 24 點氛圍燈連動，可做迎賓、音樂律動與後方來車警示。"
+    ],
+    [
+     "三屏座艙",
+     "10.25 吋儀表配兩塊 17.2 吋 3.4K 中控與副駕螢幕，仍保留部分實體快捷鍵；內飾用菱格軟包與木紋飾板。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/7）",
+     "https://carnewschina.com/2026/12/07/avatr-unveils-interior-of-its-upcoming-5-3-meter-t09-suv-launch-set-for-q1-2027/"
+    ]
+   ],
+   "image": {
+    "file": "news-avatr-t09.webp",
+    "alt": "黑色 Avatr T09 大型休旅停在建築前的前側方",
+    "credit": "Avatr (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/07/avatr-unveils-interior-of-its-upcoming-5-3-meter-t09-suv-launch-set-for-q1-2027/"
+   },
+   "more_images": [
+    {
+     "file": "avatr-t09-2.jpg",
+     "alt": "Avatr T09 雙色車身側面",
+     "credit": "Avatr (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/07/avatr-unveils-interior-of-its-upcoming-5-3-meter-t09-suv-launch-set-for-q1-2027/"
+    },
+    {
+     "file": "avatr-t09-3.jpg",
+     "alt": "Avatr T09 紅色菱格皮革座艙與三屏儀表板",
+     "credit": "Autohome (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/07/avatr-unveils-interior-of-its-upcoming-5-3-meter-t09-suv-launch-set-for-q1-2027/"
+    },
+    {
+     "file": "avatr-t09-4.jpg",
+     "alt": "Avatr T09 中控台頂部的 Vortex 圓形燈光互動結構",
+     "credit": "Autohome (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/07/avatr-unveils-interior-of-its-upcoming-5-3-meter-t09-suv-launch-set-for-q1-2027/"
+    }
+   ]
+  },
+  {
+   "id": "maserati-teaser",
+   "tag": "預告 · 義大利",
+   "date": "2026-12-07",
+   "brand": "Maserati",
+   "title": "Maserati 預告新概念車：「Emotional Modernity」設計語言 12/10 揭曉",
+   "orig": "Maserati Teases New Sports Car: December 10 Debut",
+   "summary": "Maserati 在社群媒體連發三張新車預告圖，品牌將於 12 月 10 日在 Modena 公布未來策略與產業計畫。官方稱新設計哲學為「Emotional Modernity」；The Supercar Blog 報導這輛概念車將預告新一代 Levante 與 Quattroporte 的設計語言，官方尚未公布車名與是否量產。",
+   "analysis": [
+    [
+     "三道側鰓",
+     "前葉子板保留品牌招牌的三道側通風口，但被封起，可能已不負責散熱。"
+    ],
+    [
+     "三叉戟燈語",
+     "另一張預告圖用三顆 LED 排出三叉戟圖形。"
+    ],
+    [
+     "斷線與銳角",
+     "車側斜切線、極細後視鏡（可能是攝影機鏡頭）與幾何折線，顯示更銳利的新造型語言。"
+    ],
+    [
+     "懸浮扶壁",
+     "預告圖可見雕塑感車身板件與懸浮式扶壁（floating buttress），C 柱仍保留三叉戟徽記。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/7）",
+     "https://www.motor1.com/news/818011/maserati-concept-teaser/"
+    ],
+    [
+     "The Supercar Blog（12/7）",
+     "https://www.thesupercarblog.com/maserati-teases-new-concept-car-ahead-of-december-10-reveal/"
+    ]
+   ],
+   "image": {
+    "file": "news-maserati-teaser.webp",
+    "alt": "Maserati 新概念車預告圖：深藍色車身側面的雕塑板件與光線",
+    "credit": "Maserati (via Motor1)",
+    "credit_url": "https://www.motor1.com/photos/936914/maserati-new-model-teaser/"
+   }
+  },
+  {
+   "id": "nissan-nx7",
+   "tag": "新車上市 · 中國",
+   "date": "2026-12-07",
+   "brand": "Nissan",
+   "title": "東風日產 NX7 插混休旅：格柵壓到保桿最下緣，起價約 13 萬人民幣",
+   "orig": "Nissan's NX7 Costs Less Than $20,000 And Has More Than 1,000 Miles Of Range",
+   "summary": "東風日產在廣州車展完整發表 NX7，尺寸介於北美 Rogue 與 Murano 之間（長 4,785 mm、軸距 2,815 mm）。搭載 1.5L 插電混合與 CATL 40.95 kWh 電池，純電續航 320 km，三個車型售價 12.99–14.99 萬人民幣。",
+   "analysis": [
+    [
+     "低位格柵",
+     "捨棄傳統大格柵，只在前保桿最下緣放一條黑色進氣格柵，車頭看起來乾淨俐落。"
+    ],
+    [
+     "燈組主導",
+     "醒目的 LED 頭燈與日行燈成為前臉焦點。"
+    ],
+    [
+     "家族造型",
+     "流動的車身曲面與東風日產 NX8、N6 同一家族，和海外 Nissan 車型差異很大。"
+    ],
+    [
+     "座艙",
+     "17.3 吋中控螢幕、小型數位儀表與 55 吋 AR 抬頭顯示，空調全由觸控螢幕操作，實體按鍵極少。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/7）",
+     "https://www.carscoops.com/2338593/nissan-nx7-china/"
+    ]
+   ],
+   "image": {
+    "file": "news-nissan-nx7.webp",
+    "alt": "綠色東風日產 NX7 在城市街道的前側方",
+    "credit": "Nissan (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2338593/nissan-nx7-china/"
+   },
+   "more_images": [
+    {
+     "file": "nissan-nx7-2.jpg",
+     "alt": "綠色 NX7 側面與流線車身",
+     "credit": "Nissan (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2338593/nissan-nx7-china/"
+    }
+   ]
+  },
+  {
+   "id": "subaru-layback-xbreak",
+   "tag": "原型車首曝 · 日本",
+   "date": "2026-12-07",
+   "brand": "Subaru",
+   "title": "Subaru Levorg Layback X-BREAK 原型：離地 200 mm、加車頂架的戶外版",
+   "orig": "スバル『レヴォーグ レイバック』にアウトドア仕様「X-BREAK」、最低地上高は200mmに…プロトタイプ初公開",
+   "summary": "Subaru 12 月 6 日在群馬製作所本工場舉辦睽違 10 年的 SUBARU FAN MEETING 2026，首度公開 Levorg Layback X-BREAK 原型車。量產版預定 2027 年初春發表。",
+   "analysis": [
+    [
+     "粗獷前臉",
+     "專屬前保桿設計強化越野感，與一般 Layback 的都會跨界造型做出區隔。"
+    ],
+    [
+     "車頂架",
+     "加上車頂行李架，強調戶外與休閒用途。"
+    ],
+    [
+     "機能內裝",
+     "座椅改用撥水聚氨酯（PU）表面，方便戶外活動後清理。"
+    ],
+    [
+     "底盤",
+     "1.8L 水平對臥渦輪、最低離地 200 mm，並配備 X-MODE。"
+    ]
+   ],
+   "sources": [
+    [
+     "Response（12/7）",
+     "https://response.jp/article/2026/12/07/419863.html"
+    ]
+   ],
+   "image": {
+    "file": "news-subaru-layback-xbreak.webp",
+    "alt": "Subaru Levorg Layback X-BREAK 原型車在展台的後側方",
+    "credit": "Response",
+    "credit_url": "https://response.jp/article/2026/12/07/419863.html"
+   },
+   "more_images": [
+    {
+     "file": "subaru-layback-xbreak-2.jpg",
+     "alt": "X-BREAK 原型車在活動會場的前側方，可見車頂架",
+     "credit": "Response",
+     "credit_url": "https://response.jp/article/2026/12/07/419863.html"
+    }
+   ]
+  },
+  {
+   "id": "opel-stx",
+   "tag": "概念車 · 義大利首展",
+   "date": "2026-12-07",
+   "brand": "Opel",
+   "title": "Opel STX Concept 米蘭首展：更高的 Vizor 與會「長出」藍色擴散器的旅行車",
+   "orig": "Opel STX Concept, la nuova station wagon elettrica vista dal vivo",
+   "summary": "10 月在巴黎車展全球首發的 Opel STX Concept（Sports Tourer eXperimental）移師米蘭 Officine de Rolandi 舉行義大利首展，媒體首度近距離實拍。它預告 Opel 下一代設計語言，官方表示新燈號將用在全車系。",
+   "analysis": [
+    [
+     "加高 Vizor",
+     "不跟電動車流行的超細前臉，Vizor 變得更高更厚實；傾斜直條燈片從外緣向中央漸隱，中央是發光 Blitz。"
+    ],
+    [
+     "陡降車尾",
+     "後擋與尾門陡直下切，換取行李廂空間；尾燈延續前方的直條燈片語彙。"
+    ],
+    [
+     "玻璃光條",
+     "C 柱有從窗線延伸到車頂的玻璃光條，側面另有發光 STX 字樣與幾何形攝影機後視鏡。"
+    ],
+    [
+     "主動空力",
+     "高速時車尾下方伸出藍色擴散器、輪後的垂直保桿元件向外展開；22 吋三段式空力輪圈。"
+    ]
+   ],
+   "sources": [
+    [
+     "HDmotori（12 月）",
+     "https://www.hdmotori.it/opel-stx-concept-station-wagon-elettrica-dal-vivo/"
+    ],
+    [
+     "ShowCarNews（12 月）",
+     "https://www.showcarnews.it/post/opel-stx-concept-il-futuro-ha-la-forma-di-una-station-wagon"
+    ],
+    [
+     "Stellantis Media",
+     "https://www.media.stellantis.com/em-en/opel/press/opel-stx-concept-visionary-study-from-ruesselsheim-shows-the-estate-design-of-tomorrow"
+    ]
+   ],
+   "image": {
+    "file": "news-opel-stx.webp",
+    "alt": "銀色 Opel STX Concept 在米蘭 Officine de Rolandi 展場的前側方",
+    "credit": "ShowCarNews",
+    "credit_url": "https://www.showcarnews.it/post/opel-stx-concept-il-futuro-ha-la-forma-di-una-station-wagon"
+   },
+   "more_images": [
+    {
+     "file": "opel-stx-2.jpg",
+     "alt": "Opel STX Concept 車尾與藍色擴散器",
+     "credit": "ShowCarNews",
+     "credit_url": "https://www.showcarnews.it/post/opel-stx-concept-il-futuro-ha-la-forma-di-una-station-wagon"
+    },
+    {
+     "file": "opel-stx-3.jpg",
+     "alt": "Opel STX Concept 正面的 Vizor 直條燈片",
+     "credit": "ShowCarNews",
+     "credit_url": "https://www.showcarnews.it/post/opel-stx-concept-il-futuro-ha-la-forma-di-una-station-wagon"
+    }
+   ]
+  },
+  {
+   "id": "grail-galahad",
+   "tag": "超跑預告 · 德國",
+   "date": "2026-12-07",
+   "brand": "Grail Automotive",
+   "title": "Grail Galahad：以 Revuelto 為底、車長 5.6 米的 V12 超跑剪影",
+   "orig": "The Grail Galahad Is a Lamborghini Revuelto Taken To the Extreme",
+   "summary": "以排氣系統起家的德國 Grail Automotive 在 Essen Motor Show 公開超跑 Galahad 的剪影與初步規格，完整車身要到 2027 年春天才揭曉。限量 42 輛，稅前起價 150 萬歐元。",
+   "analysis": [
+    [
+     "誇張比例",
+     "車長 5.60 m、寬逾 2.20 m，比 Lamborghini Revuelto 長 66 cm、寬 16 cm 以上。"
+    ],
+    [
+     "造型元素",
+     "剪影可見超大尾翼、厚實肩線與功能性車頂進氣口，Motor1 認為神似 Apollo IE 與 Veneno。"
+    ],
+    [
+     "Revuelto 骨架",
+     "沿用 Revuelto 的碳纖維座艙與防撞結構，但設計與工程大幅重新開發。"
+    ],
+    [
+     "命名",
+     "取自亞瑟王傳說中找到聖杯的騎士 Galahad，呼應公司名 Grail（聖杯）。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/7）",
+     "https://www.motor1.com/news/817956/grail-galahad-v12-hypercar/"
+    ]
+   ],
+   "image": {
+    "file": "news-grail-galahad.webp",
+    "alt": "Grail Galahad 超跑在黑暗中的側面光影剪影",
+    "credit": "Grail Automotive (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/817956/grail-galahad-v12-hypercar/"
+   }
+  },
+  {
+   "id": "mg-hybrid-suv",
+   "tag": "諜照 · 歐洲",
+   "date": "2026-12-07",
+   "brand": "MG",
+   "title": "報導：MG Tiguan 級油電休旅歐洲路測，龍蝦螯頭燈來自 MG 07",
+   "orig": "MG Introducing A Hybrid Tiguan-Sized SUV In 2028 And We Spied It",
+   "summary": "Carscoops 的間諜攝影師在歐洲拍到 MG 偽裝中的新油電休旅，尺寸接近 VW Tiguan，報導推估 2028 年上市。MG 官方尚未證實車名與動力細節。",
+   "analysis": [
+    [
+     "分離式燈組",
+     "上方日行燈形狀像龍蝦螯，與 MG 07 轎車相同，主燈放在下方。"
+    ],
+    [
+     "側面曲面",
+     "側面延續 MGS6 的流暢曲線與折線，配平貼式翻板門把與黑色車頂架。"
+    ],
+    [
+     "車尾細節",
+     "尾翼內藏第三煞車燈，後雨刷可能藏在尾翼下方；左右尾燈以貫穿燈條相連。"
+    ],
+    [
+     "座艙",
+     "中央大螢幕下方保留兩顆旋鈕與按鍵，銀色直立出風口、絎縫座椅，避免過度極簡。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/7）",
+     "https://www.carscoops.com/2337437/mg-hybrid-suv-scoop/"
+    ]
+   ],
+   "image": {
+    "file": "news-mg-hybrid-suv.webp",
+    "alt": "偽裝中的 MG 新油電休旅前側方諜照",
+    "credit": "Carscoops",
+    "credit_url": "https://www.carscoops.com/2337437/mg-hybrid-suv-scoop/"
+   },
+   "more_images": [
+    {
+     "file": "mg-hybrid-suv-2.jpg",
+     "alt": "偽裝 MG 休旅的車尾與貫穿式尾燈",
+     "credit": "Carscoops",
+     "credit_url": "https://www.carscoops.com/2337437/mg-hybrid-suv-scoop/"
+    },
+    {
+     "file": "mg-hybrid-suv-3.jpg",
+     "alt": "MG 新休旅原型車座艙：中控螢幕、旋鈕與銀色出風口",
+     "credit": "Carscoops",
+     "credit_url": "https://www.carscoops.com/2337437/mg-hybrid-suv-scoop/"
+    }
+   ]
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "adp-1777506533-peugeot-concept-6-and-concept-8-design-breakdown",
+   "source": "Automotive Design Planet",
+   "credit": "Peugeot (via Automotive Design Planet)",
+   "kind": "analysis",
+   "column": "Design Story",
+   "date": "2026-04-30",
+   "url": "https://automotivedesignplanet.com/stories/1777506533-peugeot-concept-6-and-concept-8-design-breakdown",
+   "orig": "Peugeot Concept 6 & Concept 8: Design, Proportions and Future Direction Explained",
+   "design_tag": "造型手法",
+   "title": "Peugeot Concept 6 與 Concept 8：用比例與大面「做減法」的設計拆解",
+   "points": [
+    "Concept 6 拉長前輪到 A 柱的距離，用比例而非細節建立存在感，像機械感強的長車頭。",
+    "車側只用一道受控的大面動勢，讓光影來畫線，取代層層疊加的稜線。",
+    "前臉把格柵、進氣與燈具壓成同一平面，燈只剩細長水平線，獅子標更清楚。",
+    "評論認為品牌「知道怎麼收尾、還不知道怎麼開頭」：車尾燈條比車頭更有說服力。"
+   ],
+   "image": {
+    "file": "adp-1777506533-peugeot-concept-6-and-concept-8-design-breakdown.jpg",
+    "alt": "Peugeot Concept 6 與 Concept 8 並排在海邊",
+    "credit": "Peugeot (via Automotive Design Planet)",
+    "credit_url": "https://automotivedesignplanet.com/stories/1777506533-peugeot-concept-6-and-concept-8-design-breakdown"
+   },
+   "image2": {
+    "file": "adp-1777506533-peugeot-concept-6-and-concept-8-design-breakdown-2.jpg",
+    "alt": "Peugeot Concept 6 車頭細長燈線特寫",
+    "credit": "Peugeot (via Automotive Design Planet)",
+    "credit_url": "https://automotivedesignplanet.com/stories/1777506533-peugeot-concept-6-and-concept-8-design-breakdown"
+   },
+   "detail": {
+    "sections": [
+     {
+      "h": "背景：在吵鬧的車展裡放慢節奏",
+      "p": [
+       "ADP 的設計評論從一個觀察出發：現在的車展裡，每台車都靠激進燈光、複雜曲面和大量視覺訊號在幾秒內搶眼，看多了反而全部糊成一團。Peugeot Concept 6 與 Concept 8 刻意不加入這場競賽，第一眼甚至可能被略過，但多看一會兒，會發現它們的重點是「控制」而不是「表演」。",
+       "作者認為這代表品牌不再靠堆疊證明自己，而是改用紀律——問題在於這份紀律最後帶來的是清晰，還是只是收斂。"
+      ]
+     },
+     {
+      "h": "先讀比例：Concept 6 的建築感",
+      "p": [
+       "Concept 6 的輪廓介於溜背轎車與獵裝車（shooting brake）之間，但不像許多跨界混種那樣曖昧。拉長的前輪到 A 柱距離（dash-to-axle）讓車頭量體有一種近乎機械的存在感，即使底下是電動平台——這是刻意營造的錯覺，讓人想起過去光靠比例就能定義性格的年代。",
+       "座艙玻璃被壓低、車頂線一路不中斷、窗框圖形乾淨克制。不過視線往後移，車尾的面是「溶解」而非「收束」，少了一個果斷的收尾動作把整體量體錨定。Concept 8 則是比例紮實、站姿寬而穩的休旅，但仍在同級的既有期待內；作者指出輪圈視覺重量不足，讓輪拱暗示的力量沒有完整說完。"
+      ]
+     },
+     {
+      "h": "大面處理：讓光來畫線",
+      "p": [
+       "兩台概念車都不用多條稜線或銳利交接，而是收斂的面處理。Concept 6 的車側只有一道受控的動勢，讓光線去定義形體，而不是靠線條本身，帶來少見的沉靜感。",
+       "代價是：少了次要細節，表面除了主要動作之外沒有更多東西可讀，靜態時可能顯得不夠完成。Concept 8 在下車身和後輪拱加上更多量體來補足存在感，但同樣不再往前推，作者因此提出問題：減法到什麼程度會變成限制？"
+      ]
+     },
+     {
+      "h": "車頭與車尾：識別的兩種成熟度",
+      "p": [
+       "車頭是 Peugeot 簡化得最激進的地方：格柵、進氣、燈具的傳統層級被壓平成同一個表面，燈具只剩細長的水平線，獅子標可以清楚獨立存在。遠看識別度很強，近看則顯得燈具比較像貼上去的圖形，而不是有深度的結構元件。",
+       "車尾反而更有自信：水平燈條精準、強調車寬，成為品牌明確的視覺錨點，在車身較低的 Concept 6 上效果尤其好。作者總結：Peugeot 對車子該怎麼「結束」比該怎麼「開始」更有把握。輪圈則明顯以空力為優先，平整的面很有技術感，但在車身刻意收斂時，少了能提供對比的雕塑細節。"
+      ]
+     },
+     {
+      "h": "缺席的內裝",
+      "p": [
+       "Peugeot 近年以 i-Cockpit 建立了很強的內裝識別，但這兩台概念車沒有清楚的內裝方向。作者認為外觀走向減法與清晰，內裝理應呈現數位與實體更整合的關係；少了這塊，概念車在視覺上很吸引人，體驗上卻還沒說完。",
+       "整體評價：Concept 6 是兩者中更有說服力的一台，比例和大面詮釋具有前進感；Concept 8 執行完整但偏保守。方向已經很清楚，但要讓簡約變得有辨識度，所需的完成度還沒有完全到位。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "adp-1777506533-peugeot-concept-6-and-concept-8-design-breakdown-3.jpg",
+      "alt": "Peugeot Concept 8 俯視，可見車頂與寬闊站姿",
+      "credit": "Peugeot (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1777506533-peugeot-concept-6-and-concept-8-design-breakdown",
+      "section": 1
+     },
+     {
+      "file": "col-peugeot-concepts-d2.jpg",
+      "alt": "Peugeot Concept 6 車頭的細長水平燈線與平整前臉",
+      "credit": "Peugeot (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1777506533-peugeot-concept-6-and-concept-8-design-breakdown",
+      "section": 3
+     },
+     {
+      "file": "col-peugeot-concepts-d3.jpg",
+      "alt": "Concept 6 與 Concept 8 並排，比較兩者比例",
+      "credit": "Peugeot (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1777506533-peugeot-concept-6-and-concept-8-design-breakdown",
+      "section": 0
+     }
+    ],
+    "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-rr-sv-aura",
+   "kind": "car",
+   "car": "Range Rover SV Aura",
+   "tag": "訂製座艙 · 英國",
+   "title": "SV Aura：紅寶石紅線與玫瑰金的刺繡座艙",
+   "points": [
+    "以 1.33 克拉莫三比克鴿血紅寶石定調全車配色。",
+    "淺色 Perlino 與 Caraway 皮革鋪底，紅與玫瑰金點綴。",
+    "首次整片刺繡頂棚，圖案取自流動的液態玫瑰金。",
+    "皇家刺繡學院首次在汽車皮革上手工加繡金屬線。"
+   ],
+   "image": {
+    "file": "cmf-car-rr-sv-aura.jpg",
+    "alt": "Range Rover SV Aura 淺色座椅椅背上的玫瑰金與紅色刺繡",
+    "credit": "Range Rover (via JLR Media)",
+    "credit_url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-rr-sv-aura-2.jpg",
+     "alt": "SV Aura 淺色皮革座艙全景與後座",
+     "credit": "Range Rover (via JLR Media)",
+     "credit_url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+    },
+    {
+     "file": "cmf-car-rr-sv-aura-3.jpg",
+     "alt": "SV Aura 靠枕上的紅色與玫瑰金流線刺繡",
+     "credit": "Range Rover (via JLR Media)",
+     "credit_url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+    },
+    {
+     "file": "cmf-car-rr-sv-aura-4.jpg",
+     "alt": "鑲在玫瑰金飾框中的紅寶石",
+     "credit": "Range Rover (via JLR Media)",
+     "credit_url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+    }
+   ],
+   "sources": [
+    [
+     "JLR Media（12/1）",
+     "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+    ],
+    [
+     "Carscoops（12/7）",
+     "https://www.carscoops.com/2338638/range-rover-ruby-special-edition/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-bmw-korea-editions",
+   "kind": "paint",
+   "car": "BMW Korea",
+   "tag": "顧客投票選色 · 韓國",
+   "title": "BMW Korea 線上限量：投票選出 Java Green 等車色",
+   "points": [
+    "M2 三款特仕由線上投票選出車色。",
+    "入選色為 Java Green、Frozen Pure Grey 與 Grigio Telesto。",
+    "M3 40 週年版用 Laguna Seca Blue 與 Wild Berry。",
+    "12 月 8 日下午 3 點在 BMW Shop Online 開賣。"
+   ],
+   "image": {
+    "file": "cmf-paint-bmw-korea-editions.jpg",
+    "alt": "Java Green 綠色 BMW M2 Coupe 特仕車",
+    "credit": "BMW Korea (via STARNEWS)",
+    "credit_url": "https://www.starnewskorea.com/en/business-life/2026/12/07/2026120709374551995"
+   },
+   "more_images": [
+    {
+     "file": "cmf-paint-bmw-korea-editions-2.jpg",
+     "alt": "Wild Berry 莓紫色 BMW M3 Touring 40 週年版",
+     "credit": "BMW Korea (via STARNEWS)",
+     "credit_url": "https://www.starnewskorea.com/en/business-life/2026/12/07/2026120709374551995"
+    }
+   ],
+   "sources": [
+    [
+     "STARNEWS（12/7）",
+     "https://www.starnewskorea.com/en/business-life/2026/12/07/2026120709374551995"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-material-honda-alpha-stone",
+   "kind": "material",
+   "car": "Honda Alpha",
+   "tag": "永續飾板 · 日本",
+   "title": "Honda Alpha 環保藝術石紋：取代鋼琴黑的中央通道飾板",
+   "points": [
+    "前排中央通道採用「Sustainable Art Stone Finish」飾板。",
+    "深色紋理近似天然大理石或岩石，視覺上更獨特。",
+    "相比傳統鋼琴烤漆，較不易留下指紋與刮痕。",
+    "搭配象牙白與黑色的雙色軟包座艙與紫色氛圍燈。"
+   ],
+   "image": {
+    "file": "cmf-material-honda-alpha-stone.jpg",
+    "alt": "Honda Alpha 中央通道上的深色環保藝術石紋飾板與淺灰座椅",
+    "credit": "Honda (via BitAuto Malaysia)",
+    "credit_url": "https://www.bitauto.my/zh/news/honda-alpha-electric-suv-interior-revealed-in-official-image-1006190/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-material-honda-alpha-stone-2.jpg",
+     "alt": "Honda Alpha 象牙白與黑色雙色儀表板，中央通道為石紋飾板",
+     "credit": "Honda (via BitAuto Malaysia)",
+     "credit_url": "https://www.bitauto.my/zh/news/honda-alpha-electric-suv-interior-revealed-in-official-image-1006190/"
+    }
+   ],
+   "sources": [
+    [
+     "BitAuto Malaysia（12/7）",
+     "https://www.bitauto.my/zh/news/honda-alpha-electric-suv-interior-revealed-in-official-image-1006190/"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-android-auto-redesign-widgets",
+   "kind": "case",
+   "brand": "Android Auto",
+   "tag": "介面與 HMI",
+   "title": "Android Auto 改版：小工具上限 6 個",
+   "date": "2026-12-07",
+   "points": [
+    "新版 Android Auto 最多支援六個小工具，是固定上限。",
+    "預設加入時鐘與天氣小工具，可在設定中開關。",
+    "顯示小工具時，地圖旁會出現縮小的媒體播放器。",
+    "淺色主題終於登場，快速設定裡可手動切換。",
+    "功能藏在 18.3 版中，尚未正式推送。"
+   ],
+   "image": {
+    "file": "hmi-android-auto-redesign-widgets.jpg",
+    "alt": "Android Auto 新版儀表板：大型天氣小工具與縮小的媒體播放器",
+    "credit": "Android Auto (via 9to5Google)",
+    "credit_url": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/"
+   },
+   "sources": [
+    [
+     "9to5Google（12/7）",
+     "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "工廠產能 · 歐洲",
+   "date": "2026-12-07",
+   "title": "Audi 監事會一致支持在美設廠，Neckarsulm 須大砍成本換電動車",
+   "summary": "Audi 監事會一致支持設立 Audi 自有的美國工廠，仍待 Volkswagen 集團監事會核准；Audi 目前在美國銷售的車全部仰賴進口。勞資雙方也同意，Neckarsulm 廠若要分到一款大量產電動車，必須大幅、持續降低製造與人力成本，具體措施未來幾週協商。",
+   "sources": [
+    [
+     "Audi 新聞稿（12/7）",
+     "https://www.audi.com/en/media-releases/audi-ag-supervisory-board-unanimously-backs-plans-for-audi-owned-us-manufacturing-plant-18588"
+    ]
+   ]
+  },
+  {
+   "tag": "自駕 · 美國",
+   "date": "2026-12-07",
+   "title": "Tesla Robotaxi 下一站拉斯維加斯與亞利桑那，邁阿密範圍加倍",
+   "summary": "Musk 在 Tesla 年度股東會確認 Robotaxi 即將在拉斯維加斯與亞利桑那上線，但未給日期；Tesla 同日將邁阿密服務範圍擴大一倍。Tesla 先前已在內華達申請最多 5,000 輛 Robotaxi 的許可，並在鳳凰城地區部署車隊。",
+   "sources": [
+    [
+     "Not a Tesla App（12/7）",
+     "https://www.notateslaapp.com/news/5149/tesla-to-launch-robotaxi-in-las-vegas-and-arizona-soon"
+    ]
+   ]
+  },
+  {
+   "tag": "銷量 · 中國",
+   "date": "2026-12-03",
+   "title": "中國 11 月新能源車零售年減 10%，滲透率首度突破 70%",
+   "summary": "乘聯會初步數據顯示，11 月乘用新能源車零售 118.9 萬輛，年減 10%、連續第 11 個月年減，但滲透率達 70.2% 創新高。整體乘用車零售 169.3 萬輛、年減 24%；批發端受出口支撐，新能源車批發 185.1 萬輛、年增 8%。",
+   "sources": [
+    [
+     "CnEVPost（12/3）",
+     "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/"
+    ]
+   ]
+  },
+  {
+   "tag": "財務 · 日本",
+   "date": "2026-12-07",
+   "title": "S&P 維持三菱汽車 BB+ 評等，展望仍為負向",
+   "summary": "S&P 認為三菱汽車在東南亞與大洋洲面臨中國車廠激烈競爭，上半財年東南亞零售量約年減 10%、大洋洲約年減 30%，加上中東情勢推升原料與運費成本，獲利恢復比預期慢。S&P 預期 Pajero 與油電休旅等新車可在 2027 財年後幫助回升。",
+   "sources": [
+    [
+     "S&P Global Ratings（12/7）",
+     "https://spcom-disclosure-next.use2.prod.ratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3672959"
+    ]
+   ]
+  },
+  {
+   "tag": "供應鏈 · 東南亞",
+   "date": "2026-12-05",
+   "title": "三菱汽車擬把菲律賓打造成油電車出口基地",
+   "summary": "日經報導，三菱汽車計畫 2027 年在菲律賓推出 Xpander 油電版，最快 2028 年在當地生產油電車，供應內需與其他市場。在泰國銷量下滑之際，三菱把菲律賓視為下一個獲利支柱。",
+   "sources": [
+    [
+     "Nikkei Asia（12/5）",
+     "https://asia.nikkei.com/business/automobiles/mitsubishi-motors-to-turn-philippines-into-hybrid-export-hub"
+    ]
+   ]
+  },
+  {
+   "tag": "營收 · 台灣",
+   "date": "2026-12-07",
+   "title": "鴻華先進 11 月營收 13.76 億元，年增 414%",
+   "summary": "鴻華先進公告 11 月營收 13.76 億元，年增 414.48%、月減 16.35%；1–11 月累計 79.07 億元，年增近一倍。成長來自乘用車與電動巴士交車；其代工、由裕隆生產的三菱 ASX VR-e 純電車已於 12 月 1 日在澳洲與紐西蘭開賣。",
+   "sources": [
+    [
+     "鉅亨網（12/7）",
+     "https://news.cnyes.com/news/id/6682638"
+    ],
+    [
+     "三菱汽車新聞稿（12/1）",
+     "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261201_1.html"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Shooting brake",
+  "zh": "Shooting brake（獵裝車）",
+  "body": "獵裝車是指把轎跑車或溜背車的低矮車頭與流暢車頂，一路延長到接近垂直的車尾，做出旅行車般的行李空間，但比一般旅行車更低、更有速度感。名稱源自英國貴族打獵時載運人員與獵具的馬車。本期 Opel STX Concept 就是例子：低矮車身、短懸伸，車尾陡直切下，媒體形容它呼應運動型 shooting brake；設計專欄的 Peugeot Concept 6 也被形容介於溜背轎車與獵裝車之間。",
+  "source": [
+   [
+    "Wikipedia：Shooting-brake 定義",
+    "https://en.wikipedia.org/wiki/Shooting-brake"
+   ],
+   [
+    "ShowCarNews：Opel STX Concept",
+    "https://www.showcarnews.it/post/opel-stx-concept-il-futuro-ha-la-forma-di-una-station-wagon"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Perlino Ivory, Rose Gold & Ruby Thread",
+   "zh": "象牙白皮配玫瑰金與紅寶石紅線：珠寶盒般的明亮座艙示意",
+   "intro": "每日內裝配色示例：上儀表板、門板嵌飾與座椅借 Range Rover SV Aura 的 Perlino 淺色皮革，扶手用同車的 Caraway 暖棕；儀表板飾條取 Honda Alpha 環保藝術石紋的深岩灰，縫線與點綴用 SV Aura 的紅寶石紅與玫瑰金。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 軟質",
+     "Perlino 象牙白（示意）",
+     "#E6DCCB",
+     false,
+     "ip-upper",
+     {
+      "src": "Range Rover SV Aura",
+      "url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+     }
+    ],
+    [
+     "儀表板飾條 · 石紋",
+     "Art Stone 深岩灰（示意）",
+     "#46474B",
+     false,
+     "ip-decor",
+     {
+      "src": "Honda Alpha 藝術石紋",
+      "url": "https://www.bitauto.my/zh/news/honda-alpha-electric-suv-interior-revealed-in-official-image-1006190/"
+     }
+    ],
+    [
+     "門板嵌飾 · 刺繡皮革",
+     "Perlino 淺米白（示意）",
+     "#EFE6D8",
+     false,
+     "door-insert",
+     {
+      "src": "Range Rover SV Aura",
+      "url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+     }
+    ],
+    [
+     "門扶手 · 皮革",
+     "Caraway 暖棕（示意）",
+     "#8C6A4F",
+     false,
+     "armrest",
+     {
+      "src": "Range Rover SV Aura",
+      "url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+     }
+    ],
+    [
+     "縫線",
+     "Ruby Red 紅寶石紅（示意）",
+     "#9B1B30",
+     false,
+     "stitch",
+     {
+      "src": "Range Rover SV Aura",
+      "url": "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "Espresso 深咖啡（示意）",
+     "#3A2E28",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "JLR Media：Range Rover SV Aura 材質與配色",
+     "https://media.jlr.com/range-rover/news/2026/12/masterclass-materiality-range-rover-unveils-one-one-ruby-commission-design-miami"
+    ],
+    [
+     "BitAuto Malaysia：Honda Alpha 環保藝術石紋飾板",
+     "https://www.bitauto.my/zh/news/honda-alpha-electric-suv-interior-revealed-in-official-image-1006190/"
+    ]
+   ],
+   "mood": "bright ivory jewel rose gold ruby",
+   "mood_text": "大面積象牙白皮革讓座艙明亮安靜，深色石紋飾條壓住重心，紅寶石紅縫線與玫瑰金像首飾一樣點在其中，讓人感覺精緻而溫暖。",
+   "vars": {
+    "headliner": "light",
+    "seat": "#EFE6D8",
+    "seat-bolster": "#E6DCCB",
+    "seat-center": "#EFE6D8",
+    "console": "#3A2E28",
+    "console-arm": "#8C6A4F",
+    "steering": "#3A2E28",
+    "ip-lower": "#3A2E28",
+    "accent-pod": "#B87E5E",
+    "accent-pod2": "#9B1B30"
+   }
+  }
+ }
+}
