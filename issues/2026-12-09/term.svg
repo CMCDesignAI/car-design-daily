@@ -1,0 +1,24 @@
+<svg class="diagram" viewBox="0 0 520 300" width="100%" role="img" aria-label="鋼管格架車架示意：機車側面線稿，細鋼管焊成三角形包住居中的引擎" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="110" cy="220" r="52"/><circle cx="110" cy="220" r="10"/>
+    <circle cx="410" cy="220" r="52"/><circle cx="410" cy="220" r="10"/>
+    <path d="M410 220 L360 98"/><path d="M372 92 L352 100"/>
+    <path d="M110 220 L250 200"/>
+    <path d="M205 112 Q260 92 318 104 L326 126 L205 134 Z"/>
+    <path d="M150 128 L205 120 M120 132 L150 128"/>
+    <rect x="232" y="160" width="74" height="48" rx="8"/>
+    <path d="M250 160 L250 146 M290 160 L290 146"/>
+  </g>
+  <g fill="none" stroke="#f08a5d" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M356 104 L210 136 L250 206 L330 168 Z"/>
+    <path d="M356 104 L250 206 M210 136 L330 168 M300 118 L250 206 M300 118 L330 168 M260 128 L250 206"/>
+  </g>
+  <g stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <line x1="300" y1="122" x2="330" y2="50"/>
+    <line x1="270" y1="190" x2="250" y2="286"/>
+  </g>
+  <g fill="currentColor" font-size="15">
+    <text x="250" y="40">① 細鋼管焊成一個個三角形</text>
+    <text x="150" y="294">② 引擎居中外露，成為視覺主角</text>
+  </g>
+</svg>

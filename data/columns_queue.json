@@ -1363,7 +1363,8 @@
       "image": "https://image.cardesignnews.com/2757546.jpg?imageId=2757546&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Over-digitilisation, dull colour schemes and a reliance on screens have created huge challenges for CMF design. Alfa Romeo's Pascal Dadamo has some thoughts",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2760857": {
       "id": "cdn-2760857",
@@ -1378,7 +1379,8 @@
       "image": "https://image.cardesignnews.com/2760867.jpg?imageId=2760867&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News looks at news that may have gone under the radar, including the latest updates from McLaren, Lepas, Skoda and people news",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2760211": {
       "id": "cdn-2760211",
@@ -1393,7 +1395,8 @@
       "image": "https://image.cardesignnews.com/2760265.jpg?imageId=2760265&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "A handful of concepts from Toyota, Nissan, Honda and Mitsubishi caught our eye ahead of the SEMA modified car trade show next month",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2758262": {
       "id": "cdn-2758262",
@@ -1414,7 +1417,7 @@
       "id": "cdn-2751178",
       "source": "Car Design News",
       "credit": "Car Design News",
-      "paywalled": false,
+      "paywalled": true,
       "kind": "analysis",
       "column": "Analysis",
       "title_en": "Can intelligent cars feel intuitive?",
@@ -1423,7 +1426,8 @@
       "image": "https://image.cardesignnews.com/2751210.jpg?imageId=2751210&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "At Car Design Dialogues Detroit 2026, designers from Ford, GM and Stellantis discussed the challenge of developing 'human centric' user experiences as new cars become increasingly complex. The good news, they say, is that it can be done",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2746634": {
       "id": "cdn-2746634",
@@ -1438,7 +1442,8 @@
       "image": "https://image.cardesignnews.com/2746896.jpg?imageId=2746896&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Hyundai Europe's chief designer Eduardo Ramirez and head of product Christopher McKinnon discuss the new Tucson's premium push with a focus on eliminating clutter and unnecessary gadgets",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2757851": {
       "id": "cdn-2757851",
@@ -1453,7 +1458,8 @@
       "image": "https://image.cardesignnews.com/2742064.jpg?imageId=2742064&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Peugeot is one of many brands digging into its bountiful back catalogue of GTI icons. Michael Trouve explains the process of celebrating that history without straying into ‘retro’ territory",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2757489": {
       "id": "cdn-2757489",
@@ -1468,13 +1474,14 @@
       "image": "https://image.cardesignnews.com/2757497.jpg?imageId=2757497&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "CDN caught up with Rossella Guasco to discuss how she maintains brand uniqueness across the nine Stellantis brands through CMF",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2753029": {
       "id": "cdn-2753029",
       "source": "Car Design News",
       "credit": "Car Design News",
-      "paywalled": false,
+      "paywalled": true,
       "kind": "interview",
       "column": "Interview",
       "title_en": "Design beyond automotive: How outside influences shape compelling products",
@@ -1483,7 +1490,8 @@
       "image": "https://image.cardesignnews.com/2752338.jpg?imageId=2752338&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "At Car Design Dialogues Detroit, leaders from General Motors, Mazda, Lincoln and Gensler discuss how architecture, fashion, human behaviour and more are influencing the next generation of automotive experiences",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2752330": {
       "id": "cdn-2752330",
@@ -1498,7 +1506,8 @@
       "image": "https://image.cardesignnews.com/2752334.jpg?imageId=2752334&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "As carmakers grapple with cost pressures, faster development cycles and increasingly sophisticated technology, designers from General Motors, Stellantis and Lucid discuss how materials, craftsmanship and restraint can bring personality back to the automotive interior",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2730988": {
       "id": "cdn-2730988",
@@ -1513,7 +1522,8 @@
       "image": "https://image.cardesignnews.com/2752766.jpg?imageId=2752766&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Inside DCA’s Warwick studios, ideas are built, broken, tested and perfected. Car Design News discovers a fiercely hands-on culture where craftsmanship and engineering turn ambitious concepts into something real",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "c77-The-Unique-Fairings-on-Bandit9s-RED-800-Motorcycle": {
       "id": "c77-The-Unique-Fairings-on-Bandit9s-RED-800-Motorcycle",
@@ -4679,7 +4689,8 @@
       "image": "https://image.cardesignnews.com/2763371.jpg?imageId=2763371&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "On the ground at the Paris Motor Show, Car Design News speaks to Alfa Romeo’s design VP Alejandro Mesonero-Romanos to learn more about the brand’s stunning new concept",
       "added": "2026-11-06",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2763251": {
       "id": "cdn-2763251",
@@ -4694,7 +4705,8 @@
       "image": "https://image.cardesignnews.com/2763262.jpg?imageId=2763262&x=0&y=12.64&cropw=100&croph=35.83&panox=0&panoy=12.64&panow=100&panoh=35.83&width=1200&height=683",
       "excerpt": "The Belgian designer is synonymous with Citroen but just weeks after the historic preview of a new 2CV, he has taken on a new role in Germany. CDN caught up with him to find out why",
       "added": "2026-11-06",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mf-1671455": {
       "id": "mf-1671455",
@@ -4878,7 +4890,8 @@
       "image": "https://image.cardesignnews.com/2763970.jpg?imageId=2763970&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News looks at news that may have gone under the radar, including the latest updates from Nissan, AUDI, Kia and people news",
       "added": "2026-11-07",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "wp-electra-aero-el9-high-lift-blown-wings": {
       "id": "wp-electra-aero-el9-high-lift-blown-wings",
@@ -5153,7 +5166,7 @@
       "id": "cdn-2765219",
       "source": "Car Design News",
       "credit": "Car Design News",
-      "paywalled": false,
+      "paywalled": true,
       "kind": "analysis",
       "column": "Analysis",
       "title_en": "In pictures: Polestar 2030 concept",
@@ -5162,7 +5175,8 @@
       "image": "https://image.cardesignnews.com/2765224.jpg?imageId=2765224&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Polestar has officially unveiled a new concept car that shows us the direction of head of design Philipp Roemers",
       "added": "2026-11-11",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2765038": {
       "id": "cdn-2765038",
@@ -5177,7 +5191,8 @@
       "image": "https://image.cardesignnews.com/2765085.jpg?imageId=2765085&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Tesla debuted its latest Roadster in a pyrotechnic show of automotive gymnastics. But is the car more than smoke and mirrors?",
       "added": "2026-11-11",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "c77-An-Industrial-Designers-Brilliant-Invention-for-Dim-Restaurants": {
       "id": "c77-An-Industrial-Designers-Brilliant-Invention-for-Dim-Restaurants",
@@ -5213,7 +5228,7 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/11/moto-guzzi-the-trip_4.jpg?v=1794292014",
       "excerpt": "足さずに削る。すっきりした線と面、バランスの良いプロポーションで構成した新世代モト・グッツィのスタイル モト・グッツィのザ・トリップは、ブランドの新しい世代の最初の1台となる500ccクラスのロードスターだ。デザインには […]",
       "added": "2026-11-11",
-      "used": false,
+      "used": true,
       "language": "ja",
       "craft": 4,
       "craft_news": 1,
@@ -5252,7 +5267,8 @@
       "image": "https://image.cardesignnews.com/2766083.jpg?imageId=2766083&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News takes a look at 2026 graduate projects from Hongik University transportation design students in South Korea",
       "added": "2026-11-12",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "c77-Announcing-the-Winners-of-Fusion-Forward-Design-for-Home": {
       "id": "c77-Announcing-the-Winners-of-Fusion-Forward-Design-for-Home",
@@ -5517,7 +5533,7 @@
       "id": "cdn-2766802",
       "source": "Car Design News",
       "credit": "Car Design News",
-      "paywalled": false,
+      "paywalled": true,
       "kind": "interview",
       "column": "Interview",
       "title_en": "Star Wars X Aston Martin; Y2K Nissan Qashqai; New Peugeot Envy trim",
@@ -5526,7 +5542,8 @@
       "image": "https://image.cardesignnews.com/2766807.jpg?imageId=2766807&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News looks at news that may have gone under the radar, including the latest updates from Aston Martin, Peugeot, Nissan and people news",
       "added": "2026-11-14",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "c77-Polestars-New-Concept-Features-User-Configurable-Physical-Buttons": {
       "id": "c77-Polestars-New-Concept-Features-User-Configurable-Physical-Buttons",
@@ -5733,13 +5750,14 @@
       "image": "https://image.cardesignnews.com/2769567.jpg?imageId=2769567&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News spoke to Fan Zhang at the Paris Motor Show 2026 about the different approach Chinese OEMs are taking to motor shows plus how GAC is tackling the European market",
       "added": "2026-11-18",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2769559": {
       "id": "cdn-2769559",
       "source": "Car Design News",
       "credit": "Car Design News",
-      "paywalled": false,
+      "paywalled": true,
       "kind": "interview",
       "column": "Interview",
       "title_en": "“Trust me on this” – a tribute to Guy Bird",
@@ -5748,7 +5766,8 @@
       "image": "https://image.cardesignnews.com/2769589.jpg?imageId=2769589&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Guy Bird understood that car design was about far more than cars. A journalist of rare curiosity, wit and charm, he brought the profession to a wider audience while leaving an indelible mark on those who knew him. Here, friend and fellow traveller Joe Simpson remembers the man behind the stories",
       "added": "2026-11-18",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2769601": {
       "id": "cdn-2769601",
@@ -5763,7 +5782,8 @@
       "image": "https://image.cardesignnews.com/2769611.jpg?imageId=2769611&x=0&y=6.08&cropw=100&croph=39.21&panox=0&panoy=6.08&panow=100&panoh=39.21&width=1200&height=683",
       "excerpt": "The incoming Audi China head of design shares five objects that reflect her love of design, from cars and art to sculptures and instruments",
       "added": "2026-11-18",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2769544": {
       "id": "cdn-2769544",
@@ -5778,7 +5798,8 @@
       "image": "https://image.cardesignnews.com/448362.jpg?imageId=448362&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "From watches, architecture, art and fashion, Car Design News explores how other industries continue to shape the design direction of new vehicles",
       "added": "2026-11-18",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mf-1680894": {
       "id": "mf-1680894",
@@ -5833,7 +5854,8 @@
       "image": "https://image.cardesignnews.com/2770555.jpg?imageId=2770555&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "CDN caught up with the previous winners of the sketch battle to see where they are now and how winning the sketch battle boosted their careers",
       "added": "2026-11-19",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdtv-is-your-business-idea-worth-more-time-and-money-join-the-foresee-venture-intelligence-pilot": {
       "id": "cdtv-is-your-business-idea-worth-more-time-and-money-join-the-foresee-venture-intelligence-pilot",
@@ -5868,7 +5890,8 @@
       "image": "https://image.cardesignnews.com/2771114.jpg?imageId=2771114&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Lancia head of design Gianni Colonello explains why external influences like architecture and inteior design is such a rich source of inspiration for the new Gamma – and for the brand at large",
       "added": "2026-11-20",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "ad-dacia-spring-urban-solidity": {
       "id": "ad-dacia-spring-urban-solidity",
@@ -5908,7 +5931,7 @@
       "id": "cdn-2772395",
       "source": "Car Design News",
       "credit": "Car Design News",
-      "paywalled": false,
+      "paywalled": true,
       "kind": "interview",
       "column": "Interview",
       "title_en": "Defender Classic V8 by Skepta; British royalty opens Geely design studio; Rolls-Royce reveals Backgammon set",
@@ -5917,7 +5940,8 @@
       "image": "https://image.cardesignnews.com/2772423.jpg?imageId=2772423&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News looks at news that may have gone under the radar, including the latest updates from VW, Renault, Geely, Rolls-Royce and JLR",
       "added": "2026-11-21",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2771868": {
       "id": "cdn-2771868",
@@ -5932,7 +5956,8 @@
       "image": "https://image.cardesignnews.com/2771870.jpg?imageId=2771870&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News speaks to Ben Baum about how the brand’s team structure differs from a traditional design studio and why tactility might not be the way forward",
       "added": "2026-11-21",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mf-1684584": {
       "id": "mf-1684584",
@@ -6217,7 +6242,8 @@
       "image": "https://image.cardesignnews.com/2773764.jpg?imageId=2773764&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Head of Volkswagen Group Design Andreas Mindt explains his design strategy across multiple brands and how designing for affordability is a great skill",
       "added": "2026-11-25",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2773389": {
       "id": "cdn-2773389",
@@ -6232,7 +6258,8 @@
       "image": "https://image.cardesignnews.com/2773397.jpg?imageId=2773397&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Another historic American nameplate returns with roots that date back to the early 1900s. Frank Stephenson explains why the Runabout does more than rely on nostalgia",
       "added": "2026-11-25",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mf-1687352": {
       "id": "mf-1687352",
@@ -6322,7 +6349,8 @@
       "image": "https://image.cardesignnews.com/2774700.jpg?imageId=2774700&x=0&y=2.22&cropw=100&croph=95.56&panox=0&panoy=2.22&panow=100&panoh=95.56&width=1200&height=683",
       "excerpt": "As Metropolis approaches its 2027 centenary, this analysis explores how Fritz Lang’s sci-fi classic predicted modern systems of power, image control, humanoid robots and future car design.",
       "added": "2026-11-26",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2774594": {
       "id": "cdn-2774594",
@@ -6337,7 +6365,8 @@
       "image": "https://image.cardesignnews.com/2774598.jpg?imageId=2774598&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "The Ignis is Suzuki’s latest electric city car, following the design of both the Japanese e-Sky and previous Ignis model closely",
       "added": "2026-11-26",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "ad-suzuki-ignis-pocket-revolution": {
       "id": "ad-suzuki-ignis-pocket-revolution",
@@ -6499,7 +6528,8 @@
       "image": "https://image.cardesignnews.com/2774845.jpg?imageId=2774845&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Having battled to stand out from their competitors, common architectures mean the new challenge is in standing out from the family. Fiat's designers say they enjoyed working around the 'fundamentals' to explore new executions",
       "added": "2026-11-28",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2775734": {
       "id": "cdn-2775734",
@@ -6514,7 +6544,8 @@
       "image": "https://image.cardesignnews.com/2775965.jpg?imageId=2775965&x=0&y=9.72&cropw=100&croph=71.67&panox=0&panoy=9.72&panow=100&panoh=71.67&width=1200&height=683",
       "excerpt": "Already well versed with one of the UK’s best-selling pick-ups, Freddie Holmes spends a week with the brand-new electric version",
       "added": "2026-11-28",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mf-1691126": {
       "id": "mf-1691126",
@@ -6766,7 +6797,8 @@
       "image": "https://image.cardesignnews.com/2776813.jpg?imageId=2776813&x=0&y=47.35&cropw=100&croph=52.65&panox=0&panoy=47.35&panow=100&panoh=52.65&width=1200&height=683",
       "excerpt": "Car Design News takes a look back at the first generation of the Joy Machine, a crossover that really did try to do it all",
       "added": "2026-12-01",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2776516": {
       "id": "cdn-2776516",
@@ -6781,7 +6813,8 @@
       "image": "https://image.cardesignnews.com/2720435.jpg?imageId=2720435&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News brings together design chief Mitja Borkert and chief manufacturing officer Ranieri Niccoli to discuss creative collaboration, perceived quality and why a beautiful car deserves a beautiful production process",
       "added": "2026-12-01",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mft-1691673": {
       "id": "mft-1691673",
@@ -6931,7 +6964,8 @@
       "image": "https://image.cardesignnews.com/2777977.jpg?imageId=2777977&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News rounds up the most notable moves in car design this year as part of our monthly focus on careers and skills",
       "added": "2026-12-03",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mf-1691977": {
       "id": "mf-1691977",
@@ -6985,7 +7019,8 @@
       "image": "https://image.cardesignnews.com/2774234.jpg?imageId=2774234&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Discover the winners for each category at the fifth edition of the CDN People Awards",
       "added": "2026-12-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "c77-Another-Attempt-at-Designing-a-Dog-Friendly-Vehicle": {
       "id": "c77-Another-Attempt-at-Designing-a-Dog-Friendly-Vehicle",
@@ -7312,7 +7347,9 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261207165247/lunarroverwheel_ad_1.jpg",
       "excerpt": "Growing up, I’m not sure we ever actually bought school supplies. I always had plenty of notebooks and pads and binders and all that, though, but instead of Trapper Keepers with kittens or grids in space with orbs and shit floating around, my notebooks all had logos of a large Swiss chemical concern, and some had more specific product logos, like ones for agrichemicals that would get rid of mildew from tobacco or other leafy crops. I didn’t choose this school supply motif, but I didn’t mind it. And it wouldn’t have mattered if I did, because the price was too good for all of these supplies, as",
       "added": "2026-12-08",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ap-the-new-nissan-skyline-is-almost-certainly-a-re-skinned-stick-shift-infiniti-q50-and-thats-probably-okay": {
       "id": "ap-the-new-nissan-skyline-is-almost-certainly-a-re-skinned-stick-shift-infiniti-q50-and-thats-probably-okay",
@@ -7327,7 +7364,9 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261207125325/Screenshot-2026-12-07-at-12.35.41-PM-1.jpg",
       "excerpt": "Last spring, Nissan announced plans for a new Skyline. One with a twin-turbocharged V6, throwback styling cues, and possibly a manual transmission. This month, signs of life: Not only has an official reveal date been set for later this month, but Nissan rolled out a camouflaged prototype at Fuji Speedway over the weekend. On paper, that’s breakneck pace, so how’s Nissan gone and done that? While it’s virtually guaranteed that the project’s been in the works for longer than two years, it’s also more than likely that Nissan isn’t exactly starting from scratch. Nissan already has a front-engined,",
       "added": "2026-12-08",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ap-a-conversation-with-my-29-year-old-self-about-why-i-have-to-replace-my-1990s-jeeps-with-a-modern-wrangler": {
       "id": "ap-a-conversation-with-my-29-year-old-self-about-why-i-have-to-replace-my-1990s-jeeps-with-a-modern-wrangler",
@@ -7342,7 +7381,9 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261207131603/Screenshot-2026-12-07-at-10.15.47-AM.png",
       "excerpt": "“Holy crap, who are you?” he asks. “Uh, it’s me — err, you. In six years,” I reply. “Yikes! Dude; you’ve gotta be 40 pounds heavier and bal—” I cut him off: “Yeah yeah yeah, I get it — I look like shit, but dude this is about something more serious. We gotta talk about your Jeeps.” “What about them?” he replies. “I just got back from the most epic trip ever picking up a Holy Grail Jeep Grand Cherokee from Colorado — one of 1,400 5-speed manual ZJs ever built!” He showed me the clip to the amazing journey: “You do realize that I know this, right? I was there.” “Then you’d know that this is hard",
       "added": "2026-12-08",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ap-this-motorcycle-startup-says-itll-sell-you-an-electric-bike-with-a-real-solid-state-battery-but-theres-a-catch": {
       "id": "ap-this-motorcycle-startup-says-itll-sell-you-an-electric-bike-with-a-real-solid-state-battery-but-theres-a-catch",
@@ -7357,7 +7398,9 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261207130720/TERRA-NCBarn-08289-scaled-e1796667529579.jpg",
       "excerpt": "The solid-state battery is often considered to be the “holy grail” of electric vehicle batteries. In theory, solid-state batteries are lighter, denser, and longer-lasting than their lithium counterparts, all while being safer, too. One startup company is allegedly about to begin production of the first American solid-state motorcycle. This is the Terra Prime SS, and before you get excited, you should know that this battery comes with a few asterisks. Research institutions, scientists, and some of the world’s largest corporations have been developing solid-state battery technology for decades.",
       "added": "2026-12-08",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ap-dodge-launched-its-new-srt-nascar-cup-series-car-with-an-autopian-quote": {
       "id": "ap-dodge-launched-its-new-srt-nascar-cup-series-car-with-an-autopian-quote",
@@ -7387,7 +7430,9 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261207094733/Space_X_Photo-1024x576.jpg",
       "excerpt": "Elon Musk may be able to exercise enormous control over both SpaceX and Tesla, but there are still some limits to what the other stakeholders in those businesses will allow. SpaceX didn’t seem willing to accept a deal with Tesla, and the reason makes sense. What goes up, must come down, unless what goes up is a rocket that escapes the hard pull of gravity. As I often discuss in The Morning Dump, Tesla’s share price is another thing that doesn’t seem to be controlled by gravity, though it’ll definitely be pulled down after this news. In what’s probably good news for Tesla, Europeans are now buy",
       "added": "2026-12-08",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ap-some-kooks-built-a-flying-citroen-2cv-in-two-and-a-half-months": {
       "id": "ap-some-kooks-built-a-flying-citroen-2cv-in-two-and-a-half-months",
@@ -7402,7 +7447,9 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261207101152/cs_flying2cv_bet.jpg",
       "excerpt": "There’s a very small set of cars that, while never having been designed for flight, ended up in the air in one form or another. I’m not talking about purpose-designed flying cars here , I mean cars that were originally designed for conventional, on-the-ground driving and then were later converted in some way to take to the skies. Off the top of my head, I can think of two: the infamous (and doomed) flying Ford Pinto, the AVE Mizar , and a Volkswagen Beetle that was converted into a hot air balloon by some adventurous Swiss folks. But there’s a third! One I hadn’t previously been aware of, but",
       "added": "2026-12-08",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ap-the-pt-cruiser-was-a-hit-but-the-new-dodge-charger-isnt-so-the-obvious-solution-is-a-pt-charger": {
       "id": "ap-the-pt-cruiser-was-a-hit-but-the-new-dodge-charger-isnt-so-the-obvious-solution-is-a-pt-charger",
@@ -7417,7 +7464,9 @@
       "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/DODGE-Challenger-SRT8-4022_24.jpg",
       "excerpt": "Let’s say you’ve got a product that’s a bit of a dud. Your best bet might be to look at things your brand sold in the past that were smash hits and see if you can make lightning strike twice. That can be a recipe for success or total disaster. Naturally I’d like to imagine the latter, and today I’ll use what was a runaway success for the company now known as Stellantis about 25 years ago and meld it with a current car in their lineup that’s tanking. Now, one of these cars was a thirties-inspired retro compact hatchback, and the other is a modern take on 70s Charger made famous as the Duke boys",
       "added": "2026-12-08",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "cdn-2780061": {
       "id": "cdn-2780061",
@@ -7432,7 +7481,156 @@
       "image": "https://image.cardesignnews.com/2780064.jpg?imageId=2780064&x=0&y=5.28&cropw=100&croph=71.67&panox=0&panoy=5.28&panow=100&panoh=71.67&width=1200&height=683",
       "excerpt": "CALTY president Ian Cartabiano discusses balancing AI with human creativity, why designers must remain artists, and how influences ranging from Japanese craft to contemporary food culture are shaping Lexus design.",
       "added": "2026-12-08",
+      "used": false,
+      "skipped_reason": "paywalled"
+    },
+    "ap-watch-me-drive-an-ultra-rare-vector-m12-and-thrill-to-the-clutch-getting-cooked-like-a-roast": {
+      "id": "ap-watch-me-drive-an-ultra-rare-vector-m12-and-thrill-to-the-clutch-getting-cooked-like-a-roast",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Watch Me Drive An Ultra-Rare Vector M12 And Thrill To The Clutch Getting Cooked Like A Roast",
+      "date": "2026-12-08",
+      "url": "https://www.theautopian.com/watch-me-drive-an-ultra-rare-vector-m12-and-thrill-to-the-clutch-getting-cooked-like-a-roast/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261025230440/radwood_stuff_42.jpeg",
+      "excerpt": "First, yes, I get that Radwood was a couple of months ago , back in October, the month named after eight but is really ten. But that doesn’t mean it should just be forgotten, like your water bill or those tater tots you put in the air fryer. No, Radwood was a blast, and it’s worth revisiting even if the main reason I’m coming back to it is that our longer video about it just got finished. Well, got finished a week ago. And now I’m finally getting to writing it up. I think the takeaway here is that we run a tight ship . The main thrust of this video – which does also include a quick tour of the",
+      "added": "2026-12-09",
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
+    },
+    "ap-hagerty-asks-the-important-question-one-nice-bugatti-veyron-or-858-decent-neon-srt-4s": {
+      "id": "ap-hagerty-asks-the-important-question-one-nice-bugatti-veyron-or-858-decent-neon-srt-4s",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Hagerty Asks The Important Question: One Nice Bugatti Veyron Or 858 Decent Neon SRT-4s",
+      "date": "2026-12-08",
+      "url": "https://www.theautopian.com/hagerty-asks-the-important-question-one-nice-bugatti-veyron-or-858-decent-neon-srt-4s/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261208130743/Bullmarket_Veyron-e1796759990425.jpeg",
+      "excerpt": "Our friends at Hagerty have a ton of data about how cars work at their fingertips, yet I get the impression that their big Bull Market list of collectible cars with upside is also informed by vibes. And the vibes this year point to a disruption in what’s desirable now that Gen Z has entered the chat. “Their influence is readily apparent wherever you look,” Hagerty writes in the intro to its 10th Bull Market List . “From major collector car auctions to local cars and coffee events, you see more modern cars than ever before. Our list this year reflects that shift as well, with an obvious tilt to",
+      "added": "2026-12-09",
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
+    },
+    "ap-the-worlds-largest-car-carrier-ship-is-18-stories-tall-holds-10800-cars-and-was-built-by-a-division-of-hyundai": {
+      "id": "ap-the-worlds-largest-car-carrier-ship-is-18-stories-tall-holds-10800-cars-and-was-built-by-a-division-of-hyundai",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "The World’s Largest Car Carrier Ship Is 18 Stories Tall, Holds 10,800 Cars, And Was Built By A Division Of Hyundai",
+      "date": "2026-12-08",
+      "url": "https://www.theautopian.com/the-worlds-largest-car-carrier-ship-is-18-stories-tall-holds-10800-cars-and-was-built-by-a-division-of-hyundai/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261208141039/BYDs-largest-car-transport-ship-4-e1796757747659.jpg",
+      "excerpt": "Shipping new cars across the oceans of the world is a massive business, one that grows faster than shippers can supply space to accommodate them. For years, automakers have faced a ship capacity shortage due to several factors, but there has been change as the shipbuilding industry is responding by building exceedingly large car carriers. Hyundai Glovis, a division of the Hyundai Motor Group, just debuted two of the world’s largest car carriers. These beasts sit 18 stories high and carry the equivalent of 10,800 cars, more than any other carrier on the water. Yet even these colossal ships migh",
+      "added": "2026-12-09",
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
+    },
+    "ap-suspension-engineer-explains-why-lifting-your-truck-makes-it-so-much-worse": {
+      "id": "ap-suspension-engineer-explains-why-lifting-your-truck-makes-it-so-much-worse",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "A Suspension Engineer Explains Why Lifting Your Truck Makes It So Much Worse",
+      "date": "2026-12-08",
+      "url": "https://www.theautopian.com/suspension-engineer-explains-why-lifting-your-truck-makes-it-so-much-worse/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261204131111/Lifted-Truck-1024x657.png",
+      "excerpt": "OK folks. It’s time to talk about truck lift kits. Grab yourself a cup of coffee and find a comfortable place to sit. This is going to be a long one. We’ve got a lot to talk about! So, you just bought yourself a nice new pickup truck and you’re staring at it sitting there in your driveway. If you’re like many people, one of the first thoughts that comes to your mind is that it just doesn’t look brawny enough. It’s not intimidating enough. It needs bigger wheels and tires and needs to sit a few inches higher. Your truck needs a lift kit! (Like this one from Stryker Off Road Design): Image: Stry",
+      "added": "2026-12-09",
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
+    },
+    "ap-what-cars-make-the-best-hearses-which-would-be-the-worst": {
+      "id": "ap-what-cars-make-the-best-hearses-which-would-be-the-worst",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "What Cars Make The Best Hearses? Which Would Be The Worst?",
+      "date": "2026-12-08",
+      "url": "https://www.theautopian.com/what-cars-make-the-best-hearses-which-would-be-the-worst/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261121144033/japanese-hearse-11_20.jpg",
+      "excerpt": "As depressing as the concept of a hearse is, you can’t deny a certain appeal to these things. They really do have an intrinsic beauty and sense of occasion to them, as grim as that occasion might be. Of course, some cars lend themselves to hearse duty more readily than others. What cars seem well designed for our dearly departed? Which cars do you think never, ever should be used in a funeral? Hearses are often handcrafted with the greatest attention to detail and longevity in mind. Most builders understand that a funeral home would like to get several decades of life out of their investment,",
+      "added": "2026-12-09",
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
+    },
+    "ap-pick-a-maroon-car-with-a-white-top-1983-mercury-marquis-vs-1986-dodge-600": {
+      "id": "ap-pick-a-maroon-car-with-a-white-top-1983-mercury-marquis-vs-1986-dodge-600",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Pick A Maroon Car With A White Top: 1983 Mercury Marquis vs 1986 Dodge 600",
+      "date": "2026-12-08",
+      "url": "https://www.theautopian.com/pick-a-maroon-car-with-a-white-top-1983-mercury-marquis-vs-1986-dodge-600/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261207182920/Screenshot-from-2026-12-07-17-53-23.png",
+      "excerpt": "It seems I have inadvertently stumbled on a theme for this week: I’m picking cars that are all matchy-matchy. Today, we’ve got two boxy machines in classic mid-’80s maroon, with white tops. One has a top that goes down, and the other has an unexpected modification that you’ll either love or hate. Want to know more? Read on. Yesterday we looked at two green machines, and I had a feeling the result was a foregone conclusion going in. That Ford Ranger was just too good to pass up, and in fact, it has already sold. Many of you said the Plymouth Neon would have been worth considering, if it were up",
+      "added": "2026-12-09",
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
+    },
+    "wp-rolls-royce-spectre-airspeed": {
+      "id": "wp-rolls-royce-spectre-airspeed",
+      "source": "Wallpaper*",
+      "credit": "Wallpaper*",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Transportation",
+      "title_en": "The Rolls-Royce Spectre Airspeed celebrates the first aircraft to break the 1,000mph barrier",
+      "date": "2026-12-08",
+      "url": "https://www.wallpaper.com/transportation/rolls-royce-spectre-airspeed",
+      "image": "https://cdn.mos.cms.futurecdn.net/jsTSW7HYAGJPVHrkstSkHV-1920-80.jpg",
+      "excerpt": "There’s a reason why the Rolls-Royce Spectre Airspeed – the final car in a trilogy of bespoke builds marking world speed records – has a particular resonance for the carmaker. The world air-speed record that the Spectre Airspeed car celebrates was broken by pilot Peter Twiss in March 1956, right over Rolls-Royce’s headquarters near Chichester, UK. The Fairey Delta 2 aircraft he flew was also powered to an average of 1,132mph – marking the first time any aircraft had exceeded 1000mph – by a Rolls-Royce Avon turbojet engine. Rolls-Royce Spectre Airspeed (Image credit: Rolls-Royce ) ‘We really wa",
+      "added": "2026-12-09",
       "used": false
+    },
+    "cdn-2780739": {
+      "id": "cdn-2780739",
+      "source": "Car Design News",
+      "credit": "Car Design News",
+      "paywalled": true,
+      "kind": "analysis",
+      "column": "Analysis",
+      "title_en": "Former Mercedes designer reimagines AMG Hammer, due 2029",
+      "date": "2026-12-08",
+      "url": "https://www.cardesignnews.com/cars/amg-hammer-reimagined-due-2029/2780739",
+      "image": "https://image.cardesignnews.com/2780746.jpg?imageId=2780746&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "HWA has teased the first sketches of its next project, which will be based on the iconic AMG 'Hammer'",
+      "added": "2026-12-09",
+      "used": false
+    },
+    "cdn-2777513": {
+      "id": "cdn-2777513",
+      "source": "Car Design News",
+      "credit": "Car Design News",
+      "paywalled": true,
+      "kind": "analysis",
+      "column": "Analysis",
+      "title_en": "Flashback: Citroen AX (1986-98)",
+      "date": "2026-12-08",
+      "url": "https://www.cardesignnews.com/cars/flashback-citroen-axnbsp1986-98-nbsp/2777513",
+      "image": "https://image.cardesignnews.com/2777536.jpg?imageId=2777536&x=0&y=27.12&cropw=100&croph=72.88&panox=0&panoy=27.12&panow=100&panoh=72.88&width=1200&height=683",
+      "excerpt": "Car Design News revisits Citroen's angular supermini on the year of its 40th birthday",
+      "added": "2026-12-09",
+      "used": false,
+      "skipped_reason": "paywalled"
     }
   }
 }

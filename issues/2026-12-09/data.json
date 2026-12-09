@@ -1,0 +1,872 @@
+{
+ "date": "2026-12-09",
+ "weekday": "星期三",
+ "issue_no": 63,
+ "lede": "Mercedes-AMG C53 Electric 首發，用模擬換檔與數位六缸聲浪留住駕駛樂趣；純電 Porsche 718 Boxster 幾乎無偽裝現身，座艙不走極簡；嵐圖泰山推出純電版。設計專欄看 Moto Guzzi The Trip 如何用「減法」建立新世代造型語言。",
+ "design_fallback": {
+  "reason": "今天候選裡沒有設計師專訪或草圖流程類的文章；Motor-Fan 這篇 Moto Guzzi The Trip 有明確的造型語言與設計方針說明，但篇幅較短、偏新車解說。Auto&Design No.276 的 Hyundai THREE 試閱只有短筆記，Car Design TV 那篇是不針對單一車款的評論。"
+ },
+ "design_news": [
+  {
+   "id": "amg-c53-electric",
+   "tag": "全球首發 · 德國",
+   "date": "2026-12-08",
+   "brand": "Mercedes-AMG",
+   "title": "Mercedes-AMG C53 Electric 首發：671 匹雙馬達，還會模擬換檔與六缸聲浪",
+   "orig": "Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts",
+   "summary": "Mercedes-AMG 發表第一款純電 C-Class 性能車 C53 Electric。前後軸各一具馬達，合計 671 hp、797 lb-ft，0–60 mph 約 3.1 秒；美國 2027 下半年到店，售價未公布。",
+   "analysis": [
+    [
+     "模擬換檔",
+     "AMGForce Sport+ 模式會在加速時刻意做出換檔頓挫，也能用撥片手動「換檔」。"
+    ],
+    [
+     "數位六缸聲浪",
+     "工程師在車內外 16 個麥克風位置、做了 100 多次量測，數位重現 AMG 六缸引擎聲。"
+    ],
+    [
+     "後軸兩速變速箱",
+     "一檔負責起步加速，二檔提升高速效率；前馬達不需要時可脫離，減少前軸損耗最多 90%。"
+    ],
+    [
+     "800V 平台",
+     "94.0 kWh 可用電池、最高 330 kW 快充，10–80% 約 22 分鐘，WLTP 最長 666 km。"
+    ],
+    [
+     "底盤",
+     "AMG Ride Control+ 氣壓懸吊，運動模式降低 0.4 吋，可選後輪轉向。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/8）",
+     "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/"
+    ]
+   ],
+   "image": {
+    "file": "news-amg-c53-electric.webp",
+    "alt": "藍色 Mercedes-AMG C53 Electric 在山路行駛的前側方",
+    "credit": "Mercedes-Benz (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/"
+   },
+   "more_images": [
+    {
+     "file": "amg-c53-electric-2.jpg",
+     "alt": "藍色 C53 Electric 正面與 AMG 直瀑式格柵",
+     "credit": "Mercedes-Benz (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/"
+    },
+    {
+     "file": "amg-c53-electric-3.jpg",
+     "alt": "C53 Electric 車尾燈組與四門轎車後段",
+     "credit": "Mercedes-Benz (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/"
+    },
+    {
+     "file": "amg-c53-electric-4.jpg",
+     "alt": "C53 Electric 黑色門板與紅色氛圍燈飾條",
+     "credit": "Mercedes-Benz (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/"
+    }
+   ]
+  },
+  {
+   "id": "porsche-boxster-ev",
+   "tag": "諜照 · 德國",
+   "date": "2026-12-08",
+   "brand": "Porsche",
+   "title": "純電 Porsche 718 Boxster 幾乎無偽裝現身：保留傳統座艙，充電口移到車尾",
+   "orig": "Most Owners Won't Drive Their Boxster EV In The Winter, But Porsche Still Tests For It",
+   "summary": "Carscoops 間諜攝影師近距離拍到幾乎沒有偽裝的純電 718 Boxster 原型，還拍到它在寒冬中充電的畫面。新車預計明年初發表，Porsche 尚未公布規格。",
+   "analysis": [
+    [
+     "Taycan 式車頭",
+     "頭燈形狀接近四門 Taycan，前保桿有主動式進氣格柵。"
+    ],
+    [
+     "保留 Boxster 側面",
+     "黑色軟頂與傳統門把維持熟悉輪廓；側面貼紙模仿舊款側進氣口，量產純電版不會有。"
+    ],
+    [
+     "車尾充電口",
+     "細長 LED 尾燈與黑色擴散器之間藏著充電口。"
+    ],
+    [
+     "不走極簡座艙",
+     "三幅方向盤、數位儀表與獨立中控螢幕，仍有中央通道與小型排檔撥桿。"
+    ],
+    [
+     "寒冬充電",
+     "充電樁畫面顯示 31 分鐘從 44% 充到 97%，平均 79.53 kW、峰值 146 kW。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/8）",
+     "https://www.carscoops.com/2340340/electric-porsche-718-boxster-spy-shots-interior-charging/"
+    ]
+   ],
+   "image": {
+    "file": "news-porsche-boxster-ev.webp",
+    "alt": "黑色純電 Porsche 718 Boxster 原型車在雪地的前側方",
+    "credit": "Stephen Hancock (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2340340/electric-porsche-718-boxster-spy-shots-interior-charging/"
+   },
+   "more_images": [
+    {
+     "file": "porsche-boxster-ev-2.jpg",
+     "alt": "Boxster EV 原型座艙：三幅方向盤與中央通道",
+     "credit": "Stephen Hancock (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2340340/electric-porsche-718-boxster-spy-shots-interior-charging/"
+    },
+    {
+     "file": "porsche-boxster-ev-3.jpg",
+     "alt": "Boxster EV 原型從車尾充電口充電",
+     "credit": "Stephen Hancock (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2340340/electric-porsche-718-boxster-spy-shots-interior-charging/"
+    }
+   ]
+  },
+  {
+   "id": "voyah-taishan-bev",
+   "tag": "新車上市 · 中國",
+   "date": "2026-12-08",
+   "brand": "Voyah",
+   "title": "嵐圖泰山純電版上市：六座旗艦休旅 42.99 萬人民幣，外觀延續插混版",
+   "orig": "Voyah launches 2027 Taishan BEV in China at 64,500 USD, following market's turn toward pure EVs",
+   "summary": "東風旗下 Voyah 推出 2027 款泰山純電版，單一車型售價 42.99 萬人民幣，即日交車。車身尺寸與設計語言沿用插混版，官方表示外觀差異很小。",
+   "analysis": [
+    [
+     "延續設計",
+     "5,230 mm 車長、3,120 mm 軸距不變，外觀與硬體大多沿用插混版。"
+    ],
+    [
+     "純電規格",
+     "雙馬達四驅 475 kW、CATL 120 kWh 電池，CLTC 續航 705 km。"
+    ],
+    [
+     "底盤",
+     "三腔空氣懸吊、EDC 魔毯阻尼與 ±16° 後輪轉向，迴轉半徑 5.4 m，可「蟹行」。"
+    ],
+    [
+     "座艙螢幕",
+     "鴻蒙座艙 6.0，55 吋 AR-HUD、雙 15.6 吋 2.5K 螢幕與 21.4 吋後座吸頂螢幕。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/8）",
+     "https://carnewschina.com/2026/12/08/voyah-launches-2027-taishan-bev-in-china-at-64500-usd-following-markets-turn-toward-pure-evs/"
+    ]
+   ],
+   "image": {
+    "file": "news-voyah-taishan-bev.webp",
+    "alt": "紫紅色嵐圖泰山純電版停在現代建築前",
+    "credit": "Voyah (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/08/voyah-launches-2027-taishan-bev-in-china-at-64500-usd-following-markets-turn-toward-pure-evs/"
+   },
+   "more_images": [
+    {
+     "file": "voyah-taishan-bev-2.jpg",
+     "alt": "紫紅色嵐圖泰山純電版在草地上的側後方",
+     "credit": "Voyah (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/08/voyah-launches-2027-taishan-bev-in-china-at-64500-usd-following-markets-turn-toward-pure-evs/"
+    }
+   ]
+  },
+  {
+   "id": "chery-arrizo-9",
+   "tag": "官圖 · 中國",
+   "date": "2026-12-07",
+   "brand": "Chery",
+   "title": "奇瑞 Arrizo 9 官圖：5 米溜背轎車，量產 Arrizo S 概念車",
+   "orig": "Chery Arrizo 9 revealed – 5-metre fastback follows Arrizo S concept; 261 PS 2.0T, 1.5T hybrid",
+   "summary": "奇瑞公布 Arrizo 9 官方照片。車長 5,000 mm、軸距 2,900 mm，是史上最大的 Arrizo，設計延續 4 月北京車展的 Arrizo S 概念車，提供 1.6T、2.0T 與 1.5T 油電三種動力。",
+   "analysis": [
+    [
+     "溜背車頂",
+     "和 Arrizo S 概念車一樣採溜背車頂線，讓 5 米車身顯得低而修長。"
+    ],
+    [
+     "蜂巢格柵",
+     "前臉沿用概念車的蜂巢格柵。"
+    ],
+    [
+     "貫穿尾燈",
+     "全寬尾燈條內嵌 Chery 字樣，後保桿左右各一組排氣飾框。"
+    ],
+    [
+     "更長軸距",
+     "比 Arrizo 8 Pro 長 200 mm，其中 110 mm 給了軸距。"
+    ]
+   ],
+   "sources": [
+    [
+     "paultan.org（12/7）",
+     "https://paultan.org/2026/12/08/chery-arrizo-9-official-photos/"
+    ]
+   ],
+   "image": {
+    "file": "news-chery-arrizo-9.webp",
+    "alt": "紅色奇瑞 Arrizo 9 溜背轎車在攝影棚的前側方",
+    "credit": "Chery (via paultan.org)",
+    "credit_url": "https://paultan.org/2026/12/08/chery-arrizo-9-official-photos/"
+   },
+   "more_images": [
+    {
+     "file": "chery-arrizo-9-2.jpg",
+     "alt": "紅色 Arrizo 9 側面溜背輪廓",
+     "credit": "Chery (via paultan.org)",
+     "credit_url": "https://paultan.org/2026/12/08/chery-arrizo-9-official-photos/"
+    },
+    {
+     "file": "chery-arrizo-9-3.jpg",
+     "alt": "Arrizo 9 車尾貫穿尾燈與排氣飾框",
+     "credit": "Chery (via paultan.org)",
+     "credit_url": "https://paultan.org/2026/12/08/chery-arrizo-9-official-photos/"
+    }
+   ]
+  },
+  {
+   "id": "vw-id-aura-l5",
+   "tag": "上市預告 · 中國",
+   "date": "2026-12-08",
+   "brand": "FAW-Volkswagen",
+   "title": "一汽-大眾 ID. AURA L5 12/17 上市：量產 ID. AURA 概念車的「流水塑形」溜背轎車",
+   "orig": "FAW-VW to officially launch ID. AURA L5 electric sedan on December 17",
+   "summary": "一汽-大眾宣布 ID. AURA L5 將於 12 月 17 日上市，是 ID. AURA 序列第一款純電轎車，量產 2025 年上海車展的 ID. AURA 概念車。全系 CLTC 續航 580 km，售價未公布。",
+   "analysis": [
+    [
+     "流水塑形",
+     "短懸長軸搭配溜背掀背車身與無框車門，車長 4,883 mm、軸距 2,820 mm。"
+    ],
+    [
+     "U 型前臉",
+     "延續大眾 U 型前臉，封閉格柵配星環式貫穿燈帶，燈腔內有 3D 發光顆粒。"
+    ],
+    [
+     "車尾",
+     "貫穿尾燈、微翹小尾翼與紅色飾條，保留概念車細節。"
+    ],
+    [
+     "座艙",
+     "環抱式懸浮座艙、貫穿式出風口與 257 色隱藏氛圍燈，15.6 吋 2.5K 中控。"
+    ]
+   ],
+   "sources": [
+    [
+     "CnEVPost（12/8）",
+     "https://cnevpost.com/2026/12/08/faw-vw-to-launch-id-aura-l5-dec-17/"
+    ],
+    [
+     "鳳凰網汽車（12/8）",
+     "https://auto.ifeng.com/c/8yhPCYAn1JV"
+    ]
+   ],
+   "image": {
+    "file": "news-vw-id-aura-l5.webp",
+    "alt": "銀色一汽-大眾 ID. AURA L5 溜背轎車在水面倒影前",
+    "credit": "FAW-Volkswagen (via CnEVPost)",
+    "credit_url": "https://cnevpost.com/2026/12/08/faw-vw-to-launch-id-aura-l5-dec-17/"
+   }
+  },
+  {
+   "id": "icaur-v27",
+   "tag": "英國規格 · 中國品牌",
+   "date": "2026-12-08",
+   "brand": "iCAUR",
+   "title": "奇瑞 iCAUR V27 公布英國規格：山脊車頂的方盒增程休旅",
+   "orig": "China's Other Defender Lookalike Is A 449 HP SUV With A Very Awkward Name",
+   "summary": "奇瑞國際品牌 iCAUR（中國稱 iCar）公布旗艦 V27 的英國初步規格，2027 年初上市。這是一款增程式電動休旅，汽油引擎只負責發電，英國售價未公布。",
+   "analysis": [
+    [
+     "自然靈感",
+     "官方說造型取自山脊、岩壁與開闊地景；脊線式車頂下方是雙天窗「Sky Island」。"
+    ],
+    [
+     "方盒比例",
+     "寬闊站姿、短前懸與長引擎蓋，車長 4,899 mm、寬 1,976 mm、高 1,894 mm。"
+    ],
+    [
+     "柔和曲面",
+     "硬派方盒車身上加入官方稱為「Scoop」的柔和曲面。"
+    ],
+    [
+     "媒體觀點",
+     "Carscoops 認為它的粗獷線條與細節神似 Land Rover Defender。"
+    ],
+    [
+     "座艙",
+     "大型中央平板螢幕下方保留一排實體開關。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/8）",
+     "https://www.carscoops.com/2338532/chery-icaur-v27-defender-lookalike-europe-launch/"
+    ],
+    [
+     "iCAUR UK 新聞稿（12/3）",
+     "https://www.icaurs.co.uk/news/i-caur-reveals-initial-uk-specification-for-flagship-v-27-in-anticipation-of-early-2027-launch"
+    ]
+   ],
+   "image": {
+    "file": "news-icaur-v27.webp",
+    "alt": "黑色 iCAUR V27 方盒休旅的前側方",
+    "credit": "Chery/iCaur (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2338532/chery-icaur-v27-defender-lookalike-europe-launch/"
+   },
+   "more_images": [
+    {
+     "file": "icaur-v27-2.jpg",
+     "alt": "黑色 iCAUR V27 側後方與外掛備胎",
+     "credit": "Chery/iCaur (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2338532/chery-icaur-v27-defender-lookalike-europe-launch/"
+    }
+   ]
+  },
+  {
+   "id": "jas-tensei",
+   "tag": "Restomod · 日本／義大利",
+   "date": "2026-12-08",
+   "brand": "JAS Motorsport",
+   "title": "JAS Tensei 首輛量產車：全裸碳纖車身的 NSX 致敬版",
+   "orig": "The First JAS Tensei Is The Perfect All-Carbon Fiber Acura NSX Tribute",
+   "summary": "JAS Motorsport 以初代 NSX 為基礎打造的 Tensei 公開第一輛量產規格車，車身全部是裸露碳纖維，即將交車。限量 35 輛已全數售出。",
+   "analysis": [
+    [
+     "Pininfarina 操刀",
+     "外觀由 Pininfarina 協助重塑，銳利下擾流與現代化的跳燈。"
+    ],
+    [
+     "裸碳車身",
+     "客戶可選全裸碳纖維外觀，碳纖車身讓乾重只有 1,250 kg。"
+    ],
+    [
+     "保留 NSX 座艙",
+     "內裝沿用原車布局，加入鈦合金排檔頭、裸碳與數位儀表。"
+    ],
+    [
+     "Judd 改 V6",
+     "原廠 3.0L V6 擴到 3.4L，414 hp、轉速上限 8,500 rpm，後輪驅動。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/8）",
+     "https://www.carscoops.com/2339758/jas-tensei-honda-nsx-tribute/"
+    ]
+   ],
+   "image": {
+    "file": "news-jas-tensei.webp",
+    "alt": "全裸碳纖維車身的 JAS Tensei 前側方",
+    "credit": "JAS (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2339758/jas-tensei-honda-nsx-tribute/"
+   },
+   "more_images": [
+    {
+     "file": "jas-tensei-2.jpg",
+     "alt": "JAS Tensei 車尾與尾燈",
+     "credit": "JAS (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2339758/jas-tensei-honda-nsx-tribute/"
+    }
+   ]
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "mf-1675547",
+   "source": "CAR STYLING / Motor-Fan",
+   "credit": "Moto Guzzi (via Motor-Fan)",
+   "kind": "analysis",
+   "column": "CAR STYLING",
+   "date": "2026-11-10",
+   "url": "https://motor-fan.jp/article/1675547/",
+   "orig": "伝統の縦置きVツインではなく並列2気筒。新しいスタイリング言語でまとめた500ccロードスター、モト・グッツィ「ザ・トリップ」",
+   "design_tag": "造型手法",
+   "title": "Moto Guzzi The Trip：用「減法」寫出新世代造型語言的 500cc 街車",
+   "points": [
+    "設計原則是「刪減而不是增加」，只留下真正需要的元素，讓線條與面更乾淨。",
+    "引擎是視覺主角：塗成深黑放在車身中央，撐起俐落而有個性的輪廓。",
+    "放棄招牌縱置 V 型雙缸，改用 270 度曲軸並列雙缸，換來更輕巧的車架比例。",
+    "金屬油箱、現代化老鷹燈號與繡上車名的坐墊，用少量細節延續品牌辨識。"
+   ],
+   "image": {
+    "file": "col-guzzi-trip.jpg",
+    "alt": "橄欖綠 Moto Guzzi The Trip 停在建築前的側前方",
+    "credit": "Moto Guzzi (via Motor-Fan)",
+    "credit_url": "https://motor-fan.jp/article/1675547/"
+   },
+   "more_images": [
+    {
+     "file": "col-guzzi-trip-2.jpg",
+     "alt": "Red Beat 紅與 Green Grove 綠兩台 The Trip 並排",
+     "credit": "Moto Guzzi (via Motor-Fan)",
+     "credit_url": "https://motor-fan.jp/article/1675547/"
+    },
+    {
+     "file": "col-guzzi-trip-3.jpg",
+     "alt": "綠色 The Trip 在紅牆前的側面",
+     "credit": "Moto Guzzi (via Motor-Fan)",
+     "credit_url": "https://motor-fan.jp/article/1675547/"
+    }
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景：新世代的第一台",
+      "p": [
+       "The Trip 是 Moto Guzzi 新世代的第一台車，定位 500cc 級街車，也是品牌新造型語言的起點。官方把這套語言濃縮成三點：乾淨的線條、平衡的比例，以及沒有多餘元素的面構成。",
+       "設計過程的基本方針不是往上加東西，而是一路刪減，最後只留下真正必要、會被看見的元素。這種「減法」思路，讓整台車的視覺重心更集中。"
+      ]
+     },
+     {
+      "h": "造型手法：讓引擎當主角",
+      "p": [
+       "在被刪減後的車身上，主角是引擎。雙缸引擎塗成深黑色，放在車身正中央，周圍的油箱、坐墊與車尾都退成配角。Moto Guzzi 說，這樣做出了既優雅又有個性的輪廓。",
+       "細長的鋼管格架車架同樣是義大利機車的傳統做法，結構輕巧緊湊，讓裝備重量控制在 180 kg，是目前 Moto Guzzi 車系中最輕的一台，也讓整體比例看起來更俐落。"
+      ]
+     },
+     {
+      "h": "打破傳統：不用縱置 V 型雙缸",
+      "p": [
+       "提到 Moto Guzzi，多數人會想到左右突出汽缸的縱置 90 度 V 型雙缸。這具引擎由工程師 Giulio Cesare Carcano（朱利奧·卡爾卡諾）設計，1967 年隨 V7 上市，突出的汽缸一直是品牌的臉。",
+       "The Trip 刻意不用這個傳統，改採水冷並列雙缸、270 度曲軸。這個相位讓點火間隔與 90 度 V 型雙缸相同，保留類似的節奏感；同時引擎更窄，也讓新的造型語言有空間發揮。"
+      ]
+     },
+     {
+      "h": "細節：少量元素延續品牌辨識",
+      "p": [
+       "細節同樣照減法方針處理。15 公升金屬油箱兼顧外觀與實用；全 LED 頭燈把品牌象徵的老鷹燈號重新詮釋成現代版本；坐墊用刺繡繡上「The Trip」車名，作為收尾的點綴。",
+       "騎士面前是一具圓形 3.6 吋 TFT 儀表，可連接手機；把手開關有背光，夜間也好操作。車色有都會感的 Black Metropolis、連結傳統與自然的 Green Grove，以及表現運動面的 Red Beat。"
+      ]
+     },
+     {
+      "h": "重點收穫",
+      "p": [
+       "這篇的啟發在於：新品牌語言不一定要靠增加特徵來建立，先決定「誰是主角」，再把其他元素一路刪到只剩必要的部分，反而更容易讓人記住。對汽車設計來說，同樣適用於前臉燈組或內裝主題的取捨。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-guzzi-trip-d1.jpg",
+      "alt": "綠色 The Trip 在圓窗建築前的前側方",
+      "credit": "Moto Guzzi (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1675547/",
+      "section": 0
+     },
+     {
+      "file": "col-guzzi-trip-d2.jpg",
+      "alt": "The Trip 停在工廠內，可見居中的深黑雙缸引擎",
+      "credit": "Moto Guzzi (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1675547/",
+      "section": 1
+     },
+     {
+      "file": "col-guzzi-trip-d3.jpg",
+      "alt": "The Trip 後避震、排氣管與後輪特寫",
+      "credit": "Moto Guzzi (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1675547/",
+      "section": 2
+     },
+     {
+      "file": "col-guzzi-trip-d4.jpg",
+      "alt": "The Trip 圓形 3.6 吋 TFT 儀表特寫",
+      "credit": "Moto Guzzi (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1675547/",
+      "section": 3
+     }
+    ]
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-kgm-rexton-phev",
+   "kind": "car",
+   "car": "KGM Rexton PHEV",
+   "tag": "內裝發表 · 韓國",
+   "title": "KGM Rexton PHEV「數位豪華休息室」：菱格絎縫與霧面木紋",
+   "points": [
+    "線條從儀表板一路延伸到左右門板，包覆前座。",
+    "菱形絎縫座椅搭配霧面木紋飾板，內裝提供米色與黑色。",
+    "256 色氛圍燈；空調等主要功能仍保留實體按鍵。",
+    "15.6 吋 16:9 中控與 10.25 吋儀表分離配置，23 具揚聲器分布在門板、車頂與頭枕。"
+   ],
+   "image": {
+    "file": "cmf-car-kgm-rexton-phev.jpg",
+    "alt": "KGM Rexton PHEV 米色座艙：橫向儀表板與分離式雙螢幕",
+    "credit": "KGM (via STARNEWS)",
+    "credit_url": "https://www.starnewskorea.com/zh/business-life/2026/12/08/2026120815290992344"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-kgm-rexton-phev-2.jpg",
+     "alt": "Rexton PHEV 米色菱格絎縫前後座椅",
+     "credit": "KGM (via STARNEWS)",
+     "credit_url": "https://www.starnewskorea.com/zh/business-life/2026/12/08/2026120815290992344"
+    },
+    {
+     "file": "cmf-car-kgm-rexton-phev-3.jpg",
+     "alt": "Rexton PHEV 米色頂棚與全景天窗",
+     "credit": "KGM (via STARNEWS)",
+     "credit_url": "https://www.starnewskorea.com/zh/business-life/2026/12/08/2026120815290992344"
+    }
+   ],
+   "sources": [
+    [
+     "STARNEWS（12/8）",
+     "https://www.starnewskorea.com/zh/business-life/2026/12/08/2026120815290992344"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-car-hongqi-yulan",
+   "kind": "car",
+   "car": "紅旗金葵花國耀",
+   "tag": "東方訂製 · 中國",
+   "title": "紅旗國耀「玉蘭華庭」：蘇繡玉蘭門板與絳紗紅座艙",
+   "points": [
+    "以玉蘭的高潔意象為設計主題的專屬訂製版。",
+    "內裝用絳紗紅與石墨黑撞色，搭配天然木飾與鍍鉻件。",
+    "前後門板加入非遺蘇繡工藝的玉蘭紋樣。",
+    "外觀為丹砂黑底色，配一道貫穿車身的鎏金腰線。"
+   ],
+   "image": {
+    "file": "cmf-car-hongqi-yulan.jpg",
+    "alt": "紅旗國耀玉蘭華庭門板上的白色蘇繡玉蘭與絳紗紅皮革",
+    "credit": "Hongqi (via BitAuto)",
+    "credit_url": "https://www.bitauto.com/article/1003115288919/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-hongqi-yulan-2.jpg",
+     "alt": "玉蘭華庭絳紗紅後座與菱格絎縫座椅",
+     "credit": "Hongqi (via BitAuto)",
+     "credit_url": "https://www.bitauto.com/article/1003115288919/"
+    },
+    {
+     "file": "cmf-car-hongqi-yulan-3.jpg",
+     "alt": "玉蘭華庭後座視角：前座椅背螢幕與絳紗紅內裝",
+     "credit": "Hongqi (via BitAuto)",
+     "credit_url": "https://www.bitauto.com/article/1003115288919/"
+    }
+   ],
+   "sources": [
+    [
+     "BitAuto 易車（12/8）",
+     "https://www.bitauto.com/article/1003115288919/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-material-alfa-cuorerosso",
+   "kind": "material",
+   "car": "Alfa Romeo Cuorerosso",
+   "tag": "概念車材質 · 義大利",
+   "deep": true,
+   "title": "Cuorerosso：帆船布料儀表板與手工染色 Poltrona Frau 磨砂皮",
+   "points": [
+    "儀表板用拉緊的透明單絲織物，靈感來自離岸帆船的服裝，延續與 Luna Rossa 帆船隊的研究。",
+    "座椅接觸身體的部位用 Poltrona Frau In Motion 磨砂皮（nabuk），手工完成，手一撥就會出現兩種深淺。",
+    "磨砂皮手工染色，從前座的紅漸變到後座的黑，讓座艙讀起來像兩座。",
+    "另用含 60% 工業下腳料的再生皮革；設計總監說磨砂皮會像皮夾克一樣留下使用痕跡。"
+   ],
+   "image": {
+    "file": "cmf-material-alfa-cuorerosso.jpg",
+    "alt": "Cuorerosso 方向盤後方的紅色儀表板與透明單絲織物",
+    "credit": "Alfa Romeo (via Lampoon, ph. Matteo Galvanone)",
+    "credit_url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-material-alfa-cuorerosso-2.jpg",
+     "alt": "Cuorerosso 頭枕上手工染色的紅色磨砂皮特寫",
+     "credit": "Alfa Romeo (via Lampoon, ph. Matteo Galvanone)",
+     "credit_url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+    },
+    {
+     "file": "cmf-material-alfa-cuorerosso-3.jpg",
+     "alt": "Cuorerosso 座艙：前座紅色漸變到後座黑色",
+     "credit": "Alfa Romeo (via Lampoon, ph. Matteo Galvanone)",
+     "credit_url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+    }
+   ],
+   "sources": [
+    [
+     "Lampoon（12/4）",
+     "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-alfa-liquid-ink-red",
+   "kind": "paint",
+   "car": "Alfa Romeo Cuorerosso",
+   "tag": "概念車塗裝 · 義大利",
+   "deep": true,
+   "title": "Liquid Ink Red：鋁底上的透明紅，側一步就暗成近黑",
+   "points": [
+    "車漆名為 Liquid Ink Red，在鋁質底層上覆蓋一層透明的有色漆。",
+    "光線穿過色層打到金屬再反射回來，所以紅色深淺取決於光怎麼走。",
+    "站到板件側邊一步，紅色就會暗到接近黑色，強化雕塑感。",
+    "設計總監說紅車配紅內裝是「很勇敢的選擇」：車外是流動的紅，車內色調較沉穩。"
+   ],
+   "image": {
+    "file": "cmf-paint-alfa-liquid-ink-red.jpg",
+    "alt": "Liquid Ink Red 紅色 Alfa Romeo Cuorerosso 車頭與盾形格柵",
+    "credit": "Alfa Romeo (via Lampoon, ph. Matteo Galvanone)",
+    "credit_url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-paint-alfa-liquid-ink-red-2.jpg",
+     "alt": "Cuorerosso 紅色車身上的圓形尾燈",
+     "credit": "Alfa Romeo (via Lampoon, ph. Matteo Galvanone)",
+     "credit_url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+    }
+   ],
+   "sources": [
+    [
+     "Lampoon（12/4）",
+     "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-tesla-holiday-decal-editor",
+   "kind": "case",
+   "brand": "Tesla",
+   "tag": "介面與 HMI",
+   "title": "Tesla 2026 假期更新：車身貼紙編輯器與 XL 字級",
+   "date": "2026-12-08",
+   "points": [
+    "新的 Decal Editor 可在車機與 App 的車輛模型上貼貼紙、預覽效果。",
+    "也能自己設計並上傳貼紙，和自訂車身包膜、隔熱紙一起歸在 Paint Shop。",
+    "新增 XL 字級並改良原本的 Large，回應長者看不清螢幕的反映。",
+    "XL 字級先限 Model 3／Model Y、英文介面，其他語言之後開放。",
+    "螢幕可直接調整座椅與後視鏡位置。"
+   ],
+   "image": {
+    "file": "hmi-tesla-holiday-decal-editor.jpg",
+    "alt": "Tesla 車機 Decal Editor：紅色 Model Y 模型與下方貼紙選單",
+    "credit": "Not a Tesla App 示意圖",
+    "credit_url": "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+   },
+   "sources": [
+    [
+     "Not a Tesla App（12/8）",
+     "https://www.notateslaapp.com/news/5156/tesla-announces-2026-holiday-update-fsd-v15-grok-on-intel-car-decals-more"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "成本與售價 · 台灣",
+   "date": "2026-12-08",
+   "title": "車用晶片大漲，和泰車擬明年第一季全面調漲 Toyota 新車價",
+   "summary": "和泰車表示，AI 帶動高階晶片需求，車用晶片依品項漲幅達數十倍甚至百倍，每輛車使用晶片可達 1,500 顆以上。過去一年多由和泰與日本原廠先吸收成本，明年第一季內將全面調漲 Toyota 國產新車售價約 1 萬至 3 萬元，實際幅度仍在與原廠協商。這是和泰自 2023 年初以來首次全面調價。",
+   "sources": [
+    [
+     "工商時報（12/8）",
+     "https://www.chinatimes.com/realtimenews/20261208002925-260410"
+    ],
+    [
+     "經濟日報（12/9）",
+     "https://money.udn.com/money/story/5612/9928375"
+    ]
+   ]
+  },
+  {
+   "tag": "車用電子 · 台灣",
+   "date": "2026-12-08",
+   "title": "聯嘉投控前 11 月營收增 2 倍，車燈往智慧控制與顯示整合升級",
+   "summary": "聯嘉投控前 11 月營收 63.15 億元、年增 206.71%，前三季毛利率由約 14% 提升到約 20%。公司正從車用 LED 光源與模組，升級到結合 ECU、通訊與亮度自動校正的次世代車燈，具備動態顯示、互動警示與品牌辨識；墨西哥廠預計 2027 上半年完成 12 條 SMT 產線。",
+   "sources": [
+    [
+     "工商時報（12/8）",
+     "https://www.ctee.com.tw/news/20261208701695-430201"
+    ]
+   ]
+  },
+  {
+   "tag": "法規與關稅 · 歐洲",
+   "date": "2026-12-07",
+   "title": "歐盟提案放寬電池原產地證明，避免明年起英歐電動車互課 10% 關稅",
+   "summary": "英歐貿易協定的電動車原產地規則 2027 年 1 月 1 日起收緊，不符者將被課 10% 關稅。歐盟執委會提案到 2028 年底前允許用「帳務分離」方式，以總量證明合規電池，不必逐車證明。ACEA 估計 2027 年預計出口的逾 52 萬輛電動化車中有 82% 不符新規，關稅成本約 15 億歐元；VDA 認為過渡期太短。提案仍需英歐夥伴理事會通過。",
+   "sources": [
+    [
+     "heise autos（12 月）",
+     "https://www.heise.de/en/news/EU-seeks-to-avert-tariffs-on-electric-cars-traded-with-the-UK-11550204.html"
+    ],
+    [
+     "electrive（12/7）",
+     "https://www.electrive.com/2026/12/07/eu-commission-seeks-to-avoid-brexit-tariffs-on-evs/"
+    ]
+   ]
+  },
+  {
+   "tag": "供應鏈 · 中國",
+   "date": "2026-12-08",
+   "title": "報導：美國收緊出口管制，台積電與三星暫停部分中國車用晶片專案",
+   "summary": "據報導，美國 11 月收緊出口管制後，台積電與三星暫停了部分中國客戶的先進製程車用晶片專案，包含開發中與已進入投片、封測階段的產品，受影響客戶與車型未公開。部分中國車廠開始評估改用 Nvidia、Qualcomm 或其他獲准的國產晶片，但更換平台通常需要 7–8 個月。",
+   "sources": [
+    [
+     "CnEVPost（12/8）",
+     "https://cnevpost.com/2026/12/08/tsmc-samsung-halt-some-chinese-automotive-chip-projects-report/"
+    ],
+    [
+     "工商時報（12/9）",
+     "https://www.ctee.com.tw/news/20261209700049-439901"
+    ]
+   ]
+  },
+  {
+   "tag": "銷量 · 中國",
+   "date": "2026-12-08",
+   "title": "極氪全球累計交付突破 100 萬輛，今年前 11 月年增逾八成",
+   "summary": "吉利旗下極氪 12 月 8 日宣布全球累計交付突破 100 萬輛，距 2021 年 10 月開始交車約 5 年。2026 年 1–11 月交付 353,766 輛，年增 82.48%。",
+   "sources": [
+    [
+     "CnEVPost（12/8）",
+     "https://cnevpost.com/2026/12/08/zeekr-surpasses-1-million-global-deliveries/"
+    ],
+    [
+     "Zeekr 新聞稿（12/8）",
+     "https://www.globenewswire.com/news-release/2026/12/08/3417612/0/en/zeekr-crosses-one-million-global-deliveries-redefining-luxury-electric-mobility-on-a-global-scale.html"
+    ]
+   ]
+  },
+  {
+   "tag": "工廠產能 · 日本",
+   "date": "2026-12-08",
+   "title": "Toyota 純電 Hilux 擴大到阿根廷生產，2027 年 3 月投產",
+   "summary": "Toyota 投資 4 億美元改造阿根廷 Zárate 廠，第九代 Hilux 燃油版已於 12 月 3 日投產，純電版預定 2027 年 3 月、輕油電版下半年接續，是阿根廷第一款國產純電皮卡，主攻礦業等企業客戶，部分電動零件從泰國進口。Toyota 也計畫 2027 年 12 月在泰國生產 Hilux 燃料電池版。",
+   "sources": [
+    [
+     "electrive（12/8）",
+     "https://www.electrive.com/2026/12/08/toyota-to-expand-electric-hilux-production-to-argentina/"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Trellis frame",
+  "zh": "Trellis frame（鋼管格架車架）",
+  "body": "鋼管格架車架是用許多細鋼管焊成一個個三角形，像花架一樣包住引擎的車架。三角形結構讓車架在很輕的重量下仍有足夠剛性，常見於義大利機車（例如 Ducati）。因為鋼管通常外露，它同時也是造型的一部分：細密的管架能讓引擎成為視覺主角。本期設計專欄的 Moto Guzzi The Trip 就採用鋼管格架車架，裝備重量 180 kg，是目前 Moto Guzzi 最輕的車型。",
+  "source": [
+   [
+    "Wikipedia：Trellis frame 定義",
+    "https://en.wikipedia.org/wiki/Trellis_frame"
+   ],
+   [
+    "Motor-Fan：Moto Guzzi The Trip",
+    "https://motor-fan.jp/article/1675547/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Liquid Red Nubuck & Graphite",
+   "zh": "磨砂紅皮漸變石墨黑：前紅後黑的雙座感座艙示意",
+   "intro": "每日內裝配色示例：上儀表板與門板嵌飾借 Alfa Romeo Cuorerosso 的紅色磨砂皮與 Liquid Ink Red，前座用最深的紅、後座漸變到石墨黑；儀表板飾條取紅旗國耀玉蘭華庭的天然木飾，扶手用同車的絳紗紅，縫線用 KGM Rexton PHEV 的米色調收邊。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 磨砂皮",
+     "Cuorerosso 深紅（示意）",
+     "#8E1B24",
+     false,
+     "ip-upper",
+     {
+      "src": "Alfa Romeo Cuorerosso",
+      "url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+     }
+    ],
+    [
+     "儀表板飾條 · 天然木",
+     "胡桃木棕（示意）",
+     "#5A3A28",
+     false,
+     "ip-decor",
+     {
+      "src": "紅旗國耀玉蘭華庭",
+      "url": "https://www.bitauto.com/article/1003115288919/"
+     }
+    ],
+    [
+     "門板嵌飾 · 磨砂皮",
+     "Liquid Ink Red 亮紅（示意）",
+     "#B0242E",
+     false,
+     "door-insert",
+     {
+      "src": "Alfa Romeo Cuorerosso",
+      "url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+     }
+    ],
+    [
+     "門扶手 · 皮革",
+     "絳紗紅（示意）",
+     "#6E2A30",
+     false,
+     "armrest",
+     {
+      "src": "紅旗國耀玉蘭華庭",
+      "url": "https://www.bitauto.com/article/1003115288919/"
+     }
+    ],
+    [
+     "縫線",
+     "暖米色（示意）",
+     "#D8C7A8",
+     false,
+     "stitch",
+     {
+      "src": "KGM Rexton PHEV",
+      "url": "https://www.starnewskorea.com/zh/business-life/2026/12/08/2026120815290992344"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "石墨黑（示意）",
+     "#26272A",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "Lampoon：Alfa Romeo Cuorerosso 材質與 Liquid Ink Red",
+     "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/"
+    ],
+    [
+     "BitAuto：紅旗國耀玉蘭華庭內裝",
+     "https://www.bitauto.com/article/1003115288919/"
+    ],
+    [
+     "STARNEWS：KGM Rexton PHEV 內裝",
+     "https://www.starnewskorea.com/zh/business-life/2026/12/08/2026120815290992344"
+    ]
+   ],
+   "mood": "red nubuck graphite tactile gradient",
+   "mood_text": "前座被最濃的紅包住，越往後越沉入石墨黑，木紋與米色縫線讓熱烈的紅多一點溫度，像只為兩個人準備的跑車座艙。",
+   "vars": {
+    "headliner": "dark",
+    "seat": "#8E1B24",
+    "seat-bolster": "#6E2A30",
+    "seat-center": "#B0242E",
+    "console": "#26272A",
+    "console-arm": "#6E2A30",
+    "steering": "#26272A",
+    "ip-lower": "#26272A",
+    "accent-pod": "#5A3A28",
+    "accent-pod2": "#D8C7A8"
+   }
+  }
+ }
+}

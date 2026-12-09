@@ -1400,5 +1400,37 @@
   "angle": "Honda Alpha 環保藝術石紋：取代鋼琴黑的中央通道飾板",
   "url": "https://www.bitauto.my/zh/news/honda-alpha-electric-suv-interior-revealed-in-official-image-1006190/",
   "image": "cmf-material-honda-alpha-stone.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "car",
+  "car_key": "car:kgm-rexton-phev-interior",
+  "angle": "KGM Rexton PHEV「數位豪華休息室」：菱格絎縫與霧面木紋",
+  "url": "https://www.starnewskorea.com/zh/business-life/2026/12/08/2026120815290992344",
+  "image": "cmf-car-kgm-rexton-phev.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "car",
+  "car_key": "car:hongqi-guoyao-yulan-huating",
+  "angle": "紅旗國耀「玉蘭華庭」：蘇繡玉蘭門板與絳紗紅座艙",
+  "url": "https://www.bitauto.com/article/1003115288919/",
+  "image": "cmf-car-hongqi-yulan.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "material",
+  "car_key": "material:alfa-cuorerosso-nabuk-monofilament",
+  "angle": "Cuorerosso：帆船布料儀表板與手工染色 Poltrona Frau 磨砂皮",
+  "url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/",
+  "image": "cmf-material-alfa-cuorerosso.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "kind": "paint",
+  "car_key": "paint:alfa-cuorerosso-liquid-ink-red",
+  "angle": "Liquid Ink Red：鋁底上的透明紅，側一步就暗成近黑",
+  "url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/",
+  "image": "cmf-paint-alfa-liquid-ink-red.jpg"
  }
 ]
