@@ -1,0 +1,643 @@
+{
+ "date": "2026-12-09",
+ "weekday": "週三",
+ "issue_no": 63,
+ "lede": "Google 推出 Nano Banana 3：能拆圖層、選物件局部改、做透明背景，Gemini App 免費用、Flow 同步加入圖片編輯器；Meta 小模型 Muse Ember 1.1 降價 30%、12/15 前免費。三張榜單今天都沒有重大變化。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "nano-banana-3-1209",
+   "org": "Google",
+   "tag": "影像模型",
+   "date": "2026-12-08",
+   "title": "Google 發布 Nano Banana 3：選取物件局部修改、拆圖層、透明背景與 HEX 色彩控制，原生 1K／2K 可放大到 8K，Gemini App 全球免費開放",
+   "short_title": "Nano Banana 3 上線",
+   "one": "Google 新一代生圖／修圖模型，重點是「改得準」：可以只改畫面裡某個物件、拆成圖層、直接出透明背景，Gemini App 免費就能用。",
+   "orig": "Nano Banana 3 is here. Our most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.",
+   "summary": "【比上一版進步在哪（官方說法）】Google 稱 Nano Banana 3 是目前最精準的圖像模型，主打逐步編輯：可選取並單獨修改畫面中的物件、把場景拆成圖層、輸出透明背景；用 HEX 色碼改色、用字型名稱改文字樣式；多輪編輯時人物與產品一致性更好，可用多張參考圖維持風格。原生輸出 1K、2K，可再放大到 4K、8K。API 可要求輸出 SVG，得到分層、文字可編輯的檔案（Google Cloud 公告）。\n【在哪裡能用】Gemini App（同步改版圖片建立／編輯介面，官方 X 說全球所有使用者免費推出，限 18 歲以上、依方案有額度限制；Google AI Pro／Ultra 可到 2K、一次最多 10 張）、Google AI Studio、Gemini API、Google Flow、Vertex AI。Gemini App 另推出「藝術家風格包」，在提示詞輸入 @風格名稱 套用，也可自存顏色／字型／參考圖成自訂風格並分享。\n【價格】Google Cloud 公告：與 Nano Banana 2.1 同價，1K 每張 0.034 美元。\n【初步實測（樣本小）】ppl.studio、Fuser 同題比較與 Paul J Lipsky 影片盲測（對比 Nano Banana Pro、2.1），結果受題目與抽樣影響，僅供參考。",
+   "gloss": [
+    [
+     "圖層拆解",
+     "把一張圖自動分成前景、背景、文字等獨立圖層，方便個別修改"
+    ],
+    [
+     "HEX 色碼",
+     "像 #FF0000 這樣的六碼色彩代號，可精準指定顏色"
+    ]
+   ],
+   "links": [
+    [
+     "Google 官方部落格",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ],
+    [
+     "Google Cloud：企業版與價格",
+     "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+    ],
+    [
+     "Gemini App 官方 X：新介面與方案限制",
+     "https://x.com/GeminiApp/status/2130358851186958754"
+    ],
+    [
+     "ppl.studio 實測",
+     "https://ppl.studio/blog/nano-banana-3-review"
+    ],
+    [
+     "Fuser 同題比較",
+     "https://fuser.studio/articles/nano-banana-3"
+    ],
+    [
+     "YouTube：Paul J Lipsky 盲測",
+     "https://www.youtube.com/watch?v=DJL4sFZQNUg"
+    ]
+   ],
+   "image": {
+    "file": "nano-banana-3.webp",
+    "alt": "Nano Banana 3 官方主視覺",
+    "credit": "Google",
+    "credit_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   }
+  },
+  {
+   "id": "flow-nb3-editor-1209",
+   "org": "Google",
+   "tag": "平台異動",
+   "date": "2026-12-08",
+   "title": "Google Flow 加入 Nano Banana 3 與新圖片編輯器：物件選取、批次修改最多 5 張，另推 8 個 Flow Tools（圖層拆解、SVG 向量擷取）",
+   "short_title": "Flow 新圖片編輯器",
+   "one": "Google 的影片創作平台 Flow 也換上 Nano Banana 3，多了能選物件、改顏色文字、一次改 5 張圖的編輯器，適合做分鏡和素材。",
+   "orig": "Starting today, Nano Banana 3 is rolling out on web and mobile where Google Flow is available, while our new Image Editor and Flow Tools are web-only.",
+   "summary": "【新功能】Flow 的新圖片編輯器支援精準選取與移動物件、原生顏色與文字控制、物件擷取，以及最多 5 張圖的批次編輯；另釋出 8 個新的 Flow Tools，用於圖層拆解、乾淨的 SVG 向量擷取與複雜文字處理。Nano Banana 3 在 Flow 支援最多 14 張參考圖來對齊角色、產品與風格，並有 Style Packs。\n【哪裡能用】Nano Banana 3 在 Flow 可用地區的網頁與手機版逐步推出；新圖片編輯器與 Flow Tools 只有網頁版，較進階的功能給 Google AI Pro 與 Ultra 訂閱者。",
+   "gloss": [
+    [
+     "Flow",
+     "Google 的 AI 影片創作平台，可串接生圖與生影片模型"
+    ],
+    [
+     "SVG",
+     "向量圖格式，放大不會糊，適合 logo、圖示"
+    ]
+   ],
+   "links": [
+    [
+     "Google 官方部落格：Flow × Nano Banana 3",
+     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+    ]
+   ],
+   "image": {
+    "file": "flow-nb3-editor.webp",
+    "alt": "Nano Banana 3 in Google Flow 官方示意圖",
+    "credit": "Google",
+    "credit_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+   }
+  },
+  {
+   "id": "muse-ember-1-1-1209",
+   "org": "Meta",
+   "tag": "模型更新",
+   "date": "2026-12-08",
+   "title": "Meta 發布小模型 Muse Ember 1.1：代理、程式與多模態能力提升，每任務成本約減半；新價格比 1.0 低 30%，12 月 15 日前免費",
+   "short_title": "Muse Ember 1.1 降價",
+   "one": "Meta 的便宜小模型升級：官方說變聰明、單一任務成本約一半，適合當大模型的「小幫手」大量跑子任務，12/15 前免費試。",
+   "orig": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+   "summary": "【比上一版進步在哪（官方說法）】Meta 稱 1.1 在代理、程式、多模態工作都比 1.0 好，且每任務成本約一半；官方列出 Terminal-Bench 4.1-AA 由 41.9 升到 54.0、Artificial Analysis Intelligence Index 由 46.7 升到 50.6（官方引用的評測）。官方建議當子代理：由 Muse Wonder 等大模型規劃、Ember 處理大量子任務。\n【價格】12 月 15 日前免費；之後每百萬輸入 token 0.07 美元、輸出 0.35 美元，比 1.0 低 30%，長提示不加價，快取輸入讀取降價 50%。\n【哪裡能用】Muse Code、Meta Model API（muse-ember-1.1），另有 Google Cloud、Cloudflare、Oracle、OpenCode、OpenRouter、Vercel、Box。",
+   "gloss": [
+    [
+     "子代理",
+     "由主 AI 分派、專門處理小任務的輔助 AI"
+    ]
+   ],
+   "links": [
+    [
+     "Meta 官方公告",
+     "https://research.meta.ai/blog/muse-ember-1-1"
+    ],
+    [
+     "評測方法說明",
+     "https://research.meta.ai/static/muse-ember-1-1-evaluation-methodology"
+    ]
+   ],
+   "image": {
+    "file": "muse-ember-1-1.webp",
+    "alt": "Muse Ember 1.1 官方分享圖",
+    "credit": "Meta",
+    "credit_url": "https://research.meta.ai/blog/muse-ember-1-1"
+   }
+  },
+  {
+   "id": "sana-video-25-1209",
+   "org": "NVIDIA",
+   "tag": "重磅開源",
+   "date": "2026-12-07",
+   "title": "NVIDIA 開源 SANA-Video 2.5：16B 文生影片＋同步立體聲，5–15 秒 768p，權重與訓練／推論程式碼一起放出",
+   "short_title": "SANA-Video 2.5 開源",
+   "one": "NVIDIA 開源能「同時生影片和聲音」的模型，一次可出 5–15 秒、帶對白與音樂的短片，權重可下載自己跑。",
+   "orig": "SANA-Video 2.5 is a 16B model that generates 5–15 s, 768p video with synchronised stereo sound, speech and music, in seconds on a single GPU.",
+   "summary": "【是什麼】NVIDIA SANA 團隊把 SANA-Video 2.0 的混合線性注意力架構擴大到 16B（14B 影片流＋2B 音訊流共同訓練），從文字生成 5、10、15 秒、1344×768、24 FPS 影片，並同步產生 32kHz 立體聲（語音、音樂）；可在一段提示裡寫多個鏡頭，模型會切鏡並維持角色與場景一致。\n【速度（官方數字，特定硬體）】單張 GB200、1344×768 含音訊：8 步加 Sol-Engine 時 5 秒片約 2.6 秒、15 秒片約 9.0 秒；另有 4 步、8 步少步版本。\n【注意】音訊 VAE 使用 MiniMax-H3 waveform VAE、影片 VAE 用 LTX-2.5 VAE；提示詞格式沿用 MiniMax-H3 的 T2VA 格式。一般消費級顯卡需求模型卡未明列，授權細節部署前請看模型卡。",
+   "gloss": [
+    [
+     "T2VA",
+     "Text-to-Video-with-Audio，文字一次生成影片加聲音"
+    ]
+   ],
+   "links": [
+    [
+     "Hugging Face 模型卡",
+     "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5"
+    ],
+    [
+     "論文（arXiv）",
+     "https://arxiv.org/abs/2611.37711"
+    ],
+    [
+     "GitHub：NVlabs/Sana",
+     "https://github.com/NVlabs/Sana/blob/main/README.md"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "claude-crypto-ban-1209",
+   "org": "Anthropic",
+   "tag": "延伸 · 使用限制",
+   "date": "2026-12-08",
+   "title": "延伸 · Anthropic 禁止用 Claude 研究破解廣泛使用的加密技術：Mythos 5.2、Opus 5.5、Fable 5.2 全面生效，連 Cyber Verification Program 成員也適用",
+   "short_title": "Claude 禁做破密研究",
+   "one": "接續昨天 NSA 要求 AI 大廠暫停破密研究的新聞：Anthropic 正式把「找新方法破解常用加密」寫進限制，所有使用者都不能用 Claude 做。",
+   "orig": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "summary": "【新進展】TechCrunch 12/8 報導，Anthropic 週二宣布新防護：禁止使用 Claude 研究廣泛使用的加密標準的弱點（尋找破解的新方法或改良方法）。新防護已在 Mythos 5.2、Opus 5.5、Fable 5.2 生效、適用所有使用者，連原本可較寬鬆使用模型的資安專業人員計畫 Cyber Verification Program 成員也不例外。\n【背景】報導指出這是過去一週事件的延續：NSA 12/2 發出呼籲採用後量子密碼的警告，之後傳出多家 AI 公司應要求暫停相關研究（本站 12/8 已報）。",
+   "gloss": [
+    [
+     "後量子密碼",
+     "設計成連未來量子電腦也難破解的加密方法"
+    ]
+   ],
+   "links": [
+    [
+     "TechCrunch 報導",
+     "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    ],
+    [
+     "Claude 更新紀錄",
+     "https://claude.com/changelog"
+    ]
+   ],
+   "image": null
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "今天沒有新消息。",
+   "updates": []
+  }
+ ],
+ "columns": [],
+ "tutorials": [
+  {
+   "id": "tut-moss-image-comfy",
+   "title": "ComfyUI 跑 MOSS-Image：官方重打包模型＋範例工作流文生圖",
+   "learn": "使用 ComfyUI 重打包模型與範例工作流，完成 MOSS-Image 文生圖。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "追蹤模型教學",
+   "gloss": [
+    [
+     "文字編碼器",
+     "將提示詞轉成模型可使用的表示。"
+    ],
+    [
+     "VAE",
+     "將生成過程中的潛在表示解碼成圖片。"
+    ]
+   ],
+   "steps": [
+    "安裝並啟動 ComfyUI，開啟模型卡的文生圖工作流。",
+    "從模型卡下載工作流所需的 MOSS-Image 模型、文字編碼器與 VAE。",
+    "依模型卡將檔案分別放入 diffusion_models、text_encoders 與 vae 資料夾。",
+    "匯入範例工作流，在載入節點選擇對應檔案。",
+    "輸入提示詞，執行工作流並查看生成圖片。"
+   ],
+   "links": [
+    [
+     "ComfyUI 模型卡",
+     "https://huggingface.co/Comfy-Org/MOSS-Image"
+    ],
+    [
+     "文生圖範例工作流",
+     "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_moss_image_t2i.json"
+    ]
+   ]
+  },
+  {
+   "id": "tut-sd35-nf4",
+   "title": "用 Diffusers 量化 Stable Diffusion 3.5 Large",
+   "learn": "依模型卡使用 NF4 量化與 CPU 卸載，在本機生成圖片。",
+   "level": "中階",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "NF4",
+     "一種用於量化模型權重的 4 位元格式。"
+    ],
+    [
+     "CPU 卸載",
+     "執行時在 CPU 與 GPU 之間移動模型元件，以降低顯存用量。"
+    ]
+   ],
+   "steps": [
+    "登入 Hugging Face，閱讀並接受模型頁的存取條件與授權。",
+    "準備 PyTorch 與 CUDA 環境，安裝或更新 diffusers、transformers、accelerate，並安裝 bitsandbytes。",
+    "依模型卡建立 NF4 的 BitsAndBytesConfig，載入量化的 transformer。",
+    "將 transformer 傳入 StableDiffusion3Pipeline，啟用 enable_model_cpu_offload()。",
+    "輸入提示詞，依範例設定步數與 guidance_scale，執行後儲存圖片。"
+   ],
+   "links": [
+    [
+     "Stability AI 模型卡與量化範例",
+     "https://huggingface.co/stabilityai/stable-diffusion-3.5-large"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "Nano Banana 3 實測：新 Gemini 介面、風格模板、編輯工具，與 Nano Banana Pro／2.1 盲測",
+  "orig": "Nano Banana 3 Is Here (Fully Tested)",
+  "channel": "Paul J Lipsky",
+  "youtube_id": "DJL4sFZQNUg",
+  "url": "https://www.youtube.com/watch?v=DJL4sFZQNUg",
+  "date": "2026-12-08",
+  "thumb": {
+   "file": "vid-nb3-test.webp",
+   "alt": "Nano Banana 3 實測影片縮圖",
+   "credit": "Paul J Lipsky（YouTube 縮圖）"
+  },
+  "one": "作者說已測一週：示範新介面、風格模板與編輯工具，並和 Nano Banana Pro、2.1 盲測比較，想知道值不值得換可以先看。"
+ },
+ "caveats": [
+  "三張榜單皆無重大變化，沿用前次快照；Nano Banana 3 剛上線，尚未出現在文生圖榜。",
+  "Nano Banana 3 實測比較為少量樣本的初步結果；松音快取本期無合格候選，YouTube 名家近 7 天無合格新片，名家專欄本期不放。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-09",
+  "compared_to": "2026-12-08",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-09",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-12-08",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-04",
+    "fetched": "2026-12-09",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-09",
+    "status": "unchanged",
+    "compared_to": "2026-12-08",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Flare (max): #3→#2 (+1 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Sunburst (max): #2→#3 (-1 名), 1228→1227 (-1)",
+      "MAI-Image-2.7: #4→#4 (0 名), 1215→1214 (-1)",
+      "GPT Image 2 (high): #6→#6 (0 名), 1195→1197 (+2)",
+      "FLUX 3.1 Image (Fast): #8→#7 (+1 名), 1184→1184 (+0)",
+      "FLUX 3.1 Image (Quality): #7→#8 (-1 名), 1185→1183 (-2)",
+      "Kling Image 4.0: #9→#9 (0 名), 1179→1177 (-2)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 1495
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 1095,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 1295
+     },
+     {
+      "rank": 4,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1215,
+      "ci": 1395,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1212,
+      "ci": 1095
+     },
+     {
+      "rank": 6,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1195,
+      "ci": 1195,
+      "delta": -2
+     },
+     {
+      "rank": 7,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1184,
+      "ci": 1295,
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1179,
+      "ci": 1295,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "score": 1172,
+      "ci": 1195,
+      "move": -2,
+      "delta": -2
+     }
+    ]
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-08",
+    "fetched": "2026-12-09",
+    "metric": "Elo",
+    "carried_from": "2026-12-08",
+    "latest_as_of": "2026-12-09",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1172,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 3,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1163,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "delta": -2
+     },
+     {
+      "rank": 5,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -2
+     },
+     {
+      "rank": 6,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1151,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": 2
+     },
+     {
+      "rank": 7,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1150,
+      "ci": 12,
+      "released": "Nov 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 8,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1149,
+      "ci": 13,
+      "released": "Nov 2026",
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 9,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1147,
+      "ci": 13,
+      "released": "Aug 2026",
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 10,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1147,
+      "ci": 11,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": -2
+     }
+    ],
+    "compared_to": "2026-12-08",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   }
+  ]
+ }
+}
