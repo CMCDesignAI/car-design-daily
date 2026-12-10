@@ -13,10 +13,10 @@ for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", s, flags=re.S):
     org = re.search(r'alt="([^"]+?) logo"', tr)
     cells = [html.unescape(re.sub(r"<[^>]+>", "|", td)) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, flags=re.S)]
     toks = [t.strip() for c in cells for t in c.split("|") if t.strip()]
-    m = re.search(r"^(\d+)\|(?:[\d-]+\|)?(?:[^|]+ logo\|)?(.+?)\|(\d{3,4})\|(±\d+|Anchor)\|.*?\|([\d,]+)\|(\w{3} \d{4})", "|".join(toks))
+    m = re.search(r"^(\d+)\|(?:[\d-]+\|)?(?:[^|]+ logo\|)?(.+?)\|(\d{3,4})\|(±\d+|Anchor)\|.*?\|([\d,]+)\|(\w{3} \d{4}|-)", "|".join(toks))
     if not m: continue
     rows.append({"rank": int(m[1]), "model": m[2], "org": org[1] if org else "", "score": int(m[3]),
-                 **({"ci": int(m[4][1:])} if m[4].startswith("±") else {}), "released": m[6]})
+                 **({"ci": int(m[4][1:])} if m[4].startswith("±") else {}), **({"released": m[6]} if m[6] != "-" else {})})
     if len(rows) == 10: break
 if len(rows) < 10: sys.exit(f"parse failed: {len(rows)} rows")
 print(json.dumps({"id": "video", "title": "文生影片排行", "en": "Text-to-Video · AA-Video-T2V v2.1",

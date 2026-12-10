@@ -1,0 +1,754 @@
+{
+ "date": "2026-12-10",
+ "weekday": "週四",
+ "issue_no": 64,
+ "lede": "OpenAI 公開和 Mazda 的合作細節：AI 代理自己改零件、跑碰撞與空力模擬，整車風阻模擬降 9.3%；BFL 推出可混用圖片、影片、音訊參考的 FLUX 3.1 Video。文生圖榜 Nano Banana 3 新進第 4，文生影片榜換了新第 1 名。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "mazda-openai-astra-1210",
+   "org": "OpenAI × Mazda",
+   "tag": "延伸 · AI 汽車設計",
+   "date": "2026-12-09",
+   "title": "OpenAI 公開與 Mazda 合作細節：Astra 代理在 Siemens NX／HyperMesh 自己改吸能盒、跑碰撞模擬；16 個代理分組改 CX-5，模擬風阻降 9.3%",
+   "short_title": "Mazda 用 AI 代理改車",
+   "one": "車廠真的把 AI 放進工程流程：AI 自己改形狀、跑模擬、看結果再改，設計師也能知道哪些造型對空力真的有影響。",
+   "orig": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "summary": "【誰在做、用什麼】OpenAI 的 Forward Deployed Engineers 和 Mazda 空力、碰撞安全團隊合作，先把 Mazda 的設計與模擬規範寫成 Codex skills，再讓 Astra（在 Codex 裡）操作 Mazda 原本就用的工具：Siemens NX 改 3D 形狀、HyperMesh 做網格、跑碰撞模擬，空力則用 OpenFOAM。\n【流程與成效（皆為模擬結果）】(1) 吸能盒（保險桿後方、撞擊時潰縮吸能的零件）：從長方形毛胚開始，Astra 看每次模擬零件怎麼摺疊，再決定下一版怎麼改；數十次迭代後，吸收能量近兩倍、重量更輕、傳出的峰值力不變。(2) 水箱罩與引擎蓋之間的面板：約 24 小時試了數十種形狀，局部總壓損失比量產件低 12.8%；但 Mazda 用 STAR-CCM+ 跑整車高精度模擬後發現總風阻反而增加——車頭氣流被導到車側、在車尾擾亂尾流。(3) 因此改做整車：四隊、每隊四個代理（OpenAI 內部模型）並行修改 2017 年 CX-5，透過共用留言板互相借用好設計（例如加長尾翼、修改車尾角），OpenFOAM 較長模擬估計風阻比原車低 9.3%。\n【設計端的意義】Mazda 首席工程師 Akihiro Nakata 說，設計師常問「一定要長那樣嗎？」，Astra 一次模擬數十種變化，幫他們看出哪些特徵影響空力、哪些地方設計師可以自由發揮。\n【限制】所有數字都是 OpenAI 公布的模擬結果；單一零件最佳化可能拖累整車表現；代理產生設計變快後，高精度模擬（單一設計可能要數天到數週）成為瓶頸。11/4 已報過 OpenAI 實體工程研究（含 Mazda 車頭空力初步實驗），本則為完整合作細節。",
+   "gloss": [
+    [
+     "Codex skills",
+     "預先寫給 AI 代理的工作規則與流程，讓它照公司的做法辦事"
+    ],
+    [
+     "OpenFOAM",
+     "開源的流體（空氣、液體）模擬軟體"
+    ],
+    [
+     "網格（meshing）",
+     "把 3D 模型切成許多小單元，模擬軟體才能計算"
+    ]
+   ],
+   "links": [
+    [
+     "OpenAI 原文",
+     "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    ],
+    [
+     "The Next Web 報導",
+     "https://thenextweb.com/news/openai-mazda-astra-ai-agents-car-drag-crash-simulation"
+    ],
+    [
+     "OpenAI X 貼文串",
+     "https://x.com/OpenAI/status/2130698932653363576"
+    ]
+   ],
+   "image": {
+    "file": "mazda-astra.webp",
+    "alt": "OpenAI 示意圖：多組 AI 代理分頭修改 Mazda CX-5 車頭、後底板、車頂後段並模擬風阻，透過共用記憶交換結果",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+   }
+  },
+  {
+   "id": "flux-3-1-video-1210",
+   "org": "Black Forest Labs",
+   "tag": "影片模型",
+   "date": "2026-12-09",
+   "title": "BFL 推出 FLUX 3.1 Video：同一次請求混用圖片、影片、音訊參考，直接生成有聲影片；API 12/23 前五折",
+   "short_title": "FLUX 3.1 Video 上線",
+   "one": "想把現有商品照、角色圖、參考影片和配樂合成一段有聲短片的人可以試；目前只能用 API、按秒計費。",
+   "orig": "Introducing FLUX 3.1 Video",
+   "summary": "【比上一版進步在哪（官方說法）】可在同一次請求混用多張圖片、影片片段與音訊（例如影片給動作、圖片給服裝與場景、音訊給配樂），生成有聲影片；人物臉部與商品細節在不同鏡頭間更一致；文生影片與圖生影片都比 FLUX 3 Video 更快、畫質更好；也能用提示詞直接修改既有影片（換衣服、換主角、調構圖）。官方稱在 Design Arena 兩個參考生影片榜首發第 1，產生速度是平均模型的 2.4 倍以上（720p、5 秒、兩張參考圖約 28.1 秒）。\n【價格】BFL 價目表：Quality 模式每秒 0.12–0.44 美元、Fast 模式 0.10–0.42 美元（依 HD 到 4K 與是否用參考而定），12 月 23 日前五折。\n【哪裡能用】BFL API（Fast／Quality 兩種模式）。\n【限制】官方建議長影片、參考素材太多或動作密集的場景改成一個個短鏡頭做，並在提示詞寫明每個素材的用途。\n【實測】截至發稿尚未找到可靠的第三方實測比較，排名與速度為官方引用數據。",
+   "gloss": [
+    [
+     "多參考（multi-reference）",
+     "一次給模型好幾張圖／影片／聲音，分別指定角色、場景、動作或聲音"
+    ]
+   ],
+   "links": [
+    [
+     "BFL 官方介紹",
+     "https://bfl.ai/blog/flux-3-1-video"
+    ],
+    [
+     "BFL 價目表",
+     "https://bfl.ai/pricing"
+    ]
+   ],
+   "image": {
+    "file": "flux31-video.webp",
+    "alt": "Black Forest Labs FLUX 官方分享圖",
+    "credit": "Black Forest Labs",
+    "credit_url": "https://bfl.ai/blog/flux-3-1-video"
+   }
+  },
+  {
+   "id": "gemini-agent-workspace-1210",
+   "org": "Google",
+   "tag": "平台異動",
+   "date": "2026-12-09",
+   "title": "Gemini 工作代理進駐 Google Workspace，並預覽「minis」專職代理（先推團隊 mini）",
+   "short_title": "Gemini 代理進 Workspace",
+   "one": "公司用 Google Workspace 的人，之後可以在 Gmail、雲端硬碟旁直接叫 Gemini 代理辦事，還能給團隊設一個專職小代理。",
+   "orig": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+   "summary": "Google 開始把 Gemini agent 帶進 Workspace，並推出專職代理「minis」預覽版，先從團隊 mini 開始。團隊 mini 有自己的 Workspace 帳號、郵件與雲端硬碟，預設不能讀私人資料，只能用明確分享給它的內容。Business Standard 與 Plus 的新自助客戶會逐步拿到 Workspace 內與獨立的代理介面；Business Starter 提供網頁與手機的獨立介面。Google Cloud 表示管理員可選用 Claude Opus 5.5 與 Sonnet 5.5，OpenAI 模型預計下週進入預覽；個人 mini 與更多協作功能分批推出。",
+   "gloss": [
+    [
+     "mini",
+     "Google 為特定職務、角色或專案設定的專職 Gemini 代理"
+    ]
+   ],
+   "links": [
+    [
+     "Google Workspace 公告",
+     "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    ],
+    [
+     "Google Cloud 公告",
+     "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    ]
+   ],
+   "image": {
+    "file": "gemini-agent.webp",
+    "alt": "Google Cloud 部落格 Gemini agent 官方主視覺",
+    "credit": "Google Cloud",
+    "credit_url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+   }
+  },
+  {
+   "id": "grok-bot-1-9-1210",
+   "org": "xAI",
+   "tag": "產品更新",
+   "date": "2026-12-08",
+   "title": "Grok Bot 1.9.0（含 1.8.0）：聊天內購物車、航班行李與改票規則、Connect apps 顯示連線狀態",
+   "short_title": "Grok Bot 1.9.0",
+   "one": "Grok Bot 新版可以在對話裡把商品加入購物車、叫 Bot 結帳，查機票時也會寫清楚行李與改票規則。",
+   "orig": "Grok Bot 1.9.0 — In-chat cart, flight details, and Connect apps",
+   "summary": "官方更新紀錄（12/8）：商品可「加入購物車」，聊天標頭出現購物車按鈕與件數，按 Checkout 會請 Bot 代為結帳，也可清空、移除或取消結帳；帳號選單加入 Changelog；連上 Outlook 後可把整封信存成 .eml；設定的 Computer 區可新增信任的 CA 憑證。航班詳情會寫明行李與改票規則，搜尋可列出含行李或改票的票價；找不到售票航空公司網站時，Bot 會依航班號查誰在賣並先問你再訂。語音通話改為從 Bot 名稱膠囊展開；Connect apps 的已安裝清單顯示每個 App 的狀態（如 Connected、Blocked by team admin）。",
+   "links": [
+    [
+     "Grok Bot 官方更新紀錄",
+     "https://grok.com/product/bot/changelog"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "chatgpt-dot-email-1210",
+   "org": "OpenAI",
+   "tag": "產品更新",
+   "date": "2026-12-08",
+   "title": "ChatGPT dot 可以有自己的電子郵件地址：寄信、轉寄附件或 CC 就能交辦工作",
+   "short_title": "ChatGPT dot 收信辦事",
+   "one": "不用把信箱連給 ChatGPT，直接把工作信轉寄給自己的 dot 就能請它處理；目前限 Pro 與 Business。",
+   "orig": "Email your dot",
+   "summary": "OpenAI 更新紀錄：ChatGPT dot 開始可以有專屬電子郵件地址，使用者可寄任務、轉寄附件，或在討論串 CC 它交辦工作；dot 會回信並回報進度。不需要把自己的信箱連到 ChatGPT，dot 只回應擁有者的郵件與指示。功能正向 Pro 與 Business 全球推出；Enterprise 預覽期間預設關閉、可由管理員開啟。可直接請 dot 設定地址，或在網頁／桌面版的 dot 個人資料中設定。",
+   "links": [
+    [
+     "OpenAI ChatGPT 更新紀錄",
+     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "claude-tag-ga-1210",
+   "org": "Anthropic",
+   "tag": "平台異動",
+   "date": "2026-12-08",
+   "title": "Claude Tag 在 Slack 正式開放（Team 與 Enterprise）：討論串 @Claude 就能交辦，進度與結果都回在原串",
+   "short_title": "Claude Tag 正式上線",
+   "one": "公司用 Slack 和 Claude 的團隊，可以在討論串直接 @Claude 派工作，它會在同一串更新待辦和結果。",
+   "orig": "Claude Tag in Slack is now generally available",
+   "summary": "Claude Tag 結束公開測試，正式提供給 Team 與 Enterprise 方案。組織擁有者完成設定並把 Claude 加入 Slack 頻道後，成員可在討論串標記 @Claude 交辦工作；Claude 會在原討論串發布並更新待辦清單，完成後在同一處分享結果。Anthropic 同日也宣布在 Claude Tag 與 Managed Agents 測試 WAG（Workload Authorization Grant）授權草案，讓代理以獨立、短期且有範圍限制的身分存取工具（IETF 提案草案，尚非正式標準）。",
+   "gloss": [
+    [
+     "WAG",
+     "讓 AI 代理用自己的短期憑證取得受限工具權限的授權草案"
+    ]
+   ],
+   "links": [
+    [
+     "Anthropic 更新紀錄",
+     "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+    ],
+    [
+     "WAG 公告",
+     "https://claude.com/resources/articles/workload-authorization-grant"
+    ]
+   ],
+   "image": {
+    "file": "claude-tag.webp",
+    "alt": "Claude Tag 在 Slack 討論串回覆的官方示意圖",
+    "credit": "Anthropic",
+    "credit_url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+   }
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "2 則：用 Shopify 連接器盤點缺貨、用郵件觸發 Bot 交辦改版。",
+   "updates": [
+    {
+     "title": "連接 Shopify：讓商品 Bot 只盤點現貨商品的缺貨狀況，客製需求改建「訂單草稿」給人工覆核",
+     "short_title": "Shopify 缺貨盤點與訂單草稿",
+     "date": "2026-12-03",
+     "one": "學到：把商品和客服分給不同 Bot，先叫 Bot 只出報告、確認後再動商品；示範中一次掃了 1,384 個上架商品。",
+     "summary": "TheGrokBotGuide 案例：店主 Silvia 把商品與客服郵件分給不同 Bot。她請商品 Bot 只檢查現貨商品的缺貨狀態，示範中掃描 1,384 個上架商品並列出需要注意的項目；遇到客製需求，就請 Bot 在 Shopify 建立訂單草稿，她在寄帳單前自己檢查運送與訂單細節。來源建議先要求「只產出報告」，確認後再讓 Bot 處理商品（作者實測）。",
+     "links": [
+      [
+       "TheGrokBotGuide 案例",
+       "https://thegrokbotguide.com/tips/shopify-out-of-stock-sweep-and-draft-orders/"
+      ]
+     ],
+     "image": null
+    },
+    {
+     "title": "用指定寄件人的郵件觸發 routine：Bot 把客戶需求整理成規格，交給 Grok Build 雲端代理開分支改版，再比對前後截圖",
+     "short_title": "郵件需求轉成改版分支",
+     "date": "2026-12-04",
+     "one": "學到：只接受特定寄件人的郵件觸發，Bot 會整理規格、開獨立分支並附前後對照；合併前仍由人核准。",
+     "summary": "TheGrokBotGuide 案例：Lukas Margerie 給協調用的 Bot 設專用信箱，只讓測試寄件人的郵件觸發 routine；Bot 把需求整理成元件規格與待審卡片，再透過連接啟動 Grok Build 雲端代理在獨立分支修改。作者實測：Bot 比對修改前後畫面，價格卡片在相同寬度下縮短 88 像素，價格、功能與按鈕文字都保留；合併仍待人工核准。來源註明這是一次測試需求，影片含贊助。",
+     "links": [
+      [
+       "TheGrokBotGuide 案例",
+       "https://thegrokbotguide.com/tips/client-brief-email-to-grok-build-branch/"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-krea-2-turbo",
+   "title": "ComfyUI 跑 Krea 2 Turbo：文字生圖與風格 LoRA",
+   "learn": "用官方範本在本機生成圖片，並選用風格 LoRA 調整畫風。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "追蹤模型教學",
+   "gloss": [
+    [
+     "Turbo",
+     "經蒸餾的快速版本；官方範本使用 8 個採樣步驟。"
+    ],
+    [
+     "LoRA",
+     "可載入模型的輕量權重，用來調整生成風格。"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在範本庫搜尋「Krea-2」並開啟文生圖範本。",
+    "從官方模型庫下載 krea2_turbo_fp8_scaled，放入 models/diffusion_models。",
+    "下載 qwen3vl_4b_fp8_scaled 放入 models/text_encoders，qwen_image_vae 放入 models/vae。",
+    "在工作流輸入提示詞，使用 ResolutionSelector 選尺寸，確認模型後按 Queue。",
+    "想套用風格時，將相應 LoRA 放入 models/loras，在 CustomCombo 選風格並啟用 enable_lora；使用前查看模型授權。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/image/krea/krea-2"
+    ],
+    [
+     "ComfyUI 模型檔",
+     "https://huggingface.co/Comfy-Org/Krea-2"
+    ]
+   ]
+  },
+  {
+   "id": "tut-qwen-image-2-1-edit",
+   "title": "ComfyUI 跑 Qwen Image 2.1：用文字指令修改參考圖",
+   "learn": "載入官方圖像編輯工作流，使用一張或多張參考圖搭配文字指令改圖。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "追蹤模型教學",
+   "gloss": [
+    [
+     "INT8",
+     "使用 8 位元表示的模型版本；官方範本採用較省記憶體的版本。"
+    ],
+    [
+     "參考圖",
+     "提供待修改的原圖或編輯所需素材的圖片。"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在範本庫搜尋「Qwen-Image-2.1」，開啟 Image Edit 範本。",
+    "下載 qwen_image_2.1_int8_convrot，放進 models/diffusion_models。",
+    "下載 qwen3vl_8b_int8_convrot 放進 models/text_encoders，qwen_image_2.1_vae_bf16 放進 models/vae。",
+    "將原圖放入第一個 LoadImage；需要借用其他圖片內容時，再加入參考圖。",
+    "輸入編輯指令，以 <image1>、<image2> 指明圖片，確認模型後執行；預設不啟用提示詞擴寫。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2-1"
+    ],
+    [
+     "ComfyUI 模型檔",
+     "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
+    ]
+   ]
+  }
+ ],
+ "caveats": [
+  "Mazda 案例的吸能、風阻數字都是 OpenAI 公布的模擬結果，尚非實車測試；FLUX 3.1 Video 排名與速度為官方引用數據，尚無第三方實測。",
+  "文字榜無重大變化沿用前次快照；@xai 帳號今天無法透過 X 連接器讀取，xAI 消息以官方更新紀錄為準。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-10",
+  "compared_to": "2026-12-09",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-10",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-12-09",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-10",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-09",
+    "status": "changed",
+    "compared_to": "2026-12-09",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Flare (max): #3→#2 (+1 名), 1227→1227 (+0)",
+      "GPT Image 2.5 Sunburst (max): #2→#3 (-1 名), 1228→1227 (-1)",
+      "NEW #4 Nano Banana 3 (Google) 1212",
+      "GPT Image 2.5 Flare (max): #5→#5 (0 名), 1212→1211 (-1)",
+      "MAI-Image-2.7: #4→#6 (-2 名), 1215→1206 (-9)",
+      "GPT Image 2 (high): #6→#7 (-1 名), 1195→1198 (+3)",
+      "FLUX 3.1 Image (Fast): #8→#8 (0 名), 1184→1186 (+2)",
+      "FLUX 3.1 Image (Quality): #7→#9 (-2 名), 1185→1183 (-2)",
+      "Kling Image 4.0: #9→#10 (-1 名), 1179→1178 (-1)",
+      "OUT Nano Banana 2.1 (前次 #10 1172)"
+     ],
+     "dropped": [
+      {
+       "model": "Nano Banana 2.1",
+       "org": "Google",
+       "rank": 10,
+       "score": 1172
+      }
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "dropped": [
+     {
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "rank": 10,
+      "score": 1172
+     }
+    ],
+    "analysis": "Google 前天發布的 Nano Banana 3 首度上榜就排第 4（1212 分），把 Nano Banana 2.1 擠出前 10。第 1 名仍是 GPT Image 2.6 Sunburst（1266），領先第 2 名 39 分；GPT Image 2.6 Flare 以 1227 升到第 2，和 2.5 Sunburst 同分。MAI-Image-2.7 掉 9 分、從第 4 滑到第 6。前 10 名仍有 5 個是 OpenAI 的 GPT Image 系列。",
+    "analysis_short": "Nano Banana 3 首度上榜就排第 4，Nano Banana 2.1 跌出前 10；第 1 名仍是 GPT Image 2.6 Sunburst。"
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-10",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1178,
+      "ci": 13,
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 3,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1172,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1
+     },
+     {
+      "rank": 4,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1163,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 5,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1151,
+      "ci": 13,
+      "released": "Oct 2026",
+      "move": -1
+     },
+     {
+      "rank": 8,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1150,
+      "ci": 12,
+      "released": "Nov 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1149,
+      "ci": 13,
+      "released": "Nov 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1147,
+      "ci": 13,
+      "released": "Aug 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-09",
+    "diff": {
+     "summary": [
+      "NEW #1: Agnes Video 3.0 Preview 取代 Utopai X",
+      "NEW #1 Agnes Video 3.0 Preview (Sapiens AI) 1178",
+      "Utopai X: #1→#2 (-1 名), 1172→1172 (+0)",
+      "Wan 3.0: #2→#3 (-1 名), 1172→1172 (+0)",
+      "MiniMax H3 (768p): #3→#4 (-1 名), 1163→1163 (+0)",
+      "Hyperflow H3: #4→#5 (-1 名), 1156→1156 (+0)",
+      "Dreamina Seedance 2.5: #5→#6 (-1 名), 1151→1151 (+0)",
+      "FLUX 3 Max: #6→#7 (-1 名), 1151→1151 (+0)",
+      "Gemini Omni Flash 1.2: #7→#8 (-1 名), 1150→1150 (+0)",
+      "MAGI-2: #8→#9 (-1 名), 1149→1149 (+0)",
+      "MiniMax H3 Max: #9→#10 (-1 名), 1147→1147 (+0)",
+      "OUT HeyGen Video 1 (前次 #10 1147)"
+     ],
+     "dropped": [
+      {
+       "model": "HeyGen Video 1",
+       "org": "HeyGen",
+       "rank": 10,
+       "score": 1147
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "rank": 10,
+      "score": 1147
+     }
+    ],
+    "analysis": "Sapiens AI 的 Agnes Video 3.0 Preview 以 1178 分（±13）新登第 1，榜單頁註明它以 MiniMax H3 為基礎。原本前 10 的模型分數都沒變，只是各退一名，HeyGen Video 1 因此跌出前 10。第 1 到第 3 名分差只有 6 分、誤差範圍重疊，名次還可能變動。加上第 4 名 MiniMax H3（768p）和第 10 名 MiniMax H3 Max，前 10 有三個和 H3 有關。",
+    "analysis_short": "新面孔 Agnes Video 3.0 Preview（以 MiniMax H3 為基礎）拿下第 1，HeyGen Video 1 跌出前 10。"
+   }
+  ]
+ },
+ "columns": [
+  {
+   "id": "col-aisd-nanobanana3-edit",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-09",
+   "title": "Nano Banana 3 圖像編輯實測：連續修改、色碼改色與圖層拆分",
+   "short_title": "Nano Banana 3 編輯實測",
+   "orig": "🚀深度实测谷歌Nano Banana 3图像生成与编辑能力：拆分独立图层与 5 大升级全解析，细节处理出乎意料，对象移动、无痕擦除与改光实测，局部重绘与多轮主体一致性极强！支持透明PNG、原生GIF",
+   "one": "想用 Nano Banana 3 做室內裝修或商品圖的人可以參考：作者實際示範連續修改、指定色碼改色與拆圖層。",
+   "points": [
+    "作者實測：以一張毛胚屋圖片產生 20 張不同裝修風格效果圖，再移動椅子、擦除插座、調整光線並加入人物與貓。",
+    "作者在 Gemini 展示透明背景圖像、兩組 GIF 動畫及中文書法，並用十六進位色碼修改耳機盒配色。",
+    "圖層拆分範例展示背景、人物、物品與眼鏡的分離效果。"
+   ],
+   "url": "https://www.youtube.com/watch?v=l7503FXM45Q",
+   "image": {
+    "file": "col-aisd-nanobanana3-edit.webp",
+    "alt": "AI超元域 Nano Banana 3 實測影片縮圖",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=l7503FXM45Q"
+   },
+   "links": [],
+   "gloss": [
+    [
+     "圖層拆分",
+     "把一張圖自動分成背景、人物、物件等獨立圖層，方便單獨修改"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "OpenAI × Mazda：Astra 代理重新設計吸能盒、降低模擬風阻（兩分鐘重點整理）",
+  "orig": "OpenAI and Mazda: Astra AI Agents Redesign a Crash Can and Cut Simulated Car Drag",
+  "channel": "AI Research Roundup",
+  "youtube_id": "2sRFY_IdiA8",
+  "url": "https://www.youtube.com/watch?v=2sRFY_IdiA8",
+  "date": "2026-12-09",
+  "thumb": {
+   "file": "vid-mazda-astra.webp",
+   "alt": "OpenAI 與 Mazda Astra 研究整理影片縮圖",
+   "credit": "AI Research Roundup（YouTube 縮圖）"
+  },
+  "one": "2 分鐘看完今天頭條：吸能盒重設計、車頭改好整車卻變差、代理分組改 CX-5；影片也強調數字都是模擬結果。"
+ }
+}

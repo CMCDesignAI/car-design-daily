@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-09",
-  "key": "col-aisd-grokbot-skills",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=aRY7YrXOmKo",
-  "topic": "grokbot-skills-email-video-director"
- },
- {
   "date": "2026-11-10",
   "key": "col-t8-drama3-v24",
   "creator_key": "t8star-aix",
@@ -243,5 +236,12 @@
   "creator_key": "dseditor",
   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02vn3qAhe94dodfwHgqkwAcHfRDTYdS1aSYxhpLiovTzYvx5U2QjK3HdcggoS2YYt9l",
   "topic": "google-flow-automation-gflow-cli"
+ },
+ {
+  "date": "2026-12-10",
+  "key": "col-aisd-nanobanana3-edit",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/watch?v=l7503FXM45Q",
+  "topic": "nanobanana3-multiround-edit-layer-separation"
  }
 ]
