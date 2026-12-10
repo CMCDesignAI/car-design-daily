@@ -1,0 +1,824 @@
+{
+ "date": "2026-12-10",
+ "weekday": "星期四",
+ "issue_no": 64,
+ "lede": "Rolls-Royce 用 Black Badge Spectre Airspeed 把 1956 年破紀錄的三角翼戰機寫進拉絲鋁與星光頂篷；吉利銀河 M8 上市、HWA 公開 Hammer 草圖、新款智己 LS9 把錯落雙屏合成 30 吋貫穿屏。設計專欄看 Renault 5 E-Tech 如何把初代的記憶點改寫成「復古未來」。",
+ "design_fallback": {
+  "reason": "今天候選裡沒有設計師專訪或草圖流程類的文章，ADP 快取也沒有待用全文；Motor-Fan 這篇 Renault 5 雖是日本上市稿，但完整說明了反向開發流程、三代車型的造型繼承與具體細節手法"
+ },
+ "design_news": [
+  {
+   "id": "rr-spectre-airspeed",
+   "tag": "限量訂製 · 英國",
+   "date": "2026-12-08",
+   "brand": "Rolls-Royce",
+   "title": "Black Badge Spectre Airspeed：把 1956 年破紀錄的三角翼戰機寫進車身與座艙",
+   "orig": "Rolls-Royce Unveils Ultra-Rare Spectre Inspired By A Record-Breaking Jet",
+   "summary": "Rolls-Royce 以試飛員 Peter Twiss 1956 年駕駛 Fairey Delta 2 平飛突破時速 1,000 英里的紀錄為題，推出 Black Badge Spectre Airspeed 私人典藏版，限量 24 台、對應那趟飛行的 24 分鐘。這是「速度紀錄三部曲」的收官作，前兩款為 Waterspeed 與 Landspeed。",
+   "analysis": [
+    [
+     "60 度拉絲鋁",
+     "引擎蓋與車頂的手工拉絲紋路以精準的 60 度角施作，對應 Delta 2 三角翼的後掠角。"
+    ],
+    [
+     "星光頂篷動畫",
+     "1,149 顆 LED 重現測速用的凝結尾跡，以同樣的 20.57 秒劃過頂篷，最後在駕駛頭頂收在 Delta 2 剪影。"
+    ],
+    [
+     "音爆星光門板",
+     "四片星光門板用 8,036 個背光穿孔，重現 Twiss 突破音障時的震波。"
+    ],
+    [
+     "飛行航線飾板",
+     "副駕儀表板以超過 1,400 個光點雕出從 Boscombe Down 到 Solent 的航線；傘柄是鍍鉻頂蓋的黃色握把，呼應彈射椅拉柄。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/9）",
+     "https://www.motor1.com/news/818186/rolls-royce-spectre-airspeed/"
+    ]
+   ],
+   "image": {
+    "file": "news-rr-spectre-airspeed.webp",
+    "alt": "Boscombe 藍 Black Badge Spectre Airspeed 前側方與拉絲鋁引擎蓋",
+    "credit": "Rolls-Royce (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818186/rolls-royce-spectre-airspeed/"
+   },
+   "more_images": [
+    {
+     "file": "rr-spectre-airspeed-2.jpg",
+     "alt": "Spectre Airspeed 藍色車身側面",
+     "credit": "Rolls-Royce (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818186/rolls-royce-spectre-airspeed/"
+    },
+    {
+     "file": "rr-spectre-airspeed-3.jpg",
+     "alt": "黑與藍雙色穿孔皮椅與星光門板",
+     "credit": "Rolls-Royce (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818186/rolls-royce-spectre-airspeed/"
+    },
+    {
+     "file": "rr-spectre-airspeed-4.jpg",
+     "alt": "副駕儀表板上的飛行航線發光飾板",
+     "credit": "Rolls-Royce (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818186/rolls-royce-spectre-airspeed/"
+    },
+    {
+     "file": "rr-spectre-airspeed-5.jpg",
+     "alt": "星光頂篷上劃過的凝結尾跡光帶",
+     "credit": "Rolls-Royce (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818186/rolls-royce-spectre-airspeed/"
+    }
+   ]
+  },
+  {
+   "id": "geely-galaxy-m8",
+   "tag": "上市 · 中國",
+   "date": "2026-12-09",
+   "brand": "Geely Galaxy（吉利銀河）",
+   "title": "吉利銀河 M8 上市：5.2 米大五座旗艦，延續「漣漪美學」貫穿燈",
+   "orig": "吉利银河M8正式上市 限时先享价16.98万元起",
+   "summary": "吉利銀河首款旗艦大五座 SUV 銀河 M8 於 12 月 9 日上市，推出 4 個版本，限時先享價人民幣 16.98–21.58 萬元。車長 5,205 mm、軸距 3,030 mm，與銀河 M9 同尺寸；由吉利上海與義大利設計團隊共同打造。",
+   "analysis": [
+    [
+     "家族燈語",
+     "「星漢漣漪」前貫穿燈由 380 顆微型 LED 配雙層微孔鐳雕，與「星軌流光燈」、「旭日東升」貫穿尾燈前後呼應。"
+    ],
+    [
+     "整合式光達",
+     "車頂光達做得小巧，與車身曲面融為一體，兼顧風噪與風阻；另有 AGS 主動進氣格柵。"
+    ],
+    [
+     "新雙色車身",
+     "新推出「滄海銀藍」雙色，以海天相接為意象；另有雲絨米、月瓷白、玄夜黑、鎏金棕。"
+    ],
+    [
+     "明廳闊院座艙",
+     "內裝以中式合院為概念，用錦繡山川木紋飾板、水晶旋鈕與柔雲仿麂皮頂棚；中央島台保留實體按鍵。"
+    ]
+   ],
+   "sources": [
+    [
+     "新浪汽車（12/9）",
+     "https://auto.sina.com.cn/newcar/2026-12-09/detail-inkchqrp7046641.shtml"
+    ],
+    [
+     "網易汽車（12/9）",
+     "https://www.163.com/auto/article/LDO0VOIA000884ML.html"
+    ]
+   ],
+   "image": {
+    "file": "news-geely-galaxy-m8.webp",
+    "alt": "滄海銀藍雙色吉利銀河 M8 前側方",
+    "credit": "Geely (via 新浪汽車)",
+    "credit_url": "https://auto.sina.com.cn/newcar/2026-12-09/detail-inkchqrp7046641.shtml"
+   },
+   "more_images": [
+    {
+     "file": "geely-galaxy-m8-2.jpg",
+     "alt": "深藍色銀河 M8 側面與 5.2 米車身比例",
+     "credit": "Geely (via 新浪汽車)",
+     "credit_url": "https://auto.sina.com.cn/newcar/2026-12-09/detail-inkchqrp7046641.shtml"
+    },
+    {
+     "file": "geely-galaxy-m8-3.jpg",
+     "alt": "銀河 M8 淺色環抱式座艙與懸浮中控螢幕",
+     "credit": "Geely (via 新浪汽車)",
+     "credit_url": "https://auto.sina.com.cn/newcar/2026-12-09/detail-inkchqrp7046641.shtml"
+    }
+   ]
+  },
+  {
+   "id": "hwa-hammer",
+   "tag": "設計草圖 · 德國",
+   "date": "2026-12-09",
+   "brand": "HWA",
+   "title": "HWA Hammer 草圖公開：W124 AMG Hammer 重生，首度推出旅行車",
+   "orig": "AMG Hammer Returns With 789 HP And A New Body Style",
+   "summary": "曾為 Mercedes-AMG 打造 DTM 賽車的 HWA 公開第二款自有車型 Hammer 的首批設計草圖，重新詮釋 1980 年代末以 W124 為底的 AMG Hammer。新車全新底盤、全碳纖維車身，提供轎車與旅行車，預計 2029 年量產。",
+   "analysis": [
+    [
+     "肌肉感包浩斯",
+     "HWA 形容草圖呈現「肌肉感的包浩斯輪廓」，讓人聯想到原版，但最終量產外觀尚未公開。"
+    ],
+    [
+     "兩種車身",
+     "轎車維持傳統三廂車頂線；旅行車則是原版 Hammer 沒有正式推出過的車型，兩者共用碳纖維結構與動力。"
+    ],
+    [
+     "從零打造",
+     "不同於以 W201 改造的 HWA Evo，Hammer 用全新底盤，車身全碳纖維，目標車重約 1,746 kg（3,850 lb）。"
+    ],
+    [
+     "性能配置",
+     "自研約 4.0 升雙渦輪 V8，目標 789 hp，變速箱以 transaxle（傳動軸驅動橋）放在後軸平衡前後配重。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/9）",
+     "https://www.motor1.com/news/818163/hwa-hammer-789hp-wagon/"
+    ]
+   ],
+   "image": {
+    "file": "news-hwa-hammer.webp",
+    "alt": "HWA Hammer 轎車後側方設計草圖，金色線稿配藍色車身",
+    "credit": "HWA (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818163/hwa-hammer-789hp-wagon/"
+   },
+   "more_images": [
+    {
+     "file": "hwa-hammer-2.jpg",
+     "alt": "HWA Hammer 前側方線稿渲染",
+     "credit": "HWA (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818163/hwa-hammer-789hp-wagon/"
+    },
+    {
+     "file": "hwa-hammer-3.jpg",
+     "alt": "HWA Hammer 側面透視線稿與座艙",
+     "credit": "HWA (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818163/hwa-hammer-789hp-wagon/"
+    }
+   ]
+  },
+  {
+   "id": "im-ls9",
+   "tag": "改款 · 中國",
+   "date": "2026-12-09",
+   "brand": "IM（智己）",
+   "title": "新款智己 LS9 內裝改版：錯落雙螢幕合成 30 吋貫穿屏，方向盤改回圓形",
+   "orig": "新款智己LS9内饰官图：挨了骂的错落两屏，合成了一块30英寸贯穿屏",
+   "summary": "智己公布新款 LS9 內裝官圖，12 月 10 日開啟預售。現款 27.1 吋駕艙屏加獨立 15.6 吋副駕屏的高低錯落布局，改為一塊 30 吋 6K 貫穿全景屏，保留 10.17 吋獨立儀表；半幅方向盤也改回圓形。",
+   "analysis": [
+    [
+     "解決視覺割裂",
+     "舊款副駕屏位置偏低、長時間觀看不舒服；一體式貫穿屏讓 3D 地圖與音樂介面可全屏顯示。"
+    ],
+    [
+     "回歸主流方向盤",
+     "飽受批評的半幅方向盤改回圓形，是這次改動中爭議最大的部件。"
+    ],
+    [
+     "用料轉向成熟豪華",
+     "內裝換成棕色菱形絎縫真皮、貫通式氛圍燈與木紋飾板，加上金字塔釘紋按鍵。"
+    ],
+    [
+     "二排懸浮座椅",
+     "二排座椅新增懸浮層，採雙絎縫打孔皮紋，並保留後排折疊娛樂屏。"
+    ]
+   ],
+   "sources": [
+    [
+     "IT之家（12/3）",
+     "https://www.ithome.com/1/036/604.htm"
+    ],
+    [
+     "什麼值得買（12/9）",
+     "https://post.smzdm.com/p/arzlqoxz/"
+    ]
+   ],
+   "image": {
+    "file": "news-im-ls9.webp",
+    "alt": "新款智己 LS9 棕色座艙與 30 吋貫穿螢幕",
+    "credit": "IM Motors (via IT之家)",
+    "credit_url": "https://www.ithome.com/1/036/604.htm"
+   },
+   "more_images": [
+    {
+     "file": "im-ls9-2.jpg",
+     "alt": "LS9 棕色菱形絎縫後座",
+     "credit": "IM Motors (via IT之家)",
+     "credit_url": "https://www.ithome.com/1/036/604.htm"
+    },
+    {
+     "file": "im-ls9-3.jpg",
+     "alt": "LS9 黑色車身與紅色貫穿尾燈",
+     "credit": "IM Motors (via IT之家)",
+     "credit_url": "https://www.ithome.com/1/036/604.htm"
+    }
+   ]
+  },
+  {
+   "id": "trd-super-street",
+   "tag": "概念預告 · 日本",
+   "date": "2026-12-09",
+   "brand": "Toyota / TRD",
+   "title": "TRD Super Street Concept 預告：寬體 86 加高腳尾翼，慶祝 TRD 50 週年",
+   "orig": "Toyota's New Sports Car Concept Looks Like A GR86 On Steroids",
+   "summary": "Toyota 改裝部門 TRD 將在 2027 東京改裝車展推出一次性的 Super Street Concept，慶祝品牌 50 週年，1 月 15 日正式發表。官方尚未公布規格，但從預告圖看底子很可能是第一代 86。",
+   "analysis": [
+    [
+     "初代 86 線索",
+     "尾燈造型與側面腰線都像第一代 86（美國稱 Scion FR-S），而不是第二代 GR86。"
+    ],
+    [
+     "寬體姿態",
+     "加寬的葉子板讓車身更有肌肉感，後保桿重新設計。"
+    ],
+    [
+     "高腳尾翼",
+     "大型尾翼架在高支柱上主導車尾，另有疑似額外的空力套件。"
+    ],
+    [
+     "預告圖說明",
+     "原始預告圖很暗，主圖為 Motor1 調亮曝光後的版本，細節以 1 月正式發表為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/9）",
+     "https://www.motor1.com/news/818201/toyota-super-street-gr86-concept/"
+    ]
+   ],
+   "image": {
+    "file": "news-trd-super-street.webp",
+    "alt": "TRD Super Street Concept 後側方預告圖（經 Motor1 調亮），可見寬體與高腳尾翼",
+    "credit": "Toyota (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818201/toyota-super-street-gr86-concept/"
+   }
+  },
+  {
+   "id": "singer-jasmine",
+   "tag": "一車一款 · 美國",
+   "date": "2026-12-09",
+   "brand": "Singer",
+   "title": "Singer 茉莉花 911：法國畫家花六天在車身手繪花卉",
+   "orig": "Singer Has Just Crafted A One-Off 911 Inspired By Jasmines",
+   "summary": "Singer 的 Special Wishes 部門以茉莉花為題，打造一台 964 世代 911 的一車一款訂製車。深金屬綠底漆上由法國畫家 Angélique Landrin 手繪花卉，車內還有皮革包覆的狗座椅。",
+   "analysis": [
+    [
+     "底漆先打磨",
+     "深金屬綠先手噴、上清漆再輕磨，作為手繪花卉的畫布，最後再覆蓋八層清漆保護。"
+    ],
+    [
+     "順著曲面構圖",
+     "車身放在翻轉治具上畫了六天，畫家說要考慮圖案是否貼合曲面、能否表現車的動勢與「風」。"
+    ],
+    [
+     "綠色輪圈呼應",
+     "金屬綠車身搭配同色系綠色輪圈。"
+    ],
+    [
+     "編織皮內裝",
+     "座椅、方向盤、上門板與儀表板用深栗色皮革，門板、儀表板與座椅再加入紫、萊姆綠等六色編織皮。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/9）",
+     "https://www.carscoops.com/2341483/singer-porsche-911-jasmine/"
+    ]
+   ],
+   "image": {
+    "file": "news-singer-jasmine.webp",
+    "alt": "綠色 Singer 911 前側方，車身手繪茉莉花圖案",
+    "credit": "Singer (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2341483/singer-porsche-911-jasmine/"
+   },
+   "more_images": [
+    {
+     "file": "singer-jasmine-2.jpg",
+     "alt": "Singer 茉莉花 911 側面與綠色輪圈",
+     "credit": "Singer (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2341483/singer-porsche-911-jasmine/"
+    }
+   ]
+  },
+  {
+   "id": "spiegel-every",
+   "tag": "改裝套件 · 日本",
+   "date": "2026-12-09",
+   "brand": "Suzuki / Spiegel",
+   "title": "Suzuki Every 變身迷你 Jimny：Spiegel 推出 Fusion Eveny 套件",
+   "orig": "Suzuki's Tiny Kei Van Gets A Jimny-Inspired Makeover",
+   "summary": "日本改裝廠 Spiegel 旗下品牌 Fusion 為 Suzuki Every 輕型廂車推出 Eveny 套件，把 Jimny 的越野元素移植到這台小貨車上，零件可在 Spiegel 日本網店單獨購買。",
+   "analysis": [
+    [
+     "五孔格柵臉",
+     "前臉換上五孔格柵、大型護板與越野保桿，造型對應 Jimny。"
+    ],
+    [
+     "利用短前懸",
+     "保桿讓前輪露出更多，善用 Every 本來就很短的前懸，看起來像真正的越野車。"
+    ],
+    [
+     "Jimny 尾燈",
+     "短版後保桿直接整合 Jimny 原廠尾燈，並保留原廠感測器安裝點。"
+    ],
+    [
+     "可選配件",
+     "另有霧黑不鏽鋼防撞桿、迷彩或仿木紋側貼、仿皮椅套，以及 12 吋輪圈配 40 mm 升高套件。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/9）",
+     "https://www.carscoops.com/2338844/suzuki-every-kei-van-jimny-makeover-spiegel/"
+    ]
+   ],
+   "image": {
+    "file": "news-spiegel-every.webp",
+    "alt": "套上 Fusion Eveny 套件的 Suzuki Every 與仿木紋側貼",
+    "credit": "Spiegel (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2338844/suzuki-every-kei-van-jimny-makeover-spiegel/"
+   }
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "mf-1686506",
+   "source": "CAR STYLING / Motor-Fan",
+   "credit": "Renault (via Motor-Fan)",
+   "kind": "analysis",
+   "column": "CAR STYLING",
+   "date": "2026-11-23",
+   "url": "https://motor-fan.jp/article/1686506/",
+   "orig": "微笑むヘッドライトに縦型のリヤランプ、ボンネットに光る「5」。初代のデザインを再構成した新型ルノー5（サンク）が日本で発売開始",
+   "design_tag": "造型手法",
+   "title": "Renault 5 E-Tech：不做復古車，把初代的記憶點改寫成「復古未來」",
+   "points": [
+    "目標不是重現初代，而是喚起情緒：把大家共同記得的元素換成很現代的形式。",
+    "開發順序反過來：先有先進設計部門的樹脂模型，再依造型開發平台，守住概念車的魅力。",
+    "初代的引擎蓋進氣口改成充電指示燈，充飽時剛好拼出數字「5」，舊符號有了新功能。",
+    "縱向尾燈保留歷代辨識度，燈罩外形同時考慮氣流，把空力藏在不起眼的地方。"
+   ],
+   "image": {
+    "file": "col-renault5.jpg",
+    "alt": "黃色 Renault 5 E-Tech 前側方，粉橘漸層背景",
+    "credit": "Renault (via Motor-Fan)",
+    "credit_url": "https://motor-fan.jp/article/1686506/"
+   },
+   "more_images": [
+    {
+     "file": "col-renault5-2.jpg",
+     "alt": "Renault 5 正面：微笑表情的頭燈與方形日行燈",
+     "credit": "Renault (via Motor-Fan)",
+     "credit_url": "https://motor-fan.jp/article/1686506/"
+    },
+    {
+     "file": "col-renault5-3.jpg",
+     "alt": "Renault 5 縱向尾燈與「5」字飾條",
+     "credit": "Renault (via Motor-Fan)",
+     "credit_url": "https://motor-fan.jp/article/1686506/"
+    }
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景：拒絕懷舊的復古車",
+      "p": [
+       "1972 年登場的初代 Renault 5，以樹脂保桿、鮮豔車色與表情豐富的頭燈在法國大受歡迎。2024 年日內瓦車展首發的新 Renault 5 E-Tech 是純電車，也是 Renault 品牌第一款正式導入日本的純電車型。",
+       "當時擔任 Renault 與 Ampere 設計副總裁的 Gilles Vidal（吉爾．維達爾）說，團隊把人們記憶中共同的元素，轉換成非常現代的形式：「我們不想做懷舊或復古風的車，目標是喚起情緒，做成生氣勃勃、充滿能量的流行感小車。」這就是官方所說的 retro-futurism（復古未來主義）。",
+       "開發流程也與一般相反：先由先進設計部門做出樹脂模型，再配合這個造型開發平台。為了讓 2021 年 1 月公開的概念車魅力延續到量產車，設計與開發團隊從頭到尾一起作業。"
+      ]
+     },
+     {
+      "h": "造型手法：三代車型各取一段記憶",
+      "p": [
+       "車身長 3,935 mm、寬 1,775 mm、高 1,535 mm、軸距 2,540 mm。18 吋輪圈推到四個角落，前後懸伸都切短，前後輪距 1,555／1,545 mm，再加上電池收在 AmpR Small 平台地板下，換來低重心與緊湊比例。",
+       "外觀把三台車的特徵拼在一起：初代與第二代 Super 5（Supercinq）提供親切的整體輪廓，Renault 5 Turbo 則貢獻外擴的葉子板與強壯站姿。",
+       "前臉最搶眼的是像在微笑的 LED 頭燈，內部有圓角長方形圖案與法國三色旗細節；保桿下方的方形日行燈，位置正好對應 5 Turbo 的霧燈。初代引擎蓋上的進氣口改成充電指示燈，帶鑰匙靠近或充電時點亮，隨電量變化，充飽時剛好拼出數字「5」。"
+      ]
+     },
+     {
+      "h": "側面與車尾：把空力藏進舊符號",
+      "p": [
+       "側面在圓形輪拱外，依初代特有的拱形做出葉子板造型。車尾保留象徵歷代 Renault 5 的縱向尾燈，燈罩外形則考慮了氣流，把初代沒有的空力設計低調放進去。尾門加上帶「5」字標誌的飾條。",
+       "限量的 Première Edition 把初代的黃色重新詮釋成 Jaune Pop M 車色，配 Noir Étoile M 黑色車頂與紅色細線，組成雙色車身，並搭配專屬 18 吋輪圈。"
+      ]
+     },
+     {
+      "h": "內裝：把歷代儀表板濃縮成一個座艙",
+      "p": [
+       "10 吋數位儀表與 10 吋多媒體螢幕水平並排。儀表外框沿用歷代的圓角長方形，畫面圖形加入象徵 Renault 菱形標誌的 28 度斜線。排檔移到轉向柱，前端做成口紅管造型的「e-POP shifter」，讓中央通道更寬敞。",
+       "儀表板延續歷代的水平雙層構成，立體的軟墊一路延伸到副駕；出風口用與前臉燈號相同的圓角長方形。座椅參考 5 Turbo 的 H 形設計，椅背連到椅墊的造型很運動。Première Edition 使用 100% 再生材料的專屬黃色織物，椅背加上「5」字點綴。"
+      ]
+     },
+     {
+      "h": "重點收穫",
+      "p": [
+       "Renault 5 的做法是先找出大眾記憶裡最強的幾個符號（微笑頭燈、縱向尾燈、引擎蓋開口、外擴葉子板），再替每個符號找新的用途或新技術，例如把進氣口變成充電狀態顯示、把尾燈罩變成導流件。這讓它看起來熟悉，卻不會只是一台懷舊複製品。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-renault5-d1.jpg",
+      "alt": "紅色 Renault 5 Turbo，外擴葉子板與側面進氣口",
+      "credit": "Renault (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1686506/",
+      "section": 1
+     },
+     {
+      "file": "col-renault5-d2.jpg",
+      "alt": "微笑頭燈內的圓角長方形圖案與方形日行燈",
+      "credit": "Renault (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1686506/",
+      "section": 1
+     },
+     {
+      "file": "col-renault5-d3.jpg",
+      "alt": "引擎蓋上的充電指示燈拼出數字 5",
+      "credit": "Renault (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1686506/",
+      "section": 1
+     },
+     {
+      "file": "col-renault5-d4.jpg",
+      "alt": "縱向尾燈與帶「5」字標誌的尾門飾條",
+      "credit": "Renault (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1686506/",
+      "section": 2
+     },
+     {
+      "file": "col-renault5-d5.jpg",
+      "alt": "水平雙螢幕、圓角長方形出風口與雙層儀表板",
+      "credit": "Renault (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1686506/",
+      "section": 3
+     },
+     {
+      "file": "col-renault5-d6.jpg",
+      "alt": "Première Edition 黃色再生織物 H 形座椅",
+      "credit": "Renault (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1686506/",
+      "section": 3
+     }
+    ]
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-hyundai-santa-fe",
+   "kind": "car",
+   "car": "Hyundai Santa Fe（小改款）",
+   "tag": "內裝發表 · 韓國",
+   "title": "新 Santa Fe 座艙：黑與龍舌蘭綠雙色，主打「家具感」水平布局",
+   "points": [
+    "以水平布局為基礎，簡化儀表板上緣與中控台，營造寬闊開放的空間。",
+    "Hyundai 形容在舒適、高級的「家具感」上，加入 Santa Fe 原有的俐落大膽。",
+    "發表圖使用黑色與龍舌蘭綠（Agave Green）雙色內裝，外觀新色為 Agave Green Metallic。",
+    "大型 Pleos Connect 中控屏配駕駛前方細長儀表，搭雙 D 形方向盤與柱式電子排檔。"
+   ],
+   "image": {
+    "file": "cmf-car-hyundai-santa-fe.jpg",
+    "alt": "新 Santa Fe 淺綠色座艙與水平儀表板、大型中控螢幕",
+    "credit": "Hyundai (via Hyundai Motor Group)",
+    "credit_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-hyundai-santa-fe-2.jpg",
+     "alt": "新 Santa Fe 前座側視：淺綠座椅與黑色上儀表板",
+     "credit": "Hyundai (via Hyundai Motor Group)",
+     "credit_url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal"
+    }
+   ],
+   "sources": [
+    [
+     "Hyundai Motor Group 新聞室（12/9）",
+     "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-material-honda-hrv-muted",
+   "kind": "material",
+   "car": "Honda HR-V Muted Concept",
+   "tag": "飾膜紋理 · 泰國",
+   "title": "HR-V Muted：用鍛造碳紋飾膜做出低調的「無聲存在感」",
+   "points": [
+    "鍛造碳纖維的大理石狀紋理，以貼膜與仿飾件呈現，不是真的碳纖維。",
+    "紋理用在前護板、格柵飾件、後視鏡殼與後擴散器，下門板也有貼飾。",
+    "同樣紋理延伸到車內門板扶手，讓內外飾呼應。",
+    "搭槍灰金屬車身、亮黑車頂與包覆件，配黑色六輻輪圈，為泰國車展一次性概念車。"
+   ],
+   "image": {
+    "file": "cmf-material-honda-hrv-muted.jpg",
+    "alt": "HR-V Muted 後視鏡殼上的鍛造碳紋飾面特寫",
+    "credit": "Honda (ph. Bangkok Motorhaus)",
+    "credit_url": "https://bangkokmotorhaus.com/news/honda-motor-expo-2026-booth/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-material-honda-hrv-muted-2.jpg",
+     "alt": "HR-V Muted 門板扶手上的鍛造碳紋飾件",
+     "credit": "Honda (via Top Gear Philippines)",
+     "credit_url": "https://www.topgear.com.ph/news/car-news/honda-hrv-2027-muted-a6888-20261207"
+    }
+   ],
+   "sources": [
+    [
+     "Carscoops（12/9）",
+     "https://www.carscoops.com/2339394/2027-honda-hrv-thailand-updates/"
+    ],
+    [
+     "Top Gear Philippines（12/7）",
+     "https://www.topgear.com.ph/news/car-news/honda-hrv-2027-muted-a6888-20261207"
+    ],
+    [
+     "Bangkok Motorhaus（12/2）",
+     "https://bangkokmotorhaus.com/news/honda-motor-expo-2026-booth/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-gwm-h9-colors",
+   "kind": "paint",
+   "car": "GWM H9 力魂版",
+   "tag": "新車色 · 中國",
+   "title": "長城 H9 力魂版新三色：用「千里江山」寫煙波白、瓦當黑、石青灰",
+   "points": [
+    "三款新色以「千里江山」色彩美學命名，想替方盒子越野車加入人文質感。",
+    "煙波白取「晨霧漫野」，清淺柔和；瓦當黑取「墨隱山河」，深邃厚重。",
+    "石青灰取「青石凝韻」，色調溫潤克制、低調耐看。",
+    "加上先前的閃耀黃與砂礫卡其，力魂版共 5 色；內裝標配熔岩紅。"
+   ],
+   "image": {
+    "file": "cmf-paint-gwm-h9-colors.jpg",
+    "alt": "石青灰長城 H9 力魂版前側方",
+    "credit": "GWM (via 易車／鳳凰網)",
+    "credit_url": "https://auto.ifeng.com/c/8yhPmDANYb4"
+   },
+   "more_images": [
+    {
+     "file": "cmf-paint-gwm-h9-colors-2.jpg",
+     "alt": "煙波白長城 H9 力魂版",
+     "credit": "GWM (via 易車／鳳凰網)",
+     "credit_url": "https://auto.ifeng.com/c/8yhPmDANYb4"
+    },
+    {
+     "file": "cmf-paint-gwm-h9-colors-3.jpg",
+     "alt": "瓦當黑長城 H9 力魂版",
+     "credit": "GWM (via 易車／鳳凰網)",
+     "credit_url": "https://auto.ifeng.com/c/8yhPmDANYb4"
+    }
+   ],
+   "sources": [
+    [
+     "易車（鳳凰網，12/8）",
+     "https://auto.ifeng.com/c/8yhPmDANYb4"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-tesla-tidal-redesign",
+   "kind": "case",
+   "brand": "Tesla",
+   "tag": "介面與 HMI",
+   "title": "Tesla TIDAL 重寫：專輯封面模糊成播放器背景",
+   "date": "2026-12-09",
+   "points": [
+    "2026 假期更新中，Tesla 工程師把 TIDAL 車機 App 整個重寫。",
+    "新播放器用模糊化的專輯封面當背景，封面本身仍清楚顯示，色彩填滿後方空間。",
+    "每換一張專輯，播放器就換一種配色，畫面跟著音樂變化。",
+    "長歌單改為無限捲動，並支援無間斷播放與完整隨機播放。"
+   ],
+   "image": {
+    "file": "hmi-tesla-tidal-redesign.jpg",
+    "alt": "Tesla 車機新版 TIDAL：左側車輛模型，右側以專輯色彩漸層為背景的歌單",
+    "credit": "Not a Tesla App 示意圖",
+    "credit_url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more"
+   },
+   "sources": [
+    [
+     "Not a Tesla App（12/9）",
+     "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "銷量 · 中國",
+   "date": "2026-12-08",
+   "title": "乘聯會：11 月乘用車零售 171.7 萬輛，新能源滲透率首破七成達 72.6%",
+   "summary": "11 月全國乘用車零售年減 22.9%、月增 4.2%；新能源零售 124.6 萬輛，滲透率 72.6%，年增 13.2 個百分點。常規燃油車零售僅 47 萬輛、年減 48%。自主品牌零售份額 74.0%，主流合資品牌零售 29 萬輛、年減 40%；新能源車出口 55.0 萬輛、年增 93.5%。",
+   "sources": [
+    [
+     "易車（鳳凰網，12/8）",
+     "https://auto.ifeng.com/c/8yhPmDANYb6"
+    ]
+   ]
+  },
+  {
+   "tag": "法規 · 中國",
+   "date": "2026-12-08",
+   "title": "工信部擬修訂電動車碰撞後安全要求，新增高壓電弧防護考核",
+   "summary": "《電動汽車碰撞後安全要求》徵求意見稿提出，高壓系統不得同時出現「碰撞過程有電弧」與「碰撞後有明顯燒蝕或熔痕」兩種情況；電解液洩漏與動力電池相關考核時間由 30 分鐘延長到 60 分鐘，碰撞後電壓量測至少持續 120 秒。建議 2028 年 1 月 1 日起實施。",
+   "sources": [
+    [
+     "財聯社汽車早報（新浪財經，12/9）",
+     "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcnwnu5632674.shtml"
+    ]
+   ]
+  },
+  {
+   "tag": "研發投資 · 韓國／印度",
+   "date": "2026-12-09",
+   "title": "現代汽車集團在印度動土約 9 億美元研發中心，設 14 條測試道",
+   "summary": "新研發中心位於 Telangana 邦 Zaheerabad，擴充 Hyundai Motor India Engineering 的規劃、開發與驗證能力，服務印度與其他全球市場。園區有 14 條測試道，模擬未鋪裝路面、減速丘、坑洞與季風天候，並導入 AI 測試數據分析。印度媒體報導投資額為 853 億盧比。",
+   "sources": [
+    [
+     "The Korea Herald（12/9）",
+     "https://www.koreaherald.com/article/10964685"
+    ]
+   ]
+  },
+  {
+   "tag": "人事重整 · 德國",
+   "date": "2026-12-09",
+   "title": "VW 加碼「衝刺獎金」：2 月底前簽離職協議最多再多拿 5 萬歐元",
+   "summary": "Volkswagen AG 在既有資遣方案上，對 2027 年 2 月 28 日前簽約離職的員工加發最高 5 萬歐元（約 5.43 萬美元）稅前獎金，之後降為最高 2.5 萬歐元，方案 6 月 30 日截止。路透報導 VW 為德國約 15,000 名員工的資遣與提前退休提列約 35 億歐元重整費用。",
+   "sources": [
+    [
+     "Motor1（12/9）",
+     "https://www.motor1.com/news/818169/volkswagen-ag-sprint-bonus-program/"
+    ]
+   ]
+  },
+  {
+   "tag": "自駕軟體 · 美國",
+   "date": "2026-12-09",
+   "title": "Rivian 自駕與 AI 日：Point to Point 下週推送，與 Uber 合作 D2 Robotaxi",
+   "summary": "Rivian 的 Point to Point 可輸入地址後在城市道路、鄉間與高速公路上 hands-free 駕駛（仍需監督），下週起推送給早期用戶，2027 年中前擴及所有 Autonomy+ 訂閱者（每月 50 美元或終身 2,500 美元），所有 R2 與 2025 年後 R1 免換硬體、不設地理圍欄。同場也展示與 Uber 合作的 D2 Robotaxi。",
+   "sources": [
+    [
+     "Not a Tesla App（12/9）",
+     "https://www.notateslaapp.com/news/5165/rivian-autonomy-ai-day-2026-recap-point-to-point-self-driving-d2-robotaxis-claude-more"
+    ]
+   ]
+  },
+  {
+   "tag": "零組件 · 台灣",
+   "date": "2026-12-09",
+   "title": "汽零廠法說：金興、吉茂看今年見底，跨足無人載具馬達與半導體設備",
+   "summary": "金興非稀土無人載具馬達已通過國內大廠認證並取得試產訂單，預計明年初放量，目標兩年內新事業營收占比破一成。吉茂受水箱價格競爭與鋁價影響前三季虧損，非車用電子散熱占比將由約 5% 增至約 13%。巧新深耕超跑與豪華車鍛造鋁圈，11 月營收 6.6 億元年月雙增，並布局半導體設備零組件。",
+   "sources": [
+    [
+     "工商時報（12/9）",
+     "https://www.ctee.com.tw/news/20261209700277-439901"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Retro-futurism",
+  "zh": "Retro-futurism（復古未來主義）",
+  "body": "復古未來主義是借用過去的造型符號，用現代技術與比例重新組合，做出「看起來熟悉、但明顯屬於現在」的設計，和單純複製舊車的懷舊風不同。本期設計專欄的 Renault 5 E-Tech 就是例子：保留初代的微笑頭燈、縱向尾燈與引擎蓋開口，但把開口改成會拼出「5」的充電指示燈，尾燈罩也兼顧導流。",
+  "source": [
+   [
+    "Wikipedia：Retrofuturism 定義",
+    "https://en.wikipedia.org/wiki/Retrofuturism"
+   ],
+   [
+    "Motor-Fan：Renault 5 設計解析",
+    "https://motor-fan.jp/article/1686506/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Agave Sage & Forged Graphite",
+   "zh": "龍舌蘭綠配鍛造碳灰：低調戶外感的雙色座艙示意",
+   "intro": "每日內裝配色示例：上儀表板與門板主色借 Hyundai Santa Fe 新內裝的龍舌蘭綠，門板嵌飾用較淺的鼠尾草綠；儀表板飾條取 Honda HR-V Muted 的鍛造碳紋深灰，扶手用長城 H9 力魂版的石青灰，縫線點一道熔岩紅。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 軟質包覆",
+     "龍舌蘭綠（示意）",
+     "#5E6B55",
+     false,
+     "ip-upper",
+     {
+      "src": "Hyundai Santa Fe",
+      "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal"
+     }
+    ],
+    [
+     "儀表板飾條 · 鍛造碳紋飾膜",
+     "鍛造碳灰（示意）",
+     "#3A3B3D",
+     false,
+     "ip-decor",
+     {
+      "src": "Honda HR-V Muted",
+      "url": "https://www.topgear.com.ph/news/car-news/honda-hrv-2027-muted-a6888-20261207"
+     }
+    ],
+    [
+     "門板嵌飾 · 織物",
+     "鼠尾草淺綠（示意）",
+     "#A8B19A",
+     false,
+     "door-insert",
+     {
+      "src": "Hyundai Santa Fe",
+      "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal"
+     }
+    ],
+    [
+     "門扶手 · 仿皮",
+     "石青灰（示意）",
+     "#7C8584",
+     false,
+     "armrest",
+     {
+      "src": "長城 H9 力魂版",
+      "url": "https://auto.ifeng.com/c/8yhPmDANYb4"
+     }
+    ],
+    [
+     "縫線",
+     "熔岩紅（示意）",
+     "#B23A2E",
+     false,
+     "stitch",
+     {
+      "src": "長城 H9 力魂版",
+      "url": "https://auto.ifeng.com/c/8yhPmDANYb4"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "石墨黑（示意）",
+     "#242527",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "Hyundai Motor Group：더 뉴 싼타페 디자인 공개",
+     "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal"
+    ],
+    [
+     "Top Gear Philippines：Honda HR-V Muted",
+     "https://www.topgear.com.ph/news/car-news/honda-hrv-2027-muted-a6888-20261207"
+    ],
+    [
+     "易車：長城 H9 力魂版新車色",
+     "https://auto.ifeng.com/c/8yhPmDANYb4"
+    ]
+   ],
+   "mood": "sage outdoor calm graphite understated",
+   "mood_text": "大面積的龍舌蘭綠讓座艙像戶外的樹蔭一樣安定，鍛造碳灰飾條與石青灰扶手壓低調性，只在縫線留一道熔岩紅，安靜但有個性。",
+   "vars": {
+    "headliner": "light",
+    "seat": "#A8B19A",
+    "seat-bolster": "#5E6B55",
+    "seat-center": "#A8B19A",
+    "console": "#3A3B3D",
+    "console-arm": "#7C8584",
+    "steering": "#242527",
+    "ip-lower": "#242527",
+    "accent-pod": "#3A3B3D",
+    "accent-pod2": "#B23A2E"
+   }
+  }
+ }
+}

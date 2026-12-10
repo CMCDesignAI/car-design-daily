@@ -1,0 +1,29 @@
+<svg class="diagram" viewBox="0 0 520 300" width="100%" role="img" aria-label="復古未來主義示意：虛線為初代小型掀背輪廓，實線為現代版，保留微笑頭燈與縱向尾燈，改用大輪圈與短懸伸" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.55">
+    <path d="M70 212 L72 170 Q80 150 120 146 L170 108 Q186 100 300 100 L372 104 Q392 108 398 140 L404 212 Z"/>
+    <circle cx="140" cy="214" r="26"/><circle cx="340" cy="214" r="26"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M88 206 L90 166 Q96 146 132 140 L178 104 Q194 94 300 94 L366 98 Q388 102 394 134 L398 206"/>
+    <path d="M88 206 L108 206 M184 206 L304 206 M380 206 L398 206"/>
+    <circle cx="146" cy="208" r="36"/><circle cx="146" cy="208" r="14"/>
+    <circle cx="342" cy="208" r="36"/><circle cx="342" cy="208" r="14"/>
+    <path d="M186 108 L210 140 L364 140 L360 104"/>
+    <path d="M270 100 L268 140"/>
+  </g>
+  <g fill="none" stroke="#f08a5d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M96 156 Q104 164 118 158"/>
+    <rect x="384" y="112" width="10" height="40" rx="3"/>
+    <path d="M150 140 L176 132"/>
+  </g>
+  <g stroke="#f08a5d" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <line x1="104" y1="158" x2="70" y2="66"/>
+    <line x1="392" y1="130" x2="440" y2="66"/>
+    <line x1="342" y1="244" x2="330" y2="276"/>
+  </g>
+  <g fill="currentColor" font-size="15">
+    <text x="20" y="58">① 保留微笑頭燈</text>
+    <text x="350" y="58">② 縱向尾燈</text>
+    <text x="150" y="292">③ 大輪圈推到四角、懸伸縮短（虛線＝初代）</text>
+  </g>
+</svg>

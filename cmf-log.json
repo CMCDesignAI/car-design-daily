@@ -1432,5 +1432,29 @@
   "angle": "Liquid Ink Red：鋁底上的透明紅，側一步就暗成近黑",
   "url": "https://lampoonmagazine.com/alfa-romeo-cuorerosso-materials-nabuk-dashboard-luna-rossa/",
   "image": "cmf-paint-alfa-liquid-ink-red.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "car",
+  "car_key": "car:hyundai-santa-fe-facelift-2027",
+  "angle": "新 Santa Fe 座艙：黑與龍舌蘭綠雙色，主打「家具感」水平布局",
+  "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal",
+  "image": "cmf-car-hyundai-santa-fe.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "material",
+  "car_key": "material:honda-hrv-muted-forged-carbon",
+  "angle": "HR-V Muted：用鍛造碳紋飾膜做出低調的「無聲存在感」",
+  "url": "https://www.carscoops.com/2339394/2027-honda-hrv-thailand-updates/",
+  "image": "cmf-material-honda-hrv-muted.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "paint",
+  "car_key": "paint:gwm-h9-lihun-colors",
+  "angle": "長城 H9 力魂版新三色：用「千里江山」寫煙波白、瓦當黑、石青灰",
+  "url": "https://auto.ifeng.com/c/8yhPmDANYb4",
+  "image": "cmf-paint-gwm-h9-colors.jpg"
  }
 ]
