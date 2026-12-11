@@ -207,6 +207,13 @@ def rss(url, source, prefix, label=None):
                 if not re.search(r'\b(?:design\w*|styl(?:e|ing)|sketch\w*|clay|concept\w*|proportion\w*|aerodynam\w*|bodywork)\b', title + ' ' + text(body), re.I): continue
             if source == 'Wallpaper*' and re.search(r'yacht|boat|bike|watch|review', title+' '+link, re.I): continue
             if source == 'Disegno' and not disegno_keep(title+' '+text(it.findtext('description'))+' '+link): continue
+        elif source == 'designboom':
+            if re.search(r'lego|auction|halloween|ghostbusters|café|cafe|gallery|gta vi|wienermobile|batmobile|illustrations?', title, re.I): continue
+            if label == 'Interviews' and not re.search(r'\b(?:car|cars|automotive|vehicle|supercar|motorcycle|bike|train|tgv|railway|aircraft|aston martin|bentley|porsche|bmw|mercedes|ferrari|lamborghini|rolls-royce|volvo|polestar|lotus|toyota|honda|hyundai|kia|genesis|nissan|mazda|ford|rivian|lucid|tesla|jaguar|mclaren|bugatti|pininfarina|italdesign|giugiaro|reichman|mobility)\b', title+' '+' '.join(cats)+' '+text(body)[:500], re.I): continue
+            if any(c.lower() in ('interviews', 'design interviews') for c in cats) or re.search(r'\binterview\b|\btalks?\b|\bon (?:bringing|designing|why|how)\b', title, re.I): kind = 'interview'; col = 'Designer Interview'
+            elif re.search(r'sketch|clay model|days from sketch|design process|drawing', title+' '+excerpt, re.I): kind = 'making_of'; col = 'Making-of'
+            elif any(c.lower() == 'car concept' for c in cats): kind = 'concept'; col = 'Concept'
+            else: kind = 'analysis'; col = 'Design Feature'
         elif source == 'Dezeen':
             kind = 'interview' if re.search(r'\binterview\b|["“][^"”]{8,}["”]\s*(?:says|said|explains|according)', title+' '+excerpt, re.I) else ('concept' if 'concept' in (title+' '+excerpt).lower() else 'news')
             col = kind.title()
@@ -299,6 +306,7 @@ def fetch(days):
         else: q['items'][x['id']] = x; count += 1
     jobs = [(AD, f'https://autodesignmagazine.com/en/{path+"/" if path else ""}feed/', 'ad-', col) for path,col in FEEDS.items()]
     jobs += [('Dezeen','https://www.dezeen.com/tag/cars/feed/','dz-',None), ('Car Body Design','https://www.carbodydesign.com/feed/','cbd-',None)]
+    jobs += [('designboom','https://www.designboom.com/tag/car-design/feed/','db-','Car Design'), ('designboom','https://www.designboom.com/category/interviews/feed/','db-','Interviews')]
     jobs += [('Car Design TV', 'https://www.cardesigntv.com/feed/', 'cdtv-', 'Design Analysis'),
              ('The Autopian', 'https://www.theautopian.com/feed/', 'ap-', 'Design stories'),
              ('Wallpaper*', 'https://www.wallpaper.com/feeds/tag/transportation', 'wp-', 'Transportation'),
@@ -371,6 +379,7 @@ def tier(x):
         (AD, 'interview'): 1, (AD, 'column'): 1,
         (MF, 'analysis'): 2,
         (MF, 'interview'): 2, (HD, 'interview'): 2,
+        ('designboom', 'interview'): 2, ('designboom', 'making_of'): 2, ('designboom', 'analysis'): 4, ('designboom', 'concept'): 5,
         (AD, 'concept'): 4, (AD, 'analysis'): 4,
         ('The Autopian', 'analysis'): 3, ('Car Design TV', 'analysis'): 3,
         ('Car Body Design', 'tutorial'): 3, ('Formtrends', 'interview'): 3, ('Formtrends', 'analysis'): 5,

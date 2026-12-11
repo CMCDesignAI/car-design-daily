@@ -97,6 +97,20 @@ class SelectionTests(unittest.TestCase):
 class SourceTests(unittest.TestCase):
     fixtures = Path(__file__).parent / 'fixtures/columns'
 
+    def test_designboom_tiers_and_interviews_feed(self):
+        interview = c.tier(entry('db', 'designboom', 'interview'))
+        self.assertLess(interview, c.tier(entry('cbd', 'Car Body Design', 'making_of')))
+        self.assertEqual(interview, c.tier(entry('mf', c.MF, 'interview')))
+        self.assertGreater(interview, c.tier(entry('ad', c.AD, 'interview')))
+        feed = b'''<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+          <item><title>designer on a car</title><link>https://example.com/car</link><category>interviews</category><content:encoded>design story</content:encoded></item>
+          <item><title>designer on a chair</title><link>https://example.com/chair</link><category>interviews</category><content:encoded>furniture story</content:encoded></item>
+          <item><title>lego car design</title><link>https://example.com/lego</link><category>interviews</category><content:encoded>car story</content:encoded></item>
+        </channel></rss>'''
+        with patch.object(c, 'get', return_value=feed):
+            got = list(c.rss('fixture', 'designboom', 'db-', 'Interviews'))
+        self.assertEqual([(x['id'], x['kind']) for x in got], [('db-car', 'interview')])
+
     def test_new_rss_sources(self):
         with patch.object(c, 'get', return_value=(self.fixtures/'feeds.xml').read_bytes()):
             tv = list(c.rss('fixture', 'Car Design TV', 'cdtv-', 'Design Analysis'))
