@@ -1,0 +1,781 @@
+{
+ "date": "2026-12-11",
+ "weekday": "週五",
+ "issue_no": 65,
+ "lede": "Midjourney V9 今天起成為所有人的預設模型，Ideogram 4.6 Dev 開放權重可在本機修圖，阿里 HappyWan 一次能生成 45 秒影片；文字、文生圖榜無重大變化，文生影片榜第 10 名換人。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "midjourney-v9-1211",
+   "org": "Midjourney",
+   "tag": "圖像模型",
+   "date": "2026-12-09",
+   "title": "Midjourney V9 成為所有人的預設模型：輸入時即時預覽、4K 放大、Thinking 思考模式，提示詞長度是 V8.2 的 4 倍",
+   "short_title": "Midjourney V9 上線",
+   "orig": "Version 9",
+   "one": "用 Midjourney 做概念圖、海報的人今天起直接用 V9：長提示詞更聽話、能排整段文字，還能邊打字邊看預覽；修圖仍走 V8.2 編輯模型。",
+   "summary": "【比上一版進步在哪（官方說法）】細節更豐富，以前會糊掉的地方能看清；能理解更長、更複雜的提示詞（上限是 V8.2 的 4 倍）；文字渲染更可靠，可排出整段文字與簡單示意圖；新增 Thinking 思考模式（提示詞加 --thinking 或在 Image 選單開啟）；以新的 4K 放大器取代原本兩種 2K 放大器（SD 圖放大 4 倍、HD 圖放大 2 倍，都到 4096px）；新增只往單一方向重複的 --tile x／--tile y。舊的個人化、sref 代碼與 moodboard 都可沿用。網站同步改版，V9 可在提示詞欄邊打字邊即時預覽，另有可分享的資料夾與共用工作區。\n【限制與價格】官方文件：V9 圖片的編輯、平移、擴圖都交給更新過的 V8.2 編輯模型處理，結果會標成 V8.2 圖片；V9 沒有 Omni Reference。GPU 時間：HD（2048px）直出約 2 分鐘（V8.2 為 1.3 分鐘），4K 放大約 2.5 分鐘。第三方整理指出 Turbo 模式目前不支援 V9。\n【哪裡能用】Midjourney 網站（12/9 起全體預設 V9），可隨時切回 V8.2 或使用 legacy.midjourney.com 舊介面。\n【實測】WaytoAGI 整理歸藏、RaDesign 實測與 X 上 21 位創作者作品；arcangeli.one 逐一測試 V9／V8.2 參數；有實測指出 V9 搭配 sref 的結果不穩定。樣本小，屬初步實測。",
+   "gloss": [
+    [
+     "sref",
+     "Midjourney 的風格參考代碼，貼上就能沿用同一種畫風"
+    ],
+    [
+     "Thinking 模式",
+     "生成前多花運算檢查物件、構圖、人體與文字是否照提示詞，較耗 GPU 時間"
+    ]
+   ],
+   "links": [
+    [
+     "Midjourney 官方更新",
+     "https://www.midjourney.com/updates"
+    ],
+    [
+     "WaytoAGI V9 實測整理",
+     "https://www.waytoagi.com/p/mj-v9/"
+    ],
+    [
+     "arcangeli 參數實測",
+     "https://www.arcangeli.one/midjourney/parameters/"
+    ],
+    [
+     "The Generated 分析（編輯模型）",
+     "https://thegenerated.com/stories/midjourney-v9-live-preview-4k-upscaler-20261210"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "ideogram-46-dev-1211",
+   "org": "Ideogram",
+   "tag": "重磅開源",
+   "date": "2026-12-09",
+   "title": "Ideogram 開放 4.6 Dev 權重：9.3B 圖像生成＋精準編輯模型，量化版一張 24 GB 顯卡就能跑，年營收 100 萬美元以下可商用",
+   "short_title": "Ideogram 4.6 Dev 開源",
+   "orig": "Introducing our new open image model: Ideogram 4.6 Dev.",
+   "one": "想在自己電腦上做「只改一處、其他不動」的修圖（換色、換材質、改字）可以試；不過官方最低配置是 24 GB 顯卡。",
+   "summary": "【是什麼】Ideogram 4.6 Dev 是 9.3B 參數的開放權重模型，主打精準編輯：用一句話描述要改的地方（改顏色、換材質、改商品風格、修改文字），其餘保持原樣，可以一張接一張連續修；可同時給多張參考圖合併主體、商品或風格；不給參考圖就當文生圖用。\n【權重與硬體】bf16 完整版 38 GB（唯一支援 Diffusers）、fp8 21 GB、nf4 14 GB（需 NVIDIA 或 AMD 顯卡）；官方說量化版整個模型可放進一張 24 GB 顯卡，畫質略降。ComfyUI 官方文件另提供單檔版（int8 適合 24 GB、bf16 適合 80 GB）。官方沒有列 12 GB 以下的設定。\n【授權與限制】Hugging Face 權重需先同意條款並登入才能下載；程式碼 Apache-2.0，權重用 Ideogram 4.6 非商用授權，但年營收（含關係企業）低於 100 萬美元的公司可商用，替雇主或客戶做時以對方營收計；拿來架 API 或託管服務需另簽約。線上版 Ideogram 4.6 的 Precise Edit 有開源版沒有的系統，結果可能不同。\n【和上一版比】官方只描述 4.6 Dev 本身的能力，未公布與前一個開源版的量化對比。\n【實測】GIGAZINE 報導官方測試結果；名家專欄 T8star-Aix 做了約百組與 Nano Banana 3 的對比（見下方專欄）。樣本小，屬初步實測。",
+   "gloss": [
+    [
+     "開放權重",
+     "模型檔可以下載到自己電腦執行，但授權不一定等於完全免費商用"
+    ],
+    [
+     "nf4／fp8",
+     "把模型數字壓縮成 4 位元／8 位元，省顯存但畫質略降"
+    ]
+   ],
+   "links": [
+    [
+     "Ideogram 官方介紹",
+     "https://ideogram.ai/models/4.6-dev/"
+    ],
+    [
+     "Hugging Face 模型卡",
+     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    ],
+    [
+     "GitHub 程式碼",
+     "https://github.com/ideogram-oss/ideogram4.6"
+    ],
+    [
+     "GIGAZINE 報導",
+     "https://gigazine.net/gsc_news/en/20261210-ideogram-4-6-dev/"
+    ]
+   ],
+   "image": {
+    "file": "ideogram46-dev.webp",
+    "alt": "Ideogram 4.6 Dev 官方分享圖",
+    "credit": "Ideogram",
+    "credit_url": "https://ideogram.ai/models/4.6-dev/"
+   }
+  },
+  {
+   "id": "happywan-1211",
+   "org": "阿里巴巴",
+   "tag": "影片模型",
+   "date": "2026-12-07",
+   "title": "阿里巴巴推出影片模型 HappyWan：一次生成最長 45 秒，最多 70 個圖片／影片／音訊參考，可局部精準修改",
+   "short_title": "HappyWan 一次 45 秒",
+   "orig": "HappyWan, the next-generation video model from ATH at Alibaba.",
+   "one": "要做廣告、短劇這類較長影片的人值得試：一次可出 45 秒並帶對白、配樂；目前只能透過阿里雲等平台的 API 使用，沒有開源。",
+   "summary": "【是什麼（官方說法）】阿里巴巴 ATH 團隊的新一代影片模型。單次生成最長 45 秒（官方稱為業界首見）；最多 70 個全模態參考（主體、場景、黏土模型渲染、分鏡格等），提升一致性與控制；長片段、快速剪接下也能一次修改多個指定時段或畫面元素；可用數十種語言與方言生成角色對白、背景音樂與畫面文字。\n【哪裡能用】QwenCloud 與阿里雲 Model Studio（API，需申請），Runway 開發者平台也已提供 HappyWan API。權重未開源，價格依各平台頁面為準。\n【實測】seeddance.io 用同一劇本比較 HappyWan、Seedance 2.5、Kling 4.0：HappyWan 最照劇本、剪接點最準、每秒成本約 Seedance 2.5 的一半，但對白音量不如 Kling 4.0；EmpirioLabs 與 Antheia 也做了圖生影片與聲音、運鏡、成本比較。樣本小，屬初步實測。",
+   "gloss": [
+    [
+     "全模態參考",
+     "同時用圖片、影片、聲音當參考，告訴模型角色、場景或聲音該長怎樣"
+    ]
+   ],
+   "links": [
+    [
+     "HappyWan GitHub",
+     "https://github.com/AlibabaCloud-Official/HappyWan"
+    ],
+    [
+     "阿里雲 Model Studio 文件",
+     "https://www.alibabacloud.com/help/en/model-studio/happywan"
+    ],
+    [
+     "seeddance.io 三模型比較",
+     "https://www.seeddance.io/blog/happywan-vs-seedance-2-5-vs-kling-4-0"
+    ],
+    [
+     "EmpirioLabs 圖生影片實測",
+     "https://empiriolabs.ai/blog/happywan-seedance-2-5-kling-4-0-wan-3-0-image-to-video-test"
+    ],
+    [
+     "Antheia 聲音／運鏡／成本實測",
+     "https://antheia.win/en/posts/happywan-seedance-kling-sound-camera-cost/"
+    ]
+   ],
+   "image": {
+    "file": "happywan.webp",
+    "alt": "HappyWan 官方宣傳圖",
+    "credit": "Alibaba Cloud",
+    "credit_url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855"
+   }
+  },
+  {
+   "id": "gemini-agent-models-1211",
+   "org": "Google",
+   "tag": "延伸 · 平台異動",
+   "date": "2026-12-09",
+   "title": "Gemini 商用代理全球推出：管理員可直接改用 Claude Opus 5.5／Sonnet 5.5，OpenAI 模型下週進入預覽",
+   "short_title": "Gemini 代理可選 Claude",
+   "one": "公司用 Google Workspace 的人，之後在同一個 Gemini 代理裡就能挑 Gemini、Claude 或 OpenAI 模型，不必另外換平台。",
+   "summary": "延伸自昨天的 Gemini 代理與 minis 新聞，新增實質內容：Sundar Pichai 宣布 Gemini 商用代理在網頁與行動版全球分階段推出。管理員可在平台內加入 Anthropic 的 Claude Opus 5.5、Claude Sonnet 5.5，OpenAI 模型下週以預覽版加入；Google 稱將是唯一在同一企業平台提供三家閉源前沿模型的大型雲端商。代理可連 Microsoft 365、Salesforce、Slack、Jira、ServiceNow，也能直接讀取放在 AWS、Azure 的資料，不必搬移；關掉筆電後仍會在雲端繼續執行排程工作。管理員有專用主控台即時查看各代理的資料權限、可用模型與花費，敏感操作需人工核准；Google 表示不會用企業資料與提示詞訓練模型。新的 Workspace Business 訂戶可直接使用，既有訂戶分批開通。",
+   "gloss": [
+    [
+     "minis",
+     "Gemini 代理底下專做特定工作的小代理，團隊版有自己的信箱與雲端硬碟"
+    ]
+   ],
+   "links": [
+    [
+     "Google 官方部落格",
+     "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    ],
+    [
+     "Google Cloud 部落格",
+     "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    ],
+    [
+     "MoneyToday 報導",
+     "https://www.mt.co.kr/en/tech/2026/12/10/2026121009141074768"
+    ]
+   ],
+   "image": {
+    "file": "gemini-agent.webp",
+    "alt": "Gemini 代理企業版官方示意圖",
+    "credit": "Google",
+    "credit_url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+   },
+   "orig": "Bringing the Gemini agent to businesses everywhere"
+  },
+  {
+   "id": "claude-explore-1211",
+   "org": "Anthropic",
+   "tag": "產品更新",
+   "date": "2026-12-09",
+   "title": "Claude 推出 Explore（beta）：瀏覽同事分享的 artifact（儀表板、計算機等），一鍵複製成自己的版本再改",
+   "short_title": "Claude Explore 上線",
+   "one": "公司用 Claude Team／Enterprise 的人，可以直接拿同事做好的小工具來用或改，不用從頭請 Claude 再做一次。",
+   "summary": "Explore 讓 Team 與 Enterprise 方案的使用者找到同事分享到公司的 artifact（例如儀表板、計算機），可直接使用，或按「Make your own」取得可用 Claude 修改的私人副本。要上架到 Explore，須把 artifact 分享給公司並保持「Show on Explore」開啟。注意：同事做自己的版本時，可能包含原 artifact 的檔案與該同事看得到的已存資料。Team 方案預設開啟；Enterprise 需由擁有者在組織設定開啟。另有公開的 Explore 頁面，不必登入即可瀏覽，但歐盟與英國無法使用。",
+   "gloss": [
+    [
+     "artifact",
+     "Claude 在對話中做出的可互動成品，例如小網頁、圖表或計算工具"
+    ]
+   ],
+   "links": [
+    [
+     "Claude 更新紀錄",
+     "https://claude.com/changelog/explore-is-now-in-beta"
+    ],
+    [
+     "Claude 說明中心",
+     "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts"
+    ],
+    [
+     "TechCrunch 報導",
+     "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    ]
+   ],
+   "image": {
+    "file": "claude-explore.webp",
+    "alt": "Claude Explore 官方介紹圖",
+    "credit": "Anthropic",
+    "credit_url": "https://claude.com/changelog/explore-is-now-in-beta"
+   },
+   "orig": "Bringing the Gemini agent to businesses everywhere"
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "2 則：叫 Bot 分層建好 AI 電話總機、用 Bot 盯新名單的回覆速度。",
+   "updates": [
+    {
+     "title": "叫 Grok Bot 在 Retell AI 分層建好 AI 電話總機：接聽留資料 → 查行事曆訂時段 → 緊急狀況通知負責人，每層都打電話實測",
+     "short_title": "Bot 建 AI 電話總機",
+     "date": "2026-12-09",
+     "one": "學到：一次只叫 Bot 做一層、做完就自己打電話測；並先講清楚「不准買號碼、不准外撥」，示範中 Bot 一開始就想自己買號碼。",
+     "summary": "Retell AI 官方頻道示範（作者實測）：建立一個連上 Retell 帳號與 Cal.com 的 Bot，為虛構的暖氣空調公司設定 AI 總機。Bot 一開始想買新電話號碼，主持人要求改用帳號內既有號碼、不做外撥。每完成一層就實際撥打測試：先能記下來電資料；接上 Cal.com 並修正幾次後，能報出真實空檔並訂下週六 9:00；再加上緊急規則，對 82 歲、冷氣壞掉的來電者回覆 15 分鐘內會有調度員回電；最後網頁估價表單會觸發一通已知道對方需求的外撥電話。主持人最後到 Retell 後台自己檢查代理與通話流程，而不是只相信 Bot 的回報。示範的號碼來自 Twilio，需綁信用卡。",
+     "links": [
+      [
+       "TheGrokBotGuide 案例",
+       "https://thegrokbotguide.com/tips/ai-phone-receptionist-built-by-your-bot/"
+      ],
+      [
+       "Retell AI 原始影片",
+       "https://www.youtube.com/watch?v=O6XbvY_Ea9w"
+      ]
+     ],
+     "image": {
+      "file": "grokbot-retell.webp",
+      "alt": "Retell AI 示範 Grok Bot 建立 AI 電話總機的影片縮圖",
+      "credit": "Retell AI（YouTube 縮圖）",
+      "credit_url": "https://www.youtube.com/watch?v=O6XbvY_Ea9w"
+     },
+     "orig": "I Let Grok Bot Build My AI Receptionist. Here's What Happened."
+    },
+    {
+     "title": "「回覆速度」監控 Bot：每 5–15 分鐘查 CRM 新名單，在 Slack 貼三行簡介並計時第一通電話，太慢就提醒業務",
+     "short_title": "新名單回覆速度監控",
+     "date": "2026-12-08",
+     "one": "學到：第一個 Bot 先只做「簡介＋計時」，數字確認沒錯再加提醒；Bot 不直接聯絡客戶，由主管負責監督。",
+     "summary": "Usman Kayani（帶電話銷售團隊）分享他建議團隊建立的第一個 Bot：定時檢查 CRM（他提到 HubSpot、Close、GoHighLevel）的新表單名單，讀表單答案並看對方網站，在專用 Slack 頻道貼出三行簡介（是誰、要什麼、一個開場問題），再比對名單進來到第一通撥號的時間，超過目標就在頻道提醒負責的業務，每週五回報平均與最慢名單。他的目標是營業時間（8 點到 20 點）內約 60 秒；作者說其中一個團隊平均回覆時間從 24 分鐘降到 94 秒。",
+     "links": [
+      [
+       "TheGrokBotGuide 案例",
+       "https://thegrokbotguide.com/tips/speed-to-lead-monitor-bot/"
+      ],
+      [
+       "Usman Kayani 原始影片",
+       "https://www.youtube.com/watch?v=wJWee2k16v4"
+      ]
+     ],
+     "image": null,
+     "orig": "The ONLY Grok Bot Setup Your Sales Team Needs (5 Use Cases)"
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-t8-ideogram46-vs-nb3",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-10",
+   "title": "Ideogram 4.6 開源版在 ComfyUI 本機跑：與 Nano Banana 3 約百組對比",
+   "short_title": "Ideogram 4.6 對比 NB3",
+   "orig": "世界顶级图像模型Ideogram4.6开源！Vs Nano Bnana 3百组测评，精准编辑无偏移，超强写实感，最强人脸一致性，低显存极速生图",
+   "one": "想知道開源的 Ideogram 4.6 能不能取代線上的 Nano Banana 3 修圖，可以先看這支約百組的並排對比，再決定要不要下載。",
+   "points": [
+    "作者實測：用約百組案例並排比較 Ideogram 4.6 與 Nano Banana 3，標題結論是精準編輯不偏移、寫實感與人臉一致性強（作者說）。",
+    "說明欄的原項目是 Hugging Face 上的 Ideogram-4.6-dev-Comfy 單檔權重，並註明 ComfyUI 本體要先更新到最新版。",
+    "標題稱「低顯存極速生圖」（作者說）；ComfyUI 官方文件寫 int8 單檔可放進 24 GB 顯卡、bf16 適合 80 GB 顯卡。"
+   ],
+   "url": "https://www.youtube.com/watch?v=5cj9tAieAPE",
+   "image": {
+    "file": "col-t8-ideogram46.webp",
+    "alt": "T8star-Aix Ideogram 4.6 對比 Nano Banana 3 影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=5cj9tAieAPE"
+   },
+   "links": [
+    [
+     "Ideogram-4.6-dev-Comfy 權重",
+     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+    ],
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/image/ideogram/ideogram-4-6"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-ideogram-4-6-comfy",
+   "title": "ComfyUI 跑 Ideogram 4.6：文字生圖與「只改一處」的圖片編輯",
+   "learn": "用官方範本在本機生成文字清楚的海報，並用一句話修改既有圖片、其他部分保持不變。",
+   "level": "中階",
+   "vram": "int8 單檔約 24 GB、bf16 約 80 GB（官方說法）",
+   "kind": "本週新教學",
+   "gloss": [
+    [
+     "snapback",
+     "編輯後比對原圖，把沒要求修改的像素還原，避免整張圖跑掉"
+    ],
+    [
+     "提示詞改寫器",
+     "用 Qwen3-VL-8B 把簡短描述擴寫成模型習慣的長說明；要照字面生成時可關掉"
+    ]
+   ],
+   "steps": [
+    "到 Hugging Face 的 ideogram-ai/Ideogram-4.6-dev-Comfy 頁面同意授權條款（倉庫需登入並同意才能下載）。",
+    "把 ComfyUI 更新到最新版，在範本庫搜尋「Ideogram 4.6: Text to Image」或「Ideogram 4.6: Image Edit」。",
+    "依範本提示下載單檔權重與文字編碼器，放到對應的 models 資料夾；24 GB 顯卡選 int8 版。",
+    "文生圖：用 Resolution Selector 設比例與像素（預設 2:3、2 MP），要印的字放在引號內並寫明位置，顏色用 HEX 色碼。",
+    "圖片編輯：載入原圖、寫一句要改的地方後執行；注意改寫器開著時，同一個 seed 也不會出同一張圖。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/image/ideogram/ideogram-4-6"
+    ],
+    [
+     "ComfyUI 單檔權重",
+     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+    ],
+    [
+     "官方模型卡（授權說明）",
+     "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    ]
+   ]
+  },
+  {
+   "id": "tut-wan22-fun-inp",
+   "title": "ComfyUI 跑 Wan2.2 Fun InP：給首幀和尾幀，自動補出中間的轉場影片",
+   "learn": "用兩張圖（例如車子正面與側面）當開頭和結尾，讓模型生成中間的過場動畫。",
+   "level": "中階",
+   "vram": "官方以 24 GB（RTX 4090D）測試，640×640、81 幀約用 83–89%",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "首尾幀（Start-End Frame）",
+     "指定影片第一張和最後一張畫面，由模型補出中間過程"
+    ],
+    [
+     "4 步 LoRA",
+     "加速用的輕量權重，把生成步數降到 4 步，速度快很多但動態會變少"
+    ]
+   ],
+   "steps": [
+    "把 ComfyUI 更新到最新版，在 Workflow → Browse Templates → Video 找「Wan2.2 Fun Inp」載入範本。",
+    "依範本下載 high noise 與 low noise 兩個 14B fp8_scaled 模型放到 models/diffusion_models，另下載文字編碼器、VAE 與（選用）Lightning 4 步 LoRA。",
+    "在兩個 Load Image 節點分別放入首幀與尾幀圖片，輸入描述畫面變化的提示詞。",
+    "範本預設啟用 4 步 LoRA 加速版（官方測試第二次約 79 秒）；想要更多動態可改用不加速版本（約 520 秒），選取後按 Ctrl+B 切換。",
+    "按 Queue 生成，輸出影片在 output 資料夾；模型為 Apache 2.0 授權，可商用。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/video/wan/wan2-2-fun-inp"
+    ],
+    [
+     "Wan2.2-Fun-A14B-InP 模型卡",
+     "https://huggingface.co/alibaba-pai/Wan2.2-Fun-A14B-InP"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "Midjourney V9 實際操作：新網站、即時預覽、Moodboard 與 Thinking 模式",
+  "orig": "Midjourney V9: This Changes Everything",
+  "channel": "Future Tech Pilot",
+  "youtube_id": "md4T4YLb_p0",
+  "url": "https://www.youtube.com/watch?v=md4T4YLb_p0",
+  "date": "2026-12-10",
+  "thumb": {
+   "file": "video-mjv9.webp",
+   "alt": "Future Tech Pilot Midjourney V9 影片縮圖",
+   "credit": "Future Tech Pilot（YouTube 縮圖）"
+  },
+  "one": "13 分鐘跟著點一遍 V9 新網站：即時預覽、個人化＋Moodboard 疊用、Thinking 模式怎麼開。"
+ },
+ "caveats": [
+  "LMArena 官網擋抓取，文字榜改用官方 Hugging Face 資料集（資料更新 11/22），無重大變化沿用前次快照；@xai 帳號今天無法透過 X 連接器讀取。",
+  "Midjourney V9、HappyWan、Ideogram 4.6 的品質說法多為官方或少量初步實測；Midjourney 官網擋抓取，V9 內容依官方文件轉載與 WaytoAGI 整理核對。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-11",
+  "compared_to": "2026-12-10",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-11",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-12-10",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-11",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-11",
+    "status": "unchanged",
+    "compared_to": "2026-12-10",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "rank": 10,
+      "score": 1172
+     }
+    ],
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ]
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-11",
+    "fetched": "2026-12-11",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1176,
+      "ci": 12,
+      "delta": -2
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1173,
+      "ci": 12,
+      "released": "Sep 2026",
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1171,
+      "ci": 11,
+      "released": "Aug 2026",
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1162,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 6,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1150,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1150,
+      "ci": 12,
+      "released": "Nov 2026",
+      "move": 2,
+      "delta": 1
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1150,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1149,
+      "ci": 12,
+      "released": "Nov 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 10,
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "score": 1148,
+      "ci": 11,
+      "released": "Oct 2026",
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-10",
+    "diff": {
+     "summary": [
+      "Agnes Video 3.0 Preview: #1→#1 (0 名), 1178→1176 (-2)",
+      "Utopai X: #2→#2 (0 名), 1172→1173 (+1)",
+      "Wan 3.0: #3→#3 (0 名), 1172→1171 (-1)",
+      "MiniMax H3 (768p): #4→#4 (0 名), 1163→1162 (-1)",
+      "Dreamina Seedance 2.5: #6→#6 (0 名), 1151→1150 (-1)",
+      "MAGI-2: #9→#7 (+2 名), 1149→1150 (+1)",
+      "FLUX 3 Max: #7→#8 (-1 名), 1151→1150 (-1)",
+      "Gemini Omni Flash 1.2: #8→#9 (-1 名), 1150→1149 (-1)",
+      "NEW #10 HeyGen Video 1 (HeyGen) 1148",
+      "OUT MiniMax H3 Max (前次 #10 1147)"
+     ],
+     "dropped": [
+      {
+       "model": "MiniMax H3 Max",
+       "org": "Fal",
+       "rank": 10,
+       "score": 1147
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "rank": 10,
+      "score": 1147
+     }
+    ],
+    "analysis": "前 6 名順序不變：Agnes Video 3.0 Preview 以 1176 分續居第 1，Utopai X（1173）與 Wan 3.0（1171）緊追，三者差距都在 ±12 的誤差範圍內。MAGI-2 從第 9 升到第 7（1149→1150），FLUX 3 Max 與 Gemini Omni Flash 1.2 各退 1 名。HeyGen Video 1 以 1148 分重回第 10，MiniMax H3 Max（1147）跌出前 10。整體分數只差 1–2 分，屬於排名微調，前段格局沒有改變。",
+    "analysis_short": "前 6 名不變；MAGI-2 升到第 7，HeyGen Video 1 重回第 10、MiniMax H3 Max 跌出前 10，分數差距只有 1–2 分。"
+   }
+  ]
+ }
+}

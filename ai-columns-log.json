@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-11-10",
-  "key": "col-t8-drama3-v24",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=wb9Vxnzkz50",
-  "topic": "Drama-3 新舊權重對比＋語音導演台 0.3.3"
- },
- {
-  "date": "2026-11-10",
-  "key": "col-lingdu-hyperflow-h3-flash",
-  "creator_key": "lingdujieshuo",
-  "url": "https://www.youtube.com/watch?v=n6MeunOm980",
-  "topic": "HyperFlow H3 Flash 本機部署與漫劇"
- },
- {
   "date": "2026-11-11",
   "key": "col-aisd-fable52-7cases",
   "creator_key": "aisuperdomain",
@@ -243,5 +229,12 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=l7503FXM45Q",
   "topic": "nanobanana3-multiround-edit-layer-separation"
+ },
+ {
+  "date": "2026-12-11",
+  "key": "col-t8-ideogram46-vs-nb3",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=5cj9tAieAPE",
+  "topic": "ideogram46-dev-vs-nanobanana3-comfyui"
  }
 ]
