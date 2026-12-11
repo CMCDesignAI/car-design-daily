@@ -310,5 +310,17 @@
   "key": "hmi-tesla-tidal-redesign",
   "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more",
   "image": "hmi-tesla-tidal-redesign.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "key": "hmi-android-auto-gemini-waveform",
+  "url": "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test/",
+  "image": "hmi-android-auto-gemini-waveform.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "key": "hmi-tesla-legacy-sx-blind-spot",
+  "url": "https://www.notateslaapp.com/news/5168/legacy-model-s-and-x-to-finally-get-blind-spot-camera-in-teslas-holiday-update",
+  "image": "hmi-tesla-legacy-sx-blind-spot.jpg"
  }
 ]

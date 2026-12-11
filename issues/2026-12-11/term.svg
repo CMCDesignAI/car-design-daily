@@ -1,0 +1,24 @@
+<svg class="diagram" viewBox="0 0 520 300" width="100%" role="img" aria-label="鷗翼門示意：正面看車身，車門鉸鏈在車頂中線，左右車門向上掀起像展翅的海鷗" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M150 230 L150 196 Q152 176 176 170 L344 170 Q368 176 370 196 L370 230"/>
+    <path d="M196 170 L214 132 L306 132 L324 170"/>
+    <path d="M150 230 L370 230"/>
+    <rect x="160" y="230" width="34" height="22" rx="4"/><rect x="326" y="230" width="34" height="22" rx="4"/>
+    <path d="M170 194 L200 194 M320 194 L350 194"/>
+  </g>
+  <g fill="none" stroke="#f08a5d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M260 130 L176 84 Q150 74 132 92 L118 116"/>
+    <path d="M260 130 L344 84 Q370 74 388 92 L402 116"/>
+  </g>
+  <circle cx="260" cy="130" r="5" fill="#f08a5d"/>
+  <g stroke="#f08a5d" stroke-width="1.4" stroke-dasharray="4 4" fill="none">
+    <path d="M214 132 Q170 120 150 100"/><path d="M306 132 Q350 120 370 100"/>
+    <line x1="260" y1="124" x2="260" y2="52"/>
+  </g>
+  <g font-size="14" fill="currentColor" font-family="sans-serif">
+    <text x="268" y="50">鉸鏈在車頂中線</text>
+    <text x="40" y="70">車門向上掀起</text>
+    <text x="392" y="70">像海鷗展翅</text>
+    <text x="196" y="280">低矮車身也有大開口</text>
+  </g>
+</svg>

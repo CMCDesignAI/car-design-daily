@@ -1,0 +1,833 @@
+{
+ "date": "2026-12-11",
+ "weekday": "星期五",
+ "issue_no": 65,
+ "lede": "Maserati Day 一次端出 Tridente 鷗翼門概念車、2028 新 Levante 與跨界化的下一代 Quattroporte，用刻槽取代水箱罩開啟新設計語言；Genesis G90 小改款拿掉水箱罩，Audi C-Sport 首度上路。設計專欄專訪第六代 Ford Bronco 首席設計師 Paul Wraith，看他如何從掃描老車與泡棉模型重塑經典。",
+ "design_news": [
+  {
+   "id": "maserati-tridente",
+   "tag": "概念車 · 全球首發 · 義大利",
+   "date": "2026-12-10",
+   "brand": "Maserati",
+   "title": "Maserati Tridente 概念車：鷗翼門四座 GT，用刻槽取代水箱罩，開啟新設計語言",
+   "orig": "Maserati Is Bringing Back The V8, And This Concept Previews What's Next",
+   "summary": "Maserati 在摩德納的 Maserati Day 發表 Tridente 概念車，作為新設計方向「Emotional Modernity」的宣言，未來車款都會沿用這套語言。車長略超過 192 吋（約 4.88 m），保留長車頭、座艙後置的 GT 比例，配 24 吋三叉戟造型輪圈與鷗翼門四座布局，同場也宣布 V8 回歸。",
+   "analysis": [
+    [
+     "刻出來的水箱罩",
+     "傳統水箱罩改由車身上一道道凹槽與稜線構成；真正的進氣口移到下方、藏在主動式風門後，不同動力車型就能維持同一張臉。"
+    ],
+    [
+     "會消失的尾燈",
+     "迴力鏢形尾燈取材 3200 GT，但光源不外露，而是打在切削金屬面上反射；熄燈時幾乎融進車身。"
+    ],
+    [
+     "實心金屬細節",
+     "後擴散器、側裙與三叉戟徽都是實心金屬；側裙上的 Tridente 字樣依創辦人 Alfieri Maserati 的筆跡直接銑削出來。"
+    ],
+    [
+     "Blu Nettuno 手工漆",
+     "專屬三層手工塗裝把品牌歷史中的各種藍融在一起，隨光線在金屬、天空與海的色調間變化。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/10）",
+     "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/"
+    ],
+    [
+     "Maserati 官方",
+     "https://www.maserati.com/global/en/brand/stories-of-audacity/maserati-tridente-concept-car"
+    ]
+   ],
+   "image": {
+    "file": "news-maserati-tridente.webp",
+    "alt": "Blu Nettuno 藍色 Maserati Tridente 概念車前側方",
+    "credit": "Maserati (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/"
+   },
+   "more_images": [
+    {
+     "file": "maserati-tridente-2.jpg",
+     "alt": "Tridente 鷗翼門開啟的後側方",
+     "credit": "Maserati (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/"
+    },
+    {
+     "file": "maserati-tridente-3.jpg",
+     "alt": "Tridente 三叉戟造型多輻輪圈與側面鈑件",
+     "credit": "Maserati (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/"
+    },
+    {
+     "file": "maserati-tridente-4.jpg",
+     "alt": "Tridente 側面三道導風口的金屬飾件",
+     "credit": "Maserati (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design/"
+    }
+   ]
+  },
+  {
+   "id": "maserati-levante-2028",
+   "tag": "新車預告 · 義大利",
+   "date": "2026-12-10",
+   "brand": "Maserati",
+   "title": "新一代 Maserati Levante 首曝：第一台採用 Tridente 新設計語言的量產車",
+   "orig": "The Maserati Levante Is Back, And It Looks Great",
+   "summary": "停產兩年多的 Levante 確定在 2028 年回歸，是第一台套用 Tridente 概念車新設計語言的量產車。新車在 Cassino 工廠生產，平台由 Giorgio Evo 演進為 Alfieri，搭電氣化的 Nettuno V6，另有純電版本。",
+   "analysis": [
+    [
+     "極細燈組",
+     "前後燈都非常細，而且不用貫穿燈條，把中間的位置留給三叉戟徽。"
+    ],
+    [
+     "軟硬交錯的側面",
+     "側面在流暢曲線與較銳利的面之間交替，後段配明顯的輪拱，比舊款更顯壯碩。"
+    ],
+    [
+     "金屬透光飾條",
+     "evo 指出，頭燈點亮時光線會穿過車頭的金屬飾條，與概念車尾燈的做法相同。"
+    ],
+    [
+     "會轉向的中控屏",
+     "據 evo 報導，觸控螢幕可轉向駕駛或副駕，不用時收進儀表板，並換成與周圍皮革相同的顏色。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/10）",
+     "https://www.motor1.com/news/818369/new-maserati-levante-2028-first-photos/"
+    ],
+    [
+     "evo（12/10）",
+     "https://www.evo.co.uk/maserati/209347/maserati-reveals-v8-super-gt-concept-and-new-levante-suv"
+    ]
+   ],
+   "image": {
+    "file": "news-maserati-levante.webp",
+    "alt": "深藍色新一代 Maserati Levante 前側方",
+    "credit": "Maserati (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818369/new-maserati-levante-2028-first-photos/"
+   },
+   "more_images": [
+    {
+     "file": "maserati-levante-2.jpg",
+     "alt": "新 Levante 側面輪廓與輪拱",
+     "credit": "Maserati (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818369/new-maserati-levante-2028-first-photos/"
+    },
+    {
+     "file": "maserati-levante-3.jpg",
+     "alt": "新 Levante 後側方與細長尾燈",
+     "credit": "Maserati (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818369/new-maserati-levante-2028-first-photos/"
+    },
+    {
+     "file": "maserati-levante-4.jpg",
+     "alt": "新 Levante 正後方俯視",
+     "credit": "Maserati (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818369/new-maserati-levante-2028-first-photos/"
+    }
+   ]
+  },
+  {
+   "id": "genesis-g90-facelift",
+   "tag": "小改款 · 韓國",
+   "date": "2026-12-10",
+   "brand": "Genesis",
+   "title": "Genesis G90 小改款：拿掉水箱罩，橫貫 MLA 頭燈與可收納中控屏",
+   "orig": "GENESIS UNVEILS DESIGN OF THE NEW G90",
+   "summary": "旗艦轎車 G90 在 2022 年 1 月首發近五年後小改款，外觀走未來感、內裝走溫潤古典。車長增加 70 mm，長軸版軸距再比標準版長 190 mm，並有專屬前後保桿與陽極氧化鋁飾件。",
+   "analysis": [
+    [
+     "取消水箱罩",
+     "前臉改用橫貫車頭的 Wing-Face 微透鏡陣列（MLA）頭燈，上方換成經空力優化的 V 形開口，下格柵做得更立體。"
+    ],
+    [
+     "一整片的車尾",
+     "雙線（Two Lines）尾燈強化辨識度，行李廂蓋到保桿下緣是一個不中斷的連續面。"
+    ],
+    [
+     "側面比例",
+     "貫穿前後的鍍鉻側裙飾條配新 22 吋輪圈，加長的車身讓比例更修長。"
+    ],
+    [
+     "按需出現的螢幕",
+     "資訊娛樂螢幕可展開或收起，配「3-Circle」三圓儀表、間接氛圍燈，以及真玻璃與鋁製的實體按鍵。"
+    ]
+   ],
+   "sources": [
+    [
+     "Genesis 新聞室（12/10）",
+     "https://newsroom.genesis.com/genesis-unveils-design-of-the-new-g90/"
+    ]
+   ],
+   "image": {
+    "file": "news-genesis-g90.webp",
+    "alt": "墨綠色新 Genesis G90 停在白色岩壁前",
+    "credit": "Genesis (via Genesis Newsroom)",
+    "credit_url": "https://newsroom.genesis.com/genesis-unveils-design-of-the-new-g90/"
+   },
+   "more_images": [
+    {
+     "file": "genesis-g90-2.jpg",
+     "alt": "新 G90 前側方與橫貫式頭燈",
+     "credit": "Genesis (via Genesis Newsroom)",
+     "credit_url": "https://newsroom.genesis.com/genesis-unveils-design-of-the-new-g90/"
+    },
+    {
+     "file": "genesis-g90-3.jpg",
+     "alt": "新 G90 前座：水平儀表板與可收納中控屏",
+     "credit": "Genesis (via Genesis Newsroom)",
+     "credit_url": "https://newsroom.genesis.com/genesis-unveils-design-of-the-new-g90/"
+    },
+    {
+     "file": "genesis-g90-4.jpg",
+     "alt": "新 G90 長軸版米色後座",
+     "credit": "Genesis (via Genesis Newsroom)",
+     "credit_url": "https://newsroom.genesis.com/genesis-unveils-design-of-the-new-g90/"
+    },
+    {
+     "file": "genesis-g90-5.jpg",
+     "alt": "酒紅色新 G90 長軸版側面",
+     "credit": "Genesis (via Genesis Newsroom)",
+     "credit_url": "https://newsroom.genesis.com/genesis-unveils-design-of-the-new-g90/"
+    }
+   ]
+  },
+  {
+   "id": "maserati-quattroporte-2030",
+   "tag": "新車預告 · 義大利",
+   "date": "2026-12-10",
+   "brand": "Maserati",
+   "title": "下一代 Maserati Quattroporte 預告：改走跨界車身，車尾更斜",
+   "orig": "Maserati Teases The New Quattroporte, And Yes, It's A Crossover",
+   "summary": "Maserati 預告 Quattroporte 的繼任車將在 2030 年推出，接在 2028 年的新 Levante 之後，車身改為跨界造型。設計仍在早期階段，但會沿用 Levante 的設計語言與基礎架構。",
+   "analysis": [
+    [
+     "跨界輪廓",
+     "預告剪影與 Levante 並排時，可見車尾更斜，接近跨界或 SUV Coupe 的比例。"
+    ],
+    [
+     "同一套語言",
+     "與新 Levante 共用造型語言與基礎架構，只有車身不同；設計負責人 Sante Ficili 表示車身設計還在初期。"
+    ],
+    [
+     "兩套平台",
+     "另一套平台供純電與增程版，與江淮、華為合作，先供中國市場並掛 Maextro（尊界）品牌。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/10）",
+     "https://www.motor1.com/news/818395/2030-maserati-quattroporte-teasers/"
+    ]
+   ],
+   "image": {
+    "file": "news-maserati-quattroporte.webp",
+    "alt": "下一代 Quattroporte 預告剪影：低矮跨界車身側面",
+    "credit": "Maserati (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818395/2030-maserati-quattroporte-teasers/"
+   },
+   "more_images": [
+    {
+     "file": "maserati-quattroporte-2.jpg",
+     "alt": "下一代 Quattroporte 預告草圖：斜背跨界車身側面",
+     "credit": "Maserati (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818395/2030-maserati-quattroporte-teasers/"
+    }
+   ]
+  },
+  {
+   "id": "audi-c-sport-spy",
+   "tag": "偽裝車 · 德國",
+   "date": "2026-12-10",
+   "brand": "Audi",
+   "title": "Audi「C-Sport」電動跑車首度上路：Concept C 的量產版，TT 的接班人",
+   "orig": "Electric TT spotted: 2028 Audi 'C-Sport' coupe appears in final form",
+   "summary": "Audi 的「C-Sport」雙座電動跑車首次在德國公路測試被拍到，預計明年底發表、2028 年在英國開賣。它的定位介於已停產的 TT 與 R8 之間，是新 Porsche 718 純電版的姊妹車。",
+   "analysis": [
+    [
+     "Concept C 量產版",
+     "前身是去年慕尼黑車展的 Concept C，Autocar 指出量產車外觀會和這台帶 1990 年代風味的概念車幾乎一樣。"
+    ],
+    [
+     "Radical Simplicity",
+     "它將開啟 Audi「極簡」新設計路線，並大幅影響之後的 Audi 車款。"
+    ],
+    [
+     "比例",
+     "偽裝下仍看得出短懸伸、長車頭與低矮車頂的雙座跑車比例。"
+    ]
+   ],
+   "sources": [
+    [
+     "Autocar（12/10）",
+     "https://www.autocar.co.uk/car-news/electric-cars/electric-tt-spotted-2028-audi-c-sport-coupe-appears-final-form"
+    ]
+   ],
+   "image": {
+    "file": "news-audi-c-sport.webp",
+    "alt": "黑白迷彩偽裝的 Audi C-Sport 測試車前側方",
+    "credit": "Autocar 偵察照",
+    "credit_url": "https://www.autocar.co.uk/car-news/electric-cars/electric-tt-spotted-2028-audi-c-sport-coupe-appears-final-form"
+   },
+   "more_images": [
+    {
+     "file": "audi-c-sport-2.jpg",
+     "alt": "偽裝的 Audi C-Sport 側面",
+     "credit": "Autocar 偵察照",
+     "credit_url": "https://www.autocar.co.uk/car-news/electric-cars/electric-tt-spotted-2028-audi-c-sport-coupe-appears-final-form"
+    }
+   ]
+  },
+  {
+   "id": "bentley-picante-gtc",
+   "tag": "一台訂製 · 英國",
+   "date": "2026-12-10",
+   "brand": "Bentley",
+   "title": "Bentley × Picante 一台限定 Continental GT Speed 敞篷：車就是服裝系列的設計簡報",
+   "orig": "Bentley And Picante Unveil One-Off Continental GT Speed",
+   "summary": "Bentley 與英國時裝品牌 Picante 第二度合作，打造一台 Continental GT Speed Convertible 一台限定車，同時當作 18 件「Legacy in Motion」膠囊系列的設計起點，12 月 11 日於倫敦 Mayfair 公開。",
+   "analysis": [
+    [
+     "Midnight Emerald",
+     "Blackline 與碳纖維套件配 Midnight Emerald 車色、黑色 22 吋 Speed 輪圈、黑卡鉗與黑色軟頂。"
+    ],
+    [
+     "座艙配色",
+     "Beluga 黑主皮配 Cumbrian Green 綠色點綴，延伸到 Dinamica 麂皮、對比縫線、椅邊滾條與安全帶。"
+    ],
+    [
+     "雷射蝕刻",
+     "合作 Logo 雷射蝕刻在開孔深色胡桃木瘤飾板上，頭枕與專屬皮革鑰匙盒也有；時鐘環與旋轉顯示塗 Electric Blue II。"
+    ],
+    [
+     "車衣呼應",
+     "編號 1/20 的皮革賽車夾克會隨穿著由黑褪出綠色，呼應這台車的 Midnight Emerald 車色。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/10）",
+     "https://www.motor1.com/news/818315/bentley-continental-gt-picante-convertible/"
+    ]
+   ],
+   "image": {
+    "file": "news-bentley-picante-gtc.webp",
+    "alt": "Midnight Emerald 色 Continental GT Speed 敞篷側面",
+    "credit": "Bentley (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/818315/bentley-continental-gt-picante-convertible/"
+   },
+   "more_images": [
+    {
+     "file": "bentley-picante-gtc-2.jpg",
+     "alt": "Picante 版 GT Speed 敞篷後側方",
+     "credit": "Bentley (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818315/bentley-continental-gt-picante-convertible/"
+    },
+    {
+     "file": "bentley-picante-gtc-3.jpg",
+     "alt": "黑色座艙與胡桃木飾板",
+     "credit": "Bentley (via Motor1)",
+     "credit_url": "https://www.motor1.com/news/818315/bentley-continental-gt-picante-convertible/"
+    }
+   ]
+  },
+  {
+   "id": "subaru-brz-ts-zc15",
+   "tag": "限量版 · 日本／美國",
+   "date": "2026-12-10",
+   "brand": "Subaru",
+   "title": "Subaru BRZ tS ZC15：15 週年限量 300 台，陶瓷白配波爾多紅內裝",
+   "orig": "Subaru Launches Limited Anniversary BRZ With Tons Of Upgrades To Everything But Power",
+   "summary": "為 2027 年的 15 週年推出的 BRZ tS ZC15 限量 300 台，起價 40,995 美元；ZC 取自原始底盤代號。動力不變，改的是操控與外觀細節。",
+   "analysis": [
+    [
+     "單一配色",
+     "只有 Ceramic White 一種車色，內裝為黑色配 Bordeaux 紅嵌飾，呼應 2020 年的 BRZ tS。"
+    ],
+    [
+     "拉力細節",
+     "黑色尾翼、18 吋輪圈與古銅色貼紙，點到 Subaru 的拉力血統。"
+    ],
+    [
+     "金色卡鉗",
+     "Brembo 金色卡鉗前四活塞、後雙活塞，加 STI 拱頂拉桿、STI 調校 Hitachi 避震與 Michelin Pilot Sport 4。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/10）",
+     "https://www.carscoops.com/2339569/subaru-brz-ts-zc15-limited-anniversary/"
+    ]
+   ],
+   "image": {
+    "file": "news-subaru-brz-ts-zc15.webp",
+    "alt": "陶瓷白 Subaru BRZ tS ZC15 前側方與金色卡鉗",
+    "credit": "Subaru (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2339569/subaru-brz-ts-zc15-limited-anniversary/"
+   },
+   "more_images": [
+    {
+     "file": "subaru-brz-ts-zc15-2.jpg",
+     "alt": "BRZ tS ZC15 黑色座椅與波爾多紅嵌飾",
+     "credit": "Subaru (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2339569/subaru-brz-ts-zc15-limited-anniversary/"
+    }
+   ]
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "adp-1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design",
+   "source": "Automotive Design Planet",
+   "credit": "Ford (via Automotive Design Planet)",
+   "kind": "interview",
+   "column": "Design Story",
+   "date": "2024-10-25",
+   "url": "https://automotivedesignplanet.com/stories/1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design",
+   "orig": "Exclusive Interview: Paul Wraith on the 2021 6th Gen Ford Bronco Design",
+   "design_tag": "設計師專訪",
+   "title": "第六代 Ford Bronco 首席設計師專訪：從掃描老車到白色泡棉模型，用使用者角度重塑經典",
+   "points": [
+    "開發初期 3D 掃描一台 1971 年 Bronco，先用它校正整車架構，設計師動筆前骨架就對了。",
+    "以五種使用者側寫出發，到沙漠實地角色扮演、在紙片上畫解法，可收納的無框車門就是這樣來的。",
+    "第一個模型不是 clay，而是可傾斜的全尺寸白色泡棉體驗模型，用來定拉手與置物位置。",
+    "把 B 柱移到後方，拆掉車頂時第二排頭上完全開闊；內裝則以老 Bronco 儀表板的單純為範本。"
+   ],
+   "image": {
+    "file": "col-bronco.jpg",
+    "alt": "1971 年 Ford Bronco 在掃描設備前，背景是 Bronco 野馬標誌",
+    "credit": "Ford (via Automotive Design Planet)",
+    "credit_url": "https://automotivedesignplanet.com/stories/1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design"
+   },
+   "more_images": [
+    {
+     "file": "col-bronco-2.jpg",
+     "alt": "Anthony Meyer 最初的躍馬標誌造型",
+     "credit": "Ford (via Automotive Design Planet)",
+     "credit_url": "https://automotivedesignplanet.com/stories/1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design"
+    },
+    {
+     "file": "col-bronco-3.jpg",
+     "alt": "第六代 Bronco 黑色座艙與儀表板",
+     "credit": "Ford (via Automotive Design Planet)",
+     "credit_url": "https://automotivedesignplanet.com/stories/1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design"
+    }
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景：讓經典在 25 年後回歸",
+      "p": [
+       "第六代 Ford Bronco 從概念到量產推進得很快。首席設計師 Paul Wraith（保羅．雷斯，現任 Ford 電動車計畫首席設計師）說，最大的挑戰是大家對 Bronco 的感情：太多人的人生故事和這台車連在一起，Ford 一宣布復活，壓力就來了。",
+       "為了統一團隊對新 Bronco 的想像，他們拍了一支短片，講一台 Bronco 和一個家庭的簡單故事；放映時有人落淚，大家也因此確定時機對了，沒有人願意讓它失望。"
+      ]
+     },
+     {
+      "h": "從掃描老車開始的架構",
+      "p": [
+       "開發最早期，團隊 3D 掃描了 Moray Callum（莫瑞．卡倫，前 Ford 設計副總裁）的 1971 年 Bronco，再和 CAD 裡的其他構件一起用來決定整車架構，讓設計師動筆之前骨架就是對的。",
+       "在滿是彩色零件、分區與間隙的 CAD 畫面中，浮著一張沒有電腦年代設計出來的老面孔。掃描資料只是參考，會依需求彎折、調整，並納入既有與新開發的零件；細到連 Moray 那台 Bronco 其實左右不對稱都被發現了。"
+      ]
+     },
+     {
+      "h": "造型手法：從第一代萃取 DNA",
+      "p": [
+       "草圖階段針對不同使用者探索了多條方向，有懷舊也有未來感。團隊把 Bronco 的造型故事濃縮回第一代的 DNA，找出讓它和其他車不同的幾條關鍵線條。",
+       "但 Bronco 離開市場約 30 年，年輕世代未必認得這些語彙，所以未來感方向要拿捏到剛好。Wraith 認為新車最像老車的是精神，不是線條；團隊甚至和 Ford 高層一起做了文字與圖像拼貼，至今仍是設計的依據。",
+       "直立的擋風玻璃不是為了復古，而是讓低速越野時能看清兩側；外掛備胎、鋼製保桿與短懸伸則是為了接近角、離去角與離地間隙。連 Goodyear 輪胎都做了 Bronco 專用版，把側壁上的「Wrangler」字樣拿掉。"
+      ]
+     },
+     {
+      "h": "人因與製程：泡棉模型和五種使用者",
+      "p": [
+       "新 Bronco 以五種使用者側寫來設計。團隊角色扮演各種情境、把車開到真實環境，在工作室或沙漠裡用上百張紙片畫解法，Wraith 說新車的本質是這樣長出來的，而不是靠漂亮的效果圖。",
+       "可拆、可收在車上的無框車門，來自一位加州年輕女性：白天載小孩，晚上想拆門跟朋友出去，但沒有車庫放門。團隊乾脆讓車門收在車上，拆裝也要比任何現有車款簡單。",
+       "第一個模型不是 clay，而是全尺寸白色泡棉「體驗模型」（experience buck）。他們把它傾斜成各種角度，模擬極端越野姿態，藉此決定拉手與置物空間的位置；這在習慣把模型擺正、對齊格線的設計工作室裡很少見。"
+      ]
+     },
+     {
+      "h": "內裝與重點收穫",
+      "p": [
+       "為了回應車主對敞篷駕駛的重視，四門版把 B 柱從座艙中段移到後方，拆掉車頂後第二排頭上完全開闊，Wraith 說那是「全車最好的位子」。排水孔橡膠地板、矽膠 Hero 開關與模組化拉手，都是從使用情境推出來的。",
+       "工作室裡放著一塊用到磨損的原版 Bronco 儀表板當參考，它的單純是內裝最大的靈感。車頭用 Bronco 專屬字體取代藍色橢圓標，致敬老車的紅色 Ford 字樣；躍馬標誌由 Anthony Meyer（安東尼．梅爾）提出初稿，再由命名團隊定稿。",
+       "重點收穫：先用真車資料把架構校正好，再讓使用者情境決定細節，懷舊感就不必靠堆砌復古線條。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-bronco.jpg",
+      "alt": "掃描中的 1971 年 Bronco",
+      "credit": "Ford (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design",
+      "section": 1
+     },
+     {
+      "file": "col-bronco-3.jpg",
+      "alt": "第六代 Bronco 座艙：簡潔儀表板與紅色飾邊",
+      "credit": "Ford (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design",
+      "section": 4
+     },
+     {
+      "file": "col-bronco-2.jpg",
+      "alt": "Anthony Meyer 的躍馬標誌初稿",
+      "credit": "Ford (via Automotive Design Planet)",
+      "credit_url": "https://automotivedesignplanet.com/stories/1728822443-exclusive-interview-paul-wraith-on-the-2021-6th-gen-ford-bronco-design",
+      "section": 4
+     }
+    ]
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-maserati-tridente-cockpit",
+   "kind": "car",
+   "car": "Maserati Tridente Concept",
+   "tag": "內裝賞析 · 義大利",
+   "title": "Tridente 座艙：赤褐皮革與 Alcantara，金屬中央通道漸層降溫",
+   "points": [
+    "冷調的 Blu Nettuno 車身，進到車內換成赤褐色皮革與 Alcantara 的暖色調。",
+    "金屬嵌飾與門板包覆面齊平；中央金屬通道的顏色越靠近儀表板越冷，做出漸層。",
+    "連鷗翼門內側也包覆暖紅棕色，開門時整個座艙一次露出來。",
+    "方向盤與儀表整合成一個雕塑件，取材 1971 年 Giugiaro 的 Boomerang，配滾花金屬旋鈕。"
+   ],
+   "image": {
+    "file": "cmf-car-maserati-tridente.jpg",
+    "alt": "Tridente 赤褐色座艙與一體式方向盤儀表",
+    "credit": "Maserati (via designboom)",
+    "credit_url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-maserati-tridente-2.jpg",
+     "alt": "鷗翼門開啟，門內側與座椅的赤褐包覆",
+     "credit": "Maserati (via designboom)",
+     "credit_url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+    }
+   ],
+   "sources": [
+    [
+     "designboom（12/10）",
+     "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-material-antolin-sculptlight",
+   "kind": "material",
+   "car": "Antolin SculptLight",
+   "tag": "透光飾件 · 西班牙",
+   "title": "Antolin SculptLight：把燈光做進立體內飾面",
+   "points": [
+    "Antolin 以「用光雕塑表面」為概念，把燈光、表面與電子整合成一套內飾設計方法。",
+    "OptiMapping 把圖形投射在內飾表面上，搭高功率 LED 白天也看得到；OptiGuide 做間接、輪廓與背光照明。",
+    "LumiBend 在 2.5D／3D 曲面上做逐像素動態燈光，可用硬板或軟板電路。",
+    "LumiForm 以印刷電子讓光沿著真正的 3D 曲面走，可做無接縫、可客製的內飾。"
+   ],
+   "image": {
+    "file": "cmf-material-antolin-sculptlight.jpg",
+    "alt": "門板飾件上投射出的暖色光紋",
+    "credit": "Antolin",
+    "credit_url": "https://www.antolin.com/en/antolin-introduces-sculptlight-shaping-vehicle-interiors-through-light"
+   },
+   "more_images": [
+    {
+     "file": "cmf-material-antolin-sculptlight-2.jpg",
+     "alt": "LumiForm 立體菱格飾面上的動態光點",
+     "credit": "Antolin",
+     "credit_url": "https://www.antolin.com/en/antolin-introduces-sculptlight-shaping-vehicle-interiors-through-light"
+    }
+   ],
+   "sources": [
+    [
+     "Antolin 新聞室（12/10）",
+     "https://www.antolin.com/en/antolin-introduces-sculptlight-shaping-vehicle-interiors-through-light"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-material-toray-ultrasuede-26-27",
+   "kind": "material",
+   "deep": true,
+   "car": "Toray Ultrasuede 26-27 Automotive Collection",
+   "tag": "麂皮色彩 · 日本",
+   "title": "Ultrasuede 26-27 車用系列：從伊達冠石取色的兩種紅「環」與「暁」",
+   "points": [
+    "東麗超細纖維麂皮 Ultrasuede 的 26-27 車用系列，以「Embrace of Time」為題發表兩款年度色，訴求是車內座艙空間。",
+    "靈感來自宮城縣丸森町大藏山的伊達冠石：富含鐵質，風化面呈褐色與鏽色、內部是黑檀色。",
+    "「環」是中明度、高彩度的深紅，替車內帶來高揚感，同時貼近身體、有安心感。",
+    "「暁」是低明度、低彩度的深紅，給座艙安靜的厚重感與格調，像夜明前的沉穩。",
+    "10 月東麗與 AXIS 帶 CMF 與移動設計師上山，觀察石、土、草木的色彩、質感與光線變化再發想。"
+   ],
+   "image": {
+    "file": "cmf-material-toray-ultrasuede.jpg",
+    "alt": "展場中層層垂掛的紅色 Ultrasuede 麂皮",
+    "credit": "Toray (ph. Akira Arai, via AXIS)",
+    "credit_url": "https://www.axismag.jp/posts/2026/12/732357.html"
+   },
+   "more_images": [
+    {
+     "file": "cmf-material-toray-ultrasuede-2.jpg",
+     "alt": "Ultrasuede 26-27 展間：紅色麂皮牆面與石材展示",
+     "credit": "Toray (ph. Akira Arai, via AXIS)",
+     "credit_url": "https://www.axismag.jp/posts/2026/12/732357.html"
+    }
+   ],
+   "sources": [
+    [
+     "AXIS Web（12/1）",
+     "https://www.axismag.jp/posts/2026/12/732357.html"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-android-auto-gemini-waveform",
+   "kind": "case",
+   "brand": "Google",
+   "tag": "介面與 HMI",
+   "title": "Android Auto 測試 Gemini 語音波形",
+   "date": "2026-12-10",
+   "points": [
+    "使用者對 Gemini 說話時，側欄會出現新的聲波波形，表示助理正在聽。",
+    "Gemini 自己說話時仍是原本的光暈，誰在說話一眼就分得出來。",
+    "波形取代原本即時顯示的語音轉文字，不會讓駕駛去讀可能辨識錯的字。",
+    "9to5Google 認為這是可快速瞄過的回饋，能減少行車分心；目前看來仍在小範圍測試。"
+   ],
+   "image": {
+    "file": "hmi-android-auto-gemini-waveform.jpg",
+    "alt": "Android Auto 寬螢幕：左側欄 Gemini 聲波波形，中間導航、右側音樂卡",
+    "credit": "9to5Google 示意圖",
+    "credit_url": "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test/"
+   },
+   "sources": [
+    [
+     "9to5Google（12/10）",
+     "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test/"
+    ]
+   ]
+  },
+  {
+   "id": "hmi-tesla-legacy-sx-blind-spot",
+   "kind": "case",
+   "brand": "Tesla",
+   "tag": "介面與 HMI",
+   "title": "Tesla 盲點鏡頭下放舊款 Model S／X",
+   "date": "2026-12-10",
+   "points": [
+    "Tesla 在 2026 假期更新的貼文中列出「Legacy Model S & X Blind Spot Cams」。",
+    "打方向燈時，畫面會即時顯示側邊鏡頭的影像，讓駕駛直接看到盲點。",
+    "新款車上這個視窗可拖到螢幕任何位置並記住；偵測到盲點有車時，畫面邊緣會加紅色陰影。",
+    "改款 Model S／X 還能把盲點影像放在駕駛前方的儀表螢幕上；舊款直立中控車型過去都沒有。"
+   ],
+   "image": {
+    "file": "hmi-tesla-legacy-sx-blind-spot.jpg",
+    "alt": "改款 Model S 儀表螢幕左側顯示盲點鏡頭影像，邊緣帶紅色警示陰影",
+    "credit": "Not a Tesla App 示意圖",
+    "credit_url": "https://www.notateslaapp.com/news/5168/legacy-model-s-and-x-to-finally-get-blind-spot-camera-in-teslas-holiday-update"
+   },
+   "sources": [
+    [
+     "Not a Tesla App（12/10）",
+     "https://www.notateslaapp.com/news/5168/legacy-model-s-and-x-to-finally-get-blind-spot-camera-in-teslas-holiday-update"
+    ]
+   ],
+   "note": "圖為改款 Model S／X 既有的盲點鏡頭畫面，舊款實際介面要等更新推送後才知道。"
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "法規 · 美國",
+   "date": "2026-12-10",
+   "title": "美眾議院通過《聯網車輛安全法》，擬禁中國關聯車輛到 2042 年",
+   "summary": "法案以口頭表決通過，禁止進口、製造或銷售主要在中國、俄羅斯、伊朗、北韓設計或製造的車輛，2027 年 1 月 1 日起生效；聯網軟體限制適用 2027 年式以後車款，硬體限制自 2030 年 1 月 1 日分階段實施。法案擴大了商務部既有的聯網車規則，接下來要送參議院，已有議員提出異議。",
+   "sources": [
+    [
+     "Motor1（12/10）",
+     "https://www.motor1.com/news/818295/house-chinese-car-ban-bill/"
+    ]
+   ]
+  },
+  {
+   "tag": "人事 · 日本",
+   "date": "2026-12-10",
+   "title": "Honda 宣布 49 歲的四竈真人 2027 年 4 月接任社長",
+   "summary": "Honda 宣布四竈真人（Mahito Shikama）將於 2027 年 4 月 1 日出任社長兼全球 CEO，三部敏宏改任會長。Honda 正從上市近 70 年來首次年度營業虧損與電動車相關減損中調整；四竈表示首要任務是大幅加快決策與執行速度，並把更多開發權交還工程團隊，「想聽到大家說『有趣的 Honda 回來了』」。",
+   "sources": [
+    [
+     "Motor1（12/10）",
+     "https://www.motor1.com/news/818312/honda-new-ceo-mahito-shikama/"
+    ]
+   ]
+  },
+  {
+   "tag": "合作 · 中國／全球",
+   "date": "2026-12-10",
+   "title": "Renault 將在阿根廷、南韓代理吉利車款，巴西合資公司擬加入極氪與領克",
+   "summary": "Renault 與吉利 12 月 10 日宣布，Renault 將在阿根廷與南韓銷售吉利品牌車款，保留原廠廠徽，吉利可直接使用 Renault 既有經銷與服務據點。在已合作生產吉利車的巴西，若主管機關核准，Renault Geely do Brasil 將接手極氪並加入領克的銷售。",
+   "sources": [
+    [
+     "CarNewsChina（12/10）",
+     "https://carnewschina.com/2026/12/10/renault-to-sell-geely-cars-in-argentina-and-south-korea-add-zeekr-and-lynk-co-in-brazil/"
+    ]
+   ]
+  },
+  {
+   "tag": "補能 · 中國",
+   "date": "2026-12-10",
+   "title": "蔚來第 1 萬座充換電站在武漢啟用，換電站達 4,346 座",
+   "summary": "蔚來充換電網路累計 4,346 座換電站與 5,654 座充電站（33,053 支充電樁），其中超過 1,090 座換電站在高速公路上，服務蔚來、樂道、螢火蟲三個品牌。累計換電逾 1.33 億次、充電逾 1.05 億次，自建充電樁 86.67% 的電量供給其他品牌車輛；第五代換電站可存 28 組電池，每天最多換 500 次。",
+   "sources": [
+    [
+     "CarNewsChina（12/10）",
+     "https://carnewschina.com/2026/12/10/nio-reaches-10000-charging-and-swapping-locations-in-china/"
+    ]
+   ]
+  },
+  {
+   "tag": "營收 · 台灣",
+   "date": "2026-12-10",
+   "title": "和泰車 11 月營收 310.77 億元創單月新高，年增 36.91%",
+   "summary": "和泰車 11 月合併營收 310.77 億元、月增 19.64%，前 11 月 2,982.45 億元、年增 15.49%，都創歷史新高；原廠來車增加帶動 Lexus ES、NX 與 RAV4、Corolla Cross，轉投資的日本 Hino 經銷商貢獻約 39.8 億元。同月全台新車掛牌 36,004 輛、年減 1.3%，進口車占 55%，多數車廠營收衰退；業界預估 2027 年部分代理車款可能因晶片成本微漲 1%～2%。",
+   "sources": [
+    [
+     "經濟日報（中央社，12/10）",
+     "https://money.udn.com/money/story/5710/9932635"
+    ],
+    [
+     "經濟日報（12/10）",
+     "https://money.udn.com/money/story/5710/9932969"
+    ]
+   ]
+  },
+  {
+   "tag": "供應鏈 · 台灣",
+   "date": "2026-12-10",
+   "title": "中鋼：國瑞在台車款可在地供應的鋼材，七成以上來自中鋼",
+   "summary": "中鋼董事長黃建智在 12 月 10 日法說會表示，國瑞汽車在台生產、中鋼能供應的鋼材品項中，中鋼供料比例約七至八成以上。國瑞產製的 Voxy 回銷日本表現不錯，未來擴大在台生產、甚至在台銷售都有可能，只要材料能在地化就會採用中鋼產品。",
+   "sources": [
+    [
+     "NOWnews（12/10）",
+     "https://www.nownews.com/news/6899779"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Gull-wing door",
+  "zh": "Gull-wing door（鷗翼門）",
+  "body": "鷗翼門是鉸鏈裝在車頂中央、向上掀起的車門，打開時左右兩扇像海鷗展翅而得名。它讓低矮車身也能有大開口，但車頂結構、防滾與翻車後的逃生都要另外設計。經典例子是 1954 年的 Mercedes-Benz 300 SL；本期 Maserati Tridente 概念車則用一扇大鷗翼門同時露出前後兩排座椅，把超跑的動作放進四座 GT。",
+  "source": [
+   [
+    "Wikipedia：Gull-wing door",
+    "https://en.wikipedia.org/wiki/Gull-wing_door"
+   ],
+   [
+    "designboom：Maserati Tridente",
+    "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Russet Leather & Neptune Steel",
+   "zh": "赤褐皮革配海神鋼藍：暖色包覆、冷色金屬的 GT 座艙示意",
+   "intro": "每日內裝配色示例：上儀表板與門板主色借 Maserati Tridente 座艙的赤褐皮革，門板嵌飾換成低彩度的深紅麂皮；儀表板飾條取 Tridente 中央通道的冷調金屬，縫線點一道 Blu Nettuno 藍，讓暖色座艙帶一點車身色。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 皮革包覆",
+     "赤褐（示意）",
+     "#7A3B2A",
+     false,
+     "ip-upper",
+     {
+      "src": "Maserati Tridente",
+      "url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+     }
+    ],
+    [
+     "儀表板飾條 · 拉絲金屬",
+     "海神鋼灰（示意）",
+     "#8A949C",
+     false,
+     "ip-decor",
+     {
+      "src": "Maserati Tridente",
+      "url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+     }
+    ],
+    [
+     "門板嵌飾 · Alcantara",
+     "深酒紅（示意）",
+     "#5A2626",
+     false,
+     "door-insert",
+     {
+      "src": "Maserati Tridente",
+      "url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+     }
+    ],
+    [
+     "門扶手 · Alcantara",
+     "深赤褐（示意）",
+     "#5E2E22",
+     false,
+     "armrest",
+     {
+      "src": "Maserati Tridente",
+      "url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+     }
+    ],
+    [
+     "縫線",
+     "Nettuno 藍（示意）",
+     "#3E6E9E",
+     false,
+     "stitch",
+     {
+      "src": "Maserati Tridente",
+      "url": "https://www.maserati.com/global/en/brand/stories-of-audacity/maserati-tridente-concept-car"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "炭黑（示意）",
+     "#232325",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "designboom：Maserati Tridente 座艙",
+     "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/"
+    ],
+    [
+     "Maserati：Tridente Concept",
+     "https://www.maserati.com/global/en/brand/stories-of-audacity/maserati-tridente-concept-car"
+    ]
+   ],
+   "mood": "warm russet grand-touring crafted cool-metal",
+   "mood_text": "大面積赤褐皮革和深紅麂皮把座艙包得溫暖，冷調金屬飾條與一道海神藍縫線提醒車外的速度，是一種沉穩但有溫度的長途 GT 感。",
+   "vars": {
+    "headliner": "dark",
+    "seat": "#7A3B2A",
+    "seat-bolster": "#5E2E22",
+    "seat-center": "#9A5A42",
+    "console": "#8A949C",
+    "console-arm": "#5E2E22",
+    "steering": "#2A1F1C",
+    "ip-lower": "#232325",
+    "accent-pod": "#8A949C",
+    "accent-pod2": "#3E6E9E"
+   }
+  }
+ }
+}

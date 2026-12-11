@@ -1456,5 +1456,29 @@
   "angle": "長城 H9 力魂版新三色：用「千里江山」寫煙波白、瓦當黑、石青灰",
   "url": "https://auto.ifeng.com/c/8yhPmDANYb4",
   "image": "cmf-paint-gwm-h9-colors.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "car",
+  "car_key": "car:maserati-tridente-russet-cockpit",
+  "angle": "Tridente 座艙：赤褐皮革與 Alcantara，金屬中央通道漸層降溫",
+  "url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/",
+  "image": "cmf-car-maserati-tridente.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "material",
+  "car_key": "material:antolin-sculptlight",
+  "angle": "Antolin SculptLight：把燈光做進立體內飾面",
+  "url": "https://www.antolin.com/en/antolin-introduces-sculptlight-shaping-vehicle-interiors-through-light",
+  "image": "cmf-material-antolin-sculptlight.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "kind": "material",
+  "car_key": "material:toray-ultrasuede-26-27-tamaki-akatsuki",
+  "angle": "Ultrasuede 26-27 車用年度色「環」「暁」（伊達冠石）",
+  "url": "https://www.axismag.jp/posts/2026/12/732357.html",
+  "image": "cmf-material-toray-ultrasuede.jpg"
  }
 ]
