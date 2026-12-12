@@ -1480,5 +1480,29 @@
   "angle": "Ultrasuede 26-27 車用年度色「環」「暁」（伊達冠石）",
   "url": "https://www.axismag.jp/posts/2026/12/732357.html",
   "image": "cmf-material-toray-ultrasuede.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "car",
+  "car_key": "car:fangchengbao-tai9",
+  "angle": "鈦 9 座艙：白棕雙拼與 Nappa 包覆，方向盤可收進儀表台",
+  "url": "https://www.t3.com/auto/forget-gta-6-this-real-life-car-company-is-doing-far-clever-things-with-its-vehicles-including-a-fold-away-steering-wheel",
+  "image": "cmf-car-fangchengbao-tai9.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "material",
+  "car_key": "material:peugeot-pelinova",
+  "angle": "PELINOVA 進入 Peugeot 概念車：皮革纖維與天絲交織桶椅",
+  "url": "https://www.media.stellantis.com/em-en/peugeot/press/peugeot-e-t16-concept-pelinova-emotion-in-a-tangible-form",
+  "image": "cmf-material-peugeot-pelinova.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "kind": "material",
+  "car_key": "material:aito-m9-wood",
+  "angle": "問界 M9 木飾：白栓木與胡桃木，靠對紋拼縫延伸座艙",
+  "url": "https://cj.sina.com.cn/articles/view/3242158197/c13f687500101ufk6",
+  "image": "cmf-material-aito-m9-wood.jpg"
  }
 ]

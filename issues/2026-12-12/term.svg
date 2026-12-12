@@ -1,0 +1,16 @@
+<svg class="diagram" viewBox="0 0 520 300" width="100%" role="img" aria-label="車架式底盤示意：上方是獨立的車身，下方是兩根縱樑加橫樑組成的梯形大樑，引擎、懸吊與車身都鎖在大樑上" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 128 L70 98 Q72 86 90 84 L170 84 L200 50 L360 50 L392 84 L440 86 Q452 90 452 104 L452 128 Z"/>
+    <path d="M214 56 L196 82 M300 52 L300 84 M352 56 L372 82"/>
+    <circle cx="140" cy="128" r="22" stroke-dasharray="4 4"/><circle cx="380" cy="128" r="22" stroke-dasharray="4 4"/>
+    <path d="M60 196 L460 196 M60 236 L460 236"/>
+    <path d="M90 196 L90 236 M170 196 L170 236 M260 196 L260 236 M350 196 L350 236 M430 196 L430 236"/>
+    <circle cx="140" cy="216" r="26"/><circle cx="380" cy="216" r="26"/>
+    <path d="M120 140 L120 190 M240 140 L240 190 M330 140 L330 190 M420 140 L420 190" stroke-dasharray="3 5"/>
+  </g>
+  <g fill="currentColor" font-size="15" font-family="sans-serif">
+    <text x="470" y="72">車身</text>
+    <text x="470" y="218">大樑</text>
+    <text x="150" y="276">縱樑＋橫樑組成梯形骨架，車身用橡膠墊鎖在上面</text>
+  </g>
+</svg>

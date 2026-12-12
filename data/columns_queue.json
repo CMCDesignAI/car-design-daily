@@ -1411,7 +1411,8 @@
       "image": "https://image.cardesignnews.com/2758329.jpg?imageId=2758329&x=0&y=10.98&cropw=100&croph=38.28&panox=0&panoy=10.98&panow=100&panoh=38.28&width=1200&height=683",
       "excerpt": "Steve Eum discusses the role of tactility and AI in creating a more intuitive relationship between people and their vehicles",
       "added": "2026-11-04",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2751178": {
       "id": "cdn-2751178",
@@ -5972,7 +5973,7 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/11/honda_new_avancier_in_31.jpg?v=1795147976",
       "excerpt": "長距離移動を上質に過ごすための「グランドジャーニー」。先進的で上質な室内を、照明の演出とともにつくり込む ホンダが世界初公開した新型アヴァンシアは、新開発のプラットフォームと次世代ハイブリッドシステム「Honda Hyb […]",
       "added": "2026-11-21",
-      "used": false,
+      "used": true,
       "language": "ja",
       "craft": 8,
       "craft_news": 8,
@@ -6127,7 +6128,8 @@
       "image": "https://image.cardesignnews.com/2773207.jpg?imageId=2773207&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Paul Bracq's contributions to car design through BMW, Mercedes and Peugeot have landed him in the Automotive Hall of Fame. Most already consider the French designer one of the best in the game",
       "added": "2026-11-24",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "c77-New-Chinese-SUV-has-a-Disappearing-Steering-Wheel": {
       "id": "c77-New-Chinese-SUV-has-a-Disappearing-Steering-Wheel",
@@ -6513,7 +6515,8 @@
       "image": "https://image.cardesignnews.com/2776255.jpg?imageId=2776255&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Car Design News looks at news that may have gone under the radar, including the latest developments from JLR, BYD, Porsche, Lexus and TVR, plus the latest people moves",
       "added": "2026-11-28",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2774670": {
       "id": "cdn-2774670",
@@ -7614,7 +7617,8 @@
       "image": "https://image.cardesignnews.com/2780746.jpg?imageId=2780746&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "HWA has teased the first sketches of its next project, which will be based on the iconic AMG 'Hammer'",
       "added": "2026-12-09",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "cdn-2777513": {
       "id": "cdn-2777513",
@@ -7795,7 +7799,8 @@
       "image": "https://image.cardesignnews.com/2780727.jpg?imageId=2780727&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "excerpt": "Simon Loasby, SVP and head of the Hyundai Design Centre, reflects on the philosophy behind recent concepts including the Venus and Earth, and the production-ready Ioniq V destined for China",
       "added": "2026-12-10",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mft-1699471": {
       "id": "mft-1699471",
@@ -8006,7 +8011,8 @@
       "image": "https://image.cardesignnews.com/2781714.jpg?imageId=2781714&x=0&y=23.61&cropw=100&croph=71.67&panox=0&panoy=23.61&panow=100&panoh=71.67&width=1200&height=683",
       "excerpt": "Car Design News puts the giant pick-up through its paces on a road trip through rural France",
       "added": "2026-12-11",
-      "used": false
+      "used": false,
+      "skipped_reason": "paywalled"
     },
     "mft-1700793": {
       "id": "mft-1700793",
@@ -8053,6 +8059,174 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/12/fe671baa9637a4cb6f11944349b6966b.jpg?v=1796865793",
       "excerpt": "テスラを除く大半の自動車メーカーは、自動運転コンピューティングを外部半導体ベンダーの汎用チップに依存している。しかし汎用チップは、自社のセンサー構成やAIモデル（トランスフォーマー等）に特化していない回路ブロックを多く含 […]",
       "added": "2026-12-11",
+      "used": false,
+      "language": "ja"
+    },
+    "ap-the-80s-amg-super-sedan-will-return-in-2029-and-there-will-be-a-wagon-too": {
+      "id": "ap-the-80s-amg-super-sedan-will-return-in-2029-and-there-will-be-a-wagon-too",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "The ’80s AMG Super Sedan Will Return In 2029 And There Will Be A Wagon Too",
+      "date": "2026-12-11",
+      "url": "https://www.theautopian.com/the-80s-amg-super-sedan-will-return-in-2029-and-there-will-be-a-wagon-too/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261211112733/mercedes-benz_300_sel_6.3-e1797024676129.jpg",
+      "excerpt": "German car manufacturing is currently going through a bit of a moment. Navigating profitability problems, regulations, electric vehicle platforms, and competition from Chinese carmakers, it’s difficult to see a clear future vision for established German brands that would see them manufacturing the sort of cars that they have traditionally been known and celebrated for. While there are good cars built in Germany today and tomorrow, plant closures are likely to be inevitable, and the recent announcement from Ford that the historically important Cologne plant would cease manufacturing its sole pr",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "ap-here-are-my-top-ten-car-toys-to-give-and-get-this-holiday-season": {
+      "id": "ap-here-are-my-top-ten-car-toys-to-give-and-get-this-holiday-season",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Here Are My Top Ten Car Toys To Give And Get This Holiday Season",
+      "date": "2026-12-11",
+      "url": "https://www.theautopian.com/here-are-my-top-ten-car-toys-to-give-and-get-this-holiday-season/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261210154255/Screenshot-2026-12-10-at-2.42.29-PM.png",
+      "excerpt": "Tis the season for gift-giving and gift-getting, and The Autopian is here to help. Got a wrencher on your list? See our 2026 Gearhead Gift Guide . Need to put something truly awful under the tree? Our Worst Gifts For Car Lovers is for you. And with this next gift guide, we turn our attention to toys in tune with car enthusiasts. I could go on and on, but I think there’s plenty of gold in these ten selections whether you’re buying for someone else or treating yo’ self. (This post contains Amazon affiliate partner links. If you buy something by clicking on a link, The Autopian may make a commiss",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "ap-the-unknown-chinese-car-brand-thats-so-good-it-has-european-journalists-freaking-out": {
+      "id": "ap-the-unknown-chinese-car-brand-thats-so-good-it-has-european-journalists-freaking-out",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "The Unknown Chinese Car Brand That’s Allegedly So Good It Has European Journalists Freaking Out",
+      "date": "2026-12-11",
+      "url": "https://www.theautopian.com/the-unknown-chinese-car-brand-thats-so-good-it-has-european-journalists-freaking-out/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261211135442/li-auto-l8-2026-exterior-front-three-quarter-official_b255031a-d11f-48af-9022-6683d9ceda39.jpg",
+      "excerpt": "Chinese car manufacturing has come a long way in a remarkably short time. In the recent past, Chinese cars were mocked for looking similar to cars from the West. Now, some of them are apparently so good that people in the West can’t stop talking about them. One of those cars is the Li Auto L8 Livis, a car that is apparently so good that it’s blowing the minds of European car journalists, including making one cry about the loss of Western car manufacturing. Two reviews of the Li Auto SUVs have gone viral and are being shared all over the Internet. Chris Harris was blown away by his Li Auto L9 t",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "ap-how-one-man-has-gotten-2-5-million-in-reservations-for-a-truck-that-history-says-will-never-exist": {
+      "id": "ap-how-one-man-has-gotten-2-5-million-in-reservations-for-a-truck-that-history-says-will-never-exist",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "How One Man Has Gotten $2.5 Million In Reservations For A Truck That History Says Will Never Exist",
+      "date": "2026-12-11",
+      "url": "https://www.theautopian.com/how-one-man-has-gotten-2-5-million-in-reservations-for-a-truck-that-history-says-will-never-exist/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261210153139/Screenshot-2026-12-10-at-12.31.22-PM.png",
+      "excerpt": "What a time to be alive. In just six months, a Texas real estate businessman with a website, social media savvy, and renderings for an idea that everyone loves — a cheap, useful pickup truck — has managed to drum up 100,000 reservations totaling $2.5 million. That money is all going to a brand with no full-time engineering employees (four full-timers in total including the founder, Zach De Bernardi, who has no automotive background), with no factory, and with no outside investors. There are lots of lessons one can take away from this. One is that demand for a simple, inexpensive, cool vehicle",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "ap-whats-your-favorite-color-baby-ford-ranger-vs-dodge-600-vs-buick-lesabre-vs-honda-fit": {
+      "id": "ap-whats-your-favorite-color-baby-ford-ranger-vs-dodge-600-vs-buick-lesabre-vs-honda-fit",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "What’s Your Favorite Color, Baby? Ford Ranger vs Dodge 600 vs Buick LeSabre vs Honda Fit",
+      "date": "2026-12-11",
+      "url": "https://www.theautopian.com/whats-your-favorite-color-baby-ford-ranger-vs-dodge-600-vs-buick-lesabre-vs-honda-fit/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261210183828/Screenshot-from-2026-12-10-17-41-21.png",
+      "excerpt": "Happy Friday! If you’re a Living Colour fan, I apologize for the earworm in the headline (and if you’re not, you should be). This week, we’ve been looking at pairs of cars in matching colors, and now it’s time to pick a champion. It’s an odd bunch, with a little something for everyone. Yesterday ‘s color of the day was blue, and you had two very evenly-matched Japanese hatchbacks to choose from. A lot of you were disappointed that both cars were automatics, but that’s just what I found. The Honda Fit had more miles, cost more money, and needed a suspension refresh, but none of that mattered to",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "wp-ineos-grenadier-white-desert": {
+      "id": "wp-ineos-grenadier-white-desert",
+      "source": "Wallpaper*",
+      "credit": "Wallpaper*",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Transportation",
+      "title_en": "The Ineos Grenadier goes on duty in Antarctica thanks to a collaboration with White Desert",
+      "date": "2026-12-11",
+      "url": "https://www.wallpaper.com/transportation/ineos-grenadier-white-desert",
+      "image": "https://cdn.mos.cms.futurecdn.net/5UbL4VPBywixgeFyh6quEY-1920-80.jpg",
+      "excerpt": "How long have you left a car before starting it again? Earlier this year, Sam Kuflik parked five vehicles at the mercy of the unforgiving Antarctic weather. Anchored to a glacier by rope and chain, the standard-issue Grenadiers would spend nine months swinging back and forth in 150mph+ winds, as temperatures dipped to an incomprehensible -80C. White Desert Kuflik returned to the white continent in November 2026, nervously wondering how well the vehicles had fared. As I watched on, remarkably some of the diesel-powered 4x4s fired up at the turn of a key, despite engine bays solid with snow and",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "wp-maserati-tridente-concept-car": {
+      "id": "wp-maserati-tridente-concept-car",
+      "source": "Wallpaper*",
+      "credit": "Wallpaper*",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Transportation",
+      "title_en": "The Maserati Tridente Concept Car aims to reboot the brand’s historical and emotive image",
+      "date": "2026-12-11",
+      "url": "https://www.wallpaper.com/transportation/maserati-tridente-concept-car",
+      "image": "https://cdn.mos.cms.futurecdn.net/qjqZMAyUiKw2bGiEqFHzNa-1920-80.jpg",
+      "excerpt": "In the grand empire of Stellantis, Maserati is truly the outlier. Intrinsically incapable of true commercial success yet historically associated with some of the most beautiful and accomplished sports cars ever made, the business case behind the Trident symbol is very much at odds with Stellantis’ strategy of shared platforms across well-known volume brands. Maserati Tridente Concept Car (Image credit: Maserati ) So how to shift the perception of the brand? In a fresh roll of the dice, the Italian manufacturer has unveiled the Maserati Tridente Concept Car, what it describes as an expression o",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "cdn-2782423": {
+      "id": "cdn-2782423",
+      "source": "Car Design News",
+      "credit": "Car Design News",
+      "paywalled": true,
+      "kind": "analysis",
+      "column": "Analysis",
+      "title_en": "Design round-up: Record-breaking jet-inspired Rolls-Royce, Omoda 5 design refresh and the latest people moves",
+      "date": "2026-12-11",
+      "url": "https://www.cardesignnews.com/cars/design-round-up-record-breaking-jet-inspired-rolls-royce-omoda-5-design-refresh-and-the-latest-people-moves/2782423",
+      "image": "https://image.cardesignnews.com/2782427.jpg?imageId=2782427&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "excerpt": "Car Design News looks at news that may have gone under the radar, including the latest updates from Rolls-Royce, Omoda and people news",
+      "added": "2026-12-12",
+      "used": false
+    },
+    "cdn-2782165": {
+      "id": "cdn-2782165",
+      "source": "Car Design News",
+      "credit": "Car Design News",
+      "paywalled": true,
+      "kind": "interview",
+      "column": "Interview",
+      "title_en": "'Good design goes beyond aesthetics; it’s about thought l solutions that create lasting value' – Scott Krugger",
+      "date": "2026-12-11",
+      "url": "https://www.cardesignnews.com/designers/good-design-goes-beyond-aesthetics-its-about-thoughtful-solutions-that-create-lasting-value-scott-krugger/2782165",
+      "image": "https://image.cardesignnews.com/2782297.jpg?imageId=2782297&x=0&y=0&cropw=100&croph=71.67&panox=0&panoy=0&panow=100&panoh=71.67&width=1200&height=683",
+      "excerpt": "Stellantis' head of North America design Scott Krugger on the importance of industrial design principles, his customer-driven focus and evolving design heritage forwards",
+      "added": "2026-12-12",
+      "used": false,
+      "skipped_reason": "paywalled"
+    },
+    "mft-1702105": {
+      "id": "mft-1702105",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "BOMコスト37％減と重量68kgを両立。Lucidがアフォーダブル価格帯EV向けに開発した新e-Axle「Atlas」とボルト留め車体骨格の構造",
+      "date": "2026-12-11",
+      "url": "https://motor-fan.jp/article/1702105/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/assets_MS2049401_000001_LM261203_DSGNTechDay-4577.jpg?v=1796949278",
+      "excerpt": "Lucidは旗艦サルーン「Air」やSUV「Gravity」において、超高出力密度を誇る自社開発e-Axle「Zeus」を搭載してきたが、すでにLucidが公開しているように、連続波巻線を用いた超小型・高密度ステーターや […]",
+      "added": "2026-12-12",
+      "used": false,
+      "language": "ja"
+    },
+    "mft-1702192": {
+      "id": "mft-1702192",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "走行AIと自動駐車を統合しシングル／マルチSoC双方に対応。ヴァレオとWayveが実用化する量産型「Level 2++」ソフトウェアアーキテクチャ",
+      "date": "2026-12-11",
+      "url": "https://motor-fan.jp/article/1702192/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/WayveRT-5-960x640-1.jpg?v=1796951653",
+      "excerpt": "自動運転・運転支援ソフトウェアにおいて、車線維持や交差点右左折などの「走行系（ダイナミックドライビング）」と、狭小スペースへのバック駐車などの「駐車系（パーキング）」は、センサーの使い方や制御要件が全く異なるため、従来は […]",
+      "added": "2026-12-12",
       "used": false,
       "language": "ja"
     }

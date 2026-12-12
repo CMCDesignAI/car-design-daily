@@ -322,5 +322,17 @@
   "key": "hmi-tesla-legacy-sx-blind-spot",
   "url": "https://www.notateslaapp.com/news/5168/legacy-model-s-and-x-to-finally-get-blind-spot-camera-in-teslas-holiday-update",
   "image": "hmi-tesla-legacy-sx-blind-spot.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "key": "hmi-bmw-charging-feedback",
+  "url": "https://www.bmwgroup.com/en/news/general/2026/16-million-updatable-bmws.html",
+  "image": "hmi-bmw-charging-feedback.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "key": "hmi-tesla-message-reactions",
+  "url": "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention",
+  "image": "hmi-tesla-message-reactions.jpg"
  }
 ]

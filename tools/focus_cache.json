@@ -10218,5 +10218,163 @@
 "h": 438,
 "sig": "39103:1796948519",
 "w": 780
+},
+"issues/2026-12-12/img/cmf-car-fangchengbao-tai9-2.jpg": {
+"box": null,
+"h": 720,
+"sig": "62044:1797034416",
+"w": 1280
+},
+"issues/2026-12-12/img/cmf-car-fangchengbao-tai9.jpg": {
+"box": null,
+"h": 720,
+"sig": "93276:1797034422",
+"w": 1280
+},
+"issues/2026-12-12/img/cmf-material-aito-m9-wood.jpg": {
+"box": null,
+"h": 575,
+"sig": "76996:1797034897",
+"w": 1280
+},
+"issues/2026-12-12/img/cmf-material-peugeot-pelinova.jpg": {
+"box": [
+0.0175,
+0.0111,
+0.9954,
+0.995
+],
+"h": 960,
+"sig": "110743:1797034897",
+"w": 1280
+},
+"issues/2026-12-12/img/col-avancier-2.jpg": {
+"box": [
+0.0308,
+0.0,
+0.9986,
+0.9905
+],
+"h": 793,
+"sig": "132578:1797034610",
+"w": 1280
+},
+"issues/2026-12-12/img/col-avancier-3.jpg": {
+"box": [
+0.0168,
+0.0,
+1.0,
+0.9866
+],
+"h": 791,
+"sig": "57006:1797034610",
+"w": 1280
+},
+"issues/2026-12-12/img/col-avancier.jpg": {
+"box": null,
+"h": 791,
+"sig": "116451:1797034610",
+"w": 1280
+},
+"issues/2026-12-12/img/hmi-bmw-charging-feedback.jpg": {
+"box": [
+0.0012,
+0.2364,
+0.8579,
+0.9963
+],
+"h": 720,
+"sig": "112523:1797034768",
+"w": 1280
+},
+"issues/2026-12-12/img/hmi-tesla-message-reactions.jpg": {
+"box": null,
+"h": 577,
+"sig": "26653:1797034780",
+"w": 1026
+},
+"issues/2026-12-12/img/news-audi-q7-etron.webp": {
+"box": null,
+"h": 475,
+"sig": "67868:1797034556",
+"w": 845
+},
+"issues/2026-12-12/img/news-hennessey-venom-f5-carbon-series.webp": {
+"box": [
+0.0288,
+0.1414,
+0.9697,
+0.8216
+],
+"h": 438,
+"sig": "94204:1797034556",
+"w": 780
+},
+"issues/2026-12-12/img/news-jaecoo-et-canada.webp": {
+"box": [
+0.147,
+0.1762,
+0.8863,
+0.8536
+],
+"h": 788,
+"sig": "48542:1797034556",
+"w": 1400
+},
+"issues/2026-12-12/img/news-liberty-walk-ferrari-f40.webp": {
+"box": [
+0.1024,
+0.3583,
+0.8798,
+0.7342
+],
+"h": 880,
+"sig": "239044:1797034556",
+"w": 1400
+},
+"issues/2026-12-12/img/news-nissan-xterra-frontier-2029.webp": {
+"box": null,
+"h": 787,
+"sig": "70514:1797034731",
+"w": 1400
+},
+"issues/2026-12-12/img/news-omoda-5-facelift.webp": {
+"box": [
+0.0997,
+0.1604,
+0.8716,
+0.8734
+],
+"h": 710,
+"sig": "34134:1797034556",
+"w": 1260
+},
+"issues/2026-12-12/img/news-shelby-super-snake-2027.webp": {
+"box": [
+0.0282,
+0.1048,
+0.9667,
+0.9577
+],
+"h": 438,
+"sig": "39492:1797034556",
+"w": 780
+},
+"issues/2026-12-12/img/nissan-xterra-frontier-2029-2.jpg": {
+"box": null,
+"h": 438,
+"sig": "25707:1797034733",
+"w": 780
+},
+"issues/2026-12-12/img/nissan-xterra-frontier-2029-3.jpg": {
+"box": [
+0.0009,
+0.2607,
+0.3136,
+0.7123
+],
+"h": 438,
+"sig": "24308:1797034734",
+"w": 780
 }
 }

@@ -1,0 +1,773 @@
+{
+ "date": "2026-12-12",
+ "weekday": "星期六",
+ "issue_no": 66,
+ "lede": "Nissan 一口氣預告新 Xterra、Frontier 與兩台 Infiniti 車架式休旅，方正輪廓配琥珀色分段燈；Audi Q7 e-tron 測試車曝光、Hennessey Venom F5 Carbon Series 與 60 週年 Shelby Super Snake 接連登場。設計專欄拆解 Honda Avancier 內裝：拿掉按鍵、用間接光讓壓紋浮現，把重心放在二排款待。",
+ "design_news": [
+  {
+   "id": "audi-q7-etron",
+   "tag": "間諜照 · 德國",
+   "date": "2026-12-10",
+   "brand": "Audi",
+   "title": "Audi Q7 e-tron 測試車曝光：矩形車頭與細長燈組預告新設計語言",
+   "orig": "New Audi Q7 e-tron coming as an EV SUV rival to Volvo EX90 and BMW iX5",
+   "summary": "Auto Express 拍到一款預計名為 Q7 e-tron 的偽裝電動休旅測試車，報導認為它將展示 Audi 下一代設計語言。車名與多項細節仍待官方確認，測試車外觀也可能受偽裝影響。",
+   "analysis": [
+    [
+     "矩形車頭",
+     "引擎蓋接縫勾勒出矩形水箱罩輪廓，搭配橫向細頭燈。"
+    ],
+    [
+     "收斂的輪拱",
+     "與現行燃油 Q7 相比，測試車輪拱顯得較平整；厚重偽裝可能影響判斷。"
+    ],
+    [
+     "後窗與尾翼",
+     "細長尾燈位於腰線下方，後窗輪廓較窄且圓潤，並整合尾翼。"
+    ],
+    [
+     "玻璃細節",
+     "媒體觀察到擋風玻璃邊緣似乎沒有常見的塑膠飾罩，推測可能採齊平設計。"
+    ]
+   ],
+   "sources": [
+    [
+     "Auto Express（12/10）",
+     "https://www.autoexpress.co.uk/audi/q7/371138/new-audi-q7-e-tron-coming-ev-suv-rival-volvo-ex90-and-bmw-ix5"
+    ]
+   ],
+   "image": {
+    "file": "news-audi-q7-etron.webp",
+    "alt": "偽裝中的 Audi Q7 e-tron 測試車前側方",
+    "credit": "Auto Express",
+    "credit_url": "https://www.autoexpress.co.uk/audi/q7/371138/new-audi-q7-e-tron-coming-ev-suv-rival-volvo-ex90-and-bmw-ix5"
+   }
+  },
+  {
+   "id": "nissan-xterra-frontier-2029",
+   "tag": "預告 · 美國",
+   "date": "2026-12-11",
+   "brand": "Nissan",
+   "title": "Nissan 預告 Xterra 與新 Frontier：方正輪廓搭配琥珀色分段燈光",
+   "orig": "Nissan Teases 2029 Xterra, Frontier, And Unnamed Body-On-Frame SUV As Part Of U.S. Investment",
+   "summary": "Nissan 公布新一代 Xterra、Frontier、另一款 Nissan SUV 與兩款 Infiniti SUV 的預告圖。五款車將在美國密西西比州生產，Xterra 預計於 2029 年夏季率先登場。",
+   "analysis": [
+    [
+     "方正車身",
+     "Xterra 預告圖顯示輪廓十分方正，延續過往硬派越野休旅的形象。"
+    ],
+    [
+     "分段燈光",
+     "Nissan 車系的前臉可見分段式琥珀色燈光，搭配寬大的水箱罩。"
+    ],
+    [
+     "字樣取代徽章",
+     "水箱罩中央以 Nissan 字樣作為視覺焦點。"
+    ],
+    [
+     "Infiniti 前臉",
+     "兩款 Infiniti 預告圖呈現棱角分明的水箱罩輪廓，是否具備發光外框仍待確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarScoops（12/11）",
+     "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/"
+    ]
+   ],
+   "image": {
+    "file": "news-nissan-xterra-frontier-2029.webp",
+    "alt": "Nissan 新世代越野車於塵土中的車頭預告",
+    "credit": "Nissan (via CarScoops)",
+    "credit_url": "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/"
+   },
+   "more_images": [
+    {
+     "file": "nissan-xterra-frontier-2029-2.jpg",
+     "alt": "新 Xterra 側面剪影，方正車身輪廓",
+     "credit": "Nissan (via CarScoops)",
+     "credit_url": "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/"
+    },
+    {
+     "file": "nissan-xterra-frontier-2029-3.jpg",
+     "alt": "三台新世代車架式車款並排，琥珀色分段燈",
+     "credit": "Nissan (via CarScoops)",
+     "credit_url": "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/"
+    }
+   ]
+  },
+  {
+   "id": "hennessey-venom-f5-carbon-series",
+   "tag": "特別版 · 美國",
+   "date": "2026-12-11",
+   "brand": "Hennessey",
+   "title": "Venom F5 Carbon Series 最終作：裸露碳纖維紋理接縫對齊，點綴德州夕陽橘",
+   "orig": "Hennessey's Venom F5 Carbon Series Is More European Exotic Than American Muscle",
+   "summary": "Hennessey 發表三輛 Venom F5 Carbon Series 的最後一輛，以 Revolution Roadster 為基礎，讓碳纖維紋理完整外露。最終作以橘色點綴車身，座艙採淺色皮革，並配備六速手排變速箱。",
+   "analysis": [
+    [
+     "連續碳纖紋理",
+     "不同車身面板之間的碳纖維編織紋路對齊，成為這組作品的視覺主題。"
+    ],
+    [
+     "德州夕陽橘",
+     "橘色裝飾沿引擎蓋、煞車卡鉗與引擎蓋罩周圍鋪陳，襯托深色碳纖維。"
+    ],
+    [
+     "明暗座艙",
+     "奶油色皮革與橘色細節搭配霧面碳纖維，門檻和中央通道則採亮面處理。"
+    ],
+    [
+     "開放式排檔",
+     "六速手排採金屬排檔柵格，讓機械操作成為內裝焦點。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarScoops（12/11）",
+     "https://www.carscoops.com/2343914/hennessey-venom-f5-carbon-series/"
+    ]
+   ],
+   "image": {
+    "file": "news-hennessey-venom-f5-carbon-series.webp",
+    "alt": "三輛 Hennessey Venom F5 Carbon Series 並列展示",
+    "credit": "Hennessey (via CarScoops)",
+    "credit_url": "https://www.carscoops.com/2343914/hennessey-venom-f5-carbon-series/"
+   }
+  },
+  {
+   "id": "shelby-super-snake-2027",
+   "tag": "特別版 · 美國",
+   "date": "2026-12-11",
+   "brand": "Shelby",
+   "title": "2027 Shelby Super Snake 六十週年：碳纖空力套件與藍白傳承塗裝",
+   "orig": "2027 Shelby Super Snake Celebrates 60 Years Of An Icon",
+   "summary": "Shelby 推出 2027 年式 Super Snake，紀念 Mustang Super Snake 問世 60 週年。Heritage Edition 採 Guardsman Blue 車漆和白色賽車條紋，在美國限量 60 輛。",
+   "analysis": [
+    [
+     "前臉空力",
+     "全新前保桿搭配碳纖維前下擾流、導流翼與煞車導風口，車頭視覺更具侵略性。"
+    ],
+    [
+     "碳纖維外裝",
+     "通風引擎蓋、側裙、後擴散器及固定式尾翼共同強化性能車形象。"
+    ],
+    [
+     "藍白紀念配色",
+     "Heritage Edition 以 Guardsman Blue 搭配白色賽車條紋，並配淺銀色輪圈和週年徽飾。"
+    ],
+    [
+     "呼應車身的座艙",
+     "特別版座椅結合 Guardsman Blue 皮革與黑色麂皮，將外觀配色延伸至內裝。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarScoops（12/11）",
+     "https://www.carscoops.com/2344127/2027-shelby-super-snake/"
+    ],
+    [
+     "Shelby 官方（12/8）",
+     "https://shelby.com/Multimedia/2027-Shelby-Super-Snake"
+    ]
+   ],
+   "image": {
+    "file": "news-shelby-super-snake-2027.webp",
+    "alt": "藍色白條紋 2027 Shelby Super Snake Heritage Edition 前側方",
+    "credit": "Shelby (via CarScoops)",
+    "credit_url": "https://www.carscoops.com/2344127/2027-shelby-super-snake/"
+   }
+  },
+  {
+   "id": "liberty-walk-ferrari-f40",
+   "tag": "改裝 · 日本",
+   "date": "2026-12-11",
+   "brand": "Liberty Walk",
+   "title": "Liberty Walk Ferrari F40 換上紅色賽車塗裝，雙尾翼與寬體迎接東京改裝車展",
+   "orig": "Ferrari F40 Gets Extreme Makeover From Liberty Walk For Tokyo Auto Salon",
+   "summary": "Liberty Walk 創辦人 Wataru Kato 為自己的 Ferrari F40 換上紅色塗裝與大量貼花，紀念他的 60 歲生日。這輛先前已改裝的寬體車預定亮相 2027 年東京改裝車展；本次更新重點是塗裝，而非全新寬體套件。",
+   "analysis": [
+    [
+     "紅色新裝",
+     "原先以白色為主的外觀改為紅色，車身覆蓋賽車風格貼花。"
+    ],
+    [
+     "生日圖像",
+     "車門與車身裝飾加入 60 週年字樣，連結車主生日。"
+    ],
+    [
+     "既有寬體",
+     "外擴輪拱與低趴姿態延續這輛 F40 原有的 Liberty Walk 改裝。"
+    ],
+    [
+     "雙層尾翼",
+     "車尾保留醒目的大型尾翼組合，與白色輪圈共同加強賽車視覺。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/11）",
+     "https://www.motor1.com/news/818521/liberty-walk-ferrari-f40-livery/"
+    ],
+    [
+     "ClubAlfa（12/11）",
+     "https://www.clubalfa.it/en/liberty-walks-founder-repaints-his-ferrari-f40-for-his-birthday-49434"
+    ]
+   ],
+   "image": {
+    "file": "news-liberty-walk-ferrari-f40.webp",
+    "alt": "紅色塗裝與白色輪圈的 Liberty Walk Ferrari F40 側面",
+    "credit": "Liberty Walk (via ClubAlfa)",
+    "credit_url": "https://www.clubalfa.it/en/liberty-walks-founder-repaints-his-ferrari-f40-for-his-birthday-49434"
+   }
+  },
+  {
+   "id": "jaecoo-et-canada",
+   "tag": "新車 · 加拿大",
+   "date": "2026-12-11",
+   "brand": "Jaecoo",
+   "title": "奇瑞 Exlantix ET 更名 Jaecoo ET 進軍加拿大：封閉直瀑車頭與開放式座艙",
+   "orig": "Exeed Exlantix ET electric SUV from Chery to launch in Canada as Jaecoo ET",
+   "summary": "奇瑞旗下 Exeed Exlantix ET 將以 Jaecoo ET 名稱進入加拿大，成為 Omoda & Jaecoo 當地首款車。CarNewsChina 指出，加拿大版本與既有全球版的明顯差異包括前側橘色反光片及半隱藏式門把。",
+   "analysis": [
+    [
+     "直瀑式車頭",
+     "封閉式車頭以密集直向線條塑造格柵效果，上方搭配細長燈帶。"
+    ],
+    [
+     "加拿大規格細節",
+     "前側橘色反光片與半隱藏式門把，是報導指出的外觀差異。"
+    ],
+    [
+     "開放式前座",
+     "車內沒有傳統中央通道分隔駕駛與副駕，換檔桿位於方向盤後方。"
+    ],
+    [
+     "懸浮螢幕",
+     "中控採 15.6 吋懸浮觸控螢幕，搭配獨立數位儀表。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/11）",
+     "https://carnewschina.com/2026/12/11/exeed-exlantix-et-electric-suv-from-chery-to-launch-in-canada-as-jaecoo-et/"
+    ]
+   ],
+   "image": {
+    "file": "news-jaecoo-et-canada.webp",
+    "alt": "銀色 Jaecoo ET 電動休旅前側方",
+    "credit": "Omoda & Jaecoo Canada (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/11/exeed-exlantix-et-electric-suv-from-chery-to-launch-in-canada-as-jaecoo-et/"
+   }
+  },
+  {
+   "id": "omoda-5-facelift",
+   "tag": "改款 · 英國",
+   "date": "2026-12-09",
+   "brand": "Omoda",
+   "title": "Omoda 5 改款：鯊魚鼻車頭、閃電造型尾燈與獨立大螢幕",
+   "orig": "Omoda 5 gets fresh look, plus £5500 price cut for electric E5",
+   "summary": "Omoda 為英國市場的 5 與純電 E5 更新內外觀，車頭採更突出的鯊魚鼻造型，座艙也換上更大的中控螢幕。兩款車預計於 2027 年初開放訂購；這則指定候選的原文發表於 12 月 9 日。",
+   "analysis": [
+    [
+     "更突出的車鼻",
+     "新車頭強調向前伸出的鯊魚鼻，油電版水箱罩縮小，視覺上更接近純電版。"
+    ],
+    [
+     "尾燈圖形",
+     "尾燈改用類似 Omoda 7 的閃電狀煞車燈圖形。"
+    ],
+    [
+     "分離式螢幕",
+     "15.6 吋中控觸控螢幕與數位儀表分開配置，不再連成一體。"
+    ],
+    [
+     "雙輻方向盤",
+     "新方向盤採雙輻設計，並配有滾輪式控制鍵。"
+    ]
+   ],
+   "sources": [
+    [
+     "Autocar（12/9）",
+     "https://www.autocar.co.uk/car-news/new-cars/omoda-5-gets-fresh-look-plus-%C2%A35500-price-cut-electric-e5"
+    ],
+    [
+     "Auto Express（12/9）",
+     "https://www.autoexpress.co.uk/omoda/5/371106/new-omoda-5-facelift-goes-hybrid-and-ev-only-part-tech-revamp"
+    ]
+   ],
+   "image": {
+    "file": "news-omoda-5-facelift.webp",
+    "alt": "淺藍色改款 Omoda E5 前側方",
+    "credit": "Omoda (via Auto Express)",
+    "credit_url": "https://www.autoexpress.co.uk/omoda/5/371106/new-omoda-5-facelift-goes-hybrid-and-ev-only-part-tech-revamp"
+   }
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "mf-1684584",
+   "source": "CAR STYLING / Motor-Fan",
+   "credit": "CAR STYLING / Motor-Fan",
+   "kind": "analysis",
+   "column": "CAR STYLING",
+   "date": "2026-11-20",
+   "url": "https://motor-fan.jp/article/1684584/",
+   "paywalled": false,
+   "orig": "ホンダ新型アヴァンシア、インテリアの主役はスイッチレスのインパネと“おもてなし”の2列目。照明や音まで統一したデザインに",
+   "design_tag": "人因工程",
+   "title": "Honda Avancier 內裝：無按鍵儀表板與「款待」二排，用光與聲音統一座艙",
+   "points": [
+    "儀表板只留一顆危險警示燈鍵，功能集中到 15.4 吋螢幕，讓前座空間顯得更寬。",
+    "壓低引擎蓋、收細 A 柱，再讓門上緣與儀表板線條連續，做出方正、少雜訊的前方視野。",
+    "壓紋飾板單看不易讀出造型，背後藏間接照明，讓凹凸靠光浮現，夜裡也成為內裝主角。",
+    "二排抬高臀點看得到前方，獨立座椅加中央大扶手與觸控面板，把重心放在後座款待。"
+   ],
+   "image": {
+    "file": "col-avancier.jpg",
+    "alt": "Avancier 淺灰內裝：無按鍵儀表板、上下切平方向盤與 15.4 吋中控螢幕",
+    "credit": "Honda (via Motor-Fan)",
+    "credit_url": "https://motor-fan.jp/article/1684584/"
+   },
+   "more_images": [
+    {
+     "file": "col-avancier-2.jpg",
+     "alt": "二排兩張獨立座椅與中央大扶手，上方是延伸到後座的全景天窗",
+     "credit": "Honda (via Motor-Fan)",
+     "credit_url": "https://motor-fan.jp/article/1684584/"
+    },
+    {
+     "file": "col-avancier-3.jpg",
+     "alt": "門飾板前後延伸的造型與橘色線狀氛圍燈",
+     "credit": "Honda (via Motor-Fan)",
+     "credit_url": "https://motor-fan.jp/article/1684584/"
+    }
+   ],
+   "sources": [
+    [
+     "CAR STYLING / Motor-Fan（11/20）",
+     "https://motor-fan.jp/article/1684584/"
+    ]
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計主題：Grand Journey 的室內版",
+      "p": [
+       "Avancier 是 Honda 新的三排座旗艦 SUV（6 人座），首次搭載新平台與新一代 Honda Hybrid，也是第一台掛上新 H 標誌的車，預定 2027 年春在日本、泰國、中國等亞洲市場陸續推出。",
+       "內裝沿用外觀的開發主題「Grand Journey」，要讓長途移動過得從容，並用「細緻的做工」「上質的移動」「款待空間」三個關鍵字定方向：前座做減法、後座做款待，再用照明把整個座艙串起來。"
+      ]
+     },
+     {
+      "h": "前座：把按鍵拿掉，換來空間感與視野",
+      "p": [
+       "儀表板刻意幾乎不放實體按鍵，唯一保留的是危險警示燈鍵。空調、後視鏡、抬頭顯示器與座椅調整都集中到 15.4 吋中控螢幕，螢幕上方的車輛控制鍵可以直接叫出設定頁，再搭配方向盤按鍵操作。",
+       "儀錶是 10.2 吋液晶，搭配斜面投影式抬頭顯示器；方向盤改成上下切平的異形造型，左右按鍵的手感也重新推敲，形狀會依市場不同。",
+       "視野是另一個重點：壓低引擎蓋位置、把 A 柱做細，再讓門板上緣到儀表板的線條連成一氣，讓駕駛看出去的畫面方正、雜訊少。"
+      ]
+     },
+     {
+      "h": "細節與材質：讓光把造型「畫」出來",
+      "p": [
+       "儀表板橫向配置一片壓紋飾板。設計團隊發現只有壓紋時形狀不容易被看出來，於是在背後藏入間接照明，讓凹凸靠光浮現；副駕駛前方也用同樣手法，門飾板則延伸成前後拉長的造型並配線狀燈。",
+       "換成柱式排檔後，中央通道不再有排檔區，改成沒有按鍵的長扶手箱，放無線充電、NFC 和兩個帶間接照明的杯架。Bose 12 喇叭音響的喇叭罩由雙方設計師合作，用陽極處理鋁板與表皮包覆融入空間。",
+       "內裝分淺灰與黑兩色；淺灰版把整體色調統一。座椅是真皮配高週波壓紋、設計打孔與細滾邊，滾邊在淺灰內裝用黑、黑內裝用白；儀表板到門上緣首次採用新開發的平滑合成皮。"
+      ]
+     },
+     {
+      "h": "二排與三排：像禮車一樣的款待",
+      "p": [
+       "封裝上最重視二排：留出能翹腳的腿部空間，並把臀點設得比以往高，讓後座看得到前方。兩張獨立座椅中間是大扶手，打開前端有控制空調、座椅加熱通風與天窗的觸控面板，也能當手機架。",
+       "座椅可躺可滑，椅墊三層結構；寬大的頭枕附側向支撐，形狀也顧及駕駛的後方視野。電池放在二排座椅下方，讓行李廂地板更低；全景天窗一路開到後座上方。三排可坐身高 170 cm 以內的乘客，並加了上下車扶手與加寬的踏板。"
+      ]
+     },
+     {
+      "h": "重點收穫：UI 和燈色、聲音一起設計",
+      "p": [
+       "Avancier 的 UI/UX 也全面更新，而且是 Honda 第一次把圖形、動畫、車內照明的顏色與操作音一起統一，這套規格會成為之後 Honda 車的基準。",
+       "對設計師來說，這台車示範了「減法」的代價怎麼補回來：拿掉按鍵後用螢幕邏輯與方向盤分擔操作；造型變簡單後用間接光讓面有層次；前座讓出空間，後座再用扶手、觸控面板與天窗把款待感補足。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-avancier-d1.jpg",
+      "alt": "駕駛座視角：細 A 柱、平直儀表板與上下切平的方向盤",
+      "credit": "Honda (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1684584/",
+      "section": 1
+     },
+     {
+      "file": "col-avancier-d2.jpg",
+      "alt": "15.4 吋中控螢幕與下方唯一的實體按鍵區",
+      "credit": "Honda (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1684584/",
+      "section": 1
+     },
+     {
+      "file": "col-avancier-3.jpg",
+      "alt": "門飾板前後延伸造型與線狀氛圍燈",
+      "credit": "Honda (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1684584/",
+      "section": 2
+     },
+     {
+      "file": "col-avancier-d3.jpg",
+      "alt": "二排中央大扶手，前端掀開是觸控面板",
+      "credit": "Honda (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1684584/",
+      "section": 3
+     },
+     {
+      "file": "col-avancier-d4.jpg",
+      "alt": "二排扶手內的觸控面板：座椅加熱通風、天窗等控制",
+      "credit": "Honda (via Motor-Fan)",
+      "credit_url": "https://motor-fan.jp/article/1684584/",
+      "section": 3
+     }
+    ],
+    "note": "本篇整理自 Motor-Fan 對 Honda 發表會的內裝報導；同車的外觀設計已於 11/23 設計專欄介紹。"
+   }
+  }
+ ],
+ "design_fallback": {
+  "reason": "近 14 天候選中沒有夠好的設計師專訪或草圖／製程文章；ADP 快取無待用全文，其餘多為新聞稿或與設計無關。改用 Motor-Fan 對 Honda Avancier 內裝設計的詳細解析（同車外觀已於 11/23 介紹），屬次好選擇。"
+ },
+ "cmf": [
+  {
+   "id": "cmf-car-fangchengbao-tai9",
+   "kind": "car",
+   "car": "方程豹 鈦 9",
+   "tag": "內裝賞析 · 中國",
+   "title": "鈦 9 座艙：白棕雙拼與 Nappa 包覆，方向盤可收進儀表台",
+   "points": [
+    "內飾提供白棕、灰黑、紅黑三套雙拼配色；圖中白棕版把淺米色鋪滿儀表台、方向盤與中央通道，配深色螢幕與金屬色細節。",
+    "座椅以 Nappa 真皮包覆，2+2+2 六座三排都有通風、加熱與按摩，二排是零重力座椅，官方稱為「三排平權」。",
+    "汽車之家形容內飾是外觀美學的向內延伸，以 30 吋聯屏與「聚變光環」音響氛圍燈烘托座艙氣氛。",
+    "頂規「折疊智艙」靠線控轉向讓方向盤對折、旋轉收進儀表台，約 10 秒完成、只能靜止時使用，蓋板闔上後成為平整的淺色檯面。"
+   ],
+   "image": {
+    "file": "cmf-car-fangchengbao-tai9.jpg",
+    "alt": "鈦 9 淺米色儀表台與收折中的方向盤",
+    "credit": "BYD (via T3)",
+    "credit_url": "https://www.t3.com/auto/forget-gta-6-this-real-life-car-company-is-doing-far-clever-things-with-its-vehicles-including-a-fold-away-steering-wheel"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-fangchengbao-tai9-2.jpg",
+     "alt": "方向盤收起後，淺色儀表台前展開小桌",
+     "credit": "BYD (via T3)",
+     "credit_url": "https://www.t3.com/auto/forget-gta-6-this-real-life-car-company-is-doing-far-clever-things-with-its-vehicles-including-a-fold-away-steering-wheel"
+    }
+   ],
+   "sources": [
+    [
+     "T3（12/5）",
+     "https://www.t3.com/auto/forget-gta-6-this-real-life-car-company-is-doing-far-clever-things-with-its-vehicles-including-a-fold-away-steering-wheel"
+    ],
+    [
+     "汽車之家（11/19）",
+     "https://www.autohome.com.cn/news/202611/1318455.html"
+    ],
+    [
+     "汽車之家車家號（11/13）",
+     "https://chejiahao.autohome.com.cn/info/26871845"
+    ]
+   ],
+   "date": "2026-12-05",
+   "deep": true
+  },
+  {
+   "id": "cmf-material-peugeot-pelinova",
+   "kind": "material",
+   "date": "2026-12-11",
+   "car": "Peugeot E-T16 Concept / PELINOVA",
+   "tag": "皮革纖維 · 法國",
+   "title": "PELINOVA 進入 Peugeot 概念車：皮革纖維與天絲交織桶椅",
+   "points": [
+    "Peugeot 在 E-T16 概念車桶椅上結合技術編織面料與 PELINOVA，透過兩種不同觸感塑造運動座艙。",
+    "PELINOVA 結合消費前皮革材料取得的纖維與 TENCEL Lyocell 纖維，以高壓水流纏結成連續片材，纖維接合不使用膠黏劑或樹脂。",
+    "原廠形容其表面帶有近似 Nappa 的天然紋理與柔滑手感，可製作不同顏色、紋理與表面效果。",
+    "材料以捲材形式生產，並採用無 PFAS 的水性表面處理；目前在概念車中探索車用應用。"
+   ],
+   "image": {
+    "file": "cmf-material-peugeot-pelinova.jpg",
+    "alt": "Peugeot E-T16 概念車桶椅與深色座艙表面",
+    "credit": "Peugeot (via Motorionline)",
+    "credit_url": "https://www.motorionline.com/peugeot-e-t16-concept-sedili-in-pelinova-di-fibre-di-pelle/"
+   },
+   "sources": [
+    [
+     "Peugeot 新聞室（12/11）",
+     "https://www.media.stellantis.com/em-en/peugeot/press/peugeot-e-t16-concept-pelinova-emotion-in-a-tangible-form"
+    ],
+    [
+     "Motorionline（12/11）",
+     "https://www.motorionline.com/peugeot-e-t16-concept-sedili-in-pelinova-di-fibre-di-pelle/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-material-aito-m9-wood",
+   "kind": "material",
+   "date": "2026-12-09",
+   "car": "問界 M9",
+   "tag": "木飾工藝 · 中國",
+   "title": "問界 M9 木飾：白栓木與胡桃木，靠對紋拼縫延伸座艙",
+   "points": [
+    "問界 M9 以天然實木飾板搭配皮革座椅，木飾採用立體鑲嵌與對紋拼縫工藝。",
+    "報導指出，選配的韶華杏和松露棕內裝搭配白栓木，瀾月白與楓影紅則搭配胡桃木。",
+    "木紋沿門板與座艙飾面鋪陳，與麂皮絨頂棚及 Nappa 真皮座椅形成不同表面層次。",
+    "金屬飾件經 CNC 精銑，水晶旋鈕則採多切面設計，讓木紋以外的接觸細節也有不同質感。"
+   ],
+   "image": {
+    "file": "cmf-material-aito-m9-wood.jpg",
+    "alt": "問界 M9 韶華杏內裝的木飾與菱格座椅",
+    "credit": "鴻蒙智行 (via 新浪財經)",
+    "credit_url": "https://cj.sina.com.cn/articles/view/3242158197/c13f687500101ufk6"
+   },
+   "sources": [
+    [
+     "新浪財經（12/9）",
+     "https://cj.sina.com.cn/articles/view/3242158197/c13f687500101ufk6"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-bmw-charging-feedback",
+   "kind": "case",
+   "brand": "BMW",
+   "tag": "介面與 HMI",
+   "title": "BMW 充電站問題回報直接顯示於中控",
+   "date": "2026-11-30",
+   "points": [
+    "導航抵達充電站後，車輛偵測到沒有開始充電時，中控螢幕會自動顯示回報提示。",
+    "畫面提供「一切正常」、充電站故障、非公開站點及被其他車輛擋住等選項，讓駕駛快速說明情況。",
+    "車主可直接在車內回報充電樁問題，協助改善公共充電站的可靠度資訊。",
+    "此功能適用車型依市場、車輛及配備而異。"
+   ],
+   "image": {
+    "file": "hmi-bmw-charging-feedback.jpg",
+    "alt": "BMW 中控顯示充電站問題回報選項",
+    "credit": "BMW (via BMW Group)",
+    "credit_url": "https://www.bmwgroup.com/en/news/general/2026/16-million-updatable-bmws.html"
+   },
+   "sources": [
+    [
+     "BMW Group（11/30）",
+     "https://www.bmwgroup.com/en/news/general/2026/16-million-updatable-bmws.html"
+    ]
+   ],
+   "deep": true
+  },
+  {
+   "id": "hmi-tesla-message-reactions",
+   "kind": "case",
+   "brand": "Tesla",
+   "tag": "介面與 HMI",
+   "title": "Tesla 訊息通知加入表情快速回應",
+   "date": "2026-12-10",
+   "points": [
+    "假期更新讓使用者能在收到訊息後以表情符號回應。",
+    "通知直接列出愛心、讚、倒讚、笑臉和驚嘆號，常用反應集中在同一處。",
+    "同一則通知也提供回覆及忽略按鈕，讓使用者依情況選擇處理方式。",
+    "更新也將讓 Grok 代為傳送文字訊息，補上車內訊息互動方式。"
+   ],
+   "image": {
+    "file": "hmi-tesla-message-reactions.jpg",
+    "alt": "Tesla 訊息通知顯示表情回應、回覆與忽略按鈕",
+    "credit": "Not a Tesla App 示意圖",
+    "credit_url": "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention"
+   },
+   "sources": [
+    [
+     "Not a Tesla App（12/10）",
+     "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "供應鏈 · 南韓",
+   "date": "2026-12-11",
+   "title": "現代汽車集團擬投入 8.5 兆韓元，協助南韓供應商轉型",
+   "summary": "現代汽車集團與南韓政府及產業組織簽署合作備忘錄，計畫至 2030 年投入 8.5 兆韓元，協助供應商轉向新世代車輛技術。計畫包括 1,700 億韓元用於人才培訓、導入人工智慧與智慧工廠，另有 3.38 兆韓元的綜合金融支援；集團目標至 2030 年培訓約 48 萬名專業及技術人員。",
+   "sources": [
+    [
+     "Korea JoongAng Daily（12/11）",
+     "https://www.koreajoongangdaily.com/business/hyundai-motor-group-commits-64-billion-to-futureproof-korean-auto-suppliers/13019181"
+    ]
+   ]
+  },
+  {
+   "tag": "工廠 · 加拿大",
+   "date": "2026-12-11",
+   "title": "Stellantis 取消出售加拿大 Brampton 工廠，與政府及工會訂三年協議",
+   "summary": "Stellantis 取消將安大略省 Brampton 工廠出售給國防業者 Roshel 的計畫，並與加拿大聯邦政府、安大略省政府及 Unifor 工會達成三年架構協議，研議將廠區轉為多用途工業及汽車園區。兩級政府未來三年每年提供至多 1.59 億加元；公司保留工廠所有權，但尚未承諾重啟汽車組裝。",
+   "sources": [
+    [
+     "Motor1（12/11）",
+     "https://www.motor1.com/news/818490/stellantis-cancels-brampton-plant-sale/"
+    ]
+   ]
+  },
+  {
+   "tag": "銷量 · 中國",
+   "date": "2026-12-10",
+   "title": "中國前 11 月汽車出口突破千萬輛，11 月乘用車出口年增 42.8%",
+   "summary": "依中國汽車工業協會資料，今年前 11 月中國汽車出口超過 1,000 萬輛，其中乘用車接近 900 萬輛，創下紀錄。11 月乘用車出口 89.1 萬輛，較去年同期增長 42.8%；同月中國國內乘用車銷售約 180 萬輛，年減 24.3%，呈現出口成長與內需承壓的差異。",
+   "sources": [
+    [
+     "美聯社（12/10）",
+     "https://apnews.com/article/china-autos-exports-evs-cars-52bd792e25ea7d39d7b95b0a1789cca5"
+    ]
+   ]
+  },
+  {
+   "tag": "電池 · 中國",
+   "date": "2026-12-11",
+   "title": "中國啟動固態鋰電池安全國標討論，寧德時代與比亞迪參與",
+   "summary": "中國《固態鋰電池和電池組安全技術規範》國家標準啟動會於 12 月 10 日在北京舉行，寧德時代、比亞迪等企業代表參與。會議討論徵求意見稿架構，以及固態電池定義的可測試性、試驗條件和產氣評價，並檢視針刺、擠壓及衝擊等濫用測試的一致性；標準仍在研議階段。",
+   "sources": [
+    [
+     "財聯社（12/11）",
+     "https://api3.cls.cn/share/article/2559272?app=stib&os=web&sv=236"
+    ]
+   ]
+  },
+  {
+   "tag": "零組件 · 台灣",
+   "date": "2026-12-10",
+   "title": "虎山 11 月營收 1.55 億元，擴展車用鏡頭與雷達售後市場",
+   "summary": "汽車零組件廠虎山公布 11 月合併營收約 1.55 億元，其中車門把手貢獻 0.74 億元，車用鏡頭及雷達貢獻 0.14 億元。公司表示，當月受年前客戶急單帶動，已調度產能配合交期；後續將持續拓展鏡頭、雷達與智慧感測產品，爭取汽車售後零件市場商機。",
+   "sources": [
+    [
+     "時報新聞（12/10）",
+     "https://www.nstock.tw/news/article_c?id=20261210-143714370000"
+    ]
+   ]
+  },
+  {
+   "tag": "產業 · 台灣",
+   "date": "2026-12-11",
+   "title": "鴻華先進為三菱研發電動車獲澳紐 ANCAP 五星安全評價",
+   "summary": "鴻華先進以委託設計製造服務模式為三菱汽車研發的 ASX VR-e，獲澳紐 ANCAP 五星安全評價；依公司說明，在此次受評車輛中加權成績排名第四、小型休旅車第一。首批車輛已從台北港啟航運往澳洲與紐西蘭，鴻華表示已依當地需求開發右駕規格，並調校安全與懸吊系統。",
+   "sources": [
+    [
+     "MoneyDJ（12/11）",
+     "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9206e89d-bd6a-4bc7-8f72-9e624cbb81af"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Body-on-frame",
+  "zh": "Body-on-frame（車架式／大樑式結構）",
+  "body": "車架式結構是先做一副由兩根縱樑和多根橫樑組成的梯形大樑，引擎、懸吊和傳動都裝在大樑上，車身再整個鎖上去；和現在轎車、多數休旅常用的承載式車身（車身本身就是骨架）相對。它的好處是耐扭、耐重、好改裝，適合越野與拖曳，代價是較重、地板較高。對造型來說，車架式車款常有較高的腰線、方正的車廂和較短的前後懸。經典例子是 Toyota Land Cruiser、Ford Bronco；本期 Nissan 預告的新 Xterra 與 Frontier 也都是車架式車款，方正輪廓正來自這種結構。",
+  "source": [
+   [
+    "Wikipedia：Body-on-frame",
+    "https://en.wikipedia.org/wiki/Body-on-frame"
+   ],
+   [
+    "CarScoops：Nissan 預告新 Xterra、Frontier",
+    "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Grand Journey Light Grey",
+   "zh": "淺灰平滑合皮配琥珀間接光：無按鍵旗艦座艙的安靜長途配色示意",
+   "intro": "每日內裝配色示例：以本期設計專欄 Honda Avancier 的淺灰內裝為依據——上儀表板與門板用接近其新開發平滑合皮的淺灰，壓紋飾板換成稍深的暖灰，背光取一道琥珀色；扶手與座椅中央選更淺的霧白，縫線用黑色呼應座椅的黑色細滾邊。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 平滑合皮",
+     "霧淺灰（示意）",
+     "#C9C8C3",
+     false,
+     "ip-upper",
+     {
+      "src": "Honda Avancier",
+      "url": "https://motor-fan.jp/article/1684584/"
+     }
+    ],
+    [
+     "儀表板飾條 · 壓紋飾板",
+     "暖石灰（示意）",
+     "#A39D93",
+     false,
+     "ip-decor",
+     {
+      "src": "Honda Avancier",
+      "url": "https://motor-fan.jp/article/1684584/"
+     }
+    ],
+    [
+     "門板嵌飾 · 壓紋皮革",
+     "珍珠灰（示意）",
+     "#B7B4AD",
+     false,
+     "door-insert",
+     {
+      "src": "Honda Avancier",
+      "url": "https://motor-fan.jp/article/1684584/"
+     }
+    ],
+    [
+     "門扶手 · 平滑合皮",
+     "霧白（示意）",
+     "#DEDCD6",
+     false,
+     "armrest",
+     {
+      "src": "Honda Avancier",
+      "url": "https://motor-fan.jp/article/1684584/"
+     }
+    ],
+    [
+     "縫線 · 細滾邊",
+     "墨黑（示意）",
+     "#1E1E20",
+     false,
+     "stitch",
+     {
+      "src": "Honda Avancier",
+      "url": "https://motor-fan.jp/article/1684584/"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "石墨灰（示意）",
+     "#3A3A3D",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "Motor-Fan：Honda Avancier 內裝設計",
+     "https://motor-fan.jp/article/1684584/"
+    ]
+   ],
+   "mood": "calm light-grey hospitality amber-glow minimal",
+   "mood_text": "大面積淺灰與霧白讓座艙明亮安靜，壓紋飾板背後的一道琥珀光和黑色細滾邊收住輪廓，是不張揚、適合長途的款待感。",
+   "vars": {
+    "headliner": "light",
+    "seat": "#D2D0CA",
+    "seat-bolster": "#B7B4AD",
+    "seat-center": "#E4E2DC",
+    "console": "#C9C8C3",
+    "console-arm": "#DEDCD6",
+    "steering": "#2C2C2E",
+    "ip-lower": "#3A3A3D",
+    "accent-pod": "#D08A3C",
+    "accent-pod2": "#A39D93"
+   }
+  }
+ }
+}
