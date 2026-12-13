@@ -1504,5 +1504,29 @@
   "angle": "問界 M9 木飾：白栓木與胡桃木，靠對紋拼縫延伸座艙",
   "url": "https://cj.sina.com.cn/articles/view/3242158197/c13f687500101ufk6",
   "image": "cmf-material-aito-m9-wood.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "car",
+  "car_key": "car:firefly-glow-rod",
+  "angle": "glow rod 座艙：左右異色門板、數位印花超纖與手縫滾邊",
+  "url": "https://www.163.com/dy/article/LDVA89JG055692EN.html",
+  "image": "cmf-car-firefly-glow-rod.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "paint",
+  "car_key": "paint:bmw-desert-sand",
+  "angle": "BMW Desert Sand：把米色做成最吸睛的 M3 車色",
+  "url": "https://www.theautopian.com/bmw-somehow-managed-to-make-beige-cool-as-hell/",
+  "image": "cmf-paint-bmw-desert-sand.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "paint",
+  "car_key": "paint:maserati-blu-nettuno",
+  "angle": "Blu Nettuno：手工三層塗裝，把百年 Maserati 藍疊成一色",
+  "url": "https://www.media.stellantis.com/us-en/maserati/press/maserati-tridente-concept-car-makes-its-world-premiere",
+  "image": "cmf-paint-maserati-blu-nettuno.jpg"
  }
 ]

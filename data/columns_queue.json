@@ -8229,6 +8229,54 @@
       "added": "2026-12-12",
       "used": false,
       "language": "ja"
+    },
+    "mft-1703034": {
+      "id": "mft-1703034",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "ソフトに合わせてチップを自社設計する。フォルクスワーゲンが発表した車載SoC「Lambda 51°」とドレスデン半導体拠点の全貌",
+      "date": "2026-12-12",
+      "url": "https://motor-fan.jp/article/1703034/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/B2026CW00345_large.jpg?v=1797029442",
+      "excerpt": "従来の自動車メーカーは、半導体メーカーがカタログ販売する既製品の汎用チップ（SoC）を購入し、その制約に合わせて車載ソフトウェアをコーディングしていた。しかし、これでは不要な回路ブロックによる電力消費やチップコストの無駄 […]",
+      "added": "2026-12-13",
+      "used": false,
+      "language": "ja"
+    },
+    "mft-1703065": {
+      "id": "mft-1703065",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "車載初・メモリ帯域2TB/s突破。Micronがサンプル出荷を開始した1γノード車載グレード「LPDDR6」の物理スペック",
+      "date": "2026-12-12",
+      "url": "https://motor-fan.jp/article/1703065/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/micron-lpddr6-hero-right-1-original.jpg?v=1797031731",
+      "excerpt": "車載コンピューティングが分散ECUから中央集中型HPCへと移行し、複数カメラの生データ（4K等）、LiDAR、レーダーの点群を一括でEnd-to-End AIモデルや大規模視覚言語モデル（VLM）に入力するようになると、 […]",
+      "added": "2026-12-13",
+      "used": false,
+      "language": "ja"
+    },
+    "mft-1703093": {
+      "id": "mft-1703093",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "ステア／ブレーキバイワイヤを48Vで束ねる。AUMOVIOが30億ユーロを受注した次世代ゾーンECUの配電構造",
+      "date": "2026-12-12",
+      "url": "https://motor-fan.jp/article/1703093/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/aumovio-pp-zone-control-unit-1024x683.png",
+      "excerpt": "12V低電圧システムでは、ステアバイワイヤやブレーキバイワイヤ、大出力ヒーターなどの大電力を消費するアクチュエーターを動かす際、P=VI（電力＝電圧×電流）の法則により数十〜百アンペアを超える大電流が流れる。これに耐える […]",
+      "added": "2026-12-13",
+      "used": false,
+      "language": "ja"
     }
   }
 }

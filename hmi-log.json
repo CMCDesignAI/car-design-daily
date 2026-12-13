@@ -334,5 +334,17 @@
   "key": "hmi-tesla-message-reactions",
   "url": "https://www.notateslaapp.com/news/5169/teslas-2026-holiday-update-additional-features-tesla-didnt-mention",
   "image": "hmi-tesla-message-reactions.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "key": "hmi-hyundai-online-navigation",
+  "url": "https://update.hyundai.com/ID/E1/updateNoticeView/dob7Hc",
+  "image": "hmi-hyundai-online-navigation.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "key": "hmi-kia-siriusxm-for-you",
+  "url": "https://update.kia.com/US/EN/updateNoticeView/GUCTX4",
+  "image": "hmi-kia-siriusxm-for-you.jpg"
  }
 ]

@@ -1,0 +1,11 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="14">
+<rect width="640" height="300" fill="none"/>
+<g fill="none" stroke="currentColor" stroke-width="2">
+<path d="M40 210 Q60 150 140 140 L250 128 Q320 90 420 92 Q520 96 580 160 L600 210 Z"/>
+<circle cx="150" cy="215" r="34"/><circle cx="500" cy="215" r="34"/>
+</g>
+<path d="M44 196 Q62 150 140 140 L250 128 L252 150 L150 160 Q90 168 70 200 Z" fill="#E8A33D" fill-opacity="0.35" stroke="#E8A33D" stroke-width="2.5"/>
+<path d="M150 160 Q190 190 196 214" fill="none" stroke="#E8A33D" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="60" y="110" fill="currentColor">蚌殼式引擎蓋：連同翼子板上緣一起掀開</text>
+<text x="210" y="270" fill="currentColor">分模線移到輪拱上方（虛線），車頭俯看沒有中央接縫</text>
+</svg>
