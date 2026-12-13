@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-13",
+ "weekday": "週日",
+ "issue_no": 67,
+ "lede": "OpenAI 正式讓自訂 GPT 退役、ChatGPT 語音全面改用 GPT-Live；Google 預告 Gemini 4 API 快取寫入明年起收費，Claude Duet 結束預覽免候補。文生影片榜有新模型空降第 4。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "custom-gpts-retire-1212",
+   "org": "OpenAI",
+   "tag": "平台異動",
+   "date": "2026-12-11",
+   "title": "ChatGPT 自訂 GPT 依標準時程退役，原對話仍可查看；部分企業工作區可延至明年 2 月",
+   "orig": "Sharing and publishing GPTs",
+   "summary": "OpenAI 說，自訂 GPT 的標準退役時間是美國太平洋時間 12 月 11 日上午 10 點，適用時間到後原 GPT 將無法使用，但既有對話仍可查看。FedRAMP 工作區及符合資格且核准延期的 Enterprise 工作區可延至 2027 年 2 月 28 日。創作者可將工作流程遷移至 plugins；12 月 11 日後，ChatGPT 介面內遷移僅限延期客戶，Enterprise 管理員仍可透過 ChatGPT Admin plugin 遷移至 2 月 28 日。即使工作區獲准延期，自訂 GPT 的語音功能也在 12 月 11 日結束。",
+   "links": [
+    [
+     "OpenAI 說明中心",
+     "https://help.openai.com/en/articles/8798878-sharing-and-publishing-gpts"
+    ]
+   ],
+   "short_title": "自訂 GPT 開始退役",
+   "one": "自訂 GPT 已依標準時程退役，既有對話保留，符合條件的企業工作區可獲延期。",
+   "gloss": [
+    [
+     "自訂 GPT",
+     "使用者針對特定工作設定的 ChatGPT 助理"
+    ],
+    [
+     "FedRAMP",
+     "美國聯邦政府雲端服務安全授權制度"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "chatgpt-voice-retire-1211",
+   "org": "OpenAI",
+   "tag": "平台異動",
+   "date": "2026-12-11",
+   "title": "ChatGPT 標準與進階語音選項退役：語音對話改用 GPT-Live，手機視訊暫保留舊模式",
+   "orig": "Retiring Advanced and Standard Voice in ChatGPT",
+   "summary": "OpenAI 說，12 月 11 日起設定中不再提供 Standard 與 Advanced Voice 選項，一般語音對話預設使用 GPT-Live。Live 可同時聽與說，使用者可以打斷或接著說話。符合資格的 iOS 與 Android 訂戶仍可分享即時視訊或螢幕，這些功能會自動使用 Advanced Voice，直到 GPT-Live 支援為止。朗讀文字的 Read Aloud 繼續提供；自訂 GPT 語音對話則已結束。",
+   "links": [
+    [
+     "OpenAI 語音退役說明",
+     "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt"
+    ]
+   ],
+   "short_title": "ChatGPT 舊語音退役",
+   "one": "ChatGPT 語音對話改用 GPT-Live，手機上的視訊與螢幕分享暫時仍使用進階語音。",
+   "gloss": [
+    [
+     "GPT-Live",
+     "可在語音對話中同時聆聽與說話的模型"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "gemini-4-cache-pricing-1211",
+   "org": "Google",
+   "tag": "API 計費",
+   "date": "2026-12-11",
+   "title": "Gemini 4 快取寫入明年 1 月起收費：預設為輸入價格 1.25 倍，可關閉寫入",
+   "orig": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027)",
+   "summary": "Google 12 月 11 日預告，2027 年 1 月 12 日起，Gemini API 的所有 Gemini 4 模型寫入提示快取將按所選服務級別基本輸入費率的 1.25 倍計費。快取讀取仍享 95% 折扣，預設至少保留 5 分鐘的折扣時間。Google Cloud 文件指出，使用者可設定快取內容及保留時間，保留更久價格更高。若工作負載很少重複使用內容，可依官方文件事先關閉快取寫入，避免不必要的寫入費用。",
+   "links": [
+    [
+     "Gemini API 官方更新紀錄",
+     "https://aistudio.google.com/docs/changelog"
+    ],
+    [
+     "Google Cloud 快取文件",
+     "https://docs.cloud.google.com/gemini/platform/models/capabilities/context-caching"
+    ]
+   ],
+   "short_title": "Gemini 4 快取寫入收費",
+   "one": "Gemini 4 API 明年 1 月 12 日起對快取寫入收費，重複讀取的折扣保留。",
+   "gloss": [
+    [
+     "提示快取",
+     "暫存可重複使用的輸入內容，讓後續請求讀取時減少費用"
+    ],
+    [
+     "TTL",
+     "快取內容保留或有效的時間"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "claude-duet-ga-1213",
+   "org": "Anthropic",
+   "tag": "方案權益",
+   "date": "2026-12-10",
+   "title": "Claude Duet 結束研究預覽：支援地區的 Pro、Max、Ultra、Team 不必候補即可用",
+   "orig": "Introducing Claude Duet",
+   "summary": "Anthropic 12 月 10 日更新，主動式工作代理 Claude Duet 結束研究預覽，支援地區的 Pro、Max、Ultra 與 Team 用戶不必再排候補。它可透過獨立 iOS、Android App 與 claude.ai 使用，能整理連接服務的重點並在背景處理任務。Duet 與其他 Claude 功能共用方案用量，背景檢查也會消耗額度。官方說目前不含歐洲經濟區、英國與瑞士；它仍可能誤讀訊息或誤判事情的緊急程度。",
+   "links": [
+    [
+     "Anthropic 官方介紹及更新",
+     "https://claude.com/resources/articles/claude-duet"
+    ]
+   ],
+   "short_title": "Claude Duet 擴大開放",
+   "one": "Claude Duet 結束研究預覽，符合地區條件的付費用戶可免候補使用，但與 Claude 共用額度。",
+   "gloss": [
+    [
+     "主動式代理",
+     "能依已連接的資料提醒使用者並在背景執行工作的 AI 助理"
+    ]
+   ],
+   "image": {
+    "file": "claude-duet.webp",
+    "alt": "Claude Duet App 圖示",
+    "credit": "Anthropic",
+    "credit_url": "https://claude.com/resources/articles/claude-duet"
+   }
+  },
+  {
+   "id": "google-ultra-third-party-pilot-1209",
+   "org": "Google",
+   "tag": "方案權益",
+   "date": "2026-12-09",
+   "title": "Google AI Ultra 試辦第三方寫程式代理：獨立額度可用到 2027 年 1 月 9 日",
+   "orig": "Use your Google AI Ultra plan in eligible coding agents",
+   "summary": "Google 推出為期 30 天、到 2027 年 1 月 9 日的試辦，讓個人 Google AI Ultra 訂戶在指定第三方工具使用 Gemini 4。官方列出 Amp、fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi。試辦提供額外的每月額度，不影響 Gemini App、AI Studio 或 Antigravity 的既有用量；在工具的模型供應商設定選 Google AI Ultra plan，連結訂閱所用的個人 Google 帳號。Google 表示適用工具、模型、額度與試辦安排可能變動，且有資格限制。",
+   "links": [
+    [
+     "Google AI Studio 試辦說明",
+     "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
+    ]
+   ],
+   "short_title": "Ultra 試用第三方程式代理",
+   "one": "個人 Google AI Ultra 訂戶可在七款指定代理試用 Gemini，使用獨立的試辦額度。",
+   "gloss": [
+    [
+     "寫程式代理",
+     "可依指示協助編寫程式、執行多步驟開發任務的工具"
+    ]
+   ],
+   "image": null
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "2 則：「更新」和「重設」Bot 電腦差在哪；三個 Bot 分工經營 X、又不燒用量。",
+   "updates": [
+    {
+     "title": "畫面卡住先按「更新 Bot 電腦」，別急著「重設」：作者實測更新保留檔案，重設會丟掉較新的檔案",
+     "short_title": "先更新、別重設",
+     "date": "2026-12-12",
+     "orig": "When a Grok Bot's screen cannot start, it asks you to run Update.",
+     "one": "學到：Bot 的畫面開不起來時先按 Update（更新），檔案與登入都留著；Reset（重設）才會把較新的檔案清掉。",
+     "summary": "作者實測：用過一次 Update Bot's Computer，檔案都還在，Grok Bot 也說檔案與登入會保留；另一次按了 Reset Bot's Computer，較新的檔案就不見了。作者說：例如夜間 routine 剛產出的 CSV、花時間做好兩步驟驗證的網站登入、存在 Bot 工作區還沒備份的草稿，這些情況都該先試 Update；附 14 秒操作影片。",
+     "links": [
+      [
+       "X 原文",
+       "https://x.com/CarolinaDill/status/2131765472898986291"
+      ]
+     ],
+     "image": null
+    },
+    {
+     "title": "三個 Bot 分工經營 X：每日策略出 3 篇草稿、找小帳號爆款格式、每週總結，全程不讓 Bot 自動發文",
+     "short_title": "3 個 Bot 經營 X",
+     "date": "2026-12-12",
+     "orig": "I took X seriously in the past 2 weeks using Grok Bot. Minimal setup that won't drain usage",
+     "one": "學到：用 3 個各管一件事的 Bot（每日策略、格式偵察、每週簡報）就夠，作者說不會吃光用量；發文與回覆仍自己來。",
+     "summary": "作者實測兩週的設定：①「X content strategy」每天分析內容表現、自我修正，產出 3 篇原創草稿；②「Format scout」專找 1–10k 追蹤的小創作者中表現特別好的格式，寫成報告並和其他 Bot 共用脈絡；③「Weekly brief」整理一週內容與 X 文章的標題、縮圖、結構，給出文章點子與草稿。作者另用免費版 Linear 透過 MCP 記錄每次執行，並讓 Claude 讀同一份脈絡幫忙檢查。作者說：絕不讓 Bot 自動發文或回覆。",
+     "links": [
+      [
+       "X 原文",
+       "https://x.com/versethera/status/2131713175263355382"
+      ]
+     ],
+     "image": null,
+     "gloss": [
+      [
+       "MCP",
+       "讓 AI 連接外部工具與服務的標準介面"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-real-esrgan-local-upscale",
+   "title": "用 Real-ESRGAN 在本機放大生成圖片",
+   "learn": "學會安裝 Real-ESRGAN，將單張圖片或資料夾內的圖片放大，並在顯存不足時調整分塊大小。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "分塊（tile）",
+     "把圖片分成較小區塊處理；顯存不足時可嘗試縮小區塊。"
+    ]
+   ],
+   "steps": [
+    "準備 Python 與 PyTorch，複製 Real-ESRGAN 專案並進入專案目錄。",
+    "依 README 安裝 basicsr、facexlib、gfpgan 與 requirements.txt，再執行 python setup.py develop。",
+    "依 README 下載 RealESRGAN_x4plus.pth 到 weights 資料夾，將圖片放入 inputs。",
+    "執行 python inference_realesrgan.py -n RealESRGAN_x4plus -i inputs，從 results 查看結果。",
+    "需要調整輸出倍率時使用 --outscale；若顯存不足，可用 --tile 指定較小的分塊。"
+   ],
+   "links": [
+    [
+     "Real-ESRGAN 官方 README",
+     "https://github.com/xinntao/Real-ESRGAN"
+    ]
+   ]
+  },
+  {
+   "id": "tut-gfpgan-face-restoration",
+   "title": "用 GFPGAN 修復圖片中的人臉",
+   "learn": "學會安裝 GFPGAN 並以官方範例修復圖片中的人臉，適合處理生成圖或舊照片。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "人臉修復",
+     "以模型重建模糊或低品質人臉的視覺細節；結果可能與原始人物不同。"
+    ]
+   ],
+   "steps": [
+    "準備 Python 與 PyTorch，複製 GFPGAN 專案並進入專案目錄。",
+    "依 README 安裝 basicsr、facexlib 與 requirements.txt，執行 python setup.py develop。",
+    "若要用 Real-ESRGAN 增強背景，依 README 額外安裝 realesrgan。",
+    "下載 GFPGANv1.3.pth 到 experiments/pretrained_models，將圖片放入 inputs/whole_imgs。",
+    "執行 python inference_gfpgan.py -i inputs/whole_imgs -o results -v 1.3 -s 2，檢查 results 中的結果。"
+   ],
+   "links": [
+    [
+     "GFPGAN 官方 README",
+     "https://github.com/TencentARC/GFPGAN"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "AI 汽車設計近 7 天沒有新案例（Mazda×OpenAI 已於 12/10 報過）；@xai 帳號已改名，X 連接器讀不到，xAI 消息以官方頁與 @elonmusk 為準。",
+  "LMArena 官網擋抓取，文字榜改用官方 Hugging Face 資料集（資料更新 11/22）；Grok Bot 教學兩則皆為作者個人實測，樣本小。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-13",
+  "compared_to": "2026-12-12",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-13",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-12-12",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-13",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-13",
+    "status": "unchanged",
+    "compared_to": "2026-12-12",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1213 (+2)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1212 (+0)",
+      "Kling Image 4.0: #10→#10 (0 名), 1178→1177 (-1)"
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "rank": 10,
+      "score": 1172
+     }
+    ],
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ]
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-13",
+    "fetched": "2026-12-13",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1175,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1173,
+      "ci": 11,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 3,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1171,
+      "ci": 11,
+      "released": "Aug 2026",
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Kung Fu Santa Preview",
+      "org": "Kung Fu Santa",
+      "score": 1170,
+      "ci": 13,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1162,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1155,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1152,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1,
+      "delta": 2
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1150,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 9,
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "score": 1149,
+      "ci": 11,
+      "released": "Nov 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1148,
+      "ci": 12,
+      "released": "Aug 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-12",
+    "diff": {
+     "summary": [
+      "Agnes Video 3.0 Preview: #1→#1 (0 名), 1176→1175 (-1)",
+      "Wan 3.0: #3→#3 (0 名), 1170→1171 (+1)",
+      "NEW #4 Kung Fu Santa Preview (Kung Fu Santa) 1170",
+      "MiniMax H3 (768p): #4→#5 (-1 名), 1162→1162 (+0)",
+      "Hyperflow H3: #5→#6 (-1 名), 1155→1155 (+0)",
+      "Dreamina Seedance 2.5: #6→#7 (-1 名), 1150→1152 (+2)",
+      "FLUX 3 Max: #7→#8 (-1 名), 1149→1150 (+1)",
+      "Gemini Omni Flash 1.2: #8→#9 (-1 名), 1149→1149 (+0)",
+      "MiniMax H3 Max: #9→#10 (-1 名), 1148→1148 (+0)",
+      "OUT HeyGen Video 1 (前次 #10 1147)"
+     ],
+     "dropped": [
+      {
+       "model": "HeyGen Video 1",
+       "org": "HeyGen",
+       "rank": 10,
+       "score": 1147
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "HeyGen Video 1",
+      "org": "HeyGen",
+      "rank": 10,
+      "score": 1147
+     }
+    ],
+    "analysis": "文生影片榜前 3 名不變：Agnes Video 3.0 Preview（1175）、Utopai X（1173）、Wan 3.0（1171）分差都在 2 分內。新面孔 Kung Fu Santa Preview 以 1170 分直接進到第 4，把 MiniMax H3（768p）到 MiniMax H3 Max 這幾個模型各往下推一名，原第 10 名 HeyGen Video 1（1147）跌出前 10。第 4 到第 10 名分數集中在 1148–1170，加上 ±11–13 的誤差範圍，名次之間其實差距很小。",
+    "analysis_short": "新模型 Kung Fu Santa Preview 以 1170 分空降第 4，HeyGen Video 1 跌出前 10；前 3 名不變、彼此只差 4 分。"
+   }
+  ]
+ },
+ "columns": [
+  {
+   "id": "col-aisd-gpt63-codex",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-12",
+   "title": "GPT-6.3 Astra 在 Codex 連跑 6 項任務：網頁射擊遊戲、Unity 場景、論文變 3D 模型",
+   "short_title": "Codex 六項任務實測",
+   "orig": "🚀GPT-6.3 Astra深度实测！实力暴涨重回榜首！在Codex中连跑6大高难度任务，从Unity 3D游戏编程开发到动画视频制作到论文深度研究与Blender建模再到浏览器自动化，实力提升有多大",
+   "one": "作者用 Codex 讓 GPT-6.3 Astra 做遊戲、3D 建模、動畫與瀏覽器操作，看新模型實際能做到哪裡。",
+   "points": [
+    "作者實測時關閉極速模式，全程用 Extra High 推理等級。",
+    "作者實測不到 26 分鐘用 Three.js 與 WebGPU 從零寫出多武器、多關卡的網頁射擊遊戲，並用 Unity 復刻清明上河圖虹橋場景。",
+    "影片另測從論文到航空發動機模型（含動態剖切與零件拆解）、多種畫風的騎馬動畫、瀏覽器臨摹等任務，最後做價格對比。"
+   ],
+   "url": "https://www.youtube.com/watch?v=y3qh9fnBG4k",
+   "image": {
+    "file": "col-aisd-gpt63-codex.webp",
+    "alt": "AI超元域 GPT-6.3 Astra Codex 實測影片縮圖",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=y3qh9fnBG4k"
+   },
+   "links": [],
+   "gloss": [
+    [
+     "Codex",
+     "OpenAI 的寫程式代理工具，可在本機或雲端改程式、跑指令"
+    ]
+   ]
+  }
+ ]
+}
