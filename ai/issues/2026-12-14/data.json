@@ -1,0 +1,788 @@
+{
+ "date": "2026-12-14",
+ "weekday": "週一",
+ "issue_no": 68,
+ "lede": "Gemini Notebook 換上 Gemini 4、Gemini Live 能邊說邊打字；Grok Bot 新增財務儀表板。文生影片榜 MAGI-2 擠進前 10。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "gemini-notebook-gemini4-1212",
+   "org": "Google",
+   "tag": "模型與產品更新",
+   "date": "2026-12-12",
+   "title": "Gemini Notebook 導入 Gemini 4：付費訂戶陸續可用，所有人可關閉網路搜尋",
+   "orig": "Gemini Notebook gets Gemini 4 with 93% fewer hallucinations",
+   "summary": "Google 表示，Gemini Notebook 聊天功能正向所有 Google AI 訂戶推出 Gemini 4 推理模型，並開放所有使用者關閉聊天中的網路搜尋。依 Google 的 NotebookBench 內部測試，Gemini 4 回答相較 Gemini 3 的幻覺總量下降 93%，引用次數增加 21%；這些數字並非獨立實測。Google 表示回答完成時間平均快 13%，複雜查詢快逾 33%，未來幾週還會為所有人加入 Gemini Decisions API 路由。Google 官方說明發布於 12 月 9 日，12 月 12 日 TestingCatalog 報導了訂戶推出情況；官方未指明使用哪一款 Gemini 4 模型。",
+   "links": [
+    [
+     "Google 官方說明",
+     "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    ],
+    [
+     "TestingCatalog 12 月 12 日報導",
+     "https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations/"
+    ]
+   ],
+   "short_title": "Gemini Notebook 換上 Gemini 4",
+   "one": "Gemini Notebook 正向 Google AI 訂戶推出 Gemini 4，所有使用者都可選擇關閉聊天中的網路搜尋。",
+   "gloss": [
+    [
+     "幻覺",
+     "AI 產生缺乏根據或不正確的內容"
+    ],
+    [
+     "路由",
+     "依問題需求將請求送往不同處理路徑"
+    ]
+   ],
+   "image": {
+    "file": "gemini-notebook.webp",
+    "alt": "Gemini Notebook 官方說明配圖",
+    "credit": "Google",
+    "credit_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+   }
+  },
+  {
+   "id": "grok-bot-finance-1214",
+   "org": "xAI",
+   "tag": "產品更新",
+   "date": "2026-12-14",
+   "title": "Grok Bot 改進財務功能：可在聊天或新儀表板查看餘額、支出與交易",
+   "orig": "We've improved how Grok Bot works with your finances. View your balances, spending, and transactions in chat or in the new dashboard.",
+   "summary": "Grok Bot 官方 X 帳號於台北時間 12 月 14 日清晨宣布，改進了 Grok Bot 處理個人財務的方式：使用者可以在聊天中、或在新的儀表板裡查看帳戶餘額、支出與交易紀錄，貼文附 28 秒示範影片。公告沒有說明支援哪些地區、哪些金融機構，以及是否限特定方案。",
+   "links": [
+    [
+     "Grok Bot 官方 X 貼文",
+     "https://x.com/bot/status/2132211481181856252"
+    ]
+   ],
+   "short_title": "Grok Bot 財務儀表板",
+   "one": "Grok Bot 現在能在對話或新的儀表板直接列出你的餘額、花費和交易，不用自己整理帳目。",
+   "gloss": [
+    [
+     "儀表板",
+     "把多項數據集中在一個畫面、一眼看完的總覽頁"
+    ]
+   ],
+   "image": {
+    "file": "grok-bot-finance.webp",
+    "alt": "Grok Bot 財務儀表板示範影片畫面",
+    "credit": "Grok Bot 官方 X 貼文影片",
+    "credit_url": "https://x.com/bot/status/2132211481181856252"
+   }
+  },
+  {
+   "id": "gemini-live-talk-type-1212",
+   "org": "Google",
+   "tag": "介面更新",
+   "date": "2026-12-12",
+   "title": "Gemini Live 改版：語音對話不中斷，也能直接打字提問",
+   "orig": "Gemini Live redesign now lets you talk and type in real time",
+   "summary": "9to5Google 報導，從 Gemini App 首頁啟動 Live 後，新介面可點選「Ask Gemini」輸入文字，同時保留語音對話。Gemini 朗讀文字提問的回答時，使用者仍可用語音打斷並提出新問題。該媒體 12 月 12 日在其檢查的 Android 和 iOS 裝置上看到新介面，也收到廣泛推出的使用者回報。Android 若從 Gemini 浮動介面啟動 Live，報導稱仍顯示舊版介面。",
+   "links": [
+    [
+     "9to5Google 實測報導",
+     "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+    ]
+   ],
+   "short_title": "Gemini Live 邊說邊打字",
+   "one": "Gemini Live 新介面讓使用者在不中斷語音對話的情況下輸入問題。",
+   "gloss": [],
+   "image": null
+  },
+  {
+   "id": "claude-merge-chat-code-test-1212",
+   "org": "Anthropic",
+   "tag": "測試中功能",
+   "date": "2026-12-12",
+   "title": "Claude 桌面版出現整合 Chat 與 Code 選項，仍屬未公告測試",
+   "orig": "Anthropic prepares to merge Chat and Code in Claude",
+   "summary": "TestingCatalog 在 macOS 版 Claude 桌面 App 的帳號選單中發現「Merge Chat and Code」選項，位於標示 Beta 的新版外觀區域。報導展示的新版首頁有單一輸入框，可在 Chat、Local、Cloud 與 SSH 模式之間選擇，並選取專案或資料夾及模型。Anthropic 尚未公告這項整合，也未說明上線時間或適用方案。報導指出目前應將它視為早期實驗，不能確定會成為預設介面。",
+   "links": [
+    [
+     "TestingCatalog 報導與介面畫面",
+     "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/"
+    ]
+   ],
+   "short_title": "Claude 測試整合聊天與程式",
+   "one": "Claude 桌面版出現整合聊天與程式工作區的測試選項，Anthropic 尚未正式公告。",
+   "gloss": [
+    [
+     "SSH",
+     "遠端連線與操作電腦的方式"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "inkling-2-mini-base-1211",
+   "org": "Thinking Machines Lab",
+   "tag": "開源",
+   "date": "2026-12-11",
+   "title": "Inkling 2 Mini Base 開放權重：提供研究者未經助理後訓練的基座",
+   "orig": "Inkling 2 Mini Base",
+   "summary": "Thinking Machines Lab 於 12 月 11 日釋出 Inkling 2 Mini Base，時間早於本次主要新聞窗口；它是 Inkling 2 Mini 助理後訓練所使用的基座檢查點。模型採 26.4B 參數的循環混合專家架構，每個 token 每次通過啟用 3.4B 參數；官方指出模型經過專家剪枝與較大模型蒸餾。權重以 Apache 2.0 授權在 Hugging Face 提供，也可透過 Tinker 取樣或使用 LoRA 微調。官方強調基座模型主要用於研究與微調，會續寫文字，並非開箱即用的聊天助理；它不是相對聊天版的能力升級。",
+   "links": [
+    [
+     "官方發布",
+     "https://thinkingmachines.ai/news/inkling-2-mini-base/"
+    ],
+    [
+     "Hugging Face 權重",
+     "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+    ],
+    [
+     "官方模型卡",
+     "https://thinkingmachines.ai/model-card/inkling-2-mini-base/"
+    ]
+   ],
+   "short_title": "Inkling 2 Mini 基座開放",
+   "one": "Thinking Machines 開放 Inkling 2 Mini 的基座權重，供研究者探索後訓練與模型行為。",
+   "gloss": [
+    [
+     "基座模型",
+     "完成預訓練、尚未經助理式後訓練的模型"
+    ],
+    [
+     "LoRA",
+     "以少量額外參數調整模型的微調方法"
+    ]
+   ],
+   "image": {
+    "file": "inkling-2-mini-base.webp",
+    "alt": "Inkling 2 Mini Base 官方封面",
+    "credit": "Thinking Machines Lab",
+    "credit_url": "https://thinkingmachines.ai/news/inkling-2-mini-base/"
+   }
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "1 則：社群剪枝版 GGUF 上架（非官方）。",
+   "updates": [
+    {
+     "title": "社群作者上傳 MiniMax H3 剪枝版 GGUF（Q4_K_M），非官方",
+     "short_title": "H3 社群 GGUF",
+     "date": "2026-12-13",
+     "one": "社群作者 argomxx 在 Hugging Face 放出 MiniMax H3 剪枝後的 GGUF 量化檔，想在本機省顯存跑 H3 的人可以留意，但不是官方版本。",
+     "summary": "Hugging Face 紀錄顯示儲存庫於 12 月 13 日建立；查詢時檔案清單包含 FL2VA Pruned Q4_K_M 權重。這是社群版本，並非 MiniMax 官方發布；其實際顯存需求未經確認。",
+     "links": [
+      [
+       "Hugging Face 模型頁",
+       "https://huggingface.co/argomxx/MiniMax-H3-Pruned-GGUF"
+      ]
+     ],
+     "image": null,
+     "gloss": [
+      [
+       "GGUF",
+       "一種把模型壓縮（量化）後打包的檔案格式，常用來在顯存較小的電腦上跑大模型"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "1 則：讓專責 Bot 每天把成果備份到雲端，並實際演練還原。",
+   "updates": [
+    {
+     "title": "讓一個專責 Bot 每天備份：程式推到私人 GitHub、其他檔案加密備份到 Google Drive，作者說完整還原測試過",
+     "short_title": "Bot 備份與還原",
+     "date": "2026-12-09",
+     "one": "學到：Bot 電腦裡的成果要自己備份；作者用一個 Bot 專管每日備份，並寫好重建與還原步驟、真的還原過一次。",
+     "summary": "作者讓一個程式 Bot 負責每日備份及每週複製程式庫；其他資料放在加密的個人 Drive 備份中，密語存於密碼管理庫。另保留重建說明與還原步驟，並定期檢查；作者表示曾完成一次完整還原測試。",
+     "links": [
+      [
+       "Reddit 原文",
+       "https://www.reddit.com/r/GrokBot/comments/1ygt8q6/back_up_your_bots_work/"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "minimax-h3-video-upsample",
+   "title": "ComfyUI 放大 MiniMax H3 影片：載入影片並以潛空間模型重繪細節",
+   "learn": "安裝 H3 Video Upsampler 自訂節點，使用範例工作流程放大已完成的影片並輸出 MP4。",
+   "level": "中階",
+   "vram": "依原頁為準",
+   "kind": "追蹤模型教學",
+   "gloss": [
+    [
+     "潛空間放大",
+     "在模型的壓縮表示中放大影像，再解碼為畫面。"
+    ],
+    [
+     "重繪",
+     "在放大後重新生成畫面細節，可能改變原始畫面。"
+    ]
+   ],
+   "steps": [
+    "將儲存庫複製到 ComfyUI/custom_nodes，重新啟動 ComfyUI。",
+    "依 README 下載 H3 模型、影片與音訊 VAE、潛空間放大模型及 LoRA，放入指定資料夾。",
+    "載入 example_workflows/H3_Video_Upsampler_File.json，選擇影片。",
+    "先使用預設的 regen2k 方法，依需要調整 megapixels 與重繪設定。",
+    "送入佇列，至 ComfyUI/output/video/ 檢查輸出的 MP4。"
+   ],
+   "links": [
+    [
+     "專案 README 與範例工作流程",
+     "https://github.com/sandpies/ComfyUI-H3-Video-Upsampler"
+    ]
+   ]
+  },
+  {
+   "id": "film-frame-interpolation-local",
+   "title": "用 FILM 在兩張畫面之間補影格，輸出過渡影片",
+   "learn": "依 Google Research 的 TensorFlow 實作，在本機載入預訓練模型，從相近的圖片產生中間影格與影片。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "影格插補",
+     "依相鄰畫面推算中間畫面，讓過渡更連續。"
+    ],
+    [
+     "預訓練模型",
+     "已完成訓練、可直接載入推論的模型檔。"
+    ]
+   ],
+   "steps": [
+    "複製 frame-interpolation 儲存庫，依 README 建立執行環境並安裝相依套件與 FFmpeg。",
+    "依 README 下載預訓練模型，記下 film_net/Style/saved_model 路徑。",
+    "先用原頁 interpolator_test 指令及範例照片測試單張中間影格。",
+    "將至少兩張按順序命名的圖片放入資料夾，參照 interpolator_cli 指令設定模型路徑與插補次數。",
+    "加入 --output_video 執行，查看 interpolated_frames 資料夾及 interpolated.mp4。"
+   ],
+   "links": [
+    [
+     "FILM 官方程式庫與操作說明",
+     "https://github.com/google-research/frame-interpolation"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "AI 汽車設計近 7 天沒有新案例；週末新聞較少，Claude 整合 Chat／Code 屬 TestingCatalog 發現的未公告測試，Gemini Live 改版依 9to5Google 報導。",
+  "LMArena 官網擋抓取，文字榜改用官方 Hugging Face 資料集；MiniMax H3 GGUF 為社群版本、顯存需求未經確認。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-14",
+  "compared_to": "2026-12-13",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-14",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "compared_to": "2026-12-13",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ]
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-14",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-14",
+    "status": "unchanged",
+    "compared_to": "2026-12-13",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1266→1264 (-2)",
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1212 (+1)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1212 (+0)",
+      "Kling Image 4.0: #10→#10 (0 名), 1178→1177 (-1)"
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Nano Banana 2.1",
+      "org": "Google",
+      "rank": 10,
+      "score": 1172
+     }
+    ],
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ]
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-14",
+    "fetched": "2026-12-14",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1173,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": -2
+     },
+     {
+      "rank": 2,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 11,
+      "released": "Sep 2026",
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1170,
+      "ci": 11,
+      "released": "Aug 2026",
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Kung Fu Santa Preview",
+      "org": "Kung Fu Santa",
+      "score": 1170,
+      "ci": 13
+     },
+     {
+      "rank": 5,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1155,
+      "ci": 12,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 7,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1152,
+      "ci": 11,
+      "released": "Jul 2026"
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Aug 2026",
+      "move": 1,
+      "delta": 1
+     },
+     {
+      "rank": 10,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1148,
+      "ci": 12,
+      "released": "Nov 2026",
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-13",
+    "diff": {
+     "summary": [
+      "Agnes Video 3.0 Preview: #1→#1 (0 名), 1175→1173 (-2)",
+      "Utopai X: #2→#2 (0 名), 1173→1172 (-1)",
+      "Wan 3.0: #3→#3 (0 名), 1171→1170 (-1)",
+      "MiniMax H3 (768p): #5→#5 (0 名), 1162→1161 (-1)",
+      "FLUX 3 Max: #8→#8 (0 名), 1150→1149 (-1)",
+      "MiniMax H3 Max: #10→#9 (+1 名), 1148→1149 (+1)",
+      "NEW #10 MAGI-2 (Sand.ai) 1148",
+      "OUT Gemini Omni Flash 1.2 (前次 #9 1149)"
+     ],
+     "dropped": [
+      {
+       "model": "Gemini Omni Flash 1.2",
+       "org": "Google",
+       "rank": 9,
+       "score": 1149
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Gemini Omni Flash 1.2",
+      "org": "Google",
+      "rank": 9,
+      "score": 1149
+     }
+    ],
+    "analysis": "文生影片榜前 4 名不變：Agnes Video 3.0 Preview（1173）、Utopai X（1172）、Wan 3.0 與 Kung Fu Santa Preview（皆 1170）分數都略降 1–2 分，彼此只差 3 分。Sand.ai 的 MAGI-2 以 1148 分新進第 10，原第 9 名 Gemini Omni Flash 1.2（1149）跌出前 10；MiniMax H3 Max 由第 10 升到第 9。第 5 到第 10 名分數落在 1148–1161，加上 ±11–12 的誤差範圍，名次差距其實很小。",
+    "analysis_short": "MAGI-2 以 1148 分新進第 10，Gemini Omni Flash 1.2 跌出前 10；前 4 名不變、彼此只差 3 分。"
+   }
+  ]
+ },
+ "columns": [
+  {
+   "id": "col-dseditor-p3NQYzTl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-10",
+   "title": "Yue2 批次生歌 Colab Skill：免費 T4 就能跑，本機 GPU 或 ComfyUI 新版也支援",
+   "short_title": "Yue2 批次生歌 Colab",
+   "orig": "Yue2-Colab-Skill，批次生歌的ColabSkill。",
+   "one": "松音做了一個用 Colab 批次生成歌曲的 Yue2 工具，預設用免費 T4，沒有本機顯卡也能試。",
+   "points": [
+    "這個 Colab Skill 預設使用免費的 T4 GPU，給沒有訂閱的使用者玩。",
+    "作者說 T4 比較慢，速度大約一半：一首 3 分鐘的歌約需 6–7 分鐘生成；作者說有訂閱的人建議請 AI 幫忙排 L4。",
+    "作者說本機有 GPU 會快很多，可參考 Yue2 的 GGUF 專案或用 ComfyUI；ComfyUI 新版已支援 Yue 的 Patch 並更新 SparkAttn，不必自己安裝。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid075eqjG78X9X6NMdDHzyUiAZaSeFXTM7xPdVPUAgGk7FiHSdjNvoUxVsiep3NQYzTl",
+   "image": {
+    "file": "col-dseditor-p3NQYzTl.webp",
+    "alt": "Yue2 批次生歌 Colab Skill",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid075eqjG78X9X6NMdDHzyUiAZaSeFXTM7xPdVPUAgGk7FiHSdjNvoUxVsiep3NQYzTl"
+   },
+   "links": [
+    [
+     "GitHub：yue2-colab-skill",
+     "https://github.com/dseditor/yue2-colab-skill"
+    ]
+   ],
+   "gloss": [
+    [
+     "Colab",
+     "Google 的雲端筆記本服務，可借用雲端 GPU 跑程式"
+    ]
+   ]
+  },
+  {
+   "id": "col-t8-vidus3",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-13",
+   "title": "Vidu S3 本機數位人與影片編輯：ComfyUI 節點及工作流",
+   "short_title": "Vidu S3 本機工作流",
+   "orig": "闭源模型Vidu S3实时数字人开源，T8开源2-4倍加速整合包及Comfyui节点，支持流式，支持视频编辑，分段控制等",
+   "one": "T8 提供 Vidu S3 的 ComfyUI 節點與本機工作流，涵蓋數位人、影片編輯及分段控制。",
+   "points": [
+    "節點專案說明可用一張人像搭配一段語音生成數位人，或用文字與參考圖編輯影片。",
+    "專案說明建議首次試跑使用 Mini、384 档、3 秒；顯存不足可選 stream 逐層卸載並把文字編碼器設為 CPU。",
+    "作者說 RunningHub 版本雖可執行但畫面崩壞，暫時改在本機執行。"
+   ],
+   "url": "https://www.youtube.com/watch?v=PLT0WQAWv6k",
+   "links": [
+    [
+     "ComfyUI 節點",
+     "https://github.com/T8mars/Comfyui-Vidu-S3-T8"
+    ],
+    [
+     "原模型",
+     "https://huggingface.co/GensPI/Vidu-S3"
+    ],
+    [
+     "模型檔",
+     "https://huggingface.co/t8star/Vidu-S3-Comfy"
+    ]
+   ],
+   "image": {
+    "file": "col-t8-vidus3.webp",
+    "alt": "T8star-Aix Vidu S3 本機工作流影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=PLT0WQAWv6k"
+   }
+  },
+  {
+   "id": "col-t8-strata-video",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-13",
+   "title": "Strata T8 擴充影片分析：時間序列、語音與 ComfyUI 節點",
+   "short_title": "Strata T8 影片分析",
+   "orig": "爆改社区顶级项目！快成闪电！T8开源Qwen4 35B Uncensor视频时序扩展原生识别、多模态处理链路！新Happywan Comfyui节点，合规使用！8G可玩",
+   "one": "作者擴充 Qwen4 本機分析流程，結合影片畫面、語音轉錄與 ComfyUI 節點。",
+   "points": [
+    "作者說以雙影格時間編碼處理連續畫面，並用本機 2B 語音轉錄模型依時間戳結合對白與畫面。",
+    "作者說長片可分段分析、銜接並彙總，且可儲存進度後繼續。",
+    "作者說節點提供影片分析、圖片反推、批次分鏡、提示詞生成與 OCR。"
+   ],
+   "url": "https://www.youtube.com/watch?v=Yd47-mfden8",
+   "links": [
+    [
+     "Strata T8",
+     "https://github.com/T8mars/Strata-T8"
+    ],
+    [
+     "ComfyUI 節點",
+     "https://github.com/T8mars/ComfyUI-llama-cpp_T8"
+    ]
+   ],
+   "image": {
+    "file": "col-t8-strata-video.webp",
+    "alt": "T8star-Aix Strata T8 影片分析影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=Yd47-mfden8"
+   }
+  },
+  {
+   "id": "col-ai-code-animation",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-13",
+   "title": "Codex 寫程式製作動畫：GPT-6.3 Astra 三段影片實測",
+   "short_title": "Codex 程式生成動畫",
+   "orig": "🚀彻底改写视频生成领域！GPT-6.3 Astra用纯代码渲染出电影级MP4大片：好莱坞科幻大片、东方玄幻3D动漫、国漫短片惊艳全网！连旁白都配好了，人物逼真，动作自然，超越Seedance 2.5！",
+   "one": "作者用 Codex 的 Ultra 推理設定產製動畫，分享製作時間與其中一段影片規格。",
+   "points": [
+    "作者說全程使用 Codex，推理級別設為 Ultra，讓 GPT-6.3 Astra 寫程式製作動畫。",
+    "作者實測《一念開天》約 25 分鐘產出有旁白的 MP4：1280×720、24 fps、30 秒。",
+    "作者實測《夢之海》場景製作加渲染共約 32 分鐘；《滄海遺夢》約 28 分鐘。"
+   ],
+   "url": "https://www.youtube.com/watch?v=DcQQ8SqTUhc",
+   "links": [],
+   "image": {
+    "file": "col-ai-code-animation.webp",
+    "alt": "AI超元域 Codex 程式生成動畫影片縮圖",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=DcQQ8SqTUhc"
+   }
+  }
+ ]
+}

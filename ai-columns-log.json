@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-11-12",
-  "key": "col-t8-h3image-pe",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=_gjV2a24ZRo",
-  "topic": "col-t8-h3image-pe"
- },
- {
-  "date": "2026-11-12",
-  "key": "col-aisd-carbon9",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=vYDfUWHZPN4",
-  "topic": "col-aisd-carbon9"
- },
- {
   "date": "2026-11-15",
   "key": "col-aisd-qingming-unity",
   "creator_key": "aisuperdomain",
@@ -236,5 +222,33 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=y3qh9fnBG4k",
   "topic": "codex-gpt63-astra-six-tasks"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "col-dseditor-p3NQYzTl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid075eqjG78X9X6NMdDHzyUiAZaSeFXTM7xPdVPUAgGk7FiHSdjNvoUxVsiep3NQYzTl",
+  "topic": "yue2-colab-batch-song"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "col-t8-vidus3",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=PLT0WQAWv6k",
+  "topic": "vidu-s3-t8-comfyui-local"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "col-t8-strata-video",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=Yd47-mfden8",
+  "topic": "strata-t8-video-analysis-comfyui"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "col-ai-code-animation",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/watch?v=DcQQ8SqTUhc",
+  "topic": "codex-gpt63-code-rendered-animation"
  }
 ]
