@@ -1528,5 +1528,29 @@
   "angle": "Blu Nettuno：手工三層塗裝，把百年 Maserati 藍疊成一色",
   "url": "https://www.media.stellantis.com/us-en/maserati/press/maserati-tridente-concept-car-makes-its-world-premiere",
   "image": "cmf-paint-maserati-blu-nettuno.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "car",
+  "car_key": "car:bentley-continental-gtc-picante",
+  "angle": "全球一台的 GTC × PICANTE：鯨魚黑皮革配墨綠點綴與雷雕胡桃木",
+  "url": "https://www.autohome.com.cn/news/202612/1319003.html",
+  "image": "cmf-car-bentley-gtc-picante.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "material",
+  "car_key": "material:zeekr-009-dunhuang-jade-brass",
+  "angle": "極氪 009 敦煌限定：和田玉按鍵、玑鏤黃銅旋鈕與蘇繡飾板",
+  "url": "https://www.ithome.com/1/041/246.htm",
+  "image": "cmf-car-zeekr-009-dunhuang-3.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "paint",
+  "car_key": "paint:range-rover-sv-patina-duotone-fade",
+  "angle": "Range Rover Patina Edition：英國賽車綠與日出銅的黑色漸層雙色漆",
+  "url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196",
+  "image": "cmf-paint-range-rover-patina.jpg"
  }
 ]

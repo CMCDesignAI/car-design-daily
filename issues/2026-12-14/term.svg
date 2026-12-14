@@ -1,0 +1,16 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="14">
+<rect width="640" height="300" fill="none"/>
+<g fill="none" stroke="currentColor" stroke-width="2">
+<path d="M40 200 L60 160 Q90 140 150 136 L230 96 Q330 80 430 96 L500 136 Q580 142 600 170 L604 200 Z"/>
+<circle cx="140" cy="205" r="32"/><circle cx="510" cy="205" r="32"/>
+<line x1="322" y1="96" x2="322" y2="196" stroke-dasharray="4 4"/>
+</g>
+<path d="M232 104 L320 92 L320 190 L214 190 L214 140 Z" fill="#E8A33D" fill-opacity="0.30" stroke="#E8A33D" stroke-width="2.5"/>
+<path d="M324 92 L426 102 L452 140 L452 190 L324 190 Z" fill="#E8A33D" fill-opacity="0.30" stroke="#E8A33D" stroke-width="2.5"/>
+<circle cx="216" cy="150" r="5" fill="#E8A33D"/><circle cx="450" cy="150" r="5" fill="#E8A33D"/>
+<path d="M200 122 Q170 132 168 162" fill="none" stroke="#E8A33D" stroke-width="2" marker-end="url(#a)"/>
+<path d="M466 122 Q496 132 498 162" fill="none" stroke="#E8A33D" stroke-width="2" marker-end="url(#a)"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E8A33D"/></marker></defs>
+<text x="120" y="50" fill="currentColor">前門鉸鏈在前、後門鉸鏈在後（橘點），兩門向外對開</text>
+<text x="190" y="270" fill="currentColor">中央虛線：兩門在 B 柱位置對接，上下車開口更大</text>
+</svg>

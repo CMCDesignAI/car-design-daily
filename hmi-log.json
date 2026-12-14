@@ -346,5 +346,17 @@
   "key": "hmi-kia-siriusxm-for-you",
   "url": "https://update.kia.com/US/EN/updateNoticeView/GUCTX4",
   "image": "hmi-kia-siriusxm-for-you.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "hmi-android-auto-redesign-rollout",
+  "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/",
+  "image": "hmi-android-auto-redesign-rollout.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "key": "hmi-xiaomi-ota-1-20",
+  "url": "https://www.autohome.com.cn/news/202612/1318998.html",
+  "image": "hmi-xiaomi-ota-1-20.jpg"
  }
 ]

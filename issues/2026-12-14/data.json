@@ -1,0 +1,831 @@
+{
+ "date": "2026-12-14",
+ "weekday": "星期一",
+ "issue_no": 68,
+ "lede": "日產預告新 Xterra 與非承載式越野家族，純電 Mercedes E-Class、Rolls-Royce 純電 SUV 與坦克 800 諜照接連曝光，蔚來 ET5T 與 TRD 50 週年概念車也公布預告。設計專欄專訪 VW 集團設計團隊，看同一平台的 ID.Polo、Epiq 與 Raval 如何做出不同性格。",
+ "design_news": [
+  {
+   "id": "nissan-xterra-teaser",
+   "tag": "預告 · 日本／美國",
+   "date": "2026-12-12",
+   "brand": "Nissan",
+   "title": "新 Nissan Xterra 預告：分段琥珀色燈與大格柵，非承載式越野家族 2029 年起登場",
+   "orig": "气场不输福特烈马 日产全新Xterra预告图 将于2029年夏季推出",
+   "summary": "日產發布全新 Xterra 預告圖，同時預告新一代 Frontier 皮卡與另一款新 SUV，英菲尼迪也將推出兩款同平台硬派 SUV。這批車共用新的非承載式車身架構、主攻美國市場；Xterra 是首發車型，預計 2029 年夏季推出，起售價低於 4 萬美元。",
+   "analysis": [
+    [
+     "燈號",
+     "前臉採分段式琥珀色光源，在剪影預告中就能辨認出家族燈語。"
+    ],
+    [
+     "車頭",
+     "格柵尺寸加大，以 NISSAN 英文字樣取代傳統圓形車標，走復古越野的直白語彙。"
+    ],
+    [
+     "比例",
+     "延續方正硬朗的車身輪廓，設計參考 2015 年停產的初代 Xterra，風格接近 Ford Bronco。"
+    ],
+    [
+     "品牌方向",
+     "同一架構衍生日產與英菲尼迪共四款車，提供 V6 汽油與 V6 油電兩套動力，靠上車體做出差異。"
+    ]
+   ],
+   "sources": [
+    [
+     "汽車之家（12/12）",
+     "https://www.autohome.com.cn/news/202612/1318999.html"
+    ],
+    [
+     "汽車之家：英菲尼迪三款新 SUV（12/12）",
+     "https://www.autohome.com.cn/news/202612/1319001.html"
+    ]
+   ],
+   "image": {
+    "file": "news-nissan-xterra-teaser.webp",
+    "alt": "新 Nissan Xterra 預告圖，揚塵中亮起琥珀色分段燈",
+    "credit": "Nissan (via 汽車之家)",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1318999.html"
+   },
+   "more_images": [
+    {
+     "file": "nissan-xterra-teaser-2.jpg",
+     "alt": "Nissan 新非承載式車系剪影預告，夕陽下的車隊",
+     "credit": "Nissan (via 汽車之家)",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1318999.html"
+    },
+    {
+     "file": "nissan-xterra-teaser-3.jpg",
+     "alt": "夜間剪影預告，三台新車亮起燈組",
+     "credit": "Nissan (via 汽車之家)",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1318999.html"
+    }
+   ]
+  },
+  {
+   "id": "mercedes-electric-e-class",
+   "tag": "諜照 · 德國",
+   "date": "2026-12-13",
+   "brand": "Mercedes-Benz",
+   "title": "純電 Mercedes E-Class 冬測諜照：改回三廂輪廓，尾燈疑似重現經典「肋排」紋",
+   "orig": "经典设计再回归？全新奔驰纯电E级谍照再次曝光 将于2027年发布",
+   "summary": "汽車之家取得全新純電 E-Class 冬季測試諜照。新車將接替 EQE，預計 2027 年發表，採 800V 技術，電池約 110–120 kWh，續航有望突破 800 km。",
+   "analysis": [
+    [
+     "比例",
+     "側面輪廓明顯接近傳統三廂車，與現款 EQE 的單弧線車身很不一樣，前艙也更修長。"
+    ],
+    [
+     "車頭",
+     "預計換上盾形發光格柵配星徽頭燈的最新家族臉，霧燈區疑似整合感測器。"
+    ],
+    [
+     "車尾",
+     "依偽裝貼紙推測，尾燈可能重現 1971 年 380 SL（C107）首創的「肋排」（ribbed）紋路，原本是為了雨霧中仍看得清。"
+    ],
+    [
+     "細節",
+     "測試車使用傳統樣式門把，而非隱藏式門把。"
+    ]
+   ],
+   "sources": [
+    [
+     "汽車之家（12/13）",
+     "https://www.autohome.com.cn/news/202612/1319011.html"
+    ]
+   ],
+   "image": {
+    "file": "news-mercedes-electric-e-class.webp",
+    "alt": "偽裝中的純電 Mercedes E-Class 測試車在雪地充電站",
+    "credit": "汽車之家",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319011.html"
+   },
+   "more_images": [
+    {
+     "file": "mercedes-electric-e-class-2.jpg",
+     "alt": "純電 E-Class 測試車後側方，三廂車尾",
+     "credit": "汽車之家",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1319011.html"
+    },
+    {
+     "file": "mercedes-electric-e-class-3.jpg",
+     "alt": "純電 E-Class 測試車側面輪廓",
+     "credit": "汽車之家",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1319011.html"
+    }
+   ]
+  },
+  {
+   "id": "rolls-royce-ev-suv",
+   "tag": "諜照 · 英國",
+   "date": "2026-12-11",
+   "brand": "Rolls-Royce",
+   "title": "Rolls-Royce 純電大型 SUV 諜照：引擎蓋從中線對開成前行李廂，保留對開門",
+   "orig": "Rolls-Royce's Giant Electric SUV Will Have The Coolest Frunk Opening Yet",
+   "summary": "Rolls-Royce 尚未證實的純電大型跨界車原型被拍到，傳聞將接替 Cullinan。Jalopnik 指出引擎蓋由兩片從中間鉸接的蓋板組成，往兩側掀開即是前行李廂，中央固定段延伸自飛天女神像位置。",
+   "analysis": [
+    [
+     "面處理",
+     "平整的長引擎蓋上可見兩條縱向分縫，是中線對開前行李廂的線索，與 BMW 2025 年 11 月公開的專利一致。"
+    ],
+    [
+     "燈號",
+     "偽裝下可見上下分離式 LED 燈組與橫向下進氣口。"
+    ],
+    [
+     "上下車",
+     "側面保留品牌招牌的後鉸鏈對開門（coach doors）。"
+    ],
+    [
+     "定位",
+     "車身尺度明顯比 Spectre 大，外界預期 2027 年前後亮相。"
+    ]
+   ],
+   "sources": [
+    [
+     "Jalopnik（12/11）",
+     "https://www.jalopnik.com/2343228/rolls-royce-electric-suv-cullinan-replacement-spy-shots/"
+    ],
+    [
+     "autoevolution",
+     "https://www.autoevolution.com/news/spy-photos-2028-rolls-royce-electric-suv-flaunts-opulent-coach-doors-279754.html"
+    ]
+   ],
+   "image": {
+    "file": "news-rolls-royce-ev-suv.webp",
+    "alt": "偽裝中的 Rolls-Royce 純電 SUV 原型車前側方",
+    "credit": "Baldauf (via Jalopnik)",
+    "credit_url": "https://www.jalopnik.com/2343228/rolls-royce-electric-suv-cullinan-replacement-spy-shots/"
+   },
+   "more_images": [
+    {
+     "file": "rolls-royce-ev-suv-2.jpg",
+     "alt": "Rolls-Royce 純電 SUV 原型車側面",
+     "credit": "Baldauf (via Jalopnik)",
+     "credit_url": "https://www.jalopnik.com/2343228/rolls-royce-electric-suv-cullinan-replacement-spy-shots/"
+    },
+    {
+     "file": "rolls-royce-ev-suv-3.jpg",
+     "alt": "Rolls-Royce 純電 SUV 原型車後側方",
+     "credit": "Baldauf (via Jalopnik)",
+     "credit_url": "https://www.jalopnik.com/2343228/rolls-royce-electric-suv-cullinan-replacement-spy-shots/"
+    }
+   ]
+  },
+  {
+   "id": "nio-et5t",
+   "tag": "預告 · 中國",
+   "date": "2026-12-11",
+   "brand": "NIO",
+   "title": "全新蔚來 ET5T 車尾預告：升級中大型旅行車，尾燈改分層點亮",
+   "orig": "全新蔚来ET5T车尾预告图 更修长的中大型旅行车 将于12月19日首发",
+   "summary": "全新蔚來 ET5T 將在 12 月 19 日 NIO Day 2026 發表、2027 年 4 月交付，定位從中型升級為中大型旅行車。新車換 NT3.0 平台，搭 900V 高壓架構與 5C 超充。",
+   "analysis": [
+    [
+     "車尾",
+     "後擾流板加長，尾部線條更立體，後保桿重新設計。"
+    ],
+    [
+     "燈號",
+     "尾燈點亮後呈多層次，不再是單一直線。"
+    ],
+    [
+     "比例",
+     "車側預告顯示後排空間明顯加大，有 ET7 的味道，補上現款尺寸偏緊湊的短板。"
+    ],
+    [
+     "細節",
+     "換新樣式輪圈；車頂三個凸起推測是三光達配置，另預告可語音開啟的 AeroCruise 巡風艙。"
+    ]
+   ],
+   "sources": [
+    [
+     "汽車之家（12/11）",
+     "https://www.autohome.com.cn/news/202612/1318986.html"
+    ],
+    [
+     "汽車之家：ET5T 預告圖（12/10）",
+     "https://www.autohome.com.cn/news/202612/1318960.html"
+    ]
+   ],
+   "image": {
+    "file": "news-nio-et5t.webp",
+    "alt": "全新蔚來 ET5T 車尾預告，分層尾燈與加長擾流板",
+    "credit": "NIO (via 汽車之家)",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1318986.html"
+   },
+   "more_images": [
+    {
+     "file": "nio-et5t-2.jpg",
+     "alt": "全新蔚來 ET5T 車側後段預告",
+     "credit": "NIO (via 汽車之家)",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1318986.html"
+    },
+    {
+     "file": "nio-et5t-3.jpg",
+     "alt": "全新蔚來 ET5T 車頂 AeroCruise 巡風艙預告",
+     "credit": "NIO (via 汽車之家)",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1318986.html"
+    }
+   ]
+  },
+  {
+   "id": "trd-super-street",
+   "tag": "預告 · 日本",
+   "date": "2026-12-13",
+   "brand": "Toyota / TRD",
+   "title": "TRD Super Street Concept 預告：以初代 86 為底，高架尾翼慶祝 50 週年",
+   "orig": "TRD Is Cooking Up Something Special Based On The Original Toyota 86",
+   "summary": "Toyota Racing Development（TRD）將在 2027 東京改裝車展（1/15 開幕）推出 50 週年概念車 Super Street Concept。暗調預告圖可看出車身取自 2017 年小改款後的初代 Toyota 86。",
+   "analysis": [
+    [
+     "空力",
+     "主角是高高架在雕塑感尾門上方的固定式尾翼。"
+    ],
+    [
+     "比例",
+     "加寬的翼子板延伸件整合導風口，壓低車身姿態。"
+    ],
+    [
+     "車尾",
+     "重新設計的後保桿配雙出排氣，LED 尾燈與鯊魚鰭天線透露出原車身分。"
+    ],
+    [
+     "品牌方向",
+     "造型與過去 TRD 套件不同；是否量產成改裝套件仍未公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/13）",
+     "https://www.carscoops.com/2343128/trd-50th-anniversary-toyota-86-concept/"
+    ],
+    [
+     "PR TIMES：TRD 出展東京改裝車展",
+     "https://prtimes.jp/main/html/rd/p/000000050.000156291.html"
+    ]
+   ],
+   "image": {
+    "file": "news-trd-super-street.webp",
+    "alt": "TRD Super Street Concept 暗調預告，高架固定式尾翼",
+    "credit": "TRD (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2343128/trd-50th-anniversary-toyota-86-concept/"
+   }
+  },
+  {
+   "id": "tank-800-spy",
+   "tag": "諜照 · 中國",
+   "date": "2026-12-13",
+   "brand": "坦克 TANK",
+   "title": "坦克 800 最新諜照：外觀延續概念車，內裝換上家族新座艙",
+   "orig": "内饰换新 “新款”坦克800谍照曝光 或搭载4.0T V8发动机",
+   "summary": "從 2021 年概念車至今仍未上市的坦克 800 再度被拍到。測試車有加油口與充電口，推測為插電混動；坦克已宣布 2027 年推出 3.0T Hi4-Z 與 4.0T V8 動力，坦克 800 有很大機會搭載。",
+   "analysis": [
+    [
+     "車頭",
+     "外方內圓的大燈組配矩形格柵，延續概念車的豪華氣場。"
+    ],
+    [
+     "車尾",
+     "略帶角度的尾窗與直立尾燈，被網友稱為「保定庫里南」。"
+    ],
+    [
+     "內裝",
+     "換上坦克家族最新設計：大尺寸懸浮螢幕、機械感實體按鍵與方向盤柱式排檔。"
+    ],
+    [
+     "空間",
+     "後排空間充裕並配多組揚聲器，傳將推出 5／6／7 座版本。"
+    ]
+   ],
+   "sources": [
+    [
+     "汽車之家（12/13）",
+     "https://www.autohome.com.cn/news/202612/1319009.html"
+    ]
+   ],
+   "image": {
+    "file": "news-tank-800-spy.webp",
+    "alt": "偽裝中的坦克 800 測試車前側方",
+    "credit": "汽車之家",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319009.html"
+   },
+   "more_images": [
+    {
+     "file": "tank-800-spy-2.jpg",
+     "alt": "坦克 800 測試車後側方，直立尾燈",
+     "credit": "汽車之家",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1319009.html"
+    },
+    {
+     "file": "tank-800-spy-3.jpg",
+     "alt": "坦克 800 測試車橘棕色內裝與懸浮螢幕",
+     "credit": "汽車之家",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1319009.html"
+    }
+   ]
+  },
+  {
+   "id": "mg-hs-long-spy",
+   "tag": "諜照 · 中國",
+   "date": "2026-12-13",
+   "brand": "MG（上汽）",
+   "title": "上汽 AS5PM 諜照：MG HS 加長 C 柱，升級中型插混 SUV",
+   "orig": "既熟悉又陌生 上汽全新SUV谍照曝光 名爵HS加长版？",
+   "summary": "上汽代號 AS5PM 的新 SUV 測試車曝光，採插電混動。車頭車尾明顯是海外版 MG HS，但 C 柱大幅加長；現款 HS 長 4,670 mm、軸距 2,750 mm，加長後可望升級為中型 SUV。",
+   "analysis": [
+    [
+     "比例",
+     "最大變化在 C 柱段加長，後側窗與後門比例隨之改變。"
+    ],
+    [
+     "車頭車尾",
+     "測試車仍用早期模具，頭尾造型沿用海外版 MG HS。"
+    ],
+    [
+     "內裝",
+     "中控換大尺寸懸浮螢幕與液晶儀表，方向盤改款，整體接近 MG 4X；門板與中央島台延續現款 HS。"
+    ]
+   ],
+   "sources": [
+    [
+     "汽車之家（12/13）",
+     "https://www.autohome.com.cn/news/202612/1319010.html"
+    ]
+   ],
+   "image": {
+    "file": "news-mg-hs-long-spy.webp",
+    "alt": "上汽 AS5PM 測試車前側方，MG HS 臉孔",
+    "credit": "汽車之家",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319010.html"
+   },
+   "more_images": [
+    {
+     "file": "mg-hs-long-spy-2.jpg",
+     "alt": "上汽 AS5PM 測試車後側方，加長的 C 柱",
+     "credit": "汽車之家",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1319010.html"
+    }
+   ]
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "ad-volkswagen-group-the-secrets-of-differentiation",
+   "source": "Auto&Design",
+   "credit": "Auto&Design",
+   "kind": "interview",
+   "column": "Designer Interview",
+   "date": "2026-12-09",
+   "url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/",
+   "orig": "VOLKSWAGEN GROUP: THE SECRETS OF DIFFERENTIATION",
+   "design_tag": "設計師專訪",
+   "title": "同一平台、四種性格：VW 集團設計長談 ID.Polo、Epiq 與 Raval 怎麼分家",
+   "points": [
+    "四個品牌五台小型電動車共用約 80% 零件，Mindt 反把共用底盤當成跨品牌的共同基因。",
+    "策略主管 Schreiber 認為趨勢要分品牌解讀，例如不是每台車都需要為空力遮住後輪。",
+    "Škoda 走「Modern Solid」的清晰線條，Cupra 用巴塞隆納的熱情做出「Rebel Spirit」。",
+    "差異落在具體特徵：Epiq 的車高、Raval 的銳利曲面張力、ID.Polo 上揚如微笑的車頭線。"
+   ],
+   "image": {
+    "file": "col-vw-group-differentiation.jpg",
+    "alt": "Cupra Raval 停在城市街道",
+    "credit": "Volkswagen Group (via Auto&Design)",
+    "credit_url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/"
+   },
+   "more_images": [
+    {
+     "file": "col-vw-group-differentiation-2.jpg",
+     "alt": "灰色 Volkswagen ID. Cross 概念車側面",
+     "credit": "Volkswagen Group (via Auto&Design)",
+     "credit_url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/"
+    },
+    {
+     "file": "col-vw-group-differentiation-3.jpg",
+     "alt": "白色 Škoda Epiq 停在山區",
+     "credit": "Volkswagen Group (via Auto&Design)",
+     "credit_url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/"
+    }
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景：Electric Urban Car Family",
+      "p": [
+       "Volkswagen ID.Polo、Škoda Epiq 已開始上廣告，ID.Polo GTI 與 ID.Cross 也即將開賣，再加上今年春天發表的 Cupra Raval，VW 集團的 B 級小型電動車一口氣有五台。它們共用同一套技術基礎，Auto&Design 藉此問了一個老問題：同平台的車，要怎麼做出不同的設計？",
+       "2026 年 3 月接任集團設計長的 Andreas Mindt 把這批車稱為「Electric Urban Car Family」，認為從共同「地基」出發是聰明的做法。工業面的方向很清楚：研發集中、用 AI 把成本與時程縮短三分之一，小型電動車零件共用率約 80%，估計可省下 6 億歐元。"
+      ]
+     },
+     {
+      "h": "設計師觀點：共用不是限制",
+      "p": [
+       "Mindt 把「共用平台是限制」的看法反過來說：共用反而能撐起橫跨各品牌的概念傳承，建立在三個價值上——信任（公司內部的合作）、連結與可負擔（綜效壓低售價）、情感（比競爭對手更強的個性）。",
+       "全球設計策略主管 Christian Schreiber 強調技術不會稀釋品牌：差異反而更關鍵，從經銷店到溝通的每個接觸點都要指向同一個訊息。他舉例，趨勢要分品牌解讀，「每台車都需要為了空力遮住後輪嗎？我不這麼認為。設計師要像懂客戶的經營者一樣思考。」"
+      ]
+     },
+     {
+      "h": "造型手法：三種品牌語彙",
+      "p": [
+       "Škoda 設計主管 Oliver Stefani 說品牌追求簡單、易讀的線條與實用的多功能，核心是視覺一致、機能與「忠於自己原則」的真實感，這就是 Modern Solid 語彙的由來。",
+       "Cupra 設計主管 Jorge Diez 則走向另一端：一個在巴塞隆納成立不到十年的品牌，要傳達當地人明亮、充滿能量的態度，口號是 Passion、Boldness、Rebel Spirit。Volkswagen 夾在兩者之間，Mindt 用「Pure Positive」形容：日常產品要有強烈形象，以穩定、討喜，再加上每台車各自的「秘密配方」。"
+      ]
+     },
+     {
+      "h": "細節：同底盤上的具體差異",
+      "p": [
+       "落到實車，各品牌的語彙分成看得見的特徵：Epiq 的車高「足以暗示空間感，但不過頭，以保護續航」；Raval 結合感性與銳利的曲面，做出近乎「活著」的張力；ID.Polo 與 ID.Cross 則用鼓起的輪拱，搭配像微笑般向上掃的車頭線條。"
+      ]
+     },
+     {
+      "h": "重點收穫",
+      "p": [
+       "這篇專訪的價值在於把「平台共用」與「造型差異」拆成可操作的層次：先定品牌價值與口號，再落到車高、曲面張力、車頭線條這些具體尺度上。Auto&Design 也提醒，這套細緻的差異化能否被買家讀懂，仍有待市場檢驗。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "col-vw-group-differentiation-d1.jpg",
+      "alt": "Andreas Mindt 與藍色 ID. 2all 概念車",
+      "credit": "Volkswagen Group (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/",
+      "section": 0
+     },
+     {
+      "file": "col-vw-group-differentiation-d4.jpg",
+      "alt": "Volkswagen ID. Cross 概念車側面，鼓起的輪拱",
+      "credit": "Volkswagen Group (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/",
+      "section": 1
+     },
+     {
+      "file": "col-vw-group-differentiation-d2.jpg",
+      "alt": "Škoda Epiq：Modern Solid 的方正車身",
+      "credit": "Volkswagen Group (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/",
+      "section": 2
+     },
+     {
+      "file": "col-vw-group-differentiation-d3.jpg",
+      "alt": "Cupra UrbanRebel 概念車尾燈與設計師",
+      "credit": "Volkswagen Group (via Auto&Design)",
+      "credit_url": "https://autodesignmagazine.com/en/2026/12/volkswagen-group-the-secrets-of-differentiation/",
+      "section": 3
+     }
+    ]
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-bentley-gtc-picante",
+   "kind": "car",
+   "car": "Bentley Continental GT Convertible × PICANTE",
+   "tag": "內裝賞析 · 英國",
+   "date": "2026-12-12",
+   "title": "全球一台的 GTC × PICANTE：鯨魚黑皮革配墨綠點綴與雷雕胡桃木",
+   "points": [
+    "主皮色用鯨魚黑，墨綠作為強調色，用在 Dinamica 材質、反差縫線、座椅滾邊與安全帶上。",
+    "天然啞光深胡桃木飾面雷射蝕刻 PICANTE 與 Bentley 圖案，中控台再嵌一塊聯名銘牌。",
+    "時鐘與翻轉螢幕的錶圈噴上電光藍 II，在深色座艙裡成為唯一的冷色亮點。",
+    "頭枕與專屬真皮鑰匙盒壓印聯名標識，這台車也是 18 件服裝聯名系列的靈感來源。"
+   ],
+   "image": {
+    "file": "cmf-car-bentley-gtc-picante.jpg",
+    "alt": "中控台深胡桃木飾面上的 PICANTE Bentley 銘牌",
+    "credit": "Bentley (via 汽車之家)",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319003.html"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-bentley-gtc-picante-2.jpg",
+     "alt": "頭枕壓印的 PICANTE 與 Bentley 飛翼標識",
+     "credit": "Bentley (via 汽車之家)",
+     "credit_url": "https://www.autohome.com.cn/news/202612/1319003.html"
+    }
+   ],
+   "sources": [
+    [
+     "汽車之家（12/12）",
+     "https://www.autohome.com.cn/news/202612/1319003.html"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-mat-zeekr-009-dunhuang",
+   "kind": "material",
+   "car": "極氪 009 光輝敦煌限定版",
+   "tag": "材質工藝 · 中國",
+   "date": "2026-12-13",
+   "title": "極氪 009 敦煌限定：和田玉按鍵、玑鏤黃銅旋鈕與蘇繡飾板",
+   "points": [
+    "和田玉旋鈕與按鍵都取自同一塊 4 公斤原石，由蘇州玉雕師細琢近 400 小時。",
+    "二排扶手旋鈕以黃銅為基底，手工玑鏤雕刻，公差控制在 20 微米。",
+    "鳴沙白內裝搭細木鑲嵌飾板，另有九色寶石絲路蘇繡飾板，把敦煌意象做成可觸摸的表面。",
+    "限定 99 席，把傳統工藝縮到按鍵、旋鈕這類每天會碰的小零件上。"
+   ],
+   "image": {
+    "file": "cmf-car-zeekr-009-dunhuang-3.jpg",
+    "alt": "極氪 009 敦煌限定版的和田玉旋鈕與按鍵",
+    "credit": "Zeekr (via IT之家)",
+    "credit_url": "https://www.ithome.com/1/041/246.htm"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-zeekr-009-dunhuang.jpg",
+     "alt": "鳴沙白內裝的二排座椅",
+     "credit": "Zeekr (via IT之家)",
+     "credit_url": "https://www.ithome.com/1/041/246.htm"
+    },
+    {
+     "file": "cmf-car-zeekr-009-dunhuang-2.jpg",
+     "alt": "鳴沙白座艙前視",
+     "credit": "Zeekr (via IT之家)",
+     "credit_url": "https://www.ithome.com/1/041/246.htm"
+    }
+   ],
+   "sources": [
+    [
+     "IT之家（12/13）",
+     "https://www.ithome.com/1/041/246.htm"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-range-rover-patina",
+   "kind": "paint",
+   "car": "Range Rover Bespoke SV Patina Edition",
+   "tag": "車色 · 日本限定",
+   "date": "2026-12-11",
+   "title": "Range Rover Patina Edition：英國賽車綠與日出銅的黑色漸層雙色漆",
+   "points": [
+    "外觀色致敬初代 Range Rover，提供英國賽車綠與日出銅兩色，皆為亮面，各限 1 台。",
+    "採 Duotone Fade 塗裝，車頂的黑色平順過渡到車身色，不是一刀切的雙色分界。",
+    "搭配 SV Intrepid 外觀飾件，讓傳統車色看起來更精悍。",
+    "內裝用烏木色半苯胺皮椅與深色直紋 Wenge 木飾板，延續老 Range Rover 的沉穩感。"
+   ],
+   "image": {
+    "file": "cmf-paint-range-rover-patina.jpg",
+    "alt": "英國賽車綠 Duotone Fade 塗裝的 Range Rover SV",
+    "credit": "JLR Japan (via JLR Japan Media Centre)",
+    "credit_url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+   },
+   "more_images": [
+    {
+     "file": "cmf-paint-range-rover-patina-2.jpg",
+     "alt": "日出銅 Duotone Fade 塗裝的 Range Rover SV",
+     "credit": "JLR Japan (via JLR Japan Media Centre)",
+     "credit_url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+    }
+   ],
+   "sources": [
+    [
+     "JLR Japan Media Centre（12/11）",
+     "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-android-auto-redesign-rollout",
+   "kind": "case",
+   "brand": "Google Android Auto",
+   "tag": "介面與 HMI",
+   "title": "Android Auto 大改版開始推送",
+   "date": "2026-12-11",
+   "points": [
+    "地圖改為滿版（edge-to-edge）顯示，導航畫面佔滿整個車機螢幕。",
+    "加入浮動式工作列，並支援新的小工具。",
+    "全面導入 Material 3 Expressive 設計語言，是 2023 年以來最大的一次更新。",
+    "伺服器端推送，已在圓形螢幕的 Mini Cooper、Omoda E5 等不同車機上出現。"
+   ],
+   "image": {
+    "file": "hmi-android-auto-redesign-rollout.jpg",
+    "alt": "新版 Android Auto 在圓形與寬螢幕車機上的地圖畫面",
+    "credit": "Google (via 9to5Google)",
+    "credit_url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/"
+   },
+   "sources": [
+    [
+     "9to5Google（12/11）",
+     "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/"
+    ]
+   ]
+  },
+  {
+   "id": "hmi-xiaomi-ota-1-20",
+   "kind": "case",
+   "brand": "Xiaomi Auto",
+   "tag": "介面與 HMI",
+   "title": "小米 SU7／YU7 OTA 1.20 座艙更新",
+   "date": "2026-12-12",
+   "points": [
+    "地圖新增組隊出行，多車共享位置與目的地，可用方向盤自訂鍵觸發對講。",
+    "1/3 地圖卡片加入抽屜式互動，搜尋或規劃路線時自動展開到 2/3 螢幕。",
+    "新增「小米聲成」氛圍音樂 App，依場景分類播放，可用語音點播。",
+    "設定頁頂部加快速索引，中控狀態列的車控圖示可長按自訂。"
+   ],
+   "image": {
+    "file": "hmi-xiaomi-ota-1-20.jpg",
+    "alt": "小米車機中控屏操作畫面（OTA 1.20）",
+    "credit": "Xiaomi (via 汽車之家)",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1318998.html"
+   },
+   "sources": [
+    [
+     "汽車之家（12/12）",
+     "https://www.autohome.com.cn/news/202612/1318998.html"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "銷售 · 日本",
+   "date": "2026-12-12",
+   "title": "日本十一月純電車市占首度突破百分之五",
+   "summary": "日本11月純電乘用車銷量達1萬6,344輛，包含輕型車在內，占新乘用車市場5.5%，為首次超過5%，銷量為去年同期的2.8倍。報導指出，日本全國性電動車補助暫停受理，後續需求仍待觀察。",
+   "sources": [
+    [
+     "EVX News（12/12）",
+     "https://evxnews.com/japan-china-ev-week-2026-12-13/"
+    ]
+   ]
+  },
+  {
+   "tag": "銷售 · 韓國",
+   "date": "2026-12-12",
+   "title": "特斯拉韓國前十一月掛牌突破十萬輛",
+   "summary": "報導引述韓國進口汽車協會數據，特斯拉今年前11月在韓掛牌11萬1,019輛，約為去年同期5萬5,594輛的兩倍，成為首個年銷破十萬輛的進口品牌。11月單月掛牌1萬2,706輛，年增66.5%。",
+   "sources": [
+    [
+     "Tesla News Wire（12/12）",
+     "https://teslanewswire.com/articles/tesla-korea-111019-registrations-first-import-brand-100000-model-y-tops-sorento-dec-2026"
+    ]
+   ]
+  },
+  {
+   "tag": "工廠 · 加拿大",
+   "date": "2026-12-12",
+   "title": "Stellantis取消出售加拿大布蘭普頓廠",
+   "summary": "Stellantis依新協議取消將布蘭普頓閒置組裝廠出售給國防製造商Roshel，並保有廠房所有權。聯邦與安大略省的三年協議金額為4.77億加幣；工廠自2023年12月停工，逾2,200名員工領取資遣期間給付，復工與新車生產均未獲保證。",
+   "sources": [
+    [
+     "myGTA（12/12）",
+     "https://mygta.ca/news/hot/stellantis-cancels-planned-sale-of-brampton-manufacturing-facility-2666"
+    ]
+   ]
+  },
+  {
+   "tag": "自駕 · 美國",
+   "date": "2026-12-12",
+   "title": "Rivian推進輔助駕駛與無人計程車計畫",
+   "summary": "Rivian公布點對點輔助駕駛軟體規劃，報導指出所有R2與第二代R1車輛均具備所需硬體，使用時仍須駕駛監督。Uber則計畫於2028年在美國兩座城市推出搭載Rivian D2的無人駕駛乘車服務。",
+   "sources": [
+    [
+     "InsideEVs／Yahoo（12/12）",
+     "https://autos.yahoo.com/ev-and-future-tech/articles/rivian-had-big-autonomy-day-124911532.html"
+    ]
+   ]
+  },
+  {
+   "tag": "合作 · 中國",
+   "date": "2026-12-13",
+   "title": "奇瑞蔚來江淮擬合設純電研發供應鏈公司",
+   "summary": "上海市場監管部門公示合資案，奇瑞、蔚來與江淮擬與兩家科技企業合作，業務涵蓋純電乘用車研發、供應鏈管理及工業軟體。已揭露持股中，奇瑞與蔚來各占20%、江淮占19%；案件仍在審查，公示至12月19日。",
+   "sources": [
+    [
+     "EVs of China（12/13）",
+     "https://evsofchina.com/news/chery-nio-jac-bev-joint-venture-filing-2026"
+    ]
+   ]
+  },
+  {
+   "tag": "供應鏈 · 台灣",
+   "date": "2026-12-14",
+   "title": "汽車零組件台廠跨入太空與人工智慧供應鏈",
+   "summary": "面對中國電動車競爭及美國關稅變數，精確、智伸科、吉茂與和大等汽車零組件廠，運用精密加工與熱管理等技術拓展新業務。精確旗下歐洲精確取得星鏈衛星接收器外殼八年長約，並規劃導入7,000噸壓鑄設備。",
+   "sources": [
+    [
+     "經濟日報（12/14）",
+     "https://money.udn.com/money/amp/story/5607/9937750"
+    ]
+   ]
+  },
+  {
+   "tag": "自駕 · 台灣",
+   "date": "2026-12-14",
+   "title": "鴻海主管談第四級自駕成熟度與車電布局",
+   "summary": "鴻海C事業群總經理李光曜11日出席智慧車電論壇，分享人工智慧與未來移動布局。依據他試乘各地無人車的經驗，他估計第四級無人自駕技術成熟度約達九成，並指出台廠應爭取更高附加價值。",
+   "sources": [
+    [
+     "DIGITIMES（12/14）",
+     "https://www.digitimes.com.tw/tech/dt/n/shwnws.asp?id=777839"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Coach doors",
+  "zh": "Coach doors（對開門／馬車門）",
+  "body": "對開門是前門鉸鏈在前、後門鉸鏈在後的開門方式，兩扇門打開時向外對開，名稱來自早年馬車的車廂門。因為後門從車尾方向打開，後座乘客可以正面走進車內、坐下的動作更從容，開口也更大；代價是車身側面要另外補強，兩門的開關順序也要設計好。現代最具代表性的例子是 Rolls-Royce Phantom、Ghost 與 Cullinan；本期新車快訊的 Rolls-Royce 純電 SUV 原型車也保留了這種對開門。",
+  "source": [
+   [
+    "Wikipedia：Suicide door",
+    "https://en.wikipedia.org/wiki/Suicide_door"
+   ],
+   [
+    "autoevolution：Rolls-Royce 純電 SUV 諜照",
+    "https://www.autoevolution.com/news/spy-photos-2028-rolls-royce-electric-suv-flaunts-opulent-coach-doors-279754.html"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Patina Green",
+   "zh": "英國賽車綠配烏木皮革與銅色縫線：老派英式豪華的座艙配色示意",
+   "intro": "每日內裝配色示例：以本期 Range Rover Bespoke SV Patina Edition 的英國賽車綠、日出銅與烏木色半苯胺皮革為依據——上儀表板用烏木深棕黑，飾條取深色 Wenge 木色，門板嵌飾放英國賽車綠，縫線用銅色呼應日出銅。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 半苯胺皮革",
+     "烏木黑（示意）",
+     "#2A2421",
+     false,
+     "ip-upper",
+     {
+      "src": "Range Rover Patina",
+      "url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+     }
+    ],
+    [
+     "儀表板飾條 · 直紋木飾",
+     "深 Wenge 木（示意）",
+     "#4A3A2E",
+     false,
+     "ip-decor",
+     {
+      "src": "Range Rover Patina",
+      "url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+     }
+    ],
+    [
+     "門板嵌飾 · 皮革",
+     "英國賽車綠（示意）",
+     "#1F3B2D",
+     false,
+     "door-insert",
+     {
+      "src": "Range Rover Patina",
+      "url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+     }
+    ],
+    [
+     "門扶手 · 皮革",
+     "暖灰褐（示意）",
+     "#5C5149",
+     false,
+     "armrest"
+    ],
+    [
+     "縫線 · 對比縫線",
+     "日出銅（示意）",
+     "#B5643A",
+     false,
+     "stitch",
+     {
+      "src": "Range Rover Patina",
+      "url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+     }
+    ],
+    [
+     "下門板 · 深色",
+     "墨棕（示意）",
+     "#1D1A18",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "JLR Japan：Range Rover Bespoke SV Patina Edition",
+     "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196"
+    ]
+   ],
+   "mood": "heritage british-green copper ebony crafted",
+   "mood_text": "深綠與烏木皮革像老式紳士俱樂部的書房，一道銅色縫線讓沉穩之中多了一點溫度與手工感。",
+   "vars": {
+    "headliner": "light",
+    "seat": "#2A2421",
+    "seat-bolster": "#2A2421",
+    "seat-center": "#1F3B2D",
+    "console": "#2A2421",
+    "console-arm": "#5C5149",
+    "steering": "#221D1A",
+    "ip-lower": "#1D1A18",
+    "accent-pod": "#B5643A",
+    "accent-pod2": "#1F3B2D"
+   }
+  }
+ }
+}

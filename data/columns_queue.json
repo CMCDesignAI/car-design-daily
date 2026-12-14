@@ -7679,7 +7679,7 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/12/B2025CW00373_web_1600.jpg?x58186",
       "excerpt": "The Volkswagen ID.Polo and Škoda Epiq are already appearing in advertising, while the ID.Polo’s GTI version and the additional ID.Cross variant are close to going on sale. At such a moment, an old question comes back: how do you shape distinct designs for cars that share the same platform? A fifth car joins this quartet of compact B-segment EVs: the Cupra Raval, unveiled last spring. It has a fierce character all its own, yet it is bound by the very same technical constraints. «Taken together, this is the “Electric Urban Car Family”, and it is a pillar of our future. So we believe that startin",
       "added": "2026-12-10",
-      "used": false
+      "used": true
     },
     "ap-the-first-planes-to-fly-around-the-world-had-massive-27-liter-v12-engines-and-completely-open-cockpits": {
       "id": "ap-the-first-planes-to-fly-around-the-world-had-massive-27-liter-v12-engines-and-completely-open-cockpits",
@@ -8277,6 +8277,21 @@
       "added": "2026-12-13",
       "used": false,
       "language": "ja"
+    },
+    "db-car-breathe-bend-change-color-evolution-living-automotive-skin": {
+      "id": "db-car-breathe-bend-change-color-evolution-living-automotive-skin",
+      "source": "designboom",
+      "credit": "designboom",
+      "paywalled": false,
+      "kind": "concept",
+      "column": "Concept",
+      "title_en": "cars that breathe, bend and change color: the evolution of a living automotive skin",
+      "date": "2026-12-13",
+      "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/",
+      "image": "https://www.designboom.com/wp-content/uploads/2026/12/car-living-skin-automotive-designboom-01.jpg",
+      "excerpt": "BMW GINA and the car as a living organism When the BMW GINA Light Visionary Model opens its headlights, the gesture seems almost human. Presented in 2008, the concept roadster wears a silvery fabric skin stretched across a movable skeleton. Its headlights emerge like eyes from behind a pair of eyelids, and the textile creases around the doors as they open. Even the rear spoiler rises from beneath the fabric. GINA was developed under the design direction of Chris Bangle, and questioned the very notion of a car ‘s exterior as a fixed form. Its flexible bodywork opened up a world of possibilities",
+      "added": "2026-12-14",
+      "used": false
     }
   }
 }
