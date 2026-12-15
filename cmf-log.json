@@ -1552,5 +1552,29 @@
   "angle": "Range Rover Patina Edition：英國賽車綠與日出銅的黑色漸層雙色漆",
   "url": "https://pr.jlrj.jp/articles/a36e800d-cc60-4669-bc66-f9b2c896d196",
   "image": "cmf-paint-range-rover-patina.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "car",
+  "car_key": "car:lincoln-nautilus-black-label-2027-cabins",
+  "angle": "Nautilus Black Label 兩款新座艙：沙漠日落與水面日出",
+  "url": "https://fordinsider.com/2026/12/the-nautilus-black-labels-new-cabins-borrow-from-a-sunset-and-a-sunrise/",
+  "image": "cmf-car-lincoln-nautilus-black-label.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "paint",
+  "car_key": "paint:amg-gt-4door-orange-pearl-record",
+  "angle": "AMG Orange Record 套件：Orange Pearl 珠光橘重現 GT XX 紀錄車",
+  "url": "https://media.mercedes-benz.com/en/article/889c82db-2382-4568-8338-50f261f8cdfb",
+  "image": "cmf-paint-amg-orange-record.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "material",
+  "car_key": "material:rr-spectre-airspeed-brushed-aluminium",
+  "angle": "Spectre Airspeed：品牌首度用手工鏡面拉絲鋁做引擎蓋與車頂",
+  "url": "https://newsroom.rolls-roycemotorcars.com/black-badge-spectre-airspeed-private-collection-a-bespoke-marvel-from-beyond-the-sound-barrier/",
+  "image": "cmf-material-rr-airspeed-aluminium.jpg"
  }
 ]

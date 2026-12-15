@@ -10895,5 +10895,297 @@
 "h": 903,
 "sig": "124629:1797207775",
 "w": 1200
+},
+"issues/2026-12-15/img/ad-nissan-skyline-design-2.jpg": {
+"box": [
+0.1479,
+0.0644,
+0.8755,
+0.9583
+],
+"h": 600,
+"sig": "86534:1797294078",
+"w": 960
+},
+"issues/2026-12-15/img/ad-nissan-skyline-design-3.jpg": {
+"box": [
+0.0279,
+0.4005,
+0.9735,
+0.9079
+],
+"h": 600,
+"sig": "101588:1797294078",
+"w": 960
+},
+"issues/2026-12-15/img/ad-nissan-skyline-design.jpg": {
+"box": [
+0.1467,
+0.0687,
+0.8422,
+0.9309
+],
+"h": 600,
+"sig": "103838:1797294078",
+"w": 960
+},
+"issues/2026-12-15/img/audi-q7-etron-spy-2.jpg": {
+"box": null,
+"h": 686,
+"sig": "143027:1797294077",
+"w": 1280
+},
+"issues/2026-12-15/img/audi-q7-etron-spy-3.jpg": {
+"box": null,
+"h": 700,
+"sig": "159013:1797294077",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-car-lincoln-nautilus-black-label-2.jpg": {
+"box": null,
+"h": 960,
+"sig": "105685:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-car-lincoln-nautilus-black-label-3.jpg": {
+"box": null,
+"h": 960,
+"sig": "152627:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-car-lincoln-nautilus-black-label-4.jpg": {
+"box": null,
+"h": 960,
+"sig": "104741:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-car-lincoln-nautilus-black-label.jpg": {
+"box": null,
+"h": 960,
+"sig": "75665:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-material-rr-airspeed-aluminium-2.jpg": {
+"box": null,
+"h": 720,
+"sig": "79284:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-material-rr-airspeed-aluminium.jpg": {
+"box": null,
+"h": 720,
+"sig": "63506:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-paint-amg-orange-record-2.jpg": {
+"box": [
+0.001,
+0.0275,
+0.7902,
+0.9807
+],
+"h": 720,
+"sig": "93163:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-paint-amg-orange-record-3.jpg": {
+"box": null,
+"h": 720,
+"sig": "65166:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/cmf-paint-amg-orange-record.jpg": {
+"box": [
+0.027,
+0.1737,
+0.9651,
+0.844
+],
+"h": 720,
+"sig": "77379:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/fangchengbao-ti6-spy-2.jpg": {
+"box": [
+0.0091,
+0.0744,
+0.8599,
+0.9409
+],
+"h": 570,
+"sig": "141680:1797294077",
+"w": 1280
+},
+"issues/2026-12-15/img/fangchengbao-ti6-spy-3.jpg": {
+"box": [
+0.0283,
+0.0871,
+0.9497,
+0.9054
+],
+"h": 562,
+"sig": "115823:1797294077",
+"w": 1280
+},
+"issues/2026-12-15/img/hmi-tesla-onscreen-seat-controls.jpg": {
+"box": [
+0.4199,
+0.3236,
+0.6769,
+0.4066
+],
+"h": 680,
+"sig": "58042:1797294078",
+"w": 1140
+},
+"issues/2026-12-15/img/hmi-yangwang-u7-ota.jpg": {
+"box": null,
+"h": 809,
+"sig": "95814:1797294078",
+"w": 1130
+},
+"issues/2026-12-15/img/honda-crv-hrc-trailsport-2.jpg": {
+"box": [
+0.0011,
+0.0049,
+0.9422,
+0.9793
+],
+"h": 438,
+"sig": "48163:1797294077",
+"w": 780
+},
+"issues/2026-12-15/img/news-audi-q7-etron-spy.jpg": {
+"box": null,
+"h": 808,
+"sig": "161269:1797294077",
+"w": 1280
+},
+"issues/2026-12-15/img/news-fangchengbao-ti6-spy.jpg": {
+"box": [
+0.0078,
+0.1272,
+0.8726,
+0.9534
+],
+"h": 853,
+"sig": "220921:1797294077",
+"w": 1280
+},
+"issues/2026-12-15/img/news-honda-crv-hrc-trailsport.jpg": {
+"box": [
+0.0006,
+0.0031,
+0.9319,
+0.974
+],
+"h": 438,
+"sig": "50982:1797294077",
+"w": 780
+},
+"issues/2026-12-15/img/news-lynk-performance-suv-teaser.jpg": {
+"box": null,
+"h": 551,
+"sig": "13225:1797294077",
+"w": 1280
+},
+"issues/2026-12-15/img/news-nio-es6-spy.jpg": {
+"box": [
+0.3402,
+0.2731,
+0.9439,
+0.8347
+],
+"h": 960,
+"sig": "203338:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/news-saic-mg-hs-long-spy.jpg": {
+"box": [
+0.0378,
+0.1036,
+0.834,
+0.827
+],
+"h": 900,
+"sig": "89023:1797294349",
+"w": 1200
+},
+"issues/2026-12-15/img/news-subaru-wrx-b06r.jpg": {
+"box": [
+0.0636,
+0.0107,
+0.9346,
+0.9694
+],
+"h": 438,
+"sig": "59507:1797294078",
+"w": 780
+},
+"issues/2026-12-15/img/news-venuum-v4x-sf90.jpg": {
+"box": [
+0.0311,
+0.008,
+0.9998,
+0.9833
+],
+"h": 438,
+"sig": "54890:1797294078",
+"w": 780
+},
+"issues/2026-12-15/img/nio-es6-spy-2.jpg": {
+"box": [
+0.3403,
+0.2735,
+0.943,
+0.8344
+],
+"h": 960,
+"sig": "194390:1797294078",
+"w": 1280
+},
+"issues/2026-12-15/img/saic-mg-hs-long-spy-2.jpg": {
+"box": [
+0.0324,
+0.1158,
+0.9676,
+0.8264
+],
+"h": 900,
+"sig": "86712:1797294349",
+"w": 1200
+},
+"issues/2026-12-15/img/saic-mg-hs-long-spy-3.jpg": {
+"box": [
+0.0,
+0.0,
+0.9733,
+0.9978
+],
+"h": 900,
+"sig": "155133:1797294349",
+"w": 1200
+},
+"issues/2026-12-15/img/venuum-v4x-sf90-2.jpg": {
+"box": [
+0.017,
+0.1563,
+0.9499,
+0.8576
+],
+"h": 438,
+"sig": "22407:1797294078",
+"w": 780
+},
+"issues/2026-12-15/img/venuum-v4x-sf90-3.jpg": {
+"box": [
+0.0032,
+0.0031,
+0.99,
+0.978
+],
+"h": 438,
+"sig": "51335:1797294078",
+"w": 780
 }
 }

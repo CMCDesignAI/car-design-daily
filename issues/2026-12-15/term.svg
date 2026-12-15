@@ -1,0 +1,14 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="14">
+<rect width="640" height="300" fill="none"/>
+<g fill="none" stroke="currentColor" stroke-width="2">
+<path d="M40 196 L46 166 Q60 150 120 146 L210 104 Q300 88 400 96 L470 130 Q560 136 596 150 L602 196 Z"/>
+<circle cx="135" cy="200" r="32"/><circle cx="505" cy="200" r="32"/>
+<path d="M216 108 L300 98 L300 140 L206 140 Z"/><path d="M306 98 L392 102 L438 140 L306 140 Z"/>
+</g>
+<path d="M175 172 Q300 168 420 158 Q470 150 486 140 Q520 136 590 150" fill="none" stroke="#E8A33D" stroke-width="3.5"/>
+<path d="M486 140 Q470 158 470 176" fill="none" stroke="#E8A33D" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M505 120 L505 160" stroke="#E8A33D" stroke-width="2" marker-end="url(#a)"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#E8A33D"/></marker></defs>
+<text x="70" y="50" fill="currentColor">橘線：從前輪後方逐漸升高，在後輪拱上方翻折收向車尾</text>
+<text x="120" y="270" fill="currentColor">箭頭：線條把視覺重量壓向後輪，強調後驅的推進感</text>
+</svg>
