@@ -250,5 +250,12 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=DcQQ8SqTUhc",
   "topic": "codex-gpt63-code-rendered-animation"
+ },
+ {
+  "date": "2026-12-15",
+  "key": "col-t8-ace-music",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=j94vymaMDjc",
+  "topic": "ace-music-v1-flash-t8-comfyui"
  }
 ]

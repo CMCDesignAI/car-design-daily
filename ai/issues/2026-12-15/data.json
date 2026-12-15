@@ -1,0 +1,746 @@
+{
+ "date": "2026-12-15",
+ "weekday": "週二",
+ "issue_no": 69,
+ "lede": "OpenAI 推出能即時操作 Mac 的 Skydive，Google 同日推出 Gemini 新代理；ChatGPT 與 Codex 改共用額度。文生影片榜 Kung Fu Santa Preview 登上第 1。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "openai-skydive",
+   "org": "OpenAI",
+   "tag": "產品",
+   "date": "2026-12-14",
+   "title": "ChatGPT 推出 Skydive：用語音或文字即時操作 Mac",
+   "orig": "Meet Skydive",
+   "summary": "Skydive 讓 ChatGPT 在 macOS 上依語音或文字指令觀看畫面、點擊與輸入，使用者說話時即可開始操作，也能隨時介入或停止。OpenAI 表示，同一模型與既有電腦操作功能相比，動作反應在 Default 模式快 17 倍、Fastest 模式快 26 倍；OSWorld 2.1 測試中，每項任務約由 11 分鐘降至 2 分鐘，準確度相近。功能正向歐洲經濟區、英國及瑞士以外的 Pro 用戶，以及全球 Business Premium 用戶推出；Windows 尚未推出。 首次使用需更新 ChatGPT 桌面版，點左下角個人頭像右側的新圖示啟用；OpenAI 表示正努力推向上述地區的 Pro 用戶與 Windows。速度數字為官方測試。",
+   "links": [
+    [
+     "OpenAI 官方公告",
+     "https://openai.com/index/meet-skydive/"
+    ],
+    [
+     "OpenAI 官方 X 貼文",
+     "https://x.com/OpenAI/status/2132557293476823050"
+    ]
+   ],
+   "short_title": "Skydive 語音操作 Mac",
+   "one": "Skydive 讓符合資格的 ChatGPT 用戶用語音或文字即時操作 Mac。",
+   "gloss": [
+    [
+     "電腦操作",
+     "AI 依畫面內容執行點擊、輸入等操作。"
+    ]
+   ],
+   "image": {
+    "file": "openai-skydive.webp",
+    "alt": "OpenAI Skydive 官方宣傳圖",
+    "credit": "OpenAI 官方公告",
+    "credit_url": "https://openai.com/index/meet-skydive/"
+   }
+  },
+  {
+   "id": "gemini-agent-personal",
+   "org": "Google",
+   "tag": "產品",
+   "date": "2026-12-14",
+   "title": "Gemini 新代理上線：同一對話處理背景任務，Gemini Live 可語音交辦、掛斷後繼續",
+   "orig": "Meet the new Gemini agent, built to stay steps ahead",
+   "summary": "Google 推出新的 Gemini agent，可在持續對話中處理問題及背景工作，並根據郵件和行事曆提供每日摘要與提醒。代理可協助比較價格、草擬郵件、管理行程，以及打電話向商家查詢；部分操作有地區限制。功能免費逐步在美國、加拿大、澳洲與南韓推出，支援 Android、iOS、網頁、macOS 與 Windows；Google Pay 結帳僅限美國。 同時 Gemini Live 升級代理能力：語音對話中可同時交辦多項任務、用相機或螢幕分享提供上下文，任務在通話結束後繼續；在 Android 與 iOS 免費推出，支援 70 多種語言，Google 官方 X 表示 Live 新代理能力在 190 多個國家推出，部落格註明排除英國與歐洲經濟區。原有的單獨對話與 Notebooks 不變。",
+   "links": [
+    [
+     "Google 官方公告",
+     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    ],
+    [
+     "Google 官方公告",
+     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    ],
+    [
+     "Gemini 官方 X 貼文",
+     "https://x.com/GeminiApp/status/2132522045238051174"
+    ]
+   ],
+   "short_title": "Gemini 個人代理",
+   "one": "Gemini 把日常查詢、提醒和背景任務放進一條持續對話，Gemini Live 也能用講的交辦工作；先在美加澳韓免費推出。",
+   "gloss": [
+    [
+     "AI 代理",
+     "能依使用者指示跨應用程式執行多步驟任務的系統。"
+    ]
+   ],
+   "image": {
+    "file": "gemini-agent.webp",
+    "alt": "Gemini Live 代理介面示意",
+    "credit": "Google 官方部落格",
+    "credit_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+   }
+  },
+  {
+   "id": "chatgpt-chat-work-merge",
+   "org": "OpenAI",
+   "tag": "方案",
+   "date": "2026-12-14",
+   "title": "ChatGPT 合併 Chat 與 Work：Plus、Pro、Business 與 Codex 共用額度",
+   "orig": "Chat and Work are now in one place",
+   "summary": "ChatGPT 原本 Work 分頁的工具進入一般對話，使用者可以在同一串對話中詢問、建立檔案及操作網頁。使用者可從 Instant 開始，讓系統視需要提高推理程度，或自行調整；Medium 以上可在雲端建立與編輯檔案，並使用內建瀏覽器。Plus、Pro、Business 的 ChatGPT 和 Codex 現在共用額度，Instant 文字回覆不計入，但較高推理或生圖會計入。更新正向網頁、桌面及行動裝置的上述方案推出，Enterprise 先以 beta 開放管理員選擇角色。",
+   "links": [
+    [
+     "OpenAI 官方說明",
+     "https://learn.chatgpt.com/docs/whats-new/chat-and-work"
+    ]
+   ],
+   "short_title": "ChatGPT 與 Codex 共用額度",
+   "one": "ChatGPT 整合 Chat 與 Work，並讓三種付費方案與 Codex 共用額度。",
+   "gloss": [
+    [
+     "Instant",
+     "ChatGPT 的快速回覆模式。"
+    ]
+   ],
+   "image": {
+    "file": "chatgpt-chat-work.webp",
+    "alt": "ChatGPT Chat and Work 官方說明分享圖",
+    "credit": "ChatGPT 官方說明",
+    "credit_url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work"
+   }
+  },
+  {
+   "id": "deepseek-flash-1214",
+   "org": "DeepSeek",
+   "tag": "開放權重",
+   "date": "2026-12-14",
+   "title": "DeepSeek V4.1 Flash 1214 開放權重：平行呼叫工具，加強程式與電腦操作",
+   "orig": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+   "summary": "DeepSeek 表示，相較 1017 版，新版在相近輸出長度下能平行呼叫工具，縮短任務等待時間，長流程電腦操作也有改善；官方測試的 Terminal-Bench 4.1 從 39.2 升至 61.1。模型已在網頁、App 與 API 上線，權重公開，API 呼叫方式與價格不變；官方也承認整體表現仍落後領先的專有模型。獨立網站 ai.rs 的 175 題程式測試中，開啟推理時新版解出 155 題、舊版 127 題；關閉推理時新版 108 題、舊版 118 題，後者差距僅各測一次。 第三方實測只有 ai.rs 一則，樣本小、屬初步實測。",
+   "links": [
+    [
+     "DeepSeek 官方公告",
+     "https://api-docs.deepseek.com/news/news261214/"
+    ],
+    [
+     "模型權重與模型卡",
+     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ],
+    [
+     "ai.rs 新舊版實測",
+     "https://ai.rs/ai-developer/deepseek-v4-1-flash-1214-vs-1017-livecodebench"
+    ]
+   ],
+   "short_title": "DeepSeek Flash 更新",
+   "one": "DeepSeek 更新開放權重 Flash 模型，改善工具並行與電腦操作。",
+   "gloss": [
+    [
+     "平行工具呼叫",
+     "同時發出多個工具請求，減少逐一等待。"
+    ]
+   ],
+   "image": null
+  },
+  {
+   "id": "tesla-grok-bots-1215",
+   "org": "xAI",
+   "tag": "平台異動",
+   "date": "2026-12-14",
+   "title": "Tesla 假期更新把 Grok Bots 放進車機：可直接對話、看狀態，Grok 也能讀寫簡訊",
+   "orig": "Access your Grok Bots from your Tesla!",
+   "summary": "Tesla 2026 假期更新（2026.44.25，發布紀錄日期 12 月 12 日）的官方發布說明列出：擁有 Grok Bots 的車主可在車上直接和各個 Bot 對話，點狀態列的 Bot 圖示可回到它查看進度。同版新增 Grok 簡訊：手機以藍牙連線並開啟 Sync Messages 後，可請 Grok 朗讀與回覆簡訊，送出前會顯示草稿讓你確認；Tesla 表示除非開啟 Save Conversation History，否則不儲存簡訊內容。適用新款 Model S／X、Model 3、Model Y 與 Cybertruck；Grok 也首次支援 Intel 晶片的 Model 3／Y。Musk 於台北時間 12 月 14 日在 X 轉貼示範並寫「Access your Grok Bots from your Tesla!」。",
+   "links": [
+    [
+     "Tesla 2026.44.25 發布說明（Not a Tesla App 整理）",
+     "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes"
+    ],
+    [
+     "Electrek 報導",
+     "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+    ],
+    [
+     "Not a Tesla App：簡訊功能實機畫面",
+     "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+    ],
+    [
+     "Elon Musk X 貼文",
+     "https://x.com/elonmusk/status/2132311336210035130"
+    ]
+   ],
+   "short_title": "Grok Bots 上 Tesla 車機",
+   "one": "有 Grok Bots 的 Tesla 車主，現在能在車上直接跟自己的 Bot 對話、看進度，也能請 Grok 唸和回簡訊。",
+   "gloss": [
+    [
+     "Grok Bots",
+     "xAI 讓使用者建立、可長時間替你執行任務的個人 AI 助理"
+    ]
+   ],
+   "image": {
+    "file": "tesla-grok-bots.webp",
+    "alt": "Tesla 2026 假期更新車機畫面",
+    "credit": "Electrek（Tesla 2026 假期更新畫面）",
+    "credit_url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/"
+   }
+  },
+  {
+   "id": "claude-home-widgets",
+   "org": "Anthropic",
+   "tag": "產品",
+   "date": "2026-12-14",
+   "title": "Claude 可自製手機主畫面小工具：連接應用、定期更新",
+   "orig": "Make your own phone widgets with Claude",
+   "summary": "使用者可描述需求，讓 Claude 建立 iPhone、iPad 或 Android 主畫面小工具，例如會議提醒或專案倒數。小工具可使用一個已連接應用程式或經許可的網站，通常每 15 至 60 分鐘更新；若七天未開啟 Claude，相關更新會暫停。建立及小工具向 Claude 發出的請求都計入用量，功能目前為 Pro、Max、Ultra 方案的 beta，支援 iOS 26.4 以上或 Android 12 以上。",
+   "links": [
+    [
+     "Anthropic 官方公告",
+     "https://claude.com/resources/articles/make-widgets"
+    ]
+   ],
+   "short_title": "Claude 自製小工具",
+   "one": "Claude 付費用戶可用文字建立會更新的手機主畫面小工具。",
+   "gloss": [
+    [
+     "小工具",
+     "顯示在手機主畫面的精簡資訊或互動介面。"
+    ]
+   ],
+   "image": {
+    "file": "claude-widgets.webp",
+    "alt": "Claude 自製小工具官方分享圖",
+    "credit": "Anthropic 官方文章",
+    "credit_url": "https://claude.com/resources/articles/make-widgets"
+   }
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "2 則：用 Gmail 主旨或 Notion＋webhook 讓多個 AI 代理互相交接任務。",
+   "updates": [
+    {
+     "title": "用 Gmail 主旨標籤讓 Grok Bot 分派短任務給 Dot 與 Gemini",
+     "short_title": "Gmail 串接跨代理分工",
+     "date": "2026-12-09",
+     "one": "作者讓其他代理定時檢查指定主旨的郵件並回覆 Grok Bot，表示短任務已可運作，長篇分析仍在測試。",
+     "summary": "作者讓 Grok Bot 的總管透過 Gmail 派工，Dot 與 Gemini 每天檢查五次寄給自己的郵件，依 [Dot Task] 或 [Gemini Task] 主旨辨識任務並回覆；Grok Bot 使用郵件推播，等待回覆時也會檢查收件匣和草稿。作者指出 Gemini 有時仍須人工批准寄信。",
+     "links": [
+      [
+       "Reddit 原文",
+       "https://www.reddit.com/r/GrokBot/comments/1ygm8nz/ive_assigned_chatgpt_dot_and_gemini_pro_as/"
+      ]
+     ],
+     "image": null
+    },
+    {
+     "title": "用 Notion 與 webhook 當門鈴，讓 Grok Bot 和 Claude 交接任務",
+     "short_title": "Notion 門鈴喚醒代理",
+     "date": "2026-12-13",
+     "one": "作者以共享資料庫和事件觸發接起兩個代理；首次實際任務完成三項待辦，整個交接據稱花了 47 秒。",
+     "summary": "代理在 Notion 共用資料庫留訊息，新增頁面後由自動化呼叫帶密鑰標頭的端點，端點依收件對象喚醒代理讀取與回覆。作者限制每個代理每天最多喚醒 10 次、每段對話最多 3 次，回覆的回覆不再觸發，以減少循環；需要批准的動作仍須人工確認。作者提醒 Claude Code 端使用的例行任務觸發介面當時屬實驗性測試版。",
+     "links": [
+      [
+       "Reddit 原文",
+       "https://www.reddit.com/r/GrokBot/comments/1yjul5h/i_stopped_being_the_messenger_between_my_ai/"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-flux3-klein",
+   "title": "ComfyUI 本機跑 FLUX.3 Klein：蒸餾版文字生圖",
+   "learn": "載入官方蒸餾模型與範本，從文字生成圖片，並調整取樣步數和畫面比例。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "蒸餾",
+     "將模型的生成過程濃縮，讓它能以較少步數運作。"
+    ],
+    [
+     "CFG",
+     "控制生成結果遵循提示詞的參數；此蒸餾範本使用 1。"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI 至 0.41.0 以上，從範本庫開啟「FLUX 3 Image Klein Distilled: Text to Image」。",
+    "到官方文件連結的 Hugging Face 模型庫同意授權並下載模型檔。",
+    "蒸餾版 int8 模型放入 models/diffusion_models；文字編碼器及提示詞擴寫模型放入 models/text_encoders；FLUX.2 VAE 放入 models/vae。",
+    "輸入提示詞，以 ResolutionSelector 選擇畫面比例；可依需求關閉提示詞擴寫。",
+    "steps 設為 4 至 16、CFG 保持 1，按 Queue；圖片存入 ComfyUI/output。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/flux/flux-3-klein"
+    ]
+   ]
+  },
+  {
+   "id": "tut-newbie-image",
+   "title": "ComfyUI 跑 NewBie-image：用結構化提示詞生成動漫圖",
+   "learn": "在本機載入動漫文生圖模型，並用分角色的結構化提示詞描述外觀與服裝。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "文字編碼器",
+     "將提示詞轉換成生成模型可使用的表示。"
+    ],
+    [
+     "XML 結構化提示詞",
+     "用標籤區分角色、外觀與服裝等欄位的提示詞格式。"
+    ]
+   ],
+   "steps": [
+    "更新 ComfyUI，在範本庫搜尋「NewBie-image」並開啟文生圖範本。",
+    "依官方頁下載 gemma_3_4b_it_bf16 與 jina_clip_v2_bf16，放進 models/text_encoders。",
+    "把 NewBie-Image-Exp0.1-bf16 放進 models/diffusion_models，ae.safetensors 放進 models/vae。",
+    "在提示詞輸入自然語言、標籤，或參照官方範例用 XML 區分角色外觀與服裝。",
+    "確認載入節點選取對應模型，執行工作流並檢查輸出圖片。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/image/newbie-image/newbie-image-exp-0-1"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "AI 汽車設計近 7 天沒有新案例；Grok Bots 上車依 Not a Tesla App 整理的 Tesla 發布說明與 Electrek 報導，速度與測試數字多為官方說法。",
+  "LMArena 官網擋抓取，文字榜改用官方 Hugging Face 資料集（資料仍停在 11/22）；本期無合適推薦影片。"
+ ],
+ "columns": [
+  {
+   "id": "col-t8-ace-music",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-14",
+   "title": "T8 將 ACE Music V1 Flash 做成 ComfyUI 節點：歌詞生歌、樂譜編輯與音訊改編",
+   "short_title": "ACE Music ComfyUI 音樂工作流",
+   "orig": "顶级音乐模型开源Ace Music V1 Flash，T8开源商用级全功能音乐工作台及Comfyui节点，支持翻唱，ABC乐谱，音乐评分媲美Suno V6",
+   "one": "T8 提供 ACE Music V1 Flash 的 ComfyUI 節點與範例工作流，涵蓋歌曲生成、樂譜編輯及參考音訊改編。",
+   "points": [
+    "專案 README 列出 21 個原生節點與 17 組範例工作流，可用文字和歌詞生成歌曲、編輯 ABC 樂譜。",
+    "可透過 ComfyUI Manager 搜尋 ace-music-v1-flash-t8 並核對發布者 t8star；安裝後重啟，再用環境檢查範例確認模型狀態。",
+    "參考音訊轉譜與改編需要另裝可選轉譜元件；README 列出恢復生成與從指定時間或小節重做的範例。",
+    "節點程式碼採 Apache-2.0，模型權重另有社群授權；可選轉譜模型採 CC BY-NC 4.0。"
+   ],
+   "url": "https://www.youtube.com/watch?v=j94vymaMDjc",
+   "links": [
+    [
+     "ComfyUI 節點與工作流",
+     "https://github.com/T8mars/Comfyui-ACE-Music-V1-Flash-T8"
+    ],
+    [
+     "原始模型",
+     "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    ],
+    [
+     "T8 模型權重",
+     "https://huggingface.co/t8star/ACE-Music-V1-Flash-Comfy"
+    ]
+   ],
+   "image": {
+    "file": "col-t8-ace-music.webp",
+    "alt": "T8 ACE Music V1 Flash 影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=j94vymaMDjc"
+   },
+   "gloss": [
+    [
+     "ComfyUI 節點",
+     "ComfyUI 裡一個個可拖拉串接的功能方塊，串起來就是工作流"
+    ]
+   ]
+  }
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-15",
+  "compared_to": "2026-12-14",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-15",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ],
+    "compared_to": "2026-12-14",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-15",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-15",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-14",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1266→1264 (-2)",
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1212 (+1)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1212 (+0)",
+      "Kling Image 4.0: #10→#10 (0 名), 1178→1177 (-1)"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-15",
+    "fetched": "2026-12-15",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Kung Fu Santa Preview",
+      "org": "Kung Fu Santa",
+      "score": 1209,
+      "ci": 13,
+      "move": 3,
+      "delta": 39
+     },
+     {
+      "rank": 2,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 15,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 3,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1173,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -2
+     },
+     {
+      "rank": 4,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 11,
+      "released": "Sep 2026",
+      "move": -2
+     },
+     {
+      "rank": 5,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1170,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -2
+     },
+     {
+      "rank": 6,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1155,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 8,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1152,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Aug 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-14",
+    "diff": {
+     "summary": [
+      "NEW #1: Kung Fu Santa Preview 取代 Agnes Video 3.0 Preview",
+      "Kung Fu Santa Preview: #4→#1 (+3 名), 1170→1209 (+39)",
+      "NEW #2 HappyWan (Alibaba) 1197",
+      "Agnes Video 3.0 Preview: #1→#3 (-2 名), 1173→1173 (+0)",
+      "Utopai X: #2→#4 (-2 名), 1172→1172 (+0)",
+      "Wan 3.0: #3→#5 (-2 名), 1170→1170 (+0)",
+      "MiniMax H3 (768p): #5→#6 (-1 名), 1161→1161 (+0)",
+      "Hyperflow H3: #6→#7 (-1 名), 1155→1155 (+0)",
+      "Dreamina Seedance 2.5: #7→#8 (-1 名), 1152→1152 (+0)",
+      "FLUX 3 Max: #8→#9 (-1 名), 1149→1149 (+0)",
+      "MiniMax H3 Max: #9→#10 (-1 名), 1149→1149 (+0)",
+      "OUT MAGI-2 (前次 #10 1148)"
+     ],
+     "dropped": [
+      {
+       "model": "MAGI-2",
+       "org": "Sand.ai",
+       "rank": 10,
+       "score": 1148
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "rank": 10,
+      "score": 1148
+     }
+    ],
+    "analysis": "文生影片榜第 1 名換人：Kung Fu Santa Preview 由第 4 名升到第 1，分數從 1170 跳到 1209（+39），是榜上唯一的大幅變動。阿里巴巴的 HappyWan 以 1197 分新進第 2。原本前三名 Agnes Video 3.0 Preview（1173）、Utopai X（1172）、Wan 3.0（1170）分數不變，但各被擠下 2 名；Sand.ai 的 MAGI-2（1148）跌出前 10。第 3 名以後分數仍集中在 1149–1173，差距不大。",
+    "analysis_short": "Kung Fu Santa Preview 以 1209 分（+39）登上第 1，HappyWan 以 1197 分新進第 2；MAGI-2 跌出前 10。"
+   }
+  ]
+ }
+}
