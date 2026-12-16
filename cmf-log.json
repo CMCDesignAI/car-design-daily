@@ -1576,5 +1576,37 @@
   "angle": "Spectre Airspeed：品牌首度用手工鏡面拉絲鋁做引擎蓋與車頂",
   "url": "https://newsroom.rolls-roycemotorcars.com/black-badge-spectre-airspeed-private-collection-a-bespoke-marvel-from-beyond-the-sound-barrier/",
   "image": "cmf-material-rr-airspeed-aluminium.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "car",
+  "car_key": "car:bentley-flying-spur-virtuoso",
+  "angle": "Flying Spur Virtuoso：Soprano、Tenor、Bass 三款以音樂命名的座艙",
+  "url": "https://www.bentleymedia.com/en/newsitem/1864-inspired-by-music-the-virtuoso-collection-for-flying-spur",
+  "image": "cmf-car-bentley-flying-spur-virtuoso.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "car",
+  "car_key": "car:voyah-dreamer9-hk-interior",
+  "angle": "嵐圖夢想家 9 香港版：菱形皮質座椅與遊艇級楓木中央島台",
+  "url": "https://www.autohome.com.cn/news/202612/1319051.html",
+  "image": "cmf-car-voyah-dreamer9-hk.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "paint",
+  "car_key": "paint:brabus-elie-saab-burgundy-noir",
+  "angle": "Brabus × Elie Saab：Burgundy Noir 嵌入數千個品牌徽章",
+  "url": "https://www.carscoops.com/2346238/brabus-elie-saab-mercedes-bentley-rolls-royce/",
+  "image": "cmf-paint-brabus-elie-saab.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "material",
+  "car_key": "material:nio-et5t-sky-screen-ambient-light",
+  "angle": "全新蔚來 ET5T 座艙：Sky Screen 兼作氛圍燈，揚聲器內建發光",
+  "url": "https://carnewschina.com/2026/12/15/all-new-nio-et5-touring-revealed-interior-ahead-of-launch-video/",
+  "image": "cmf-material-nio-et5t-door-light.jpg"
  }
 ]

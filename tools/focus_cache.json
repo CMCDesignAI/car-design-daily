@@ -11187,5 +11187,173 @@
 "h": 438,
 "sig": "51335:1797294078",
 "w": 780
+},
+"issues/2026-12-16/img/ad-pininfarina-2.jpg": {
+"box": [
+0.2544,
+0.4479,
+0.8377,
+0.8196
+],
+"h": 557,
+"sig": "89111:1797387614",
+"w": 960
+},
+"issues/2026-12-16/img/ad-pininfarina-amantea.jpg": {
+"box": [
+0.2197,
+0.1194,
+0.997,
+0.9018
+],
+"h": 720,
+"sig": "122304:1797387614",
+"w": 960
+},
+"issues/2026-12-16/img/cmf-car-bentley-flying-spur-virtuoso-2.jpg": {
+"box": null,
+"h": 1400,
+"sig": "241232:1797387614",
+"w": 1400
+},
+"issues/2026-12-16/img/cmf-car-bentley-flying-spur-virtuoso.jpg": {
+"box": [
+0.0072,
+0.3629,
+0.9312,
+0.998
+],
+"h": 1400,
+"sig": "319948:1797387614",
+"w": 1400
+},
+"issues/2026-12-16/img/cmf-car-voyah-dreamer9-hk.jpg": {
+"box": null,
+"h": 1050,
+"sig": "198145:1797387614",
+"w": 1400
+},
+"issues/2026-12-16/img/cmf-material-nio-et5t-door-light-2.jpg": {
+"box": null,
+"h": 789,
+"sig": "92645:1797387743",
+"w": 1400
+},
+"issues/2026-12-16/img/cmf-material-nio-et5t-door-light.jpg": {
+"box": null,
+"h": 789,
+"sig": "84162:1797387743",
+"w": 1400
+},
+"issues/2026-12-16/img/cmf-paint-brabus-elie-saab-2.jpg": {
+"box": [
+0.0536,
+0.0795,
+0.9713,
+0.9093
+],
+"h": 438,
+"sig": "37873:1797387614",
+"w": 780
+},
+"issues/2026-12-16/img/cmf-paint-brabus-elie-saab.jpg": {
+"box": [
+0.1176,
+0.0131,
+0.8449,
+0.9547
+],
+"h": 438,
+"sig": "45372:1797387614",
+"w": 780
+},
+"issues/2026-12-16/img/hmi-tesla-reality-view-halloween-tron.jpg": {
+"box": null,
+"h": 675,
+"sig": "125271:1797387614",
+"w": 1200
+},
+"issues/2026-12-16/img/mercedes-s-class-facelift-2.webp": {
+"box": null,
+"h": 900,
+"sig": "153970:1797387614",
+"w": 1600
+},
+"issues/2026-12-16/img/news-byd-qin-plus-ev.webp": {
+"box": [
+0.1461,
+0.3299,
+0.8519,
+0.8853
+],
+"h": 900,
+"sig": "174990:1797387614",
+"w": 1600
+},
+"issues/2026-12-16/img/news-corvette-z06-gt3r-evo.webp": {
+"box": [
+0.0391,
+0.0954,
+0.987,
+0.8929
+],
+"h": 900,
+"sig": "115678:1797387614",
+"w": 1600
+},
+"issues/2026-12-16/img/news-honda-pilot-trailsport-elite.webp": {
+"box": [
+0.0997,
+0.0956,
+0.9053,
+0.912
+],
+"h": 900,
+"sig": "174632:1797387614",
+"w": 1600
+},
+"issues/2026-12-16/img/news-mercedes-amg-glc53-ev.webp": {
+"box": [
+0.1602,
+0.1476,
+0.8663,
+0.8972
+],
+"h": 900,
+"sig": "127564:1797387614",
+"w": 1600
+},
+"issues/2026-12-16/img/news-mercedes-s-class-facelift.webp": {
+"box": [
+0.0957,
+0.2087,
+0.9088,
+0.8766
+],
+"h": 900,
+"sig": "86340:1797387614",
+"w": 1600
+},
+"issues/2026-12-16/img/news-microverdi.webp": {
+"box": [
+0.2062,
+0.0987,
+0.8637,
+0.89
+],
+"h": 900,
+"sig": "95562:1797387614",
+"w": 1600
+},
+"issues/2026-12-16/img/news-mitsubishi-pajero-anz.webp": {
+"box": [
+0.2107,
+0.2326,
+0.8201,
+0.821
+],
+"h": 900,
+"sig": "159250:1797387614",
+"w": 1600
 }
 }
