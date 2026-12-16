@@ -1,0 +1,736 @@
+{
+ "date": "2026-12-16",
+ "weekday": "週三",
+ "issue_no": 70,
+ "lede": "PixVerse V7 正式發表，揭曉它就是先前在文生影片榜匿名登上第 1 的 Kung Fu Santa Preview；Grok Bot 1.11.3 可從聊天建置並發布網頁應用程式，Google 則推出可局部修改歌曲的 Lyria 4。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "pixverse-v7",
+   "org": "PixVerse",
+   "tag": "影片生成",
+   "date": "2026-12-15",
+   "title": "PixVerse V7 正式發表：單次最長 60 秒含原生音訊，先前榜上的匿名「Kung Fu Santa Preview」就是它",
+   "orig": "PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost",
+   "summary": "PixVerse 12/15 發表新一代旗艦影片模型 V7，官方表示它在 Artificial Analysis 文生影片榜排名第 1、圖生影片並列第 1。【比上一版進步在哪】官方說法：新增 Beta 模式，可單次生成最長 60 秒、含原生音訊的連續影片，最多 40 個鏡頭、最高 2K；支援精確到 0.1 秒的時間標記，可指定切鏡、動作、對白與音效；可混用文字、圖片、影片、音訊參考（官方寫最多 50 張圖、5 段影片、5 段音訊）；商品包裝文字與外觀在多鏡頭間保持一致。官方稱在相近測試條件下生成時間約為市面多數旗艦模型的五分之一，生成成本比部分同級旗艦模型低約 75%。【限制與價格】60 秒模式仍是 Beta；官方未在公告中列出訂閱價格，第三方 Runware 列出每秒 0.035 美元起。【在哪裡能用】網頁、行動 App 與 API，另有合作平台提供。【初步實測】AITNT「十字路口 Crossing」團隊用 10 張參考圖一次生成 60 秒短片，表示參考內容都有還原，但 60 秒 Beta 表現還不太穩定，通常一次生成 4 條再挑片段剪接；另示範替換影片中的模特並保留場景與運鏡。樣本小，屬初步實測。Neural Brew 報導，Artificial Analysis 12/15 在 X 說明先前匿名的「Kung Fu Santa Preview」就是 PixVerse V7。",
+   "links": [
+    [
+     "PixVerse 官方公告",
+     "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+    ],
+    [
+     "AITNT 一手實測",
+     "https://www.aitntnews.com/newDetail.html?newId=32220"
+    ],
+    [
+     "The Reel Stack 功能整理",
+     "https://www.thereelstack.com/lab/pixverse-v7-60-second-single-pass-2k-native-audio-0-1s-timing-comfyui-kling-4-5-day-two"
+    ],
+    [
+     "Neural Brew：Kung Fu Santa 即 V7",
+     "https://neuralbrew.ai/en/articles/2026/12/pixverse-v7-kung-fu-santa-tops-text-to-video-cheaper-than-happywan/"
+    ]
+   ],
+   "image": {
+    "file": "pixverse-v7.webp",
+    "alt": "PixVerse V7 官方宣傳圖",
+    "credit": "PixVerse 官方公告",
+    "credit_url": "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+   },
+   "short_title": "PixVerse V7 最長 60 秒影片",
+   "one": "PixVerse V7 可單次生成最長 60 秒含聲音的影片，並能用 0.1 秒精度指定畫面與聲音出現的時間。",
+   "gloss": [
+    [
+     "原生音訊",
+     "和畫面一起生成的聲音，例如對白、音樂與音效"
+    ],
+    [
+     "時間標記",
+     "在提示詞裡用秒數指定某個動作、切鏡或音效發生的時間"
+    ]
+   ]
+  },
+  {
+   "id": "grok-bot-1-11-3",
+   "org": "xAI",
+   "tag": "產品",
+   "date": "2026-12-14",
+   "title": "Grok Bot 1.11.3：可從聊天建置並發布網頁應用程式，例行任務可由 Outlook 新郵件觸發",
+   "orig": "Grok Bot 1.11.3 — Apps, Outlook mail routines, and OneNote",
+   "summary": "官方更新紀錄顯示，Grok Bot 1.11.3（12/14）新增從聊天建置與發布網頁應用程式，並提供發布卡片、應用程式密鑰卡片與 Library 中的 Apps 區；例行任務的雲端代理可以更新並重新發布既有應用程式。例行任務可在已連接的 Outlook 帳號收到新郵件時立即啟動；也可連接 OneNote，讓 Bot 讀寫筆記本、章節與頁面。另外，X Premium 方案用戶可使用 Bot 電腦與例行任務並有每週額度；個人 Bot 不需團隊也能學習並保存自己的技能。",
+   "links": [
+    [
+     "Grok Bot 官方更新紀錄",
+     "https://grok.com/product/bot/changelog"
+    ]
+   ],
+   "image": null,
+   "short_title": "Grok Bot 可建置網頁應用",
+   "one": "Grok Bot 1.11.3 讓你在聊天中請 Bot 做好並發布網頁應用程式，也能讓收到 Outlook 新信時自動啟動例行任務。"
+  },
+  {
+   "id": "google-lyria-4",
+   "org": "Google DeepMind",
+   "tag": "音樂生成",
+   "date": "2026-12-15",
+   "title": "Google 發表 Lyria 4：可用自己的錄音續作歌曲，並修改特定段落或樂器聲部",
+   "orig": "Lyria 4: Evolving music generation into co-production",
+   "summary": "Google 推出音樂模型 Lyria 4，可以自己的錄音為基礎建構歌曲、重寫特定段落、替換樂器聲部，不必整首重新生成。官方表示模型會先規劃帶時間標記的段落再生成。Flow Music、Google AI Studio 與 Gemini API 開始提供；Gemini app 先向符合資格的 Google AI Ultra 訂閱者推出，更廣泛的使用權與編輯功能之後才會開放；企業版 Gemini 經 API 提供私人預覽。",
+   "links": [
+    [
+     "Google 官方公告",
+     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    ],
+    [
+     "模型卡",
+     "https://deepmind.google/models/model-cards/lyria-4/"
+    ]
+   ],
+   "image": {
+    "file": "google-lyria-4.webp",
+    "alt": "Google Lyria 4 官方分享圖",
+    "credit": "Google 官方部落格",
+    "credit_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+   },
+   "short_title": "Lyria 4 可局部改歌",
+   "one": "Lyria 4 能以你的錄音為基礎做歌，並只修改其中一段或一種樂器，不用整首重做。",
+   "gloss": [
+    [
+     "聲部",
+     "歌曲中可獨立處理的樂器或人聲音軌"
+    ]
+   ]
+  },
+  {
+   "id": "kling-45-preview",
+   "org": "Kling AI",
+   "tag": "影片生成",
+   "date": "2026-12-14",
+   "title": "Kling 4.5 Preview 從邀請制開放給所有訂閱者，單次最長 45 秒",
+   "orig": "Kling 4.5 Preview、全サブスク会員に開放。1回45秒の動画生成と480pの下書きモード",
+   "summary": "Kling 4.5 Preview 原本只開放部分創作者，現在所有訂閱會員都能使用，API 也開放給部分企業客戶與開發者，並支援 MCP 與 CLI。單次可生成最長 45 秒影片；Draft Mode 先以 480p 測試方向。報導指出官方強調長影片中維持指令遵循與鏡頭連貫。此版本仍是預覽，官方表示會在正式版前持續調整。",
+   "links": [
+    [
+     "官方 X 公告",
+     "https://x.com/Kling_ai/status/2132489260481613928"
+    ],
+    [
+     "功能與提供方式（鴉神 KARASUKAMI）",
+     "https://karasukami.com/news/kling-45-preview-subscribers-45-second-video-draft-mode-mcp-cli/"
+    ]
+   ],
+   "image": {
+    "file": "kling-45-preview.webp",
+    "alt": "Kling 4.5 Preview 介紹影片畫面",
+    "credit": "鴉神 KARASUKAMI（引用官方介紹影片畫面）",
+    "credit_url": "https://karasukami.com/news/kling-45-preview-subscribers-45-second-video-draft-mode-mcp-cli/"
+   },
+   "short_title": "Kling 4.5 預覽開放訂閱者",
+   "one": "Kling 4.5 Preview 現在所有付費訂閱者都能用，一次可生成最長 45 秒的影片。",
+   "gloss": [
+    [
+     "Draft Mode",
+     "先用較低解析度測試影片方向的模式"
+    ]
+   ]
+  },
+  {
+   "id": "seed3d-3",
+   "org": "ByteDance Seed",
+   "tag": "3D 生成",
+   "date": "2026-12-14",
+   "title": "Seed3D 3.0 發表：可用 1 至 6 張多視角參考圖生成 3D 模型，並單獨精修零件",
+   "orig": "Introducing Seed3D 3.0: Finer Detail, More Control",
+   "summary": "ByteDance Seed 發表 3D 生成模型 Seed3D 3.0。官方表示相較 2.0，幾何與材質細節更精細，最高 4K 幾何解析度、4K／8K PBR 貼圖；可輸入一至六張參考圖，用側面與背面補足單張圖看不到的結構。模型也改善零件拆分，可單獨精修指定零件。官方提到 3D 生成也用於工業設計；公告未提供上市日期或價格。",
+   "links": [
+    [
+     "ByteDance 官方公告",
+     "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control"
+    ]
+   ],
+   "image": null,
+   "short_title": "Seed3D 3.0 多視角生 3D",
+   "one": "Seed3D 3.0 可依多張不同角度的參考圖生成更完整的 3D 模型，並只修改其中某個零件。",
+   "gloss": [
+    [
+     "PBR 貼圖",
+     "描述物體顏色、粗糙度與反光等材質特性的貼圖"
+    ]
+   ]
+  },
+  {
+   "id": "runway-agent-swap",
+   "org": "Runway",
+   "tag": "影片編輯",
+   "date": "2026-12-14",
+   "title": "Runway Agent 新增 Swap：替換既有影片中的人物、物件或場景",
+   "orig": "Runway AgentにSwap登場、撮った動画の人物・商品・場所を差し替え",
+   "summary": "Runway 在 Agent 中新增 Swap：上傳影片，選擇要替換的人物、物件或場景，加上參考圖並用文字說明，就能生成新版本。官方示範中，指揮者被換成其他人，但動作、燈光與鏡頭角度維持不變。參考圖 1 張即可開始，最多可加到 29 張；結果出來後可在同一對話串要求後續鏡頭。報導指出每次消耗點數、影片長度上限與輸出解析度尚未明列。",
+   "links": [
+    [
+     "功能報導（鴉神 KARASUKAMI）",
+     "https://karasukami.com/news/runway-agent-swap-replace-character-object-location-in-video/"
+    ],
+    [
+     "公告與限制（Adgraam）",
+     "https://www.adgraam.com/blog/runway-agent-swap-character-object-location"
+    ]
+   ],
+   "image": {
+    "file": "runway-agent-swap.webp",
+    "alt": "Runway Swap 介紹影片畫面",
+    "credit": "鴉神 KARASUKAMI（引用官方介紹影片畫面）",
+    "credit_url": "https://karasukami.com/news/runway-agent-swap-replace-character-object-location-in-video/"
+   },
+   "short_title": "Runway Swap 換掉影片內容",
+   "one": "Runway Swap 可以換掉拍好影片裡的人物、商品或場景，同時保留原本的動作與運鏡。"
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "1 則：ComfyUI 0.49.0 無縫平鋪節點支援 MiniMax Image。",
+   "updates": [
+    {
+     "title": "ComfyUI 0.49.0 新增無縫平鋪節點，支援 MiniMax Image 等模型家族",
+     "short_title": "無縫平鋪節點",
+     "date": "2026-12-15",
+     "one": "ComfyUI 新版加入可產生無縫貼圖的節點，支援清單包含 MiniMax Image。",
+     "summary": "ComfyUI 0.49.0 新增 Seemless Tiling 與 Seemless Tiling (VAE) 節點，用於產生無縫貼圖；發行說明列出的支援模型家族包含 Minimax Image。",
+     "links": [
+      [
+       "ComfyUI 官方發行說明",
+       "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "1 則：ComfyUI 0.49.0 加入 CUDA Graphs。",
+   "updates": [
+    {
+     "title": "ComfyUI 0.49.0 為 Qwen Image 2.1 加入 CUDA Graphs",
+     "short_title": "加入 CUDA Graphs",
+     "date": "2026-12-15",
+     "one": "ComfyUI 新版為 Qwen Image 2.1 加入 CUDA Graphs，屬於執行效率方面的更新。",
+     "summary": "ComfyUI 0.49.0 發行說明列出為 Qwen Image 2.1 加入 CUDA Graphs。",
+     "links": [
+      [
+       "ComfyUI 官方發行說明",
+       "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "1 則：ComfyUI 0.49.0 加入 CUDA Graphs 並修復回歸問題。",
+   "updates": [
+    {
+     "title": "ComfyUI 0.49.0 為 Krea 2 加入 CUDA Graphs，並修復 KV cache 與訓練相關回歸問題",
+     "short_title": "CUDA Graphs 與修復",
+     "date": "2026-12-15",
+     "one": "ComfyUI 新版為 Krea 2 加入 CUDA Graphs，並修正先前版本出現的 KV cache 與訓練問題。",
+     "summary": "ComfyUI 0.49.0 發行說明列出為 Krea2 加入 CUDA Graphs，並修復 Krea 2 的 KV cache 與訓練相關回歸問題；無縫平鋪節點的支援清單也包含 Krea。",
+     "links": [
+      [
+       "ComfyUI 官方發行說明",
+       "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "1 則：ComfyUI 0.49.0 無縫平鋪節點支援 MOSS。",
+   "updates": [
+    {
+     "title": "ComfyUI 0.49.0 新增無縫平鋪節點，支援 MOSS 模型家族",
+     "short_title": "無縫平鋪節點",
+     "date": "2026-12-15",
+     "one": "ComfyUI 新版加入可產生無縫貼圖的節點，支援清單包含 MOSS。",
+     "summary": "ComfyUI 0.49.0 新增 Seemless Tiling 與 Seemless Tiling (VAE) 節點，發行說明列出的支援模型家族包含 MOSS。",
+     "links": [
+      [
+       "ComfyUI 官方發行說明",
+       "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "今天沒有新消息。",
+   "updates": []
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-moss-image-lora-training",
+   "title": "用 sd-scripts 訓練 MOSS-Image LoRA",
+   "learn": "從 sd-scripts 的 MOSS-Image 範例，認識模型、資料集設定與 LoRA 訓練流程。",
+   "level": "中階",
+   "vram": "依原頁為準",
+   "kind": "追蹤模型教學",
+   "gloss": [
+    [
+     "LoRA",
+     "針對基礎模型額外訓練的小型權重，用來加入特定風格或主題"
+    ]
+   ],
+   "steps": [
+    "依 README 安裝 sd-scripts 與 Python 執行環境。",
+    "準備訓練圖片、文字描述與資料集 TOML 設定。",
+    "依 README 連結的 MOSS-Image 訓練指南準備 DiT、文字編碼器與 VAE。",
+    "把範例命令中的模型、資料集與輸出路徑改成自己的路徑。",
+    "執行 moss_image_train_network.py 的範例訓練命令，保存 LoRA 權重。",
+    "把產生的 LoRA 載入 ComfyUI，搭配 MOSS-Image 測試。"
+   ],
+   "links": [
+    [
+     "GitHub：sd-scripts README",
+     "https://github.com/kohya-ss/sd-scripts"
+    ]
+   ]
+  },
+  {
+   "id": "tut-sdxl-base-refiner",
+   "title": "ComfyUI 用 SDXL Base 加 Refiner 分兩階段生成圖片",
+   "learn": "載入 SDXL 範例工作流，讓基礎模型先生成，再由 Refiner 接續處理。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "Refiner",
+     "接在基礎模型之後，繼續處理生成結果的模型"
+    ]
+   ],
+   "steps": [
+    "準備 SDXL Base 與 Refiner 模型，放到 ComfyUI 的 checkpoints 資料夾。",
+    "在範例頁下載 Base 加 Refiner 的工作流圖片，拖進 ComfyUI。",
+    "在載入模型節點選擇對應的 Base 與 Refiner。",
+    "填寫提示詞，解析度設為 1024×1024 或總像素相近的比例。",
+    "執行工作流查看輸出；也可試用範例中兩階段分別輸入提示詞的版本。"
+   ],
+   "links": [
+    [
+     "ComfyUI Examples：SDXL 範例",
+     "https://github.com/comfyanonymous/ComfyUI_examples/blob/master/sdxl/README.md"
+    ]
+   ]
+  }
+ ],
+ "video": null,
+ "caveats": [
+  "AI 汽車設計近 7 天沒有新案例；Grok Bot 1.11.3 依官方更新紀錄整理，Kling 4.5 與 Runway Swap 依日媒鴉神 KARASUKAMI 整理的官方資訊。",
+  "LMArena 文字榜改用官方 Hugging Face 資料集；本期無合適推薦影片，Grok Bot 教學今天沒有合格的新內容。"
+ ],
+ "columns": [
+  {
+   "id": "col-aisd-skydive-mac",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-15",
+   "title": "AI超元域實測 Skydive：從 Codex 啟動，用語音中途打斷並改變電腦操作",
+   "short_title": "Skydive 語音操控 Mac 實測",
+   "orig": "🚀OpenAI划时代新功能Skydive深度实测！ChatGPT在Mac上实现零延迟实时操控电脑：话没说完鼠标就已开始行动，中途随时语音插话打断改需求！速度秒超GPT-6.3 Astra！改写电脑操作",
+   "one": "作者示範從 Codex 開啟 Skydive，並實測用語音中途喊停、改指令，以及讓它操作 Mac 上的其他應用程式。",
+   "points": [
+    "作者從新版 Codex 開啟 Skydive，示範在網頁上畫貓時用語音喊停，改動圖案並加入法老面具。",
+    "作者實測指定按鈕更新 Grok Bot 並查詢進度，也測試看攝影機 OK 手勢自動截圖與去背。",
+    "作者實測讓它操作 Claude 用英文討論 AI 資訊，再用中文彈窗摘要；另測試初次操作陌生的 3D 遊戲。"
+   ],
+   "url": "https://www.youtube.com/watch?v=xnoo6TJWm2Q",
+   "links": [],
+   "image": {
+    "file": "col-aisd-skydive-mac.webp",
+    "alt": "AI超元域 Skydive 實測影片縮圖",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=xnoo6TJWm2Q"
+   }
+  }
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-16",
+  "compared_to": "2026-12-15",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-11-19",
+    "fetched": "2026-12-16",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1539,
+      "ci": 10,
+      "delta": 1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 5,
+      "move": 1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "score": 1524,
+      "ci": 8,
+      "move": -1,
+      "delta": -6
+     },
+     {
+      "rank": 4,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1513,
+      "ci": 6,
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1512,
+      "ci": 5
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1503,
+      "ci": 6
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4
+     },
+     {
+      "rank": 9,
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "score": 1502,
+      "ci": 9
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 3
+     }
+    ],
+    "compared_to": "2026-12-15",
+    "diff": {
+     "summary": [
+      "Gemini 4 Neon (high): #3→#3 (0 名), 1524→1523 (-1)",
+      "Claude Opus 5.5 (high): #4→#4 (0 名), 1513→1514 (+1)",
+      "Muse Wonder (max): #7→#7 (0 名), 1503→1504 (+1)",
+      "Claude Opus 4.6 (high): #10→#10 (0 名), 1501→1502 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-16",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-16",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-15",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1266→1264 (-2)",
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1212 (+1)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1212 (+0)",
+      "Kling Image 4.0: #10→#10 (0 名), 1178→1177 (-1)"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-16",
+    "fetched": "2026-12-16",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1209,
+      "ci": 13,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026"
+     },
+     {
+      "rank": 3,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1171,
+      "ci": 11,
+      "released": "Sep 2026",
+      "delta": -1
+     },
+     {
+      "rank": 5,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1169,
+      "ci": 11,
+      "released": "Aug 2026",
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026"
+     },
+     {
+      "rank": 7,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "delta": 1
+     },
+     {
+      "rank": 8,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026"
+     },
+     {
+      "rank": 10,
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "score": 1149,
+      "ci": 12,
+      "released": "Nov 2026",
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-15",
+    "diff": {
+     "summary": [
+      "NEW #1: PixVerse V7 取代 Kung Fu Santa Preview",
+      "NEW #1 PixVerse V7 (PixVerse) 1209",
+      "Agnes Video 3.0 Preview: #3→#3 (0 名), 1173→1174 (+1)",
+      "Utopai X: #4→#4 (0 名), 1172→1171 (-1)",
+      "Wan 3.0: #5→#5 (0 名), 1170→1169 (-1)",
+      "Hyperflow H3: #7→#7 (0 名), 1155→1156 (+1)",
+      "Dreamina Seedance 2.5: #8→#8 (0 名), 1152→1151 (-1)",
+      "NEW #10 MAGI-2 (Sand.ai) 1149",
+      "OUT Kung Fu Santa Preview (前次 #1 1209)",
+      "OUT MiniMax H3 Max (前次 #10 1149)"
+     ],
+     "dropped": [
+      {
+       "model": "Kung Fu Santa Preview",
+       "org": "Kung Fu Santa",
+       "rank": 1,
+       "score": 1209
+      },
+      {
+       "model": "MiniMax H3 Max",
+       "org": "Fal",
+       "rank": 10,
+       "score": 1149
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Kung Fu Santa Preview",
+      "org": "Kung Fu Santa",
+      "rank": 1,
+      "score": 1209
+     },
+     {
+      "model": "MiniMax H3 Max",
+      "org": "Fal",
+      "rank": 10,
+      "score": 1149
+     }
+    ],
+    "analysis": "文生影片榜第 1 名換了名稱：今天榜上第 1 是 PixVerse V7，1209 分，與昨天的 Kung Fu Santa Preview 分數和誤差範圍相同。Artificial Analysis 12/15 說明 Kung Fu Santa Preview 就是 PixVerse V7，因此這是匿名預覽揭曉身分，不是新模型取代第一名。第 2 名 HappyWan 仍為 1197 分，第 3 到第 9 名順序不變，分數只差 1 分以內。Sand.ai 的 MAGI-2 以 1149 分回到第 10 名，昨天的第 10 名 MiniMax H3 Max 跌出前 10。",
+    "analysis_short": "榜首改以 PixVerse V7 顯示，就是先前匿名的 Kung Fu Santa Preview（同為 1209 分）；MAGI-2 回到第 10，MiniMax H3 Max 跌出前 10。"
+   }
+  ]
+ }
+}
