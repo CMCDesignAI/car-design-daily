@@ -20,11 +20,14 @@ SECTIONS = ('design_news', 'cmf', 'autodesign', 'knowledge')
 ALIASES = {'魏牌藍山': r'魏牌\s*藍山|藍山|\b(?:wey\s+)?blue\s+mountain\b',
            '911 GT3': r'\b(?:porsche\s+)?911\s*gt3\b'}
 # Specific Latin model names, including alphanumeric nameplates; avoid single generic words.
-MODEL = re.compile(r'\bBMW\s+M\s*\d+\s*[A-Za-z]*\b|\bJaguar\s+Type\s+\d+\b|\b(?:VW|Volkswagen)\s+ID\.\s*\d+\b|\b(?:Porsche\s+)?911\s+GT3\b|\b(?:Hyundai|BMW|Audi|Lexus|Mercedes-Benz|Porsche|Toyota|Honda|Ford|Volkswagen|VW|Polestar|Kia|Nissan|Fiat|Volvo|Jaguar|Genesis|Mazda|Subaru|Cadillac|Chevrolet|Rivian|Lucid|Peugeot|Renault|Dacia|Jeep|Lotus|Maserati|Ferrari|Lamborghini|Mitsubishi|Suzuki|BYD|Zeekr|Omoda|Lepas|KTM)\s+[A-Za-z0-9][A-Za-z0-9.-]*(?:\s+(?:GT3|GTI|Sport|Cross|HyCross|Santa\s+Fe|Fe))?', re.I)
+MODEL = re.compile(r'\bBMW\s+M\s*\d+\s*[A-Za-z]*\b|\bJaguar\s+Type\s+\d+\b|\b(?:VW|Volkswagen)\s+ID\.\s*\d+\b|\b(?:Porsche\s+)?911\s+GT3\b|\b(?:Mercedes-AMG|Corvette|Bentley|Škoda|Skoda|Citroën|Citroen|Xiaomi|Microlino|iCaur|Cupra|MINI|Smart|Zeekr|Hyundai|BMW|Audi|Lexus|Mercedes-Benz|Porsche|Toyota|Honda|Ford|Volkswagen|VW|Polestar|Kia|Nissan|Fiat|Volvo|Jaguar|Genesis|Mazda|Subaru|Cadillac|Chevrolet|Rivian|Lucid|Peugeot|Renault|Dacia|Jeep|Lotus|Maserati|Ferrari|Lamborghini|Mitsubishi|Suzuki|BYD|Zeekr|Omoda|Lepas|KTM)\s+[A-Za-z0-9][A-Za-z0-9.-]*(?:\s+(?:GT3|GTI|Sport|Cross|HyCross|Santa\s+Fe|Fe))?', re.I)
 NEW_INFO = re.compile(r'(?:售價|價格|定價|售\s*價|price|priced|msrp)\s*(?:為|公布|公佈|從|:|：|\$|€|£|\d)|(?:上市|launch(?:ed|es)?|on sale).{0,12}(?:\d|正式|開始)|(?:規格|spec(?:ification)?s?).{0,12}(?:公布|公佈|確認|revealed|\d)|\b\d+(?:\.\d+)?\s*(?:kwh|hp|kw|ps|公里|km)\b', re.I)
 
 def keys(title):
     found = {key for key, pattern in ALIASES.items() if re.search(pattern, title, re.I)}
+    # Latin nameplate leading a 'Name：description' title (catches brands missing from MODEL, e.g. Microverdi).
+    lead = re.match(r'^(?:(?:19|20)\d{2}\s+)?([A-Za-z][A-Za-z0-9.\-×]*(?:\s+[A-Za-z0-9×][A-Za-z0-9.\-]*){0,3})\s*[：:]', title)
+    if lead and len(lead.group(1)) >= 4: found.add(re.sub(r'\s+', ' ', lead.group(1)).casefold())
     for m in MODEL.finditer(title):
         name = re.sub(r'\s+', ' ', m.group()).strip()
         model = name.split(maxsplit=1)[-1].casefold()
