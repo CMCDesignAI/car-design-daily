@@ -1,0 +1,811 @@
+{
+ "date": "2026-12-17",
+ "weekday": "週四",
+ "issue_no": 71,
+ "lede": "Meta 發表 Muse Video 2，一上架就拿下文生影片榜第 1；Google 則推出可邊看邊聽邊說的 Gemini Live Duplex 1，Gemini Windows 版也加入 Alt+G 迷你聊天與本機資料夾。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "meta-muse-video-2",
+   "org": "Meta",
+   "tag": "影片生成",
+   "date": "2026-12-16",
+   "title": "Meta 發表 Muse Video 2：單段最長 30 秒含同步音訊，可續拍與改片，API 每秒 0.08 美元",
+   "orig": "Tell Your Story With New Muse Image and Video Features",
+   "summary": "Meta 12/16 推出影片模型 Muse Video 2 與圖像模型 Muse Image 2。【比上一版進步在哪】官方說法：Muse Video 2 可從文字、參考圖、影片與音訊生成含同步聲音的影片，單段 4–30 秒、720p、六種比例（21:9 到 9:16）；可延續既有片段（承接動作、光線與聲音）、用參考圖讓角色回歸，並修改既有影片的風格、運鏡、動作或聲音；Muse 也能把一個需求拆成多個場景再自動接成長片。Muse Image 2 則強化寫實度、資訊圖表正確性與角色一致性。【限制與價格】API 文件寫明解析度只有 720p，單次生成通常 1–4 分鐘，成品保留 30 天；官方坦言角色長相不一定完全一致、聲音可能在不同片段間改變、續拍時配樂旋律可能接不上。Meta Model API 定價每秒 0.08 美元（輸入與輸出影片都計費）。【在哪裡能用】Muse App、Meta Model API（模型 ID muse-video-2.0）、Muse Code，並逐步用在 Instagram、Edits、WhatsApp 與 Messenger。【初步實測】Artificial Analysis 文生影片榜今天由 Muse Video 2 (720p) 以 1260 分登上第 1，領先 PixVerse V7 51 分；Higgsfield AI 影片作者說跑了大量測試，涵蓋電影、動畫、短劇、廣告與社群短片等用途；Theoretically Media 用早期存取版做出含兩分鐘餐桌對話的短片。All Things Muse 指出目前還沒有獨立的並排畫質比較，樣本小，屬初步實測。",
+   "links": [
+    [
+     "Meta 官方公告",
+     "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    ],
+    [
+     "Meta Model API 文件（規格與限制）",
+     "https://dev.meta.ai/docs/muse-video"
+    ],
+    [
+     "Higgsfield AI 多用途實測（YouTube）",
+     "https://www.youtube.com/watch?v=je1PIfKceO4"
+    ],
+    [
+     "All Things Muse：與 Kling 4.0 規格比較",
+     "https://www.allthingsmuse.com/articles/muse-video-2-vs-kling-4/"
+    ]
+   ],
+   "image": {
+    "file": "meta-muse-video-2.webp",
+    "alt": "Meta Muse Video 2／Image 2 官方宣傳圖",
+    "credit": "Meta 官方公告",
+    "credit_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+   },
+   "short_title": "Meta Muse Video 2 登影片榜第 1",
+   "one": "Meta 新影片模型一段最長 30 秒、自帶聲音，能接續拍下一鏡或修改既有影片，已在文生影片盲測榜拿第 1。",
+   "gloss": [
+    [
+     "續拍",
+     "把上一段影片的最後一格當起點，接著生成下一個鏡頭"
+    ]
+   ]
+  },
+  {
+   "id": "gemini-live-duplex-1",
+   "org": "Google DeepMind",
+   "tag": "語音模型",
+   "date": "2026-12-16",
+   "title": "Gemini Live Duplex 1：可同時看、聽、說的全雙工語音模型，在 Google AI Studio 開放試用",
+   "orig": "Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "Google 推出 Gemini Live Duplex 1，官方稱是第一個能同時看、聽、說的全雙工模型：你邊講、邊分享鏡頭或螢幕，它會即時插話、提出反對意見或附和。同時推出升級的語音模型 Gemini Live 1，支援 70 多種語言與 2,000 多種聲音，已用在手機版 Gemini App 的 Gemini Live。【限制與價格】Duplex 1 以英文最佳化，其他語言表現可能不穩；畫面以每秒 1 格讀取；目前為 v1beta，有同時連線數上限，官方說不適合長時間常駐使用；依連線分鐘數加思考 token 計費（官方範例 GitHub 寫起價每分鐘音訊 0.09 美元、音訊加影像 0.105 美元）。【在哪裡能用】Google AI Studio 試用，開發者用 Live Interactions API（WebRTC／WebSocket）串接。",
+   "links": [
+    [
+     "Google 官方公告",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    ],
+    [
+     "Live API 文件（型號比較）",
+     "https://aistudio.google.com/docs/live-api"
+    ],
+    [
+     "模型卡",
+     "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+    ],
+    [
+     "官方 X 貼文",
+     "https://x.com/GoogleDeepMind/status/2133291643482599751"
+    ]
+   ],
+   "image": {
+    "file": "gemini-live-duplex-1.webp",
+    "alt": "Gemini Live 1 與 Gemini Live Duplex 1 官方主視覺",
+    "credit": "Google 官方部落格",
+    "credit_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+   },
+   "short_title": "Gemini 可邊聽邊說",
+   "one": "新的 Gemini 語音模型不用等你講完才回話，能一邊看你的螢幕一邊即時插話給意見；目前在 AI Studio 免費試。",
+   "gloss": [
+    [
+     "全雙工",
+     "雙方可以同時說話與聆聽，像真人對話一樣能互相插話"
+    ]
+   ]
+  },
+  {
+   "id": "gemini-windows-mini-chat",
+   "org": "Google",
+   "tag": "產品",
+   "date": "2026-12-15",
+   "title": "Gemini Windows 版新增 Alt+G 迷你聊天、視窗分享與連接本機資料夾",
+   "orig": "Mini chat, connected local folders, and screen sharing come to the Gemini app for Windows",
+   "summary": "Gemini App 12/15 更新紀錄：Windows 版新增三項功能。迷你聊天（Alt+G）可在任何程式上叫出浮動小視窗提問、摘要或起草回覆；視窗分享可把一個開著的視窗交給 Gemini，取得逐步導覽、檢查或意見；連接本機資料夾可在 Task 模式中整理下載檔、把筆記轉成文件或更新試算表，官方說在安全沙盒內進行並自動備份。迷你聊天與視窗分享全球推出（含 Workspace 帳號）；本機資料夾限 18 歲以上個人 Google 帳號，歐洲經濟區、英國、瑞士與奈及利亞暫不提供。",
+   "links": [
+    [
+     "Gemini App 官方更新紀錄",
+     "https://gemini.google/as/release-notes/?hl=en"
+    ],
+    [
+     "Gemini 桌面版下載頁",
+     "https://gemini.google/desktop/"
+    ],
+    [
+     "Windows Report 報導",
+     "https://windowsreport.com/google-gemini-for-windows-gets-3-new-features-including-mini-chat-and-local-folder-access/"
+    ]
+   ],
+   "image": null,
+   "short_title": "Gemini Windows 版 Alt+G",
+   "one": "在 Windows 上按 Alt+G 就能叫出 Gemini 小視窗，還能讓它看某個視窗或整理電腦裡的資料夾。",
+   "gloss": [
+    [
+     "沙盒",
+     "隔離的執行環境，AI 在裡面改檔案不會直接動到系統其他地方"
+    ]
+   ]
+  },
+  {
+   "id": "grok-bot-code-mode-tickets",
+   "org": "xAI",
+   "tag": "產品",
+   "date": "2026-12-17",
+   "title": "Grok Bot 例行任務改用程式碼模式（官方稱快兩倍、少 30% token），並可一鍵購票",
+   "orig": "Your Grok Bot usage now goes much further. / Grok Bot can now buy tickets in one click.",
+   "summary": "Grok Bot 官方 X 帳號（@bot）12/16 表示：透過程式碼模式（code mode）把例行任務轉成可重複執行的腳本，例行任務執行速度變為兩倍，複雜任務少用 30% token；貼文未說明測試方法與適用方案。12/17 再宣布 Bot 可一鍵購票，能尋找附近的電影、演唱會、比賽與表演；貼文未說明票券供應商、手續費、適用方案或地區。",
+   "links": [
+    [
+     "官方 X：例行任務程式碼模式",
+     "https://x.com/bot/status/2132945446033133958"
+    ],
+    [
+     "官方 X：一鍵購票",
+     "https://x.com/bot/status/2133260512884568351"
+    ]
+   ],
+   "image": null,
+   "short_title": "Grok Bot 例行任務提速",
+   "one": "官方說例行任務會被轉成腳本重複執行，跑得更快、用量更省；另外也能請 Bot 找活動並一鍵買票。",
+   "gloss": [
+    [
+     "例行任務",
+     "設定好時間或條件後，Bot 自動重複執行的工作"
+    ]
+   ]
+  },
+  {
+   "id": "gemini-titanium",
+   "org": "Google",
+   "tag": "新模型",
+   "date": "2026-12-16",
+   "title": "Google 發表資安模型 Gemini Titanium：只開放給通過審核的防禦單位",
+   "orig": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "Google 發表專為資安防禦與授權安全測試打造的 Gemini Titanium，涵蓋漏洞找尋、驗證、修補與逆向工程。Google 表示在內部自主滲透測試基準中比 Gemini 4 Neon 高 14.6 個百分點；官方 X 貼文說它在 Chrome 程式碼中找到的已驗證漏洞是同級模型的 5 倍。模型透過新設的 Fairwind Beacon 方案，提供給經額外審核的資安夥伴與關鍵基礎設施單位，一般使用者無法使用。API 每百萬輸入 token 6 美元、輸出 30 美元；Google 預計未來數週導入 CodeMender。",
+   "links": [
+    [
+     "Google 官方發表",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    ],
+    [
+     "官方 X 貼文",
+     "https://x.com/GoogleDeepMind/status/2133231054593167371"
+    ]
+   ],
+   "image": {
+    "file": "gemini-titanium.webp",
+    "alt": "Gemini Titanium 官方主視覺",
+    "credit": "Google 官方部落格",
+    "credit_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   },
+   "short_title": "Gemini Titanium 資安模型",
+   "one": "Google 的資安專用模型，專門找和修軟體漏洞；目前只給通過審核的防禦單位用，一般人用不到。",
+   "gloss": [
+    [
+     "滲透測試",
+     "經授權模擬駭客攻擊，找出系統弱點"
+    ]
+   ]
+  },
+  {
+   "id": "claude-code-voice",
+   "org": "Anthropic",
+   "tag": "產品",
+   "date": "2026-12-15",
+   "title": "Claude Code 網頁與桌面版加入語音對話（Beta）",
+   "orig": "Voice conversations in Claude Code",
+   "summary": "Anthropic 在 Claude Code 加入語音對話 Beta：在工作階段選「Talk to Claude」，就能用說的交辦工作並聽它回報。官方說語音支援雲端與本機工作階段。Beta 開放 Pro、Max、Ultra 與 Team 方案的網頁版和桌面版；公告未列終端機或行動版。",
+   "links": [
+    [
+     "Anthropic 更新紀錄",
+     "https://claude.com/changelog/voice-conversations-in-claude-code"
+    ]
+   ],
+   "image": {
+    "file": "claude-code-voice.webp",
+    "alt": "Claude Code 語音對話介面官方示意",
+    "credit": "Anthropic 更新紀錄",
+    "credit_url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+   },
+   "short_title": "Claude Code 可語音交辦",
+   "one": "付費用戶在 Claude Code 網頁或桌面版可以直接用講的請它改程式，並聽它口頭回報進度。"
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "今天沒有新消息。",
+   "updates": []
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "tut-qwen21-consistency-lora",
+   "title": "ComfyUI 使用 Qwen Image 2.1 一致性 LoRA：改圖時維持原構圖",
+   "learn": "載入一致性 LoRA，減少風格轉換或局部修改時的畫面位移與非目標區域重繪。",
+   "level": "中階",
+   "vram": "依原頁為準",
+   "kind": "追蹤模型教學",
+   "gloss": [
+    [
+     "LoRA",
+     "附加在基礎模型上的小型權重，用來調整模型的生成行為。"
+    ],
+    [
+     "潛空間",
+     "模型取樣時使用的壓縮影像表示。"
+    ]
+   ],
+   "steps": [
+    "先準備 ComfyUI 與 Qwen Image 2.1 編輯工作流程及所需模型。",
+    "從模型卡下載 qwen-image-2.1-consistency.safetensors，放進 ComfyUI 的 models/loras 資料夾。",
+    "載入模型卡提供的 consistency 工作流程；若節點缺失，依模型卡安裝 AusBoss 節點。",
+    "在 LoraLoaderModelOnly 選擇下載的 LoRA，強度設為 1.0；上傳原圖並輸入編輯指令。",
+    "依模型卡設定取樣：25 步、CFG 1、euler／simple、denoise 1，使用編碼器輸出的 latent，再執行並檢視結果。",
+    "需要改變姿勢或大幅移除物件時，先比較關閉 LoRA 的結果；作者提醒這類編輯可能受限。"
+   ],
+   "links": [
+    [
+     "Hugging Face：一致性 LoRA 模型卡與工作流程",
+     "https://huggingface.co/ausboss/Qwen-Image-2.1-Consistency-LoRA"
+    ],
+    [
+     "Hugging Face：ComfyUI 模型",
+     "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
+    ]
+   ]
+  },
+  {
+   "id": "tut-comfyui-area-composition",
+   "title": "ComfyUI 區域構圖：在同一張圖指定不同區域的提示詞",
+   "learn": "用 ConditioningSetArea 範例把畫面分區，讓各區域依不同提示詞生成。",
+   "level": "入門",
+   "vram": "依原頁為準",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "ConditioningSetArea",
+     "替文字條件指定畫面區域的 ComfyUI 節點。"
+    ],
+    [
+     "區域提示詞",
+     "只針對畫面指定區域提供的生成描述。"
+    ]
+   ],
+   "steps": [
+    "打開 ComfyUI 範例庫的 Area Composition 資料夾，下載含工作流程的範例圖片。",
+    "將圖片拖入 ComfyUI，載入完整工作流程；依節點提示準備範例使用的模型。",
+    "查看各個 ConditioningSetArea 節點及其對應的文字，理解不同區域的配置。",
+    "修改各區域的文字與位置、大小，例如在畫面一側安排主體。",
+    "執行工作流程並比較輸出；範例的第二輪用於提高解析度，可視需要省略。"
+   ],
+   "links": [
+    [
+     "GitHub：ComfyUI 區域構圖範例與 README",
+     "https://github.com/comfyanonymous/ComfyUI_examples/tree/master/area_composition"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "用 Meta Muse Video 2 做的科幻短片《CENSUS》",
+  "orig": "The Wildest AI Film You'll See Today (Meta Muse Video 2)",
+  "channel": "Theoretically Media",
+  "youtube_id": "bneyafInHyg",
+  "url": "https://www.youtube.com/watch?v=bneyafInHyg",
+  "date": "2026-12-16",
+  "thumb": {
+   "file": "yt-bneyafInHyg.webp",
+   "alt": "Theoretically Media《CENSUS》影片縮圖",
+   "credit": "Theoretically Media（YouTube 縮圖）"
+  },
+  "one": "創作者用早期存取版 Muse Video 2 做出整部短片，從手機晃動畫面到兩分鐘餐桌對話都是生成的，可直接看今天頭條模型的實際效果。"
+ },
+ "caveats": [
+  "AI 汽車設計近 7 天沒有新案例；Grok Bot 兩則更新依官方 X 帳號 @bot 貼文整理，未見更新紀錄頁同步。",
+  "Muse Video 2 尚無獨立並排畫質比較，實測連結屬早期樣本；LMArena 文字榜資料日為 12/15。"
+ ],
+ "columns": [
+  {
+   "id": "col-codex-persistent-godot",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-16",
+   "title": "Codex 持續推理模式實測：用 Godot 從零開發開放世界 3D 遊戲",
+   "short_title": "Codex 長任務做遊戲",
+   "orig": "🚀Codex连跑20小时狂烧13亿Token！实测GPT-6.3 Astra的Persistent模式！用Godot游戏引擎从零自主开发开放世界3D科幻游戏全实机演示！从设计世界观、建模到模拟飞行物理",
+   "one": "作者讓 Codex 的 Persistent 模式長時間自己開發一款 3D 遊戲，展示從一句需求到可玩成品的完整流程。",
+   "points": [
+    "作者說只交代想帶機器狗探險、進入飛碟內部，沒指定技術；Codex 依電腦配置自己選用 Godot 與 Blender。",
+    "作者說累計開發約 20 小時，Codex 統計用掉約 13.08 億 token；額度用完重置後又再跑約 9 小時。",
+    "影片示範作者指出角色走路「順拐」後，Codex 修改動作並用截圖自我檢查。",
+    "作者實測成品包含海島、海底與外星球場景，以及無人機、飛行汽車和快艇。"
+   ],
+   "url": "https://www.youtube.com/watch?v=RCy5Gw_kjdE",
+   "links": [],
+   "image": {
+    "file": "col-codex-persistent-godot.webp",
+    "alt": "AI超元域 Codex Persistent 模式實測影片縮圖",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=RCy5Gw_kjdE"
+   },
+   "gloss": [
+    [
+     "Persistent 模式",
+     "讓程式代理長時間持續工作、自己規劃下一步的執行模式"
+    ]
+   ]
+  },
+  {
+   "id": "col-dseditor-qxKXgyil",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-13",
+   "title": "松音的本地模型直播後台：昭和小星糖可穩播半小時",
+   "short_title": "本地模型 AI 直播實測",
+   "orig": "今天直播的後台。",
+   "one": "松音分享用本地開源影片模型做即時 AI 直播的後台與實測進度，看本地串流目前做得到什麼程度。",
+   "points": [
+    "作者實測：角色「昭和小星糖」已可穩定直播半小時，後台設計上可撐一小時，但還沒做「直播規劃」流程，連續講同一議題時內容較零碎。",
+    "作者說語言模型尚未本地化、壓縮也還沒整理，目前解析度剛好卡在 384P，再改善可到 640P。",
+    "作者對比 Vidu S3：在 5090 上串流約 480P 再放大、需要聲音驅動且動作僵硬，不像 H3 能做出突然拿出白蘿蔔這類動作。",
+    "作者在 12/15 後續貼文說硬體需求很高（5090／PRO6000），之後可能開源較適合大家用的快速預生成與連播規劃部分。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid0SuRFdtWoknPEZGkHvyJAtbGSQKV4LwP5XtFasuCdLg5TWpSSjiXDNuhz1qxKXgyil",
+   "links": [],
+   "image": {
+    "file": "col-dseditor-qxKXgyil.webp",
+    "alt": "本地模型直播後台畫面",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid0SuRFdtWoknPEZGkHvyJAtbGSQKV4LwP5XtFasuCdLg5TWpSSjiXDNuhz1qxKXgyil"
+   },
+   "gloss": [
+    [
+     "串流",
+     "邊生成邊即時播出影像，而不是先做完整段再播放"
+    ]
+   ]
+  }
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-17",
+  "compared_to": "2026-12-16",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://lmarena.ai/leaderboard/text",
+    "metric": "Arena score",
+    "as_of": "2026-12-15",
+    "fetched": "2026-12-17",
+    "carried_from": "2026-11-08",
+    "latest_as_of": "2026-11-22",
+    "status": "changed",
+    "compared_to": "2026-12-16",
+    "diff": {
+     "summary": [
+      "NEW #1: GPT-6.3 Astra (Max) 取代 Gemini 4 Carbon (high)",
+      "NEW #1 GPT-6.3 Astra (Max) (OpenAI) 1546",
+      "Gemini 4 Carbon (high): #1→#2 (-1 名), 1539→1538 (-1)",
+      "Gemini 4 Argon (high): #2→#3 (-1 名), 1528→1531 (+3)",
+      "NEW #4 Gemini 4 Neon (xHigh) (Google) 1521",
+      "Claude Opus 5.5 (high): #4→#5 (-1 名), 1513→1511 (-2)",
+      "Claude Fable 5.1 (max): #5→#6 (-1 名), 1512→1510 (-2)",
+      "NEW #7 Gemini 4 Hydrogen (xHigh) (Google) 1507",
+      "Claude Opus 5 (max): #6→#8 (-2 名), 1506→1506 (+0)",
+      "Muse Wonder (max): #7→#9 (-2 名), 1503→1505 (+2)",
+      "Claude Opus 5 (high): #8→#10 (-2 名), 1502→1502 (+0)",
+      "OUT Gemini 4 Neon (high) (前次 #3 1524)",
+      "OUT Gemini 4 Hydrogen (high) (前次 #9 1502)",
+      "OUT Claude Opus 4.6 (high) (前次 #10 1501)"
+     ],
+     "dropped": [
+      {
+       "model": "Gemini 4 Neon (high)",
+       "org": "Google",
+       "rank": 3,
+       "score": 1524
+      },
+      {
+       "model": "Gemini 4 Hydrogen (high)",
+       "org": "Google",
+       "rank": 9,
+       "score": 1502
+      },
+      {
+       "model": "Claude Opus 4.6 (high)",
+       "org": "Anthropic",
+       "rank": 10,
+       "score": 1501
+      }
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1546,
+      "ci": 15,
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (high)",
+      "org": "Google",
+      "score": 1538,
+      "ci": 7,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (high)",
+      "org": "Google",
+      "score": 1531,
+      "ci": 5,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1521,
+      "ci": 6,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "Claude Opus 5.5 (high)",
+      "org": "Anthropic",
+      "score": 1511,
+      "ci": 5,
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "score": 1510,
+      "ci": 5,
+      "move": -1,
+      "delta": -2
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen (xHigh)",
+      "org": "Google",
+      "score": 1507,
+      "ci": 6,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5,
+      "move": -2
+     },
+     {
+      "rank": 9,
+      "model": "Muse Wonder (max)",
+      "org": "Meta",
+      "score": 1505,
+      "ci": 5,
+      "move": -2,
+      "delta": 2
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "score": 1502,
+      "ci": 4,
+      "move": -2
+     }
+    ],
+    "dropped": [
+     {
+      "model": "Gemini 4 Neon (high)",
+      "org": "Google",
+      "rank": 3,
+      "score": 1524
+     },
+     {
+      "model": "Gemini 4 Hydrogen (high)",
+      "org": "Google",
+      "rank": 9,
+      "score": 1502
+     },
+     {
+      "model": "Claude Opus 4.6 (high)",
+      "org": "Anthropic",
+      "rank": 10,
+      "score": 1501
+     }
+    ],
+    "analysis": "GPT-6.3 Astra (Max) 以 1546 分新登文字總榜第 1，把前一期榜首 Gemini 4 Carbon (high)（1538）擠到第 2。Gemini 4 Neon 與 Hydrogen 的 xHigh 版本分別以 1521、1507 分新進第 4 與第 7，取代原本的 high 版本。Claude Opus 5 (max)、Muse Wonder (max)、Claude Opus 5 (high) 各下滑 2 名，Claude Opus 4.6 (high) 跌出前 10。前 10 名分差只有 44 分，頂端競爭仍很接近。",
+    "analysis_short": "GPT-6.3 Astra (Max) 以 1546 分登上第 1，Gemini 4 兩個 xHigh 版本新進前 10。"
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-17",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-17",
+    "status": "unchanged",
+    "compared_to": "2026-12-16",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1266→1264 (-2)",
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1212 (+1)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1212 (+0)",
+      "Kling Image 4.0: #10→#10 (0 名), 1178→1177 (-1)"
+     ]
+    },
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ]
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-17",
+    "fetched": "2026-12-17",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1260,
+      "ci": 13,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1209,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 3,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 4,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 5,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1171,
+      "ci": 11,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1169,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 8,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-16",
+    "diff": {
+     "summary": [
+      "NEW #1: Muse Video 2 (720p) 取代 PixVerse V7",
+      "NEW #1 Muse Video 2 (720p) (Meta) 1260",
+      "PixVerse V7: #1→#2 (-1 名), 1209→1209 (+0)",
+      "HappyWan: #2→#3 (-1 名), 1197→1197 (+0)",
+      "Agnes Video 3.0 Preview: #3→#4 (-1 名), 1174→1174 (+0)",
+      "Utopai X: #4→#5 (-1 名), 1171→1171 (+0)",
+      "Wan 3.0: #5→#6 (-1 名), 1169→1169 (+0)",
+      "MiniMax H3 (768p): #6→#7 (-1 名), 1161→1161 (+0)",
+      "Hyperflow H3: #7→#8 (-1 名), 1156→1156 (+0)",
+      "Dreamina Seedance 2.5: #8→#9 (-1 名), 1151→1151 (+0)",
+      "FLUX 3 Max: #9→#10 (-1 名), 1149→1149 (+0)",
+      "OUT MAGI-2 (前次 #10 1149)"
+     ],
+     "dropped": [
+      {
+       "model": "MAGI-2",
+       "org": "Sand.ai",
+       "rank": 10,
+       "score": 1149
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "MAGI-2",
+      "org": "Sand.ai",
+      "rank": 10,
+      "score": 1149
+     }
+    ],
+    "analysis": "Meta 昨天發表的 Muse Video 2 (720p) 以 1260 分直接登上文生影片榜第 1，領先前一期榜首 PixVerse V7（1209）達 51 分，是近期少見的大幅領先。其餘前 10 名分數幾乎沒變，只是各自順延一名；MAGI-2 跌出前 10。值得注意的是 Muse Video 2 目前只有 720p 輸出，仍能在盲測中勝出。",
+    "analysis_short": "Meta Muse Video 2 新上榜就以 1260 分奪第 1，領先 PixVerse V7 51 分。"
+   }
+  ]
+ }
+}

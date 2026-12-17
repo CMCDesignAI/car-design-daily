@@ -250,5 +250,26 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=xnoo6TJWm2Q",
   "topic": "skydive-codex-mac-voice-interruption-test"
+ },
+ {
+  "date": "2026-12-17",
+  "key": "col-codex-persistent-godot",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/watch?v=RCy5Gw_kjdE",
+  "topic": "codex-persistent-godot-game"
+ },
+ {
+  "date": "2026-12-17",
+  "key": "col-dseditor-qxKXgyil",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid0SuRFdtWoknPEZGkHvyJAtbGSQKV4LwP5XtFasuCdLg5TWpSSjiXDNuhz1qxKXgyil",
+  "topic": "local-model-ai-livestream"
+ },
+ {
+  "date": "2026-12-17",
+  "key": "col-dseditor-Ae1UtLel",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02RvjkVUucVqY9qDePWQJHywdtZBwtvZECihAznwwe9dW3cuMfDZzKeCpPtAe1UtLel",
+  "topic": "local-model-ai-livestream（併入 qxKXgyil 卡片）"
  }
 ]
