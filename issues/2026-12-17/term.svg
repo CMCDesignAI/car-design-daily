@@ -1,0 +1,23 @@
+<svg class="diagram" viewBox="0 0 520 300" width="100%" role="img" aria-label="Overhang 前懸與後懸示意" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <text x="20" y="23" fill="#f08a5d" font-size="15">① 前懸：前輪中心到車頭</text>
+  <text x="500" y="23" fill="#f08a5d" font-size="15" text-anchor="end">② 後懸：後輪中心到車尾</text>
+  <path d="M110 30 L80 48 L60 105 M410 30 L440 48 L460 105" fill="none" stroke="#f08a5d" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <!-- 車頭朝左，車輪靠近車身兩端 -->
+  <path d="M60 171 L60 125 Q61 115 70 113 L123 108 L146 64 Q150 57 160 57 L365 57 Q376 57 380 67 L394 108 L449 112 Q460 113 460 124 L460 171 L453 171 M387 171 L133 171 M67 171 L60 171" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M67 171 A33 33 0 0 1 133 171 M387 171 A33 33 0 0 1 453 171" fill="none" stroke="currentColor" stroke-width="2"/>
+  <circle cx="100" cy="171" r="27" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="100" cy="171" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <circle cx="420" cy="171" r="27" fill="none" stroke="currentColor" stroke-width="2.5"/>
+  <circle cx="420" cy="171" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M133 108 L152 69 Q154 66 160 66 L192 66 L192 108 Z M201 66 L270 66 L270 108 L201 108 Z M280 66 L361 66 Q369 66 372 73 L383 108 L280 108 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <path d="M196 110 L196 164 M275 110 L275 164 M196 164 L275 164 M208 119 L222 119 M287 119 L301 119" fill="none" stroke="currentColor" stroke-width="1.4"/>
+  <rect x="61" y="124" width="13" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <rect x="450" y="121" width="9" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M60 181 L60 225 M100 171 L100 225 M420 171 L420 225 M460 181 L460 225" fill="none" stroke="#f08a5d" stroke-width="1" stroke-dasharray="3 4"/>
+  <path d="M60 222 L100 222 M60 222 L66 218 M60 222 L66 226 M100 222 L94 218 M100 222 L94 226 M420 222 L460 222 M420 222 L426 218 M420 222 L426 226 M460 222 L454 218 M460 222 L454 226" fill="none" stroke="#f08a5d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="242" fill="#f08a5d" font-size="15" text-anchor="middle">前懸</text>
+  <text x="440" y="242" fill="#f08a5d" font-size="15" text-anchor="middle">後懸</text>
+  <path d="M103 222 L417 222 M103 222 L109 219 M103 222 L109 225 M417 222 L411 219 M417 222 L411 225" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity=".6"/>
+  <text x="260" y="242" fill="currentColor" font-size="13" text-anchor="middle" opacity=".7">軸距</text>
+  <text x="260" y="283" fill="currentColor" font-size="14" text-anchor="middle" opacity=".8">懸伸越短，輪子越靠近四角，車看起來越穩、接近角與離去角也越大</text>
+</svg>

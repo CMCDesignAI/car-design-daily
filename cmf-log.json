@@ -1608,5 +1608,29 @@
   "angle": "全新蔚來 ET5T 座艙：Sky Screen 兼作氛圍燈，揚聲器內建發光",
   "url": "https://carnewschina.com/2026/12/15/all-new-nio-et5-touring-revealed-interior-ahead-of-launch-video/",
   "image": "cmf-material-nio-et5t-door-light.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "car",
+  "car_key": "car:aiva-me7",
+  "angle": "Aiva ME7 座艙：皮革包覆的環抱式空間與零重力座椅",
+  "url": "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/",
+  "image": "cmf-car-aiva-me7.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "paint",
+  "car_key": "paint:cupra-manhattan-grey",
+  "angle": "CUPRA Tribe 套件：Manhattan Grau Matt 消光灰首度登場，配 3D 針織座椅",
+  "url": "https://www.porscheholding-newsroom.at/pressemeldungen/detail/2026-12-04-ab-sofort-bestellbar-die-neuen-cupra-tribe-pakete",
+  "image": "cmf-paint-cupra-manhattan-grey.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "kind": "paint",
+  "car_key": "paint:gr-corolla-everest",
+  "angle": "2027 GR Corolla 新增 Everest 藍綠色，紀念產地移往英國",
+  "url": "https://pressroom.toyota.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/",
+  "image": "cmf-paint-gr-corolla-everest.jpg"
  }
 ]

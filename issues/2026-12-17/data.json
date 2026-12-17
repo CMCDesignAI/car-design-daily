@@ -1,0 +1,806 @@
+{
+ "date": "2026-12-17",
+ "weekday": "星期四",
+ "issue_no": 71,
+ "lede": "Rivian 公開為 Uber 打造的 D2 無人計程車，Citroën 確認 2CV 量產版保留概念車造型，小米 SU7 加長版在北京路試，iCaur V25 與日規 Honda ZR-V RS 相繼亮相。設計專欄回顧本週辭世的 Paul Bracq：從賓士 230 SL「Pagoda」、BMW Turbo 概念車到 Peugeot 儀表板的設計生涯。",
+ "design_news": [
+  {
+   "id": "rivian-d2-robotaxi",
+   "tag": "新車 · 美國",
+   "date": "2026-12-16",
+   "brand": "Rivian",
+   "title": "Rivian D2 無人計程車：R2 改造乘客座艙，燈條顯示多種色彩",
+   "orig": "Rivian’s D2 Is an R2 Designed for Driverless Uber Rides",
+   "summary": "Rivian 以 R2 平台打造 D2 無人計程車，預計 2028 年於 Uber 車隊獨家投入服務。車門可自動關閉，後側窗顯示乘客姓名縮寫，車內攝影機則會檢查遺留物品。（舊題新訊：12/10 汽車新知報導過雙方合作計畫，這次首度公開實車設計。）",
+   "analysis": [
+    [
+     "燈號",
+     "燈條可顯示多種 RGB 色彩，讓車輛以燈光傳遞不同訊息。"
+    ],
+    [
+     "辨識",
+     "後側窗結合 Uber 標誌與乘客姓名縮寫，方便乘客辨認車輛。"
+    ],
+    [
+     "座艙",
+     "移除手套箱、地圖袋與車門置物袋，中央置物區讓手機與錢包保持可見。"
+    ],
+    [
+     "感測",
+     "光達位於擋風玻璃上緣，車內攝影機則在每趟行程後檢查遺留物。"
+    ]
+   ],
+   "sources": [
+    [
+     "Car and Driver（12/16）",
+     "https://www.caranddriver.com/news/a74723857/rivian-d2-driverless-taxi-revealed/"
+    ]
+   ],
+   "image": {
+    "file": "news-rivian-d2-robotaxi.webp",
+    "alt": "Rivian D2 無人計程車前側，車頭燈條亮起青色",
+    "credit": "Rivian (via Car and Driver)",
+    "credit_url": "https://www.caranddriver.com/news/a74723857/rivian-d2-driverless-taxi-revealed/"
+   },
+   "more_images": [
+    {
+     "file": "rivian-d2-robotaxi-2.webp",
+     "alt": "D2 後側窗上的 Uber 標誌",
+     "credit": "Rivian (via Car and Driver)",
+     "credit_url": "https://www.caranddriver.com/news/a74723857/rivian-d2-driverless-taxi-revealed/"
+    },
+    {
+     "file": "rivian-d2-robotaxi-3.webp",
+     "alt": "D2 後座與車門邊的藍色氛圍燈",
+     "credit": "Rivian (via Car and Driver)",
+     "credit_url": "https://www.caranddriver.com/news/a74723857/rivian-d2-driverless-taxi-revealed/"
+    }
+   ]
+  },
+  {
+   "id": "citroen-2cv-production",
+   "tag": "新車 · 法國",
+   "date": "2026-12-16",
+   "brand": "Citroën",
+   "title": "Citroën 2CV 量產將保留概念車造型：凸出輪拱與青蛙眼頭燈",
+   "orig": "'No fake promise': Citroen 2CV to keep concept look for production | Autocar",
+   "summary": "Citroën 計畫在 2028 年推出 2CV 電動小車，設計團隊表示量產版將大致保留概念車內外設計。報導指出，今年巴黎車展概念車已有 80% 至 90% 反映量產車。（舊題新訊：11/28 設計專欄介紹過概念車，這次是量產造型的新說法。）",
+   "analysis": [
+    [
+     "輪拱",
+     "設計團隊力求保留向外凸出的翼子板，延續概念車的復古輪廓。"
+    ],
+    [
+     "燈號",
+     "青蛙眼般的頭燈是希望保留的辨識特徵。"
+    ],
+    [
+     "車頂",
+     "可向後捲收的車頂也是量產設計的保留重點。"
+    ]
+   ],
+   "sources": [
+    [
+     "Autocar（12/16）",
+     "https://www.autocar.co.uk/car-news/new-cars/no-fake-promise-citroen-2cv-keep-concept-look-production"
+    ]
+   ],
+   "image": {
+    "file": "news-citroen-2cv-production.webp",
+    "alt": "橘色 Citroën 2CV 概念車在倫敦展示",
+    "credit": "Autocar",
+    "credit_url": "https://www.autocar.co.uk/car-news/new-cars/no-fake-promise-citroen-2cv-keep-concept-look-production"
+   },
+   "more_images": [
+    {
+     "file": "citroen-2cv-production-2.webp",
+     "alt": "2CV 概念車的黃色座艙與長條座椅",
+     "credit": "Autocar",
+     "credit_url": "https://www.autocar.co.uk/car-news/new-cars/no-fake-promise-citroen-2cv-keep-concept-look-production"
+    },
+    {
+     "file": "citroen-2cv-production-3.webp",
+     "alt": "2CV 概念車凸出的前葉子板與圓形頭燈",
+     "credit": "Autocar",
+     "credit_url": "https://www.autocar.co.uk/car-news/new-cars/no-fake-promise-citroen-2cv-keep-concept-look-production"
+    }
+   ]
+  },
+  {
+   "id": "xiaomi-su7-lwb-su9",
+   "tag": "偵察 · 中國",
+   "date": "2026-12-16",
+   "brand": "Xiaomi",
+   "title": "小米 SU7 加長版路試偵察照曝光：C 柱與後懸拉長，暱稱 SU9",
+   "orig": "Xiaomi SU7 Long-Wheelbase \"SU9\" Spotted in Beijing",
+   "summary": "報導刊出北京道路上的小米 SU7 加長版偵察照，車迷暱稱其為 SU9。報導推測加長空間主要供後座使用，正式車名與規格仍待確認。",
+   "analysis": [
+    [
+     "比例",
+     "偵察照顯示車輛較標準 SU7 有更長的 C 柱與後懸。"
+    ],
+    [
+     "座艙",
+     "報導預期增加的長度主要用來擴充後座乘客空間。"
+    ],
+    [
+     "命名",
+     "小米已申請 SU9 Lux 與 SU7 Lux 商標，但申請並不確定最終車名。"
+    ]
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/16）",
+     "https://carnewschina.com/2026/12/16/xiaomi-su7-long-wheelbase-su9-spotted-in-beijing/"
+    ]
+   ],
+   "image": {
+    "file": "news-xiaomi-su7-lwb-su9.webp",
+    "alt": "小米 SU7 加長版偽裝車在北京街頭側面",
+    "credit": "Zun Chuanchuan (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/16/xiaomi-su7-long-wheelbase-su9-spotted-in-beijing/"
+   },
+   "more_images": [
+    {
+     "file": "xiaomi-su7-lwb-su9-2.webp",
+     "alt": "SU7 加長版偽裝車後側，C 柱與後懸較長",
+     "credit": "Zun Chuanchuan (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/16/xiaomi-su7-long-wheelbase-su9-spotted-in-beijing/"
+    },
+    {
+     "file": "xiaomi-su7-lwb-su9-3.webp",
+     "alt": "SU7 加長版偽裝車停在地下停車場",
+     "credit": "Zun Chuanchuan (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/16/xiaomi-su7-long-wheelbase-su9-spotted-in-beijing/"
+    }
+   ]
+  },
+  {
+   "id": "icaur-v25",
+   "tag": "偵察 · 中國",
+   "date": "2026-12-16",
+   "brand": "iCaur",
+   "title": "iCaur V25 英國路試：右駕越野休旅將成品牌第二款英規車",
+   "orig": "iCaur V25: Jaecoo’s 4x4 sibling preps rugged RAV4 rival for UK | Autocar",
+   "summary": "奇瑞旗下 iCaur 的 V25 右駕測試車現身英國道路，報導稱它將成為品牌在英國的第二款車。品牌已確認先以增程休旅 V27 於明年初進入英國市場。",
+   "analysis": [
+    [
+     "定位",
+     "V25 以越野休旅身分布局英國市場，報導將其列為 Toyota RAV4 的競爭車。"
+    ],
+    [
+     "配置",
+     "右駕測試車出現在英國道路，顯示其正針對當地駕駛位置準備。"
+    ],
+    [
+     "品牌方向",
+     "V27 與 V25 相繼規劃進入英國，構成品牌初期休旅產品線。"
+    ]
+   ],
+   "sources": [
+    [
+     "Autocar（12/16）",
+     "https://www.autocar.co.uk/car-news/new-cars/icaur-v25-jaecoo%E2%80%99s-4x4-sibling-preps-rugged-rav4-rival-uk"
+    ]
+   ],
+   "image": {
+    "file": "news-icaur-v25.webp",
+    "alt": "iCaur V25 偽裝測試車在英國道路行駛",
+    "credit": "Autocar",
+    "credit_url": "https://www.autocar.co.uk/car-news/new-cars/icaur-v25-jaecoo%E2%80%99s-4x4-sibling-preps-rugged-rav4-rival-uk"
+   },
+   "more_images": [
+    {
+     "file": "icaur-v25-2.webp",
+     "alt": "iCaur V25 偽裝車側面方正車身",
+     "credit": "Autocar",
+     "credit_url": "https://www.autocar.co.uk/car-news/new-cars/icaur-v25-jaecoo%E2%80%99s-4x4-sibling-preps-rugged-rav4-rival-uk"
+    }
+   ]
+  },
+  {
+   "id": "honda-zr-v-rs-hybrid",
+   "tag": "新車 · 日本",
+   "date": "2026-12-16",
+   "brand": "Honda",
+   "title": "日規 Honda ZR-V e:HEV RS 預告：同色下護板與黑色輪圈",
+   "orig": "Japan's Honda HR-V Twin Gains RS Hybrid With Fake Gears",
+   "summary": "Honda 預告日規 ZR-V e:HEV RS，預計 2027 年 1 月在日本上市；ZR-V 在美國以 HR-V 名稱販售。RS 加入專屬外觀與源自 Prelude 的模擬換檔系統。",
+   "analysis": [
+    [
+     "前臉",
+     "蜂巢格柵配紅色 RS 徽章，進氣口周圍與前下擾流採車身同色。"
+    ],
+    [
+     "側面",
+     "輪拱飾板改為車身同色，搭配黑色 18 吋五組雙輻輪圈。"
+    ],
+    [
+     "車尾",
+     "後保桿飾件也採車身同色，與車側處理一致。"
+    ],
+    [
+     "車色",
+     "Moonlit White Pearl 白色車漆取自 Prelude。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/16）",
+     "https://www.carscoops.com/2346852/2027-honda-zr-v-hybrid-rs-japan/"
+    ]
+   ],
+   "image": {
+    "file": "news-honda-zr-v-rs-hybrid.webp",
+    "alt": "日規 Honda ZR-V e:HEV RS 前臉",
+    "credit": "Honda (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2346852/2027-honda-zr-v-hybrid-rs-japan/"
+   },
+   "more_images": [
+    {
+     "file": "honda-zr-v-rs-hybrid-2.webp",
+     "alt": "ZR-V RS 水箱罩上的紅色 RS 徽章",
+     "credit": "Honda (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2346852/2027-honda-zr-v-hybrid-rs-japan/"
+    }
+   ]
+  },
+  {
+   "id": "skoda-octavia-facelift",
+   "tag": "偵察 · 捷克",
+   "date": "2026-12-15",
+   "brand": "Škoda",
+   "title": "Škoda Octavia 二次小改款偵察照：日行燈移到燈組上緣，下進氣口改直條",
+   "orig": "Skoda's Octavia Is Getting A Facelift, But Where's All That Vision O Cool?",
+   "summary": "第四代 Octavia 在 2020 年推出、2024 年小改後，偵察照顯示它將迎來第二次小改款，預計 2027 年登場。這次不是全新車型，外觀改動不大，Vision O 概念車的大膽造型還要等未來的電動 Octavia。",
+   "analysis": [
+    [
+     "燈號",
+     "頭燈簡化，LED 日行燈與方向燈由燈組下緣移到上緣。"
+    ],
+    [
+     "前保桿",
+     "寬幅下進氣口由網格改成直條飾片。"
+    ],
+    [
+     "車尾",
+     "掀背尾門上有一道橫向凸起，可能藏著貫穿式燈條。"
+    ],
+    [
+     "品牌方向",
+     "改動仍未導入 Peaq、Epiq 的「Modern Solid」設計語言，只是讓外觀更俐落。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/15）",
+     "https://www.carscoops.com/2346316/skoda-octavia-second-facelift-spy-shots/"
+    ]
+   ],
+   "image": {
+    "file": "news-skoda-octavia-facelift.webp",
+    "alt": "偽裝的 Škoda Octavia 小改款在雪地測試",
+    "credit": "SH Proshots (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2346316/skoda-octavia-second-facelift-spy-shots/"
+   },
+   "more_images": [
+    {
+     "file": "skoda-octavia-facelift-2.webp",
+     "alt": "Octavia 小改款偽裝車後側",
+     "credit": "SH Proshots (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2346316/skoda-octavia-second-facelift-spy-shots/"
+    }
+   ]
+  },
+  {
+   "id": "mazda-cx-50-2027",
+   "tag": "年式更新 · 日本",
+   "date": "2026-12-16",
+   "brand": "Mazda",
+   "title": "2027 Mazda CX-50 Hybrid 加推 Meridian 越野版，全車系新增 Zinc Green 車色",
+   "orig": "Mazda Gives The CX-50 Hybrid More Power And All-Terrain Tires",
+   "summary": "2027 年式 CX-50 Hybrid 輸出由 219 匹提高到 236 匹，綜合油耗仍維持最高 38 mpg，起價 37,095 美元。原本只有汽油版才有的 Meridian 越野版首度開放給油電車型，全車系也新增 Zinc Green 車色（加價 595 美元）。",
+   "analysis": [
+    [
+     "車色",
+     "新增 Zinc Green 綠色車漆，延續近年越野車型偏好大地綠的配色方向。"
+    ],
+    [
+     "越野套件",
+     "Meridian 版配 18 吋黑色金屬輪圈與全地形胎，強化粗獷站姿。"
+    ],
+    [
+     "細節",
+     "黑色車頂架、側裙飾板、Meridian 徽章與壓紋頭枕，用黑化細節區隔車型。"
+    ],
+    [
+     "座艙",
+     "基本型升級 8 向電動加熱座椅，配 10.25 吋中控螢幕與 Android Auto、Apple CarPlay。"
+    ]
+   ],
+   "sources": [
+    [
+     "Carscoops（12/16）",
+     "https://www.carscoops.com/2346729/2027-mazda-cx-50-updates/"
+    ]
+   ],
+   "image": {
+    "file": "news-mazda-cx-50-2027.webp",
+    "alt": "白色 Mazda CX-50 Hybrid 側面行駛",
+    "credit": "Mazda (via Carscoops)",
+    "credit_url": "https://www.carscoops.com/2346729/2027-mazda-cx-50-updates/"
+   },
+   "more_images": [
+    {
+     "file": "mazda-cx-50-2027-2.webp",
+     "alt": "CX-50 Meridian 越野版前側，配車頂架",
+     "credit": "Mazda (via Carscoops)",
+     "credit_url": "https://www.carscoops.com/2346729/2027-mazda-cx-50-updates/"
+    }
+   ]
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "ap-thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it",
+   "source": "The Autopian",
+   "credit": "The Autopian",
+   "kind": "analysis",
+   "column": "Design stories",
+   "date": "2026-12-16",
+   "url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/",
+   "orig": "How A Lucky Break Led Paul Bracq To Create Classic Mercedes-Benz Design As We Know It",
+   "design_tag": "設計故事",
+   "title": "Paul Bracq 的設計生涯：從 230 SL「Pagoda」到 BMW Turbo 概念車與 Peugeot 儀表板",
+   "points": [
+    "Bracq 是 Mercedes-Benz 第一位真正的造型設計師，在他之前，賓士的外觀是由工程部門直接決定。",
+    "W111／W112 雙門版把轎車的美式尾鰭大幅收斂，讓造型更耐看，也更容易生產。",
+    "230 SL 以凹陷的「Pagoda」車頂得名，搭配輕快的車色，傳達悠閒、無憂的生活感。",
+    "到 Peugeot 改做內裝，305 到 205 的儀表板講究清楚、好用，並以模組化配置延續到後續車型。"
+   ],
+   "image": {
+    "file": "ad-bracq-pagoda-geneva.jpg",
+    "alt": "Paul Bracq 與 Béla Barényi 在日內瓦車展的 230 SL「Pagoda」旁",
+    "credit": "Mercedes-Benz Classic (via The Autopian)",
+    "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/"
+   },
+   "more_images": [
+    {
+     "file": "ad-bracq-230sl-line.jpg",
+     "alt": "230 SL 生產線上的紅色 Pagoda",
+     "credit": "Mercedes-Benz Classic (via The Autopian)",
+     "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/"
+    },
+    {
+     "file": "ad-bracq-bmw-turbo.jpg",
+     "alt": "Bracq 與掀起鷗翼門的紅色 BMW Turbo（E25）概念車",
+     "credit": "BMW (via The Autopian)",
+     "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/"
+    }
+   ],
+   "sources": [
+    [
+     "The Autopian（12/16）",
+     "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/"
+    ]
+   ],
+   "detail": {
+    "sections": [
+     {
+      "h": "設計背景：從木雕到賓士第一位設計師",
+      "p": [
+       "Paul Bracq 1933 年生於法國波爾多，本月 13 日辭世，享壽 93 歲。他在以家具設計聞名的 L'École Boulle 求學，1952 年拿下木雕首獎，老師還允許他雕車而不是雕家具。",
+       "1950 年代中期在西德服兵役時，他奉命把一位將軍的座車送回賓士原廠保養，順手把設計圖留在公關部門，最後送到車身工程主管 Karl Wilfert 手上，退伍後便進入賓士。在他之前賓士外觀由工程部門直接定案，Bracq 因此被視為賓士第一位真正的設計師。"
+      ]
+     },
+     {
+      "h": "造型手法：Pagoda 車頂與收斂的尾鰭",
+      "p": [
+       "230 SL 因凹陷、像東方塔頂的車頂玻璃艙而得名「Pagoda」。它和 W111／W112 雙門轎跑、敞篷車搭配淺色、輕快的車色，傳達海岸兜風般的悠閒生活感。",
+       "W111／W112 四門轎車由 Friedrich Geiger 操刀，帶有美式尾鰭；Bracq 設計雙門版時把尾鰭大幅收斂，讓造型更耐看，也更容易生產。大型的 600 禮車同樣出自他手。"
+      ]
+     },
+     {
+      "h": "概念車：鷗翼門、中置引擎與隱藏式頭燈",
+      "p": [
+       "BMW E25（Turbo）與 Mercedes-Benz SL X 都是中置引擎、線條流暢的概念車，配上鷗翼門與隱藏式頭燈；E25 之後啟發了 BMW M1。",
+       "SL X 原是 Bracq 設想接替 Pagoda 的下一代 SL，延續 300 SL Gullwing 的精神而不照抄；但賓士最後改用較保守的 R107／C107，SL X 停留在模型階段。"
+      ]
+     },
+     {
+      "h": "內裝：Peugeot 儀表板的清楚與模組化",
+      "p": [
+       "1970 年他轉往 BMW，第一代 3 系列 E21、5 系列 E12 都是他的設計，第一代 7 系列 E23 也在他主導下完成。",
+       "1970 年代中期加入 Peugeot 後，他負責 305、505、604 的儀表板，強調清楚、符合人體工學的配置，這套模組化思路也延續到 205；405、406 等車的內裝也有他的參與。"
+      ]
+     },
+     {
+      "h": "重點收穫",
+      "p": [
+       "從巨大的「Grosser」600 到小巧的 Peugeot 106，Bracq 對細節與整體概念同樣用心，2024 年入選 FIVA 名人堂。他的作品示範了兩件事：用車頂、尾鰭這類單一造型元素建立辨識度，以及在量產可行性與造型之間懂得取捨。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "ad-bracq-fintail.jpg",
+      "alt": "Bracq 與安全工程師 Barényi 站在「Fintail」S-Class 車頂上",
+      "credit": "Mercedes-Benz (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/",
+      "section": 0
+     },
+     {
+      "file": "ad-bracq-220se-coupe.jpg",
+      "alt": "Mercedes-Benz 220 SE Coupé，尾鰭比四門版收斂",
+      "credit": "Mercedes-Benz (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/",
+      "section": 1
+     },
+     {
+      "file": "ad-bracq-mb600.jpg",
+      "alt": "Mercedes-Benz 600 禮車停在客機旁",
+      "credit": "Mercedes-Benz (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/",
+      "section": 1
+     },
+     {
+      "file": "ad-bracq-slx-model.jpg",
+      "alt": "Bracq 與 SL X 概念車比例模型",
+      "credit": "Mercedes-Benz (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/",
+      "section": 2
+     },
+     {
+      "file": "ad-bracq-bmw-e21.jpg",
+      "alt": "Bracq 設計的第一代 BMW 3 系列 E21",
+      "credit": "BMW (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/",
+      "section": 3
+     },
+     {
+      "file": "ad-bracq-205gti-dash.jpg",
+      "alt": "Peugeot 205 GTI 的儀表板",
+      "credit": "Peugeot (via The Autopian)",
+      "credit_url": "https://www.theautopian.com/thanks-to-a-lucky-break-paul-bracq-created-classic-mercedes-benz-design-as-we-know-it/",
+      "section": 3
+     }
+    ],
+    "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "cmf-car-aiva-me7",
+   "kind": "car",
+   "car": "Aiva ME7",
+   "tag": "內裝賞析 · 中國",
+   "date": "2026-12-16",
+   "title": "Aiva ME7 座艙：皮革包覆的環抱式空間與零重力座椅",
+   "points": [
+    "座艙以環抱乘員的造型為主，大面積包覆皮革，營造包廂般的安全感。",
+    "遠置的全景顯示器搭配懸浮式中控螢幕，同時保留實體按鍵與擴充接口。",
+    "前排為兩張零重力座椅，前座椅背可完全放平，與後座連成一片平面。",
+    "方向盤設有專屬 AI 按鍵，豆包虛擬形象出現在中控螢幕上方。"
+   ],
+   "image": {
+    "file": "cmf-car-aiva-me7.jpg",
+    "alt": "Aiva ME7 座艙全景，淺色儀表板與深紫褐色座椅",
+    "credit": "Aiva (via CarNewsChina)",
+    "credit_url": "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-car-aiva-me7-2.jpg",
+     "alt": "ME7 前排零重力座椅放平休息",
+     "credit": "Aiva (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+    },
+    {
+     "file": "cmf-car-aiva-me7-3.jpg",
+     "alt": "ME7 前座椅背放平與後座連成平面",
+     "credit": "Aiva (via CarNewsChina)",
+     "credit_url": "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+    }
+   ],
+   "sources": [
+    [
+     "CarNewsChina（12/16）",
+     "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-gr-corolla-everest",
+   "kind": "paint",
+   "car": "Toyota GR Corolla",
+   "tag": "車漆 · 日本／英國",
+   "date": "2026-12-15",
+   "title": "2027 GR Corolla 新增 Everest 藍綠色，紀念產地移往英國",
+   "points": [
+    "2027 年式 Premium Plus 等級新增 Everest 外觀色，是本年式最大的外觀變化。",
+    "Toyota 表示新色用來紀念 GR Corolla 產地由日本元町工廠移到英國 Burnaston 工廠。",
+    "Hagerty 形容 Everest 接近 Camry 的 Ocean Gem 色，但多了一點綠調。",
+    "Black、Ice Cap、Supersonic Red 與 Heavy Metal 仍是兩個等級共通的車色。"
+   ],
+   "image": {
+    "file": "cmf-paint-gr-corolla-everest.jpg",
+    "alt": "Everest 藍綠色 GR Corolla 在雪地彎道行駛",
+    "credit": "Toyota",
+    "credit_url": "https://pressroom.toyota.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/"
+   },
+   "more_images": [
+    {
+     "file": "cmf-paint-gr-corolla-everest-2.jpg",
+     "alt": "Everest 藍綠色 GR Corolla 車尾",
+     "credit": "Toyota",
+     "credit_url": "https://pressroom.toyota.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/"
+    }
+   ],
+   "sources": [
+    [
+     "Toyota USA Newsroom（12/15）",
+     "https://pressroom.toyota.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/"
+    ],
+    [
+     "Hagerty（12/16）",
+     "https://www.hagerty.com/media/news/2027-toyota-gr-corolla-pricing-specs-colors/"
+    ]
+   ]
+  },
+  {
+   "id": "cmf-paint-cupra-manhattan-grey",
+   "kind": "paint",
+   "car": "CUPRA Formentor／Leon Tribe",
+   "tag": "車漆 · 西班牙",
+   "date": "2026-12-04",
+   "title": "CUPRA Tribe 套件：Manhattan Grau Matt 消光灰首度登場，配 3D 針織座椅",
+   "points": [
+    "Formentor、Leon 五門與 Leon Kombi 的 Tribe 套件首度提供 Manhattan Grau Matt 消光灰車漆，是這次套件的外觀主角。",
+    "黑色輪圈與暗色鍍鉻（Dark Chrome）的標誌、字樣，讓消光灰車身更顯低調硬派。",
+    "B 柱採雷射雕刻，以新的表面處理細節延續 CUPRA 的品牌辨識。",
+    "座艙以中性灰黑配色搭配 3D 針織座椅，一體成形的布面讓紋理與造型無縫結合。"
+   ],
+   "image": {
+    "file": "cmf-paint-cupra-manhattan-grey.jpg",
+    "alt": "Manhattan Grau Matt 消光灰 CUPRA Leon 停在昏暗展間",
+    "credit": "CUPRA (via Porsche Holding)",
+    "credit_url": "https://www.porscheholding-newsroom.at/pressemeldungen/detail/2026-12-04-ab-sofort-bestellbar-die-neuen-cupra-tribe-pakete"
+   },
+   "more_images": [
+    {
+     "file": "cmf-paint-cupra-manhattan-grey-2.jpg",
+     "alt": "Tribe 套件的灰黑 3D 針織座椅",
+     "credit": "CUPRA (via Porsche Holding)",
+     "credit_url": "https://www.porscheholding-newsroom.at/pressemeldungen/detail/2026-12-04-ab-sofort-bestellbar-die-neuen-cupra-tribe-pakete"
+    }
+   ],
+   "sources": [
+    [
+     "Porsche Holding Newsroom（12/4）",
+     "https://www.porscheholding-newsroom.at/pressemeldungen/detail/2026-12-04-ab-sofort-bestellbar-die-neuen-cupra-tribe-pakete"
+    ]
+   ],
+   "deep": true
+  }
+ ],
+ "hmi": [
+  {
+   "id": "hmi-mini-alexa-plus",
+   "kind": "case",
+   "brand": "MINI",
+   "tag": "介面與 HMI",
+   "title": "MINI 語音助理導入 Alexa+ 生成式 AI 對話",
+   "date": "2026-12-16",
+   "points": [
+    "MINI 智慧個人助理將自 2027 年 3 月起加入以 Amazon Alexa+ 打造的生成式 AI 語音互動。",
+    "新系統能處理追問並記住上下文，不再只是一問一答的單一指令。",
+    "適用執行 MINI Operating System 9 以上的現行車款，首波在德、美、義、西、法、英六國推出。",
+    "圓形 OLED 中控螢幕以大字「Hey」與角色動畫回應喚醒，讓語音狀態一眼可見。"
+   ],
+   "image": {
+    "file": "hmi-mini-alexa-plus.jpg",
+    "alt": "MINI 圓形中控螢幕顯示「Hey」語音助理畫面",
+    "credit": "MINI (via Motor1)",
+    "credit_url": "https://www.motor1.com/news/819017/mini-alexa-plus-ai-assistant/"
+   },
+   "sources": [
+    [
+     "Motor1（12/16）",
+     "https://www.motor1.com/news/819017/mini-alexa-plus-ai-assistant/"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "人事 · 德國",
+   "date": "2026-12-16",
+   "title": "BMW 集團設計長 Adrian van Hooydonk 卸任，Missoni 明年接棒",
+   "summary": "BMW 集團設計長 Adrian van Hooydonk 將退休，由 Maximilian Missoni 於 2027 年 4 月 1 日接任。van Hooydonk 於 1992 年加入 BMW，2009 年起領導集團設計；Missoni 於 2024 年加入，負責中大型、豪華車與 BMW Alpina 設計。",
+   "sources": [
+    [
+     "Car and Driver（12/16）",
+     "https://www.caranddriver.com/news/a74724103/maximilian-missoni-replaces-adrian-van-hooydonk-bmw-design/"
+    ]
+   ],
+   "region": "歐美"
+  },
+  {
+   "tag": "工廠 · 美國",
+   "date": "2026-12-16",
+   "title": "Audi 喬治亞州首座美國工廠獲福斯董事會核准，投資約 40 億美元",
+   "summary": "福斯集團監事會於 12 月 16 日核准 Audi 首座美國工廠，Audi 監事會已於 12 月 7 日通過計畫。喬治亞州廠預計投資約 40 億美元，年產能約 20 萬輛、創造約 4,500 個工作機會，計畫於 2030 年代初生產。",
+   "sources": [
+    [
+     "Motor1（12/16）",
+     "https://www.motor1.com/news/819057/audi-us-factory-georgia-approval/"
+    ]
+   ],
+   "region": "歐美"
+  },
+  {
+   "tag": "電池 · 中國",
+   "date": "2026-12-16",
+   "title": "CATL 公開七項固態電池專利，涵蓋電極接觸與膜材強度",
+   "summary": "CATL 公開七項固態電池專利申請，其中三項中國申請於 12 月 15 日公開，另外四項由世界智慧財產權組織於 12 月 3 日與 10 日公開。內容包括正極與電解質接觸、電池內部監測，以及強化固態電解質膜；是否會整合於同一電芯尚不清楚。",
+   "sources": [
+    [
+     "CarNewsChina（12/16）",
+     "https://carnewschina.com/2026/12/16/catl-unveils-seven-solid-state-battery-patents-targeting-key-cell-design-problems/"
+    ]
+   ],
+   "region": "中國"
+  },
+  {
+   "tag": "訴訟 · 中國",
+   "date": "2026-12-16",
+   "title": "BYD 在英國挑戰 Defender 設計權，Ti7 歐盟禁令另案進行",
+   "summary": "BYD 於 12 月 15 日向英格蘭與威爾斯高等法院專利法庭提告，尋求撤銷 JLR 對 Defender 外形的設計權，爭議涉及七人座 Ti7。荷蘭海牙法院此前於 11 月 20 日發布初步禁令，限制 Ti7 在歐盟銷售；英國法院尚未就案件實體作出裁決。",
+   "sources": [
+    [
+     "Motor1（12/16）",
+     "https://www.motor1.com/news/819023/byd-ti7-defender-design-rights/"
+    ]
+   ],
+   "region": "中國"
+  },
+  {
+   "tag": "投資 · 日本",
+   "date": "2026-12-16",
+   "title": "Toyota、Honda、Nissan 今年公布美國投資逾 1.5 兆日圓",
+   "summary": "Toyota、Honda、Nissan 於 2026 年公布的美國大型投資計畫合計超過 1.5 兆日圓，約 94.96 億美元。三家分別投入 46.34 億、34.62 億與 14 億美元，強化油電車、中大型休旅與皮卡的生產體制。",
+   "sources": [
+    [
+     "日刊工業新聞（12/16）",
+     "https://newswitch.jp/index.php/p/51095"
+    ]
+   ],
+   "region": "東亞"
+  },
+  {
+   "tag": "銷售 · 澳洲",
+   "date": "2026-12-16",
+   "title": "Mitsubishi 澳洲承認銷量恐難回升，前十一月年減 33.7%",
+   "summary": "Mitsubishi 澳洲董事長 John Signoriello 承認銷量可能無法回到過去水準。當地交車量從 2024 年的 74,547 輛降至 2025 年的 61,198 輛，2026 年前十一月為 37,621 輛、年減 33.7%，品牌排名兩年內由第五降至第十一。",
+   "sources": [
+    [
+     "CarExpert（12/16）",
+     "https://www.carexpert.com.au/car-news/mitsubishi-admits-slipping-sales-may-not-recover"
+    ]
+   ],
+   "region": "東亞"
+  },
+  {
+   "tag": "人事 · 台灣",
+   "date": "2026-12-16",
+   "title": "裕隆、中華總經理跨事業體接棒，曾鑫城轉任裕隆總經理",
+   "summary": "裕隆與中華汽車 12 月 15 日董事會通過人事調整，中華總經理曾鑫城接任裕隆總經理，中華總經理由熊東台升任。報導指出，裕隆日產汽車預計 12 月 17 日召開董事會，研議副總經理李昌益升任總經理。",
+   "sources": [
+    [
+     "工商時報（12/16）",
+     "https://www.chinatimes.com/newspapers/20261216000250-260210"
+    ]
+   ],
+   "region": "台灣"
+  }
+ ],
+ "term": {
+  "name": "Overhang",
+  "zh": "Overhang（前懸／後懸）",
+  "body": "Overhang 指車輪中心到車頭或車尾最外緣的水平距離，分成前懸與後懸。本期的小米 SU7 加長版偵察照中，C 柱和車尾後懸都比標準版 SU7 明顯拉長，車尾側面因此顯得更修長。懸伸越短，輪子越靠近四角，車看起來越穩；拉長後懸則能爭取後座與行李空間。",
+  "source": [
+   [
+    "CarNewsChina：小米 SU7 加長版路試偵察照",
+    "https://carnewschina.com/2026/12/16/xiaomi-su7-long-wheelbase-su9-spotted-in-beijing/"
+   ]
+  ],
+  "diagram": "term.svg"
+ },
+ "color_data": {
+  "interior": {
+   "theme": "Aubergine Cream",
+   "zh": "奶油白儀表板配茄紫褐座椅與暖銀點綴：Aiva ME7 環抱座艙的配色示意",
+   "intro": "每日內裝配色示例：以本期 Aiva ME7 官方座艙照為依據——上儀表板與門板主色取奶油白，座椅與門板嵌飾用茄紫褐皮革，飾條用暖灰金屬感，縫線取淡金色點綴，頂棚配淺色。色值依照片取樣，皆為示意色。圖為程式繪製示意，不代表任何真實車款。",
+   "parts": [
+    [
+     "上儀表板 · 皮革",
+     "奶油白（示意）",
+     "#E6DDD0",
+     false,
+     "ip-upper",
+     {
+      "src": "Aiva ME7（CarNewsChina）",
+      "url": "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+     }
+    ],
+    [
+     "儀表板飾條 · 金屬感",
+     "暖灰銀（示意）",
+     "#A39A90",
+     false,
+     "ip-decor",
+     {
+      "src": "Aiva ME7（CarNewsChina）",
+      "url": "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+     }
+    ],
+    [
+     "門板嵌飾 · 皮革",
+     "茄紫褐（示意）",
+     "#5A3A3E",
+     false,
+     "door-insert",
+     {
+      "src": "Aiva ME7（CarNewsChina）",
+      "url": "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+     }
+    ],
+    [
+     "門扶手 · 皮革",
+     "深茄紫（示意）",
+     "#4A3034",
+     false,
+     "armrest"
+    ],
+    [
+     "縫線 · 點綴",
+     "淡金（示意）",
+     "#C9B48A",
+     false,
+     "stitch"
+    ],
+    [
+     "下門板 · 深色",
+     "炭褐（示意）",
+     "#2E2627",
+     false,
+     "door-lower"
+    ]
+   ],
+   "evidence": [
+    [
+     "CarNewsChina：Aiva ME7 interior revealed",
+     "https://carnewschina.com/2026/12/16/aiva-me7-interior-revealed-seres-built-electric-suv-is-first-car-with-bytedances-ai/"
+    ]
+   ],
+   "mood": "cream aubergine lounge warm",
+   "mood_text": "奶油白的大面積儀表板讓座艙明亮開闊，茄紫褐皮革座椅帶來包廂般的沉穩與私密感。",
+   "vars": {
+    "headliner": "light",
+    "seat": "#5A3A3E",
+    "seat-bolster": "#4A3034",
+    "seat-center": "#6B474B",
+    "console": "#E6DDD0",
+    "console-arm": "#5A3A3E",
+    "steering": "#3A2E2F",
+    "ip-lower": "#4A3034",
+    "accent-pod": "#C9B48A",
+    "accent-pod2": "#A39A90"
+   }
+  }
+ },
+ "design_fallback": {
+  "reason": "今日候選沒有設計師專訪或草圖／製程類新文章（ADP 快取無待用全文），改用 The Autopian 的 Paul Bracq 設計生涯回顧，屬設計故事但非第一手專訪"
+ }
+}
