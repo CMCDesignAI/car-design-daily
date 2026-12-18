@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "key": "col-aisd-ego-lite",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=2RH73xU6O7M",
-  "topic": "ego-lite-agent-browser"
- },
- {
   "date": "2026-11-19",
   "key": "col-aisd-gpt62-astra",
   "creator_key": "aisuperdomain",
@@ -271,5 +264,19 @@
   "creator_key": "dseditor",
   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02RvjkVUucVqY9qDePWQJHywdtZBwtvZECihAznwwe9dW3cuMfDZzKeCpPtAe1UtLel",
   "topic": "local-model-ai-livestream（併入 qxKXgyil 卡片）"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "col-t8-ace-music-trainer",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=zRoB3-IPfkQ",
+  "topic": "ace-music-v1-flash-trainer-comfyui"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "col-dseditor-M8NkDkel",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02VjtTEec8cA4qLKrLDUM2oiLjkPaYNLUR8wHh9v7saYwvEmEvkMfngRhQSM8NkDkel",
+  "topic": "short-drama-factory-skill-categories"
  }
 ]
