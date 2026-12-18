@@ -1,0 +1,41 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260">
+  <style>
+    .bg { fill: #f7f6f2; }
+    .line { fill: none; stroke: #1e242b; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .ghost { fill: none; stroke: #9aa3ad; stroke-width: 1.6; stroke-dasharray: 5 5; }
+    .cut { fill: none; stroke: #c93b2b; stroke-width: 2.8; }
+    .air { fill: none; stroke: #2b6cb0; stroke-width: 1.8; stroke-dasharray: 6 4; }
+    .wheel { fill: #f7f6f2; stroke: #1e242b; stroke-width: 2.4; }
+    .hub { fill: #1e242b; }
+    .txt { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; font-size: 13px; fill: #1e242b; }
+    .accent { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; font-size: 13px; font-weight: 700; fill: #c93b2b; }
+    .airtxt { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", sans-serif; font-size: 12px; fill: #2b6cb0; }
+  </style>
+  <rect class="bg" width="640" height="260" rx="8"/>
+  <!-- Ground -->
+  <line x1="40" y1="205" x2="600" y2="205" stroke="#cbd2d9" stroke-width="1.5"/>
+  <!-- Ghost teardrop tail -->
+  <path class="ghost" d="M 430 96 Q 515 112 580 158 Q 520 176 458 176"/>
+  <!-- Airflow lines -->
+  <path class="air" d="M 90 128 Q 180 78 300 72 Q 390 70 460 88 Q 515 102 565 110"/>
+  <path class="air" d="M 90 144 Q 185 95 305 86 Q 385 84 446 98"/>
+  <!-- Car body (Aero Hatch / Kammback profile) -->
+  <path class="line" d="M 105 178 L 105 148 Q 108 130 145 122 L 208 115 L 278 82 Q 345 78 446 98 L 456 176 L 418 178"/>
+  <path class="line" d="M 218 178 L 352 178"/>
+  <path class="line" d="M 105 178 L 152 178"/>
+  <!-- Windows -->
+  <path class="line" stroke-width="1.6" d="M 224 116 L 284 90 L 356 90 L 424 103 L 418 124 L 224 124 Z"/>
+  <!-- Highlighted vertical Kammback cut -->
+  <line class="cut" x1="446" y1="96" x2="456" y2="178"/>
+  <!-- Wheels -->
+  <circle class="wheel" cx="185" cy="180" r="25"/>
+  <circle class="hub" cx="185" cy="180" r="6"/>
+  <circle class="wheel" cx="385" cy="180" r="25"/>
+  <circle class="hub" cx="385" cy="180" r="6"/>
+  <!-- Annotations -->
+  <text class="airtxt" x="260" y="56">氣流順著微降車頂向後導引</text>
+  <text class="accent" x="468" y="108">垂直截尾（Kammback）</text>
+  <text class="txt" x="468" y="128">讓氣流俐落分離</text>
+  <text class="txt" x="468" y="146">縮短車長且維持低風阻</text>
+  <text class="txt" x="468" y="182" fill="#6b7280">虛線：理論水滴長尾</text>
+</svg>

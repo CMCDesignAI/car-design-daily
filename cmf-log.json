@@ -1632,5 +1632,29 @@
   "angle": "2027 GR Corolla 新增 Everest 藍綠色，紀念產地移往英國",
   "url": "https://pressroom.toyota.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/",
   "image": "cmf-paint-gr-corolla-everest.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "car",
+  "car_key": "car:karma-gyesera",
+  "angle": "2027 Karma Gyesera 座艙：減法橫向金屬飾條與瀑布式鋼琴黑中控",
+  "url": "https://karmaautomotive.com/karma-news/gyesera-interior-designed-around-the-driver/",
+  "image": "cmf-car-karma-gyesera.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "paint",
+  "car_key": "paint:gmc-sierra-ev-azurite-blue",
+  "angle": "2027 GMC Sierra EV 新增 Azurite Blue Metallic（G4M）藍銅礦金屬藍",
+  "url": "https://gmauthority.com/blog/2026/12/2027-gmc-sierra-ev-gets-new-azurite-blue-metallic-color-first-look/",
+  "image": "cmf-paint-gmc-azurite.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "kind": "material",
+  "car_key": "material:vyva-harlow-eco",
+  "angle": "Harlow ECO 亞麻紋仿皮：27% 生質塑化劑＋18% 回收 PET",
+  "url": "https://materialdistrict.com/material/harlow-eco/",
+  "image": "cmf-material-harlow-eco.jpg"
  }
 ]

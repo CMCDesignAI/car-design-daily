@@ -382,5 +382,17 @@
   "key": "hmi-mini-alexa-plus",
   "url": "https://www.motor1.com/news/819017/mini-alexa-plus-ai-assistant/",
   "image": "hmi-mini-alexa-plus.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "hmi-tesla-grok-holiday-settings",
+  "url": "https://www.notateslaapp.com/news/5208/everything-new-with-grok-in-teslas-holiday-update-more-voices-works-without-premium-connectivity-more",
+  "image": "hmi-tesla-grok-holiday.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "hmi-tesla-reality-view-parking",
+  "url": "https://www.notateslaapp.com/news/5211/teslas-reality-view-is-great-for-parking-but-it-doesnt-see-everything",
+  "image": "hmi-tesla-reality-view-parking.jpg"
  }
 ]
