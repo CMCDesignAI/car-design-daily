@@ -1656,5 +1656,29 @@
   "angle": "Harlow ECO 亞麻紋仿皮：27% 生質塑化劑＋18% 回收 PET",
   "url": "https://materialdistrict.com/material/harlow-eco/",
   "image": "cmf-material-harlow-eco.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "car",
+  "car_key": "cmf-lexus-nx-abalos",
+  "angle": "Lexus NX 的 Abalos 座艙配色",
+  "url": "https://toyotareport.com/2026/12/the-2027-lexus-nxs-abalos-cabin-takes-its-color-from-mars/",
+  "image": "cmf-lexus-selected.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "paint",
+  "car_key": "cmf-alpine-a390-tempete",
+  "angle": "A390 以霧面風暴藍搭配黑車頂",
+  "url": "https://media.alpinecars.com/alpine-at-the-2027-brussels-motor-show-heritage-innovation-and-exclusivity/?lang=fra",
+  "image": "cmf-alpine-selected.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "material",
+  "car_key": "cmf-covestro-centum-insqin",
+  "angle": "透明水性 PU 讓門板表面能變色",
+  "url": "https://solutions.covestro.com/en/highlights/articles/cases/2026/functional-surfaces-for-auto-interiors",
+  "image": "cmf-covestro-selected.jpg"
  }
 ]

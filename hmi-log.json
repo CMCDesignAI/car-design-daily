@@ -394,5 +394,11 @@
   "key": "hmi-tesla-reality-view-parking",
   "url": "https://www.notateslaapp.com/news/5211/teslas-reality-view-is-great-for-parking-but-it-doesnt-see-everything",
   "image": "hmi-tesla-reality-view-parking.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "key": "hmi-grok-bot-carplay-voice",
+  "url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
+  "image": "hmi-grok-carplay.jpg"
  }
 ]

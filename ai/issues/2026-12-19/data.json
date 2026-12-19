@@ -1,0 +1,685 @@
+{
+ "date": "2026-12-19",
+ "weekday": "週六",
+ "issue_no": 73,
+ "lede": "ChatGPT 語音加入一邊看即時畫面、一邊對談的 GPT-Live-1.2；Google 推出主打速度與成本的 Gemini Helium。Meta 也釋出可本機部署的 Muse Glimmer 1.5。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "openai-gpt-live-12",
+   "org": "OpenAI",
+   "tag": "即時語音與視訊",
+   "date": "2026-12-18",
+   "title": "GPT-Live-1.2 可邊看邊聊，手機支援即時鏡頭與螢幕分享",
+   "short_title": "ChatGPT 語音可邊看邊聊",
+   "orig": "Introducing GPT-Live-1.2 with full-duplex video",
+   "one": "開啟手機鏡頭或螢幕分享後，ChatGPT 能持續看畫面，同時和你交談。",
+   "summary": "Plus、Pro、Business、Enterprise 的 ChatGPT 語音預設改用 GPT-Live-1.2，iOS 和 Android 支援相機與螢幕分享。Free／Go 的預設語音是較輕的 Quip。對比上一版，主要變化是把即時畫面帶入全雙工對談；開發者也可透過 API 使用。OpenAI 的公開示範展示同時處理語音與畫面，跨裝置表現仍需更多獨立實測。",
+   "links": [
+    [
+     "OpenAI 官方公告",
+     "https://openai.com/index/introducing-gpt-live-1-2/"
+    ],
+    [
+     "OpenAI API 模型文件",
+     "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+    ],
+    [
+     "OpenAI 官方操作示範",
+     "https://www.youtube.com/watch?v=WRarB-E3Yyw"
+    ]
+   ],
+   "image": {
+    "file": "ai-gpt-live.webp",
+    "alt": "OpenAI 示範 ChatGPT Voice 在手機上開啟即時鏡頭",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/introducing-gpt-live-1-2/"
+   },
+   "gloss": [
+    [
+     "全雙工",
+     "對話雙方可以同時收聽和說話，無需等對方講完才回應。"
+    ]
+   ]
+  },
+  {
+   "id": "google-gemini-helium",
+   "org": "Google",
+   "tag": "模型發布",
+   "date": "2026-12-18",
+   "title": "Google 發表 Gemini Helium，主打高用量工作與較低延遲",
+   "short_title": "Gemini Helium 登場",
+   "orig": "Introducing Gemini Helium",
+   "one": "Helium 面向大量整理、程式編寫和多步驟工作，現可在 Gemini 和 AI Studio 試用。",
+   "summary": "Google 公布 API 定價為每百萬輸入 1.50 美元、輸出 7.50 美元，上下文上限 100 萬 token。Google 稱，預設設定下同類評測相對 Hydrogen 少用逾 40% 輸出 token；程式工作成本與速度則依推理設定和任務而異。Artificial Analysis 的獨立綜合指數被官方引用，Helium 在 xhigh 設定得 55 分，Hydrogen 為 50 分。",
+   "links": [
+    [
+     "Google 官方公告與合作方評測",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    ],
+    [
+     "Google AI Studio",
+     "https://aistudio.google.com/"
+    ],
+    [
+     "Artificial Analysis 模型榜",
+     "https://artificialanalysis.ai/leaderboards/models"
+    ]
+   ],
+   "image": {
+    "file": "ai-gemini-helium.webp",
+    "alt": "Google Gemini Helium 官方發表主視覺",
+    "credit": "Google",
+    "credit_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   },
+   "gloss": [
+    [
+     "上下文",
+     "模型一次可參考的文字和資料量。"
+    ]
+   ]
+  },
+  {
+   "id": "meta-muse-glimmer-15",
+   "org": "Meta",
+   "tag": "開放權重",
+   "date": "2026-12-18",
+   "title": "Meta 釋出 Muse Glimmer 1.5，支援量化後在單卡本機部署",
+   "short_title": "Muse Glimmer 1.5 開放權重",
+   "orig": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+   "one": "Meta 把模型權重和工具公開，符合官方硬體條件的使用者可以在本機執行。",
+   "summary": "Meta 以 Apache 2.0 發布 Muse Glimmer 1.5，提供完整精度與 INT4、NVFP4 權重，並展示在本機使用 `muse-inference` 的操作。官方列出 24 GB 級顯示卡可跑 4-bit 權重；實際所需記憶體還要計入對話上下文。官方的離線展示屬單一配置。",
+   "links": [
+    [
+     "Meta 研究公告及本機示範",
+     "https://research.meta.ai/blog/muse-glimmer-1-5"
+    ]
+   ],
+   "image": {
+    "file": "ai-muse-glimmer.webp",
+    "alt": "Muse Glimmer 1.5 公開權重的 Meta 官方主視覺",
+    "credit": "Meta AI",
+    "credit_url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+   },
+   "gloss": [
+    [
+     "4-bit 量化",
+     "把模型權重用較少位元表示，節省記憶體。"
+    ]
+   ]
+  },
+  {
+   "id": "grok-bot-salesforce-beta",
+   "org": "xAI／Salesforce",
+   "tag": "產品整合",
+   "date": "2026-12-18",
+   "title": "Grok Bot 與 Salesforce 推出 Beta，團隊可在聊天中處理 CRM 資料",
+   "short_title": "Grok Bot 新增 Salesforce 整合",
+   "orig": "Putting Team Bots to work in Salesforce",
+   "one": "設定好連線後，團隊能讓 Grok Bot 查詢既有商機、準備會議或更新 CRM 紀錄。",
+   "summary": "Grok 公布 Team Bots 的 Salesforce 工作流程，Salesforce 確認整合為 Beta。需要組織管理員配置連線，團隊成員再用各自的 Salesforce 帳號登入；可用資料依權限而定。官方展示電話準備、管線檢視和會後追蹤。",
+   "links": [
+    [
+     "Grok 官方公告",
+     "https://grok.com/news/salesforce-in-grok-bot"
+    ],
+    [
+     "Salesforce 官方說明",
+     "https://help.salesforce.com/s/articleView?id=platform.grok_about.htm&language=en_US&type=5"
+    ]
+   ],
+   "image": null,
+   "gloss": [
+    [
+     "CRM",
+     "用來管理客戶、商機和聯絡紀錄的系統。"
+    ]
+   ]
+  },
+  {
+   "id": "thinking-machines-inkling-interaction",
+   "org": "Thinking Machines Lab",
+   "tag": "公開試用",
+   "date": "2026-12-17",
+   "title": "Inkling Interaction 開放 Playground，可和模型邊聊邊做圖表",
+   "short_title": "Inkling 即時協作開放試用",
+   "orig": "Introducing Inkling Interaction",
+   "one": "在試用頁面可以邊說話，邊看模型做圖表、投影片或互動頁面。",
+   "summary": "Thinking Machines Lab 開放 Inkling Interaction 的 Playground。官方介紹指出，模型在對話持續進行時也能啟動背景工作，網站示範圖表、投影片和其他產物。試用版作品只保留在當次對話，暫不支援下載；Interaction API 先給設計合作夥伴試用，其他開發者可加入候補。",
+   "links": [
+    [
+     "Thinking Machines Lab 官方公告",
+     "https://thinkingmachines.ai/news/inkling-interaction/"
+    ],
+    [
+     "官方 Playground",
+     "https://playground.thinkingmachines.ai/"
+    ]
+   ],
+   "image": {
+    "file": "ai-inkling.webp",
+    "alt": "Thinking Machines Lab 的 Inkling Interaction 官方示範",
+    "credit": "Thinking Machines Lab",
+    "credit_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+   }
+  }
+ ],
+ "columns": [],
+ "tutorials": [
+  {
+   "id": "tut-seedance26-multiref",
+   "title": "ComfyUI 用 Seedance 2.6 做多參考影片",
+   "learn": "在 Partner Node 中給原影片、參考圖和文字指令，指定要保留及替換的元素。",
+   "level": "中階",
+   "vram": "Partner Node 使用遠端服務，依 ComfyUI 官方說明為準。",
+   "kind": "本週新教學",
+   "gloss": [
+    [
+     "Partner Node",
+     "在 ComfyUI 流程中呼叫外部模型服務的節點。"
+    ]
+   ],
+   "steps": [
+    "從官方教學開啟 Seedance 2.6 的多參考流程。",
+    "加入一支自己有權使用的來源短片與一張參考圖。",
+    "在提示詞用 @video1 和 @image1 對應素材，寫清楚保留的鏡頭與想修改的內容。",
+    "先試一段短影片確認素材引用與音畫，再依費用及時長需要調整。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方教學",
+     "https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedance-2-6"
+    ]
+   ]
+  },
+  {
+   "id": "tut-sdxl-inpaint-mask",
+   "title": "ComfyUI 用遮罩只重畫照片的一個區域",
+   "learn": "用局部重繪流程修改指定範圍，練習掌握遮罩和邊緣。",
+   "level": "入門",
+   "vram": "依選用的 inpaint checkpoint、解析度與硬體而異。",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "Inpainting",
+     "根據遮罩，在既有圖片上重畫局部的做法。"
+    ]
+   ],
+   "steps": [
+    "把官方範例圖拖進 ComfyUI 載入工作流。",
+    "在載入圖片節點打開遮罩編輯器，標出要修改的範圍。",
+    "使用對應的局部重繪模型，寫下要生成的元素。",
+    "產出後先檢查遮罩邊界與原圖銜接，再微調選取範圍。"
+   ],
+   "links": [
+    [
+     "ComfyUI 局部重繪範例",
+     "https://comfyanonymous.github.io/ComfyUI_examples/inpaint/"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "ChatGPT Voice 的即時鏡頭怎麼用",
+  "orig": "Meet Live Video in ChatGPT Voice",
+  "channel": "OpenAI",
+  "youtube_id": "WRarB-E3Yyw",
+  "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+  "date": "2026-12-18",
+  "thumb": {
+   "file": "yt-WRarB-E3Yyw.webp",
+   "alt": "OpenAI 官方影片 Meet Live Video in ChatGPT Voice 縮圖",
+   "credit": "OpenAI（YouTube 縮圖）"
+  },
+  "one": "官方示範把鏡頭指向身邊物件，讓語音助理一邊看畫面、一邊回答。"
+ },
+ "caveats": [
+  "新版速度、成本及硬體數字依各來源的測試設定；官方示範與合作方數據只供初步參考。"
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "",
+   "updates": [
+    {
+     "title": "Grok Bot iPhone 版新增 CarPlay",
+     "date": "2026-12-18",
+     "summary": "Grok Bot 的 iPhone 版 1.32.0 加入 CarPlay。透過車機通話介面可和既有 Bot 交談；官方示範用語音調整會議時間。",
+     "links": [
+      [
+       "9to5Mac 與官方示範",
+       "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"
+      ]
+     ],
+     "image": null,
+     "short_title": "Grok Bot 登上 CarPlay",
+     "one": "更新 iPhone App 後，可用車機介面呼叫自己的 Grok Bot。"
+    }
+   ]
+  }
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-19",
+  "compared_to": "2026-12-18",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "metric": "Arena score",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "as_of": "2026-12-18",
+    "fetched": "2026-12-19",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1550,
+      "ci": 11,
+      "delta": 4
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1527,
+      "ci": 7,
+      "delta": -11
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1523,
+      "delta": -8
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1514,
+      "delta": -7
+     },
+     {
+      "rank": 5,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1513,
+      "ci": 5,
+      "move": 4,
+      "delta": 8
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2 (Max)",
+      "org": "Anthropic",
+      "score": 1507,
+      "ci": 7,
+      "new": true
+     },
+     {
+      "rank": 7,
+      "model": "Claude Fable 5 (High)",
+      "org": "Anthropic",
+      "score": 1504,
+      "ci": 4,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1504,
+      "move": -3,
+      "delta": -7
+     },
+     {
+      "rank": 9,
+      "model": "Claude Opus 4.6 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 3,
+      "new": true
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.7 (High)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 4,
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-18",
+    "diff": {
+     "summary": [
+      "GPT-6.3 Astra (Max): #1→#1 (0 名), 1546→1550 (+4)",
+      "Gemini 4 Carbon (High): #2→#2 (0 名), 1538→1527 (-11)",
+      "Gemini 4 Argon (High): #3→#3 (0 名), 1531→1523 (-8)",
+      "Gemini 4 Neon (xHigh): #4→#4 (0 名), 1521→1514 (-7)",
+      "Muse Wonder (Max): #9→#5 (+4 名), 1505→1513 (+8)",
+      "NEW #6 Claude Fable 5.2 (Max) (Anthropic) 1507",
+      "NEW #7 Claude Fable 5 (High) (Anthropic) 1504",
+      "Claude Opus 5.5 (High): #5→#8 (-3 名), 1511→1504 (-7)",
+      "NEW #9 Claude Opus 4.6 (High) (Anthropic) 1503",
+      "NEW #10 Claude Opus 4.7 (High) (Anthropic) 1501",
+      "OUT Claude Fable 5.1 (max) (前次 #6 1510)",
+      "OUT Gemini 4 Hydrogen (xHigh) (前次 #7 1507)",
+      "OUT Claude Opus 5 (max) (前次 #8 1506)",
+      "OUT Claude Opus 5 (high) (前次 #10 1502)"
+     ],
+     "dropped": [
+      {
+       "model": "Claude Fable 5.1 (max)",
+       "org": "Anthropic",
+       "rank": 6,
+       "score": 1510
+      },
+      {
+       "model": "Gemini 4 Hydrogen (xHigh)",
+       "org": "Google",
+       "rank": 7,
+       "score": 1507
+      },
+      {
+       "model": "Claude Opus 5 (max)",
+       "org": "Anthropic",
+       "rank": 8,
+       "score": 1506
+      },
+      {
+       "model": "Claude Opus 5 (high)",
+       "org": "Anthropic",
+       "rank": 10,
+       "score": 1502
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Claude Fable 5.1 (max)",
+      "org": "Anthropic",
+      "rank": 6,
+      "score": 1510
+     },
+     {
+      "model": "Gemini 4 Hydrogen (xHigh)",
+      "org": "Google",
+      "rank": 7,
+      "score": 1507
+     },
+     {
+      "model": "Claude Opus 5 (max)",
+      "org": "Anthropic",
+      "rank": 8,
+      "score": 1506
+     },
+     {
+      "model": "Claude Opus 5 (high)",
+      "org": "Anthropic",
+      "rank": 10,
+      "score": 1502
+     }
+    ],
+    "analysis": "GPT-6.3 Astra (Max) 仍居第一，分數從 1546 升至 1550。Gemini 4 Carbon 與 Argon 仍佔第二、第三，分別為 1527 和 1523 分。Muse Wonder 從第九升到第五，Claude Fable 5.2 本次進入前十、排第六。",
+    "analysis_short": "GPT-6.3 Astra 仍居首；Muse Wonder 由第九升到第五，Claude Fable 5.2 進入前十。"
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "metric": "Elo",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "as_of": "2026-12-10",
+    "fetched": "2026-12-19",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-19",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-18",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1213 (+2)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1213 (+1)",
+      "FLUX 3.1 Image (Fast): #8→#8 (0 名), 1186→1185 (-1)",
+      "FLUX 3.1 Image (Quality): #9→#9 (0 名), 1183→1182 (-1)",
+      "Kling Image 4.0: #10→#10 (0 名), 1178→1177 (-1)"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-17",
+    "fetched": "2026-12-19",
+    "metric": "Elo",
+    "carried_from": "2026-12-17",
+    "latest_as_of": "2026-12-19",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1260,
+      "ci": 13,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1209,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 3,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 4,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 5,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1171,
+      "ci": 11,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1169,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 8,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-18",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   }
+  ]
+ }
+}

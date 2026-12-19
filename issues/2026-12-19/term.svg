@@ -1,0 +1,19 @@
+<svg class="diagram" viewBox="0 0 520 256" width="100%" role="img" aria-label="Targa 車頂示意。擋風玻璃與固定後拱之間的頂板可以拆下。" xmlns="http://www.w3.org/2000/svg">
+  <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M33 160q3-15 24-21l48-10 53-6 35-40 18-1 27 39 44-1 24-32h16l37 32 66 13 45 14 13 20-3 18-26 4h-46m-52 0H165m-50 0-58-1-22-10z"/>
+    <path d="M59 139q49-12 109-12l90-1m101-6 29 16 57 9m-212-21-19 17-6 39m-2-33 96 1-9 31m-79-41 27-6m-96 13-78 7m381 4 28 2"/>
+    <path d="m189 89 29 37m90-29 40 28m-317 47 26 1m386-26 19 9"/>
+    <path d="M115 188a25 25 0 0 1 50 0m191 0a25 25 0 0 1 50 0"/>
+    <circle cx="140" cy="188" r="23"/><circle cx="140" cy="188" r="11"/>
+    <circle cx="381" cy="188" r="23"/><circle cx="381" cy="188" r="11"/>
+  </g>
+  <g fill="none" stroke="#f08a5d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m190 66 13-9 95 3 17 9-11 8-97-2z"/>
+    <path d="m284 120 22-32h16l17 15" stroke-width="3.6"/>
+    <path d="m220 56-22-22h-44m166 54 34-43h66m-181 72 26-15 12-7" stroke-dasharray="4 5"/>
+  </g>
+  <g fill="currentColor" font-family="system-ui,sans-serif" font-size="15">
+    <text x="28" y="39">① 可拆式頂板</text><text x="358" y="35">② 固定後拱</text>
+    <text x="260" y="242" text-anchor="middle" font-size="12">頂板拆下後，擋風玻璃和固定後拱之間形成敞篷開口。</text>
+  </g>
+</svg>

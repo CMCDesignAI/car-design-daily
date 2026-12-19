@@ -1,0 +1,639 @@
+{
+  "lede": "Hyundai N 公布首款從專用平台開發的客戶 GT 賽車，魏牌 V8X 與 V9X 純電版在中國上市，三菱則公布 Pajero 的非洲拉力賽改裝與編成。設計專欄回看 Bizzarrini 如何把 1960 年代的可拆車頂草案做成實車。",
+  "design_fallback": {
+    "reason": "採用 Wallpaper* 的 Fabrizio Giugiaro 訪談與 Bizzarrini 官方設計資料。"
+  },
+  "autodesign": [
+    {
+      "id": "column-bizzarrini-5300-aperta-lusso-archive",
+      "source": "Wallpaper*",
+      "column": "設計師訪談",
+      "design_tag": "設計故事",
+      "date": "2026-12-18",
+      "url": "https://www.wallpaper.com/transportation/driving-the-bizzarrini-5300-aperta-lusso",
+      "orig": "The Bizzarrini 5300 Aperta Lusso is a glorious throwback to car design’s golden age",
+      "title": "Bizzarrini 5300 Aperta Lusso 如何用固定後拱留住原車輪廓",
+      "points": [
+        "拆下兩片車頂板後，固定後拱仍保留封閉 GT 車尾的輪廓。",
+        "現代碳纖維車殼配合強化中央通道，處理開頂車身的扭轉剛性。",
+        "單片楓木儀表板保留指針資訊，空調、充電與音響藏進細節。",
+        "Fabrizio Giugiaro 從早年未量產的構想出發，完成 2026 年實車。"
+      ],
+      "image": {
+        "file": "column-bizzarrini.jpg",
+        "alt": "Bizzarrini 5300 Aperta Lusso 官方車照",
+        "credit": "Bizzarrini (via Wallpaper*)",
+        "credit_url": "https://www.wallpaper.com/transportation/driving-the-bizzarrini-5300-aperta-lusso"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "從沒量產的設計開始",
+            "p": [
+              "1960 年代 Giorgetto Giugiaro 曾替 5300 GT 構想一輛開頂車。原本的車是低矮雙門 GT，若照傳統敞篷車的方式去掉整段車頂，側窗、後風擋、車尾交界都會重新劃分。當時提出的是保留座艙後方的一道固定拱形結構，只讓乘員頭頂的板件移除。Fabrizio Giugiaro 向 Wallpaper* 回顧，當年的起點是開發時間和預算，設計團隊想在原有底盤上做出可以敞開的座艙。"
+            ]
+          },
+          {
+            "h": "讓後拱負責車尾的輪廓",
+            "p": [
+              "量產版本把開口放在擋風玻璃與固定後拱之間，兩片碳纖維頂板可手動拆下。從側面看，低窗沿、後窗後方的曲線和貼著車尾的低肩線在拆頂後仍然清楚。固定的後半部也建立出一條由擋風玻璃、座艙開口到短車尾的順序。擋風玻璃上緣變成前界，後拱則給視線一個明確的終點。",
+              "從俯拍圖還能看出，車身兩側的鈑件從前輪上方一路連到後輪上方，開口集中在座椅正上方。固定後拱承接了座艙兩側；即使移除頂板，還是看得出座艙如何收進車尾。這讓開頂版本保有原先 5300 GT 前後輪之間的輪廓節奏。"
+            ]
+          },
+          {
+            "h": "把外形與結構分開解題",
+            "p": [
+              "2026 年車輛採單件碳纖維複合材料車身，並以鋼材補強傳動通道。這讓造型團隊能保留舊車的低矮外觀，又讓工程團隊有具體的結構位置可以處理開口引起的扭轉問題。把頂板分成兩片也讓人能分件拿取，開篷動作成為車主使用時的一部分。"
+            ]
+          },
+          {
+            "h": "現代功能收進原有尺度",
+            "p": [
+              "座艙的水平主線由一整片歐洲楓木做成，配手繪細線和圓形儀表。布面與皮革保留在主要接觸區，MagSafe、空調與支援 CarPlay 的隱藏音響則收進其他位置。由於面板保有清楚的材料和儀表邊界，掃過座艙時先看見木飾與指針，常用的現代設備仍有明確位置。原廠把首件委託稱為 La Dolce Vita，整體取向偏向公路旅行。",
+              "車門還有一個較不顯眼的機構。無框玻璃會在開門時稍微下降，關門後再升至密封位置。這個動作讓車窗頂緣能配合可拆頂板的接合處，也讓設計團隊在保留薄車門輪廓時，仍能處理有頂行駛時的密封需求。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-bizzarrini-3.jpg",
+            "alt": "Aperta Lusso 正前方與開頂座艙",
+            "credit": "Bizzarrini (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/driving-the-bizzarrini-5300-aperta-lusso",
+            "section": 0
+          },
+          {
+            "file": "column-bizzarrini-2.jpg",
+            "alt": "俯看 Aperta Lusso 的固定後拱與車頂開口",
+            "credit": "Bizzarrini (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/driving-the-bizzarrini-5300-aperta-lusso",
+            "section": 1
+          },
+          {
+            "file": "column-bizzarrini-4.jpg",
+            "alt": "Aperta Lusso 的木飾儀表板",
+            "credit": "Bizzarrini (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/driving-the-bizzarrini-5300-aperta-lusso",
+            "section": 3
+          }
+        ],
+        "note": "本文依設計師訪談與原廠資料整理，完整內容請見原文。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "cmf-lexus-nx-abalos",
+      "kind": "car",
+      "car": "Lexus NX",
+      "tag": "內裝賞析 · 日本市場圖",
+      "date": "2026-12-17",
+      "deep": true,
+      "title": "Lexus NX 的 Abalos 座艙配色",
+      "points": [
+        "Abalos 取名自火星北半球的沙丘。",
+        "日本市場圖顯示暖紅棕飾面與深色儀表台分界。",
+        "Radiant Red 留給 F SPORT，區隔運動等級。",
+        "中央螢幕轉向駕駛，兩側軟質飾面延續包覆感。"
+      ],
+      "image": {
+        "file": "cmf-lexus-selected.jpg",
+        "alt": "日規 Lexus NX 的右駕座艙，Abalos 座椅與飾面襯托深色儀表台",
+        "credit": "Lexus (via Toyota Report)",
+        "credit_url": "https://toyotareport.com/2026/12/the-2027-lexus-nxs-abalos-cabin-takes-its-color-from-mars/"
+      },
+      "sources": [
+        [
+          "Toyota Report（12/17）",
+          "https://toyotareport.com/2026/12/the-2027-lexus-nxs-abalos-cabin-takes-its-color-from-mars/"
+        ],
+        [
+          "Lexus USA Newsroom（9/1）",
+          "https://pressroom.lexus.com/the-new-2027-lexus-nx-advancing-hybrid-plug-in-performance-refined-design-and-elevated-in-cabin-experience/"
+        ]
+      ]
+    },
+    {
+      "id": "cmf-alpine-a390-tempete",
+      "kind": "paint",
+      "car": "Alpine A390 GTS",
+      "tag": "消光車漆 · 法國",
+      "date": "2026-12-17",
+      "title": "A390 以霧面風暴藍搭配黑車頂",
+      "points": [
+        "Bleu Tempête Mat 是 Atelier Alpine 霧面藍。",
+        "黑色車頂與霧面藍分開車頂和車身。",
+        "Snowflake 鍛造輪圈採淡金色面部加工。",
+        "座艙選灰色 Nappa，搭配霧面棋格碳纖維。"
+      ],
+      "image": {
+        "file": "cmf-alpine-selected.jpg",
+        "alt": "Alpine A390 GTS 的霧面車漆與黑色車頂",
+        "credit": "Alpine (via AutoRini)",
+        "credit_url": "https://autorini.de/alpine-zeigt-auf-der-paris-motor-show-neue-ideen-zur-individualisierung/"
+      },
+      "sources": [
+        [
+          "Alpine 布魯塞爾車展公告（12/17）",
+          "https://media.alpinecars.com/alpine-at-the-2027-brussels-motor-show-heritage-innovation-and-exclusivity/?lang=fra"
+        ]
+      ]
+    },
+    {
+      "id": "cmf-covestro-centum-insqin",
+      "kind": "material",
+      "car": "Covestro／Marquardt",
+      "tag": "透明水性 PU · 概念門板",
+      "deep": true,
+      "title": "透明水性 PU 讓門板表面能變色",
+      "points": [
+        "The Centum 門板把 E Ink 顯示層藏入飾面。",
+        "INSQIN 水性 PU 形成可透光的透明薄膜。",
+        "Impranil DLC-F 配方保留塗層布料的觸感。",
+        "門板改變色彩時，顯示與飾面保持連續。"
+      ],
+      "image": {
+        "file": "cmf-covestro-selected.jpg",
+        "alt": "Marquardt The Centum 概念門板的功能性飾面",
+        "credit": "Marquardt Group (via Covestro)",
+        "credit_url": "https://solutions.covestro.com/en/highlights/articles/cases/2026/functional-surfaces-for-auto-interiors"
+      },
+      "sources": [
+        [
+          "Covestro 材質案例",
+          "https://solutions.covestro.com/en/highlights/articles/cases/2026/functional-surfaces-for-auto-interiors"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "hmi-grok-bot-carplay-voice",
+      "kind": "case",
+      "brand": "Grok Bot",
+      "tag": "介面與 HMI",
+      "date": "2026-12-18",
+      "title": "Grok Bot 在 CarPlay 用通話派工",
+      "points": [
+        "從 CarPlay 主畫面點 Grok Bot，以通話介面接通助理。",
+        "通話畫面保留靜音和結束按鈕，與車用電話控制一致。",
+        "官方示範以語音改會議時間，對話與確認顯示在車機。",
+        "iPhone App 更新到 1.32.0 後可使用。"
+      ],
+      "image": {
+        "file": "hmi-grok-carplay.jpg",
+        "alt": "CarPlay 呼叫 Grok Bot 的畫面，顯示結束與麥克風控制",
+        "credit": "Grok Bot (via 9to5Mac)",
+        "credit_url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"
+      },
+      "sources": [
+        [
+          "9to5Mac（12/18）",
+          "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "tag": "整車製造 · 比利時",
+      "region": "歐洲",
+      "date": "2026-12-18",
+      "title": "Volvo 與吉利擬合資經營根特工廠，開放多品牌生產",
+      "summary": "Volvo Cars 公告，將與吉利控股及吉利汽車成立合資公司經營比利時根特廠。交易完成後，三方持股分別為 25%、40% 及 35%。工廠的方向是為集團多個品牌生產，交易仍待適用的核准程序。",
+      "sources": [
+        [
+          "Volvo Cars Media（12/18）",
+          "https://www.volvocars.com/intl/media/press-releases/BED10A5F95CC3267/"
+        ]
+      ]
+    },
+    {
+      "tag": "電池產線 · 越南",
+      "region": "亞洲",
+      "date": "2026-12-18",
+      "title": "越南 Kim Long 電池廠啟用，首階段供應商用電動車",
+      "summary": "越南政府入口網站證實，Kim Long Motor 在順化啟用電池廠，由 BYD 提供電池技術。首階段聚焦電動巴士與貨車等商用車，後續再規劃乘用車電池產線。",
+      "sources": [
+        [
+          "越南政府入口網站（12/17）",
+          "https://en.baochinhphu.vn/kim-long-battery-plant-inaugurated-in-hue-city-111261217153417409.htm"
+        ],
+        [
+          "CarNewsChina（12/18）",
+          "https://carnewschina.com/2026/12/18/byds-blade-battery-tech-gets-its-first-factory-outside-china-at-a-130m-usd-vietnamese-plant/"
+        ]
+      ]
+    },
+    {
+      "tag": "整車製造 · 美國",
+      "region": "美國",
+      "date": "2026-12-17",
+      "title": "Scout 將於南卡羅來納工廠替 Audi 生產北美新車",
+      "summary": "Scout Motors 宣布，將在南卡羅來納州 Blythewood 生產為北美市場開發的 Audi 新車。這是繼 Audi 喬治亞州廠計畫之後公布的另一項製造安排，目前公告重點是產地與合作者，量產規格待後續公開。",
+      "sources": [
+        [
+          "Scout Motors 新聞稿（12/17）",
+          "https://www.prnewswire.com/news-releases/scout-motors-to-manufacture-all-new-audi-vehicle-for-the-us-market-at-its-south-carolina-production-center-302970788.html"
+        ]
+      ]
+    },
+    {
+      "tag": "電池供應鏈 · 美國",
+      "region": "美國",
+      "date": "2026-12-18",
+      "title": "CATL 赴美國法院挑戰國防部列名",
+      "summary": "據路透社報導，CATL 在華府聯邦法院提出訴訟，要求撤銷美國國防部將其列入與中國軍方有關企業名單的決定。CATL 主張列名證據不足，並稱部分美國汽車與能源業者因此暫停商業洽談。",
+      "sources": [
+        [
+          "Yahoo Finance 轉述 Reuters（12/18）",
+          "https://finance.yahoo.com/energy/articles/world-biggest-ev-battery-maker-125431817.html"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Targa top",
+    "zh": "Targa 式可拆車頂",
+    "body": "Targa 式可拆車頂會保留擋風玻璃框和座艙後方的固定結構，乘員頭頂的板件可以單獨取下。以本期 Bizzarrini 5300 Aperta Lusso 為例，兩片碳纖維頂板架在擋風玻璃與固定後拱之間。拿掉板件後，兩個座位上方形成開口，車尾和後拱的輪廓仍然清楚。",
+    "source": [
+      [
+        "Bizzarrini 官方：可拆頂板與固定後拱",
+        "https://www.bizzarrini.com/press/una-nuova-alba-bizzarrini-5300-aperta-lusso-combines-modern-luxury-with-60s-elegance"
+      ],
+      [
+        "Wallpaper*：Fabrizio Giugiaro 訪談",
+        "https://www.wallpaper.com/transportation/driving-the-bizzarrini-5300-aperta-lusso"
+      ]
+    ],
+    "diagram": "term.svg"
+  },
+  "color_data": {
+    "interior": {
+      "theme": "Tempête & Maple",
+      "zh": "風暴藍與淡楓木",
+      "intro": "以 Alpine 的霧面風暴藍與 Bizzarrini 的楓木儀表板為靈感。以下 HEX 為本期車室配色示意。",
+      "parts": [
+        [
+          "上儀表板／門上飾板",
+          "風暴藍（示意）",
+          "#33475B",
+          false,
+          "ip-upper",
+          {
+            "src": "Alpine Atelier",
+            "url": "https://media.alpinecars.com/alpine-at-the-2027-brussels-motor-show-heritage-innovation-and-exclusivity/?lang=fra"
+          }
+        ],
+        [
+          "儀表板與門板飾條",
+          "淡楓木（示意）",
+          "#C1A074",
+          false,
+          "ip-decor",
+          {
+            "src": "Bizzarrini",
+            "url": "https://www.bizzarrini.com/press/una-nuova-alba-bizzarrini-5300-aperta-lusso-combines-modern-luxury-with-60s-elegance"
+          }
+        ],
+        [
+          "座椅中央",
+          "暖砂（示意）",
+          "#B9A58C",
+          false,
+          "seat-center",
+          {
+            "src": "Lexus NX",
+            "url": "https://pressroom.lexus.com/the-new-2027-lexus-nx-advancing-hybrid-plug-in-performance-refined-design-and-elevated-in-cabin-experience/"
+          }
+        ],
+        [
+          "座椅側翼",
+          "岩灰（示意）",
+          "#595857",
+          false,
+          "seat-bolster"
+        ],
+        [
+          "門板嵌飾",
+          "霧砂（示意）",
+          "#A28D74",
+          false,
+          "door-insert"
+        ],
+        [
+          "縫線",
+          "淡金（示意）",
+          "#CBB389",
+          false,
+          "stitch"
+        ]
+      ],
+      "evidence": [],
+      "mood": [
+        "沉靜",
+        "暖冷對比",
+        "低反光"
+      ],
+      "mood_text": "深藍放在視野上緣，淡木做水平飾條，暖砂色留在身體接觸的座椅中央。",
+      "vars": {
+        "ip-upper": "#33475B",
+        "ip-decor": "#C1A074",
+        "ip-lower": "#595857",
+        "door-upper": "#33475B",
+        "door-insert": "#A28D74",
+        "armrest": "#595857",
+        "door-lower": "#353536",
+        "stitch": "#CBB389",
+        "console": "#525255",
+        "seat": "#B9A58C",
+        "seat-center": "#B9A58C",
+        "seat-bolster": "#595857",
+        "steering": "#2B3035",
+        "headliner": "light"
+      }
+    }
+  },
+  "design_news": [
+    {
+      "id": "hyundai-project-n-gt",
+      "brand": "Hyundai N",
+      "tag": "客戶賽車 · 韓國",
+      "date": "2026-12-18",
+      "title": "Hyundai N 公布 Project N GT，以專用平台開發入門 GT 客戶賽車",
+      "orig": "Hyundai N announces new Purpose-Built Race Car for Entry Level Customer GT Racing",
+      "summary": "Hyundai N 12 月 18 日公布 Project N GT，由 Hyundai Motorsport 與研發團隊共同開發，採前置引擎、後輪驅動，目標是入門客戶 GT 賽事。動力詳情及參賽級別預定 2027 年公布。",
+      "analysis": [
+        [
+          "架構",
+          "從專用賽車平台起步，底盤和車身可依耐久賽需求配置。"
+        ],
+        [
+          "比例",
+          "官方預告圖的覆罩勾出低矮車頂與拉長的前艙，細部曲面仍待揭露。"
+        ],
+        [
+          "開發",
+          "現階段以易駕駛、耐久和可靠為開發重點，目標涵蓋短程與耐力賽。"
+        ],
+        [
+          "品牌",
+          "在既有 TCR 與單一車型盃之外增加 GT 級距，讓客戶車手有進階選擇。"
+        ]
+      ],
+      "sources": [
+        [
+          "Hyundai 全球新聞室（12/18）",
+          "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001322?category=n-motorsport&topic=nm-n-brand"
+        ]
+      ],
+      "image": {
+        "file": "news-hyundai-n-gt.webp",
+        "alt": "黑色布罩下的 Hyundai Project N GT 客戶賽車官方預告圖",
+        "credit": "Hyundai Motor",
+        "credit_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001322?category=n-motorsport&topic=nm-n-brand"
+      }
+    },
+    {
+      "id": "wey-v8x-v9x-bev-launch",
+      "brand": "WEY",
+      "tag": "純電上市 · 中國",
+      "date": "2026-12-18",
+      "title": "魏牌 V8X、V9X 純電版上市，五座與六座共用半固態電池",
+      "orig": "GWM launched BEV variants of the Wey V9X and V8X with semi-solid-state batteries",
+      "summary": "長城汽車於 12 月 18 日在中國推出魏牌 V8X、V9X 純電版，兩者都搭載 100 kWh 液固混合電池與 900V 架構。上市報導所列未折扣價格分別為人民幣 27.98 萬、35.98 萬元。",
+      "analysis": [
+        [
+          "比例",
+          "V9X 的軸距比 V8X 長 100 mm，以三排 2+2+2 座席突出旗艦定位。"
+        ],
+        [
+          "家族造型",
+          "兩車的水平方向前後特徵與方正輪廓相近，主要靠車長和側窗節奏分出級距。"
+        ],
+        [
+          "座艙",
+          "V8X 是兩塊 17.3 吋螢幕，V9X 則把前艙資訊放進一塊 29.6 吋橫向螢幕。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarNewsChina（12/18）",
+          "https://carnewschina.com/2026/12/18/gwm-launched-bev-variants-of-the-wey-v9x-and-v8x-with-semi-solid-state-batteries/"
+        ]
+      ],
+      "image": {
+        "file": "news-wey-v8x.webp",
+        "alt": "魏牌 V8X 純電版車身外觀",
+        "credit": "WEY（via CarNewsChina）",
+        "credit_url": "https://carnewschina.com/2026/12/18/gwm-launched-bev-variants-of-the-wey-v9x-and-v8x-with-semi-solid-state-batteries/"
+      },
+      "more_images": [
+        {
+          "file": "news-wey-v9x.webp",
+          "alt": "魏牌 V9X 純電版外觀",
+          "credit": "WEY（via CarNewsChina）",
+          "credit_url": "https://carnewschina.com/2026/12/18/gwm-launched-bev-variants-of-the-wey-v9x-and-v8x-with-semi-solid-state-batteries/"
+        }
+      ]
+    },
+    {
+      "id": "hyundai-santa-fe-korea-orders",
+      "brand": "Hyundai",
+      "tag": "小改款 · 韓國",
+      "date": "2026-12-18",
+      "title": "Hyundai Santa Fe 小改款在韓國開放訂購：H-Edge 燈組與分離式雙螢幕上車（舊題新訊）",
+      "orig": "현대자동차, 더 뉴 싼타페 계약 개시",
+      "summary": "Hyundai 12 月 18 日開放韓國市場訂購第五代 Santa Fe 小改款，汽油版從 3,856 萬韓元起、油電版從 4,314 萬韓元起。此前已公開外觀和座艙，本次確認兩種動力及五種等級的上市編成。",
+      "analysis": [
+        [
+          "燈號",
+          "前後以垂直、水平的 H-Edge 燈條呼應方正車身，讓大面積保桿與尾門有清楚的視覺邊界。"
+        ],
+        [
+          "比例",
+          "前、後懸較改款前分別增加 15 與 35 mm。後方仍以大開口尾門為中心，再用保桿向兩側收邊。"
+        ],
+        [
+          "介面",
+          "窄幅駕駛資訊幕與大型 Pleos Connect 中央螢幕各自獨立，將行車資訊和觸控操作分開。"
+        ],
+        [
+          "配色",
+          "XRT 以專用格柵、下護板及座椅紋樣塑造戶外風格；Black Ink 則把外觀與座艙都收進黑色系。"
+        ]
+      ],
+      "sources": [
+        [
+          "Hyundai Motor Group（12/18）",
+          "https://hyundaimotorgroup.co.kr/ko/news/hyundai-motor-company-new-santa-fe-pre-orders-begin"
+        ],
+        [
+          "Hyundai Motor Group 車型資料（12/16）",
+          "https://hyundaimotorgroup.co.kr/ko/news/hyundai-motor-company-new-santa-fe-unveiled"
+        ]
+      ],
+      "image": {
+        "file": "news-santa-fe.webp",
+        "alt": "Hyundai Santa Fe 小改款官方產品照",
+        "credit": "Hyundai Motor Group",
+        "credit_url": "https://hyundaimotorgroup.co.kr/ko/news/hyundai-motor-company-new-santa-fe-unveiled"
+      }
+    },
+    {
+      "id": "zeekr-009-grand-launch",
+      "brand": "Zeekr",
+      "tag": "改款上市 · 中國",
+      "date": "2026-12-17",
+      "title": "極氪 009 Grand 正式上市：新 GH 車徽，四座車艙導入可升降調光窗（舊題新訊）",
+      "orig": "Zeekr launches updated 009 Grand MPV from $119,100 with 900V platform and exclusive emblem",
+      "summary": "極氪 12 月 17 日公布改款 009 Grand 光輝的正式編成，標準版自人民幣 79.9 萬元起，較預售起價少 10 萬元，預計 2027 年 1 月交車。新款升級至 900V 架構，本次另公布 Grand 專用車徽及後座隔間配置。",
+      "analysis": [
+        [
+          "識別",
+          "GH 字樣融合成獨立徽章，再搭配前後保桿的鍍鉻細節，讓四座旗艦與一般 009 在近看時更容易辨認。"
+        ],
+        [
+          "空間",
+          "獨立後座加上可升降的調光窗，乘客可在前後排相通與後艙獨立兩種狀態之間切換。"
+        ],
+        [
+          "介面",
+          "隔間同時整合 40 吋投影、35.6 吋控制台顯示器與 38 吋調光窗，把影音與隱私集中在前排椅背後方。"
+        ]
+      ],
+      "sources": [
+        [
+          "CnEVPost（12/17）",
+          "https://cnevpost.com/2026/12/17/zeekr-launches-updated-009-grand-mpv/"
+        ]
+      ],
+      "image": {
+        "file": "news-009-grand.webp",
+        "alt": "白色極氪 009 Grand 改款展示車正面",
+        "credit": "Zeekr（via CnEVPost）",
+        "credit_url": "https://cnevpost.com/2026/12/17/zeekr-launches-updated-009-grand-mpv/"
+      }
+    },
+    {
+      "id": "honda-vezel-trailsport-rs",
+      "brand": "Honda",
+      "tag": "新等級上市 · 日本",
+      "date": "2026-12-17",
+      "title": "Honda Vezel TrailSport 與更新版 RS 日本開賣：橘黑戶外風對上霧黑街跑風",
+      "orig": "「VEZEL」に新グレード「e:HEV TRAILSPORT」を設定するとともに、「e:HEV RS」を一部改良し発売",
+      "summary": "Honda 12 月 17 日確認 Vezel e:HEV TrailSport 及更新版 e:HEV RS 翌日在日本開賣。兩款都採用 Honda S+ Shift，這是品牌首次把這套模擬有段換檔感的油電控制導入 SUV。",
+      "analysis": [
+        [
+          "戶外造型",
+          "TrailSport 保留斜背車側輪廓，用專用格柵、車頂架及橘色霧燈飾件集中塑造戶外辨識。"
+        ],
+        [
+          "內裝材質",
+          "黑橘雙色座椅採用具潑水、抗油特性的 FABTECT，呼應外觀的橘色細節。"
+        ],
+        [
+          "街道風格",
+          "RS 以霧黑格柵、黑色徽章和 18 吋深色輪圈收斂外觀，車內用運動座椅和踏板延續同一方向。"
+        ]
+      ],
+      "sources": [
+        [
+          "Honda 官方新聞室（12/17）",
+          "https://global.honda/jp/news/2026/4261217-vezel.html"
+        ],
+        [
+          "Car Watch（12/18）",
+          "https://car.watch.impress.co.jp/docs/news/2165437.html"
+        ]
+      ],
+      "image": {
+        "file": "news-vezel.webp",
+        "alt": "Honda Vezel e:HEV TrailSport 官方產品照",
+        "credit": "Honda",
+        "credit_url": "https://global.honda/jp/news/2026/4261217-vezel.html"
+      },
+      "more_images": [
+        {
+          "file": "news-vezel-rs.webp",
+          "alt": "Honda Vezel e:HEV RS 官方產品照",
+          "credit": "Honda",
+          "credit_url": "https://global.honda/jp/news/2026/4261217-vezel.html"
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi-pajero-africa-eco-race",
+      "brand": "Mitsubishi",
+      "tag": "拉力賽車 · 日本",
+      "date": "2026-12-17",
+      "title": "Mitsubishi Pajero 將跑非洲生態拉力賽：保留量產車身，重點更換懸吊與輪胎（舊題新訊）",
+      "orig": "Mitsubishi Motors to Enter All-New Pajero in the African Eco Race 2027",
+      "summary": "Mitsubishi 確認 2027 年 1 月將由增岡浩駕駛全新 Pajero，與 Triton、Delica D:5 一同參加 Africa Eco Race 的非計時 Raid Travel 組。前期報導日本開賣，本次重點是三車編成、賽事測試和接近量產規格的改裝。",
+      "analysis": [
+        [
+          "車姿",
+          "主要變更集中在可調式避震器、18 吋輪圈及泥地胎。越野胎和輪拱的比例成為外觀上最容易辨認的差異。"
+        ],
+        [
+          "防護",
+          "底盤及油箱增設護板，另加擋泥板。這些部件各自對應岩石、碎石與沙地的使用環境。"
+        ],
+        [
+          "驗證",
+          "非計時組依賽事路線行駛，車隊計畫用約 6,000 公里的路線驗證越野能力、可靠性及耐久性。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mitsubishi Motors 官方新聞室（12/17）",
+          "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261217_2.html"
+        ]
+      ],
+      "image": {
+        "file": "news-pajero.webp",
+        "alt": "Mitsubishi Ralliart 的新一代 Pajero 非洲生態拉力賽用車",
+        "credit": "Mitsubishi Motors",
+        "credit_url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261217_2.html"
+      }
+    },
+    {
+      "id": "nio-et5t-trims",
+      "brand": "Nio",
+      "tag": "新車編成 · 中國",
+      "date": "2026-12-18",
+      "title": "新一代蔚來 ET5T 揭露三種編成：正式售價將在 Nio Day 公布（舊題新訊）",
+      "orig": "Nio reveals 3 trims for all-new ET5T, to announce final prices directly on December 19",
+      "summary": "蔚來在 12 月 18 日確認全新 ET5 Touring 將有長續航豪華、性能旗艦及 Contour 特別版三種編成。各車型配備與正式售價預定在 12 月 19 日武漢 Nio Day 公布，交付預計次年 4 月初開始。",
+      "analysis": [
+        [
+          "比例",
+          "相較前代，軸距延長 162 mm 來到 3,050 mm。側面更接近中大型旅行車，拉長了前後輪之間的視覺節奏。"
+        ],
+        [
+          "旅行用途",
+          "這次官方圖示範同色車頂箱。車頂仍保留旅行車的長輪廓，加裝置物箱後可以直接看出它與車身體量的關係。"
+        ],
+        [
+          "設計定位",
+          "三種車型名稱分出長途、性能與特仕方向；各版本的外觀和內裝差異要等正式配備表確認。"
+        ]
+      ],
+      "sources": [
+        [
+          "CnEVPost（12/18）",
+          "https://cnevpost.com/2026/12/18/nio-3-trims-new-et5t-final-prices-dec-19/"
+        ]
+      ],
+      "image": {
+        "file": "news-et5t.webp",
+        "alt": "配有同色車頂箱的銅色蔚來 ET5 Touring，後側視角",
+        "credit": "Nio（via CnEVPost）",
+        "credit_url": "https://cnevpost.com/2026/12/18/nio-3-trims-new-et5t-final-prices-dec-19/"
+      }
+    }
+  ],
+  "date": "2026-12-19",
+  "weekday": "週六",
+  "issue_no": 73
+}
