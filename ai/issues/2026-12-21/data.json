@@ -1,0 +1,604 @@
+{
+ "date": "2026-12-21",
+ "weekday": "週一",
+ "issue_no": 74,
+ "lede": "OpenAI 分享 ChatGPT 互動回答的呈現方式，Claude 開始測試桌面聽寫。Adobe 更新生成式工具的偏好設定，Google 展示 Gemini Notebook 的沉浸式音訊摘要。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "openai-intelligent-ui-engineering",
+   "org": "OpenAI",
+   "tag": "介面工程",
+   "date": "2026-12-18",
+   "title": "OpenAI 公開 ChatGPT Intelligent UI 的回答呈現方式",
+   "short_title": "ChatGPT 互動回答如何運作",
+   "orig": "How we built Intelligent UI in ChatGPT",
+   "one": "模型可在回答中選用比較卡片、圖表與可操作的元件，讓使用者直接在對話內探索。",
+   "summary": "OpenAI 的工程文章說明，系統會在伺服器端將回答資料編譯成介面，再由用戶端處理狀態與互動，並以各平台的原生呈現方式適配。模型可以逐步補齊資料，讓已完成的部分先顯示。這篇揭露的是既有功能的工程方法。",
+   "links": [
+    [
+     "OpenAI 工程文章（12/18）",
+     "https://openai.com/index/how-we-built-intelligent-ui/"
+    ]
+   ],
+   "image": {
+    "file": "ai-intelligent-ui.webp",
+    "alt": "OpenAI Intelligent UI 工程文章主視覺",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/how-we-built-intelligent-ui/"
+   },
+   "gloss": [
+    [
+     "串流呈現",
+     "資料還在生成時，系統就先把已收到且可用的部分呈現給讀者。"
+    ]
+   ]
+  },
+  {
+   "id": "anthropic-quick-write-beta",
+   "org": "Anthropic",
+   "tag": "語音輸入 Beta",
+   "date": "2026-12-17",
+   "title": "Claude Quick Write 開始測試，可在其他桌面程式的游標位置輸入聽寫",
+   "short_title": "Claude 快速聽寫進入 Beta",
+   "orig": "Dictate with quick write",
+   "one": "開啟 Quick Write 後，說出的話會轉成文字，插入目前桌面程式的輸入欄。",
+   "summary": "Anthropic 開始在 macOS、Windows 及 Linux 的 X11 環境推出 Beta。使用者可從 Claude 桌面版設定功能，再把語音輸入到郵件、文件等程式。提交前可在原程式檢查人名、對話語言與專有名詞。",
+   "links": [
+    [
+     "Claude 官方版本說明（12/17）",
+     "https://claude.com/changelog/dictate-with-quick-write"
+    ],
+    [
+     "Tom’s Guide 實測（12/18）",
+     "https://www.tomsguide.com/ai/claude/anthropics-claude-can-now-write-your-emails-and-run-tasks-by-voice-targeting-chatgpt-gemini-and-boring-busywork"
+    ]
+   ],
+   "image": {
+    "file": "ai-claude-quick-write.webp",
+    "alt": "Claude Quick Write 在郵件草稿下方的聽寫狀態",
+    "credit": "Anthropic",
+    "credit_url": "https://claude.com/changelog/dictate-with-quick-write"
+   },
+   "gloss": [
+    [
+     "X11",
+     "Linux 桌面可使用的其中一種視窗系統。"
+    ]
+   ]
+  },
+  {
+   "id": "openai-chatgpt-marketing-apps",
+   "org": "OpenAI",
+   "tag": "行銷工具整合",
+   "date": "2026-12-18",
+   "title": "OpenAI 推出 ChatGPT Marketing 外掛，串接品牌素材與行銷工具",
+   "short_title": "ChatGPT 串接行銷工具",
+   "orig": "Market beyond your means",
+   "one": "行銷外掛可從已連結的素材庫取得資料，再在對話中整理研究、簡報和創意方向。",
+   "summary": "OpenAI 以 Figma、Canva、Adobe Creative Cloud、CapCut 等工具舉例，展示從研究到視覺草案的工作流程。官方用虛構的訪談與評論示範如何整理成可測試的短片方向。實際可用的連接器與資料範圍依帳號、管理員設定和各工具而異。",
+   "links": [
+    [
+     "OpenAI 產品示範（12/18）",
+     "https://openai.com/index/market-beyond-your-means/"
+    ]
+   ],
+   "image": {
+    "file": "ai-marketing.webp",
+    "alt": "ChatGPT 對照訪談與評論並整理行銷短片提案的介面",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/market-beyond-your-means/"
+   },
+   "gloss": [
+    [
+     "連接器",
+     "讓對話介面取用已連結服務的資料或功能。"
+    ]
+   ]
+  },
+  {
+   "id": "adobe-creative-cloud-genai-switch",
+   "org": "Adobe",
+   "tag": "設定更新",
+   "date": "2026-12-16",
+   "title": "Photoshop 與 Lightroom 新增生成式 AI 功能開關",
+   "short_title": "Adobe 開放關閉生成式工具",
+   "orig": "Expanding choice, control, and transparency over Generative AI across Creative Cloud",
+   "one": "在支援版本可從偏好設定停用生成式工具，依案子的影像規範切換。",
+   "summary": "Adobe 宣布 Photoshop 桌面與網頁版、Lightroom 桌面及 Lightroom Classic 提供設定，用來停用或重新啟用生成式 AI 功能。停用後，Generative Fill 等工具會變成不可選。Adobe 表示將分階段擴及更多 Creative Cloud 應用程式。",
+   "links": [
+    [
+     "Adobe 官方更新（12/16）",
+     "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    ],
+    [
+     "Digital Camera World 操作說明",
+     "https://www.digitalcameraworld.com/tech/software/creators-pushed-back-and-adobe-listened-photoshop-and-lightroom-now-have-an-off-button-for-genai-heres-how-to-use-it"
+    ]
+   ],
+   "image": {
+    "file": "ai-adobe-switch.webp",
+    "alt": "Adobe 設定中可勾選啟用生成式 AI 功能的畫面",
+    "credit": "Adobe",
+    "credit_url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+   },
+   "gloss": [
+    [
+     "Generative Fill",
+     "依提示詞生成並替換選取區域的影像內容。"
+    ]
+   ]
+  },
+  {
+   "id": "gemini-notebook-immersive-audio",
+   "org": "Google",
+   "tag": "音訊摘要 Beta",
+   "date": "2026-12-16",
+   "title": "Gemini Notebook 加入沉浸式音訊摘要，可從資料生成配樂與音效",
+   "short_title": "Gemini Notebook 擴充音訊摘要",
+   "orig": "Gemini Notebook adds immersive audio overviews",
+   "one": "同一份筆記可用帶配樂和音效的旁白編排生成音訊摘要，適合比較不同敘事方式。",
+   "summary": "Google 公布沉浸式音訊摘要測試功能，可在語音解說之外加入配樂和音效。使用者可以為來源資料設定摘要方向，實際語言與功能是否顯示依官方說明和帳號開放狀況為準。製作有數字或訪談引述的素材時，仍需對照原文。",
+   "links": [
+    [
+     "Google 官方發布（12/16）",
+     "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+    ],
+    [
+     "Gemini Notebook 使用說明",
+     "https://support.google.com/gemininotebook/answer/16212820"
+    ]
+   ],
+   "image": {
+    "file": "ai-notebook.webp",
+    "alt": "Google Gemini Notebook 沉浸式音訊摘要公告主視覺",
+    "credit": "Google",
+    "credit_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/"
+   },
+   "gloss": [
+    [
+     "音訊摘要",
+     "把所選參考來源整理成可以收聽的解說。"
+    ]
+   ]
+  }
+ ],
+ "columns": [],
+ "tutorials": [
+  {
+   "id": "tut-firefly-composition-reference",
+   "title": "用 Firefly 的構圖參考測試同一車身比例",
+   "learn": "用側視草圖固定主要輪廓，再試不同背景與光線，觀察哪些比例特徵能保留。",
+   "level": "入門",
+   "vram": "使用 Firefly 網頁版，生成由雲端執行。",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "構圖參考",
+     "使用參考圖中的位置、深度與輪廓約束新圖。"
+    ]
+   ],
+   "steps": [
+    "在 Adobe Firefly 的文字生圖介面，選擇支援 Composition 的模型。",
+    "上傳自己繪製的側面草圖，指定想探索的展示環境與光線。",
+    "調整構圖參考的強度，以相同文字提示生成兩組。",
+    "把輪拱位置、頂線與地面高度排在一起比較，把偏離比例的圖挑掉。"
+   ],
+   "links": [
+    [
+     "Adobe Firefly 官方文件",
+     "https://helpx.adobe.com/firefly/web/work-with-images/generate-images/generate-images-from-text-descriptions.html"
+    ]
+   ]
+  },
+  {
+   "id": "tut-comfyui-subgraph-batch-review",
+   "title": "把重複的 ComfyUI 流程收成子圖",
+   "learn": "把一段經常重複的處理收進單一節點，其餘人只需要看到必填的參數。",
+   "level": "中階",
+   "vram": "子圖只改變流程的安排，顯示記憶體需求取決於圖內模型。",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "子圖",
+     "封裝多個節點與內部連線，可從外部接入所需的輸入和輸出。"
+    ]
+   ],
+   "steps": [
+    "開啟已能執行的流程，先另存副本。",
+    "選取重複使用的一組相連節點，從右鍵選單轉成子圖。",
+    "打開子圖，檢查外部必要的圖像、參數輸入和輸出名稱，避免把實驗設定一併固定。",
+    "以同一張圖及相同設定分別執行封裝前後版本，確認輸出流程一致。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方子圖文件",
+     "https://docs.comfy.org/interface/features/subgraph"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "本週 AI 新功能示範：沉浸式音訊摘要與 Claude 聽寫",
+  "orig": "AI News: This Was a Really Fun Week (5 Incredible Updates)",
+  "channel": "Paul J Lipsky",
+  "youtube_id": "opVvU6Id03I",
+  "url": "https://www.youtube.com/watch?v=opVvU6Id03I",
+  "date": "2026-12-18",
+  "thumb": {
+   "file": "yt-opVvU6Id03I.webp",
+   "alt": "本週 AI 新功能影片的 YouTube 縮圖",
+   "credit": "Paul J Lipsky（YouTube 縮圖）"
+  },
+  "one": "創作者用本週多個產品示範比較音訊摘要與即時互動，適合搭配官方說明查看。"
+ },
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "截稿前未見已核實的新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "截稿前未見已核實的新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "截稿前未見已核實的新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "截稿前未見已核實的新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "截稿前未見已核實的新消息。",
+   "updates": []
+  }
+ ],
+ "caveats": [
+  "新聞與三項榜單於台灣時間 12 月 20 日晚間核對。語音與生成工具的可用性依版本、方案和開放區域而異。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-21",
+  "compared_to": "2026-12-19",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "as_of": "2026-12-18",
+    "metric": "Arena score",
+    "fetched": "2026-12-20",
+    "carried_from": "2026-12-19",
+    "latest_as_of": "2026-12-18",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1550,
+      "ci": 11,
+      "delta": 4
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1527,
+      "ci": 7,
+      "delta": -11
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1523,
+      "delta": -8
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1514,
+      "delta": -7
+     },
+     {
+      "rank": 5,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1513,
+      "ci": 5,
+      "move": 4,
+      "delta": 8
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2 (Max)",
+      "org": "Anthropic",
+      "score": 1507,
+      "ci": 7,
+      "new": true
+     },
+     {
+      "rank": 7,
+      "model": "Claude Fable 5 (High)",
+      "org": "Anthropic",
+      "score": 1504,
+      "ci": 4,
+      "new": true
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1504,
+      "move": -3,
+      "delta": -7
+     },
+     {
+      "rank": 9,
+      "model": "Claude Opus 4.6 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 3,
+      "new": true
+     },
+     {
+      "rank": 10,
+      "model": "Claude Opus 4.7 (High)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 4,
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-19",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "as_of": "2026-12-10",
+    "metric": "Elo",
+    "fetched": "2026-12-20",
+    "carried_from": "2026-11-11",
+    "latest_as_of": "2026-12-20",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 12,
+      "move": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1212,
+      "ci": 14,
+      "new": true
+     },
+     {
+      "rank": 5,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1211,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 13,
+      "move": -2,
+      "delta": -9
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "move": -1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1186,
+      "ci": 12,
+      "delta": 2
+     },
+     {
+      "rank": 9,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1183,
+      "ci": 12,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "score": 1178,
+      "ci": 12,
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-19",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1213 (+2)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1213 (+1)",
+      "FLUX 3.1 Image (Fast): #8→#8 (0 名), 1186→1185 (-1)",
+      "FLUX 3.1 Image (Quality): #9→#9 (0 名), 1183→1182 (-1)",
+      "Kling Image 4.0: #10→#10 (0 名), 1178→1177 (-1)"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-17",
+    "metric": "Elo",
+    "fetched": "2026-12-20",
+    "carried_from": "2026-12-17",
+    "latest_as_of": "2026-12-20",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1260,
+      "ci": 13,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1209,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 3,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 4,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 5,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1171,
+      "ci": 11,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1169,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 8,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-19",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   }
+  ]
+ }
+}

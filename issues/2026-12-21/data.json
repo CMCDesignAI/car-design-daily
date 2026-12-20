@@ -1,0 +1,613 @@
+{
+  "date": "2026-12-21",
+  "weekday": "週一",
+  "issue_no": 74,
+  "lede": "蔚來第二代 ET5T 公布正式售價，Lexus TZ 在日本推出 MODELLISTA 外觀套件。設計專欄拆解 Ferrari Luce 如何把玻璃乘員艙、車身與空力表面分成兩層。",
+  "design_news": [
+    {
+      "id": "nio-et5t-launch",
+      "brand": "NIO",
+      "tag": "旅行車上市 · 中國",
+      "date": "2026-12-19",
+      "title": "第二代蔚來 ET5T 公布正式售價，推出品牌首款單馬達旅行車",
+      "orig": "The NIO All-New ET5T Unveiled, Starting at RMB 278,800",
+      "summary": "蔚來於 12 月 19 日在武漢 NIO Day 公布第二代 ET5T 三個版本的正式售價，人民幣 27.88 萬元起，採電池租用方案為 17.08 萬元起。展車預定 2027 年 3 月到店，4 月上旬開始交付。",
+      "analysis": [
+        [
+          "產品分工",
+          "入門長續航版採單馬達後驅，另外兩款維持雙馬達四驅，外觀基本比例共用。"
+        ],
+        [
+          "側面比例",
+          "新世代車長與軸距加大，車頂延伸到尾門上方，側窗後端收尖，讓長頂線在尾部有明確收束。"
+        ],
+        [
+          "車尾圖形",
+          "橫向尾燈切過尾門，配合深色後窗下緣，從正後方建立較寬的視覺基準。"
+        ],
+        [
+          "旅行機能",
+          "官方以帶車頂箱的照片展示配置。箱體順著頂線安排，避免在側視圖把車頂後段截斷。"
+        ]
+      ],
+      "sources": [
+        [
+          "NIO 官方規格與售價",
+          "https://www.nio.com/news/20261219001"
+        ],
+        [
+          "NIO Day 活動公告",
+          "https://www.nio.com/news/20261220001"
+        ]
+      ],
+      "image": {
+        "file": "news-nio.webp",
+        "alt": "第二代蔚來 ET5T 的旅行車車身與長車頂",
+        "credit": "NIO",
+        "credit_url": "https://www.nio.com/news/20261219001"
+      },
+      "more_images": [
+        {
+          "file": "news-nio-rear.webp",
+          "alt": "蔚來 ET5T 貫穿式尾燈與大面積尾門",
+          "credit": "NIO (via CnEVPost)",
+          "credit_url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/"
+        }
+      ]
+    },
+    {
+      "id": "lexus-tz-modellista-jp",
+      "brand": "Lexus／MODELLISTA",
+      "tag": "原廠選配 · 日本",
+      "date": "2026-12-18",
+      "title": "MODELLISTA 為 Lexus TZ 推出四件式外觀套件與鍛造輪圈",
+      "orig": "レクサスの新型「TZ」向けモデリスタのカスタマイズアイテム",
+      "summary": "Lexus 三排純電休旅 TZ 在日本發表之際，MODELLISTA 同步上市四件式外觀套件與 22 吋鍛造鋁圈。套件依配置為 56.65 萬至 63.8 萬日圓，輪圈一車份為 133.87 萬日圓。",
+      "analysis": [
+        [
+          "視覺基準",
+          "前下擾流、側裙及後下導流件的車色下緣連成一圈，統一車身下端的高度感。"
+        ],
+        [
+          "形態呼應",
+          "後側飾板用細長狹縫重複前端鋸齒紋，讓前後裝飾具有共同方向。"
+        ],
+        [
+          "表面處理",
+          "鍛造輪圈疊加黑色切削與黑色透明漆，保留切面高光，同時壓低輪面整體明度。"
+        ]
+      ],
+      "sources": [
+        [
+          "MODELLISTA 官方",
+          "https://www.modellista.co.jp/press/2026/1217_tz/"
+        ],
+        [
+          "Car Watch（12/18）",
+          "https://car.watch.impress.co.jp/docs/news/2166149.html"
+        ]
+      ],
+      "image": {
+        "file": "news-lexus.webp",
+        "alt": "搭載 MODELLISTA 外觀套件及 22 吋鍛造輪圈的 Lexus TZ",
+        "credit": "MODELLISTA",
+        "credit_url": "https://www.modellista.co.jp/product/tz/"
+      }
+    },
+    {
+      "id": "denza-z-china-timing",
+      "brand": "Denza 騰勢",
+      "tag": "上市預告 · 中國",
+      "date": "2026-12-19",
+      "title": "外媒報導騰勢 Z 擬於 12 月下旬在中國上市",
+      "orig": "Denza Z Set for Late December Launch in China",
+      "summary": "China Auto Daily 12 月 19 日引述比亞迪董事長王傳福，稱騰勢 Z 將於 12 月下旬在中國推出。報導尚未提供確切日期，正式售價與交付時程仍以車廠公告為準。",
+      "analysis": [
+        [
+          "量產輪廓",
+          "照片顯示車頂集中在前後輪之間，低鼻尖與隆起的前輪拱加強了低坐姿觀感。"
+        ],
+        [
+          "燈具圖形",
+          "窄燈帶在兩側向後延伸，燈體下方仍以獨立進氣開口維持上下層次。"
+        ],
+        [
+          "版本辨識",
+          "公開圖片涵蓋不同配置，後翼等外觀項目需等上市規格確認。"
+        ]
+      ],
+      "sources": [
+        [
+          "China Auto Daily（12/19）",
+          "https://chinaautodaily.com/denza-z-launch/"
+        ],
+        [
+          "BYD 德國官方技術資料",
+          "https://www.byd.com/material/__EU/byd-site/de/news-de/press/2026/12.26/261217-pr_denza-z-nordschleife-rekord-2026/PR-171226_DENZA-Z-setzt-neuen-Rundenrekord-fu%CC%88r-elektrische-Serienfahrzeuge-auf-der-Nu%CC%88rburgring-Nordschleife_DE.pdf"
+        ]
+      ],
+      "image": {
+        "file": "news-denza.webp",
+        "alt": "展出的淺青色騰勢 Z，具有低車頭及窄燈組",
+        "credit": "China Auto Daily",
+        "credit_url": "https://chinaautodaily.com/denza-z-launch/"
+      }
+    },
+    {
+      "id": "mitsuoka-tas-2027-preview",
+      "brand": "Mitsuoka 光岡",
+      "tag": "車展預告 · 日本",
+      "date": "2026-12-18",
+      "title": "光岡將首度參展東京改裝車展，預告新原型車亮相",
+      "orig": "光岡自動車、新型プロトタイプを「東京オートサロン2027」で初披露",
+      "summary": "光岡公布將於 2027 年 1 月 15 日至 17 日參加 Tokyo Auto Salon，準備帶來尚未公開的新原型車、LA1 與 M55 × MOONEYES 三款展品。本期圖片為確定參展的 LA1。",
+      "analysis": [
+        [
+          "LA1",
+          "從早期套件車取材，使用圓燈、突出的前後輪拱與雙色側面建立復古比例。"
+        ],
+        [
+          "M55",
+          "另一輛展車以 1970 年代風格的 M55 為基礎，與 MOONEYES 合作呈現不同時期的客製語彙。"
+        ],
+        [
+          "新原型",
+          "車廠把車型名稱和細節留到現場，因此現階段可辨識的設計資訊來自另外兩輛展品。"
+        ]
+      ],
+      "sources": [
+        [
+          "Car Watch（12/18）",
+          "https://car.watch.impress.co.jp/docs/news/2165951.html"
+        ],
+        [
+          "光岡官方新聞",
+          "https://www.mitsuoka-motor.com/news/"
+        ]
+      ],
+      "image": {
+        "file": "news-mitsuoka.webp",
+        "alt": "光岡確定參展的 LA1，配有圓燈和雙色車身",
+        "credit": "Mitsuoka (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2165951.html"
+      }
+    },
+    {
+      "id": "vw-id-buzz-jp-update",
+      "brand": "Volkswagen",
+      "tag": "規格更新 · 日本",
+      "date": "2026-12-18",
+      "title": "日本版 Volkswagen ID. Buzz 更新馬達、導航及 B 模式",
+      "orig": "フォルクスワーゲン、バッテリEVミニバン「ID. Buzz」を一部仕様変更して価格も改定",
+      "summary": "日本導入的 ID. Buzz 更新馬達，標準軸距版 WLTC 續航由 524 增至 542 公里，長軸版由 554 增至 575 公里。兩款同步調整車機介面並加入導航，B 模式也加入單踏板駕駛。",
+      "analysis": [
+        [
+          "空間形態",
+          "短前艙、大面積側窗與近直立車尾，在標準及長軸版上維持同一廂型輪廓。"
+        ],
+        [
+          "圖形識別",
+          "前方大面積車色與上部窗帶把車身分成兩層；這套圖形在兩種軸距都容易辨認。"
+        ],
+        [
+          "駕駛介面",
+          "B 模式成為單踏板體驗的入口。車機另加原生導航，日常操作多一種不用投影手機的選擇。"
+        ]
+      ],
+      "sources": [
+        [
+          "Car Watch（12/18）",
+          "https://car.watch.impress.co.jp/docs/news/2165945.html"
+        ]
+      ],
+      "image": {
+        "file": "news-vw.webp",
+        "alt": "日本版 Volkswagen ID. Buzz 純電廂型車",
+        "credit": "Volkswagen Japan (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2165945.html"
+      }
+    },
+    {
+      "id": "toyota-gr-corolla-everest",
+      "brand": "Toyota GR",
+      "tag": "年式更新 · 美國",
+      "date": "2026-12-19",
+      "title": "美規 2027 Toyota GR Corolla 新增 Everest 車色",
+      "orig": "Toyota’s 2027 GR Corolla Adds A New Color And Costs More",
+      "summary": "Carscoops 12 月 19 日整理的美規 2027 GR Corolla 仍採渦輪三缸與 GR-FOUR 四驅。Toyota 在 12 月 15 日公布 Premium Plus 加入 Everest 車漆，紀念美規車轉至英國 Burnaston 生產。",
+      "analysis": [
+        [
+          "色彩對比",
+          "Everest 的青綠色在黑色開口、輪圈與窗框之間形成較明顯的明度差。"
+        ],
+        [
+          "車肩",
+          "實車可見後輪前方的外拋面，顏色連過門板與輪拱，較容易讀到後軸的寬度。"
+        ],
+        [
+          "前端表情",
+          "黑色下格柵與兩側低位開口占據車頭下半；燈具與葉子板仍在較高位置保持獨立。"
+        ]
+      ],
+      "sources": [
+        [
+          "TOYOTA GAZOO Racing 美國官方",
+          "https://pressroom.gazooracing.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/"
+        ],
+        [
+          "Carscoops（12/19）",
+          "https://www.carscoops.com/2349187/2027-toyota-gr-corolla-usa/"
+        ]
+      ],
+      "image": {
+        "file": "news-toyota.webp",
+        "alt": "採 Everest 車色的美規 Toyota GR Corolla",
+        "credit": "Toyota (via Carscoops)",
+        "credit_url": "https://www.carscoops.com/2349187/2027-toyota-gr-corolla-usa/"
+      }
+    },
+    {
+      "id": "mitsubishi-outlander-phev-roadtest",
+      "brand": "Mitsubishi",
+      "tag": "改款試駕 · 澳洲",
+      "date": "2026-12-18",
+      "title": "澳洲道路實測 Mitsubishi Outlander PHEV，檢視三排插混休旅改款",
+      "orig": "The Mitsubishi Outlander PHEV Is Still Good, But Is Feeling Its Age",
+      "summary": "Carscoops 試駕已在澳洲推出更新的 Outlander PHEV，檢視電池與底盤改進在實際行駛中的效果，並觀察三排座艙在日常情境下的取捨。",
+      "analysis": [
+        [
+          "家族面貌",
+          "雙層車燈與直立前端延續 Dynamic Shield 的辨識圖形。"
+        ],
+        [
+          "排布",
+          "車頂在第二排上方保持高度，第三排則位於後輪附近，實用性仍受乘員身高和行李需求影響。"
+        ],
+        [
+          "改款方向",
+          "報導指出品牌把這次更新集中在電池與行路表現，車身比例與車頭辨識度大致延續。"
+        ]
+      ],
+      "sources": [
+        [
+          "Carscoops 澳洲試駕",
+          "https://www.carscoops.com/2350966/2026-mitsubishi-outlander-phev-review/"
+        ]
+      ],
+      "image": {
+        "file": "news-outlander.webp",
+        "alt": "澳洲道路試駕的 Mitsubishi Outlander PHEV",
+        "credit": "Carscoops",
+        "credit_url": "https://www.carscoops.com/2350966/2026-mitsubishi-outlander-phev-review/"
+      }
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "column-ferrari-luce-two-bodies",
+      "source": "Wallpaper*",
+      "column": "設計師訪談",
+      "design_tag": "設計手法",
+      "date": "2026-05-26",
+      "url": "https://www.wallpaper.com/transportation/marc-newson-ferrari-luce-interview",
+      "orig": "Marc Newson and his team discuss the challenges and innovations of the Ferrari Luce",
+      "title": "Ferrari Luce：把玻璃乘員艙與外層空力車身分開畫",
+      "points": [
+        "LoveFrom 從五座四門的乘員需求出發，先建立玻璃座艙，再處理外側鋁製車身。",
+        "接縫、色差和實際間隙共同界定兩層，車身同色時仍可透過陰影辨認。",
+        "前後翼面納入輪廓，側視圖同時讀得到高座艙與低車身。",
+        "座艙以獨立儀表、中央顯示及實體操件，讓不同任務有各自的位置。"
+      ],
+      "image": {
+        "file": "column-luce.jpg",
+        "alt": "Ferrari Luce 的玻璃乘員艙與外層車體",
+        "credit": "Ferrari (via Wallpaper*)",
+        "credit_url": "https://www.wallpaper.com/transportation/marc-newson-ferrari-luce-interview"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "先把五個座位裝進同一條輪廓",
+            "p": [
+              "Ferrari 與 LoveFrom 面對的是一輛四門五座純電車。Marc Newson 在訪談中說，團隊先把乘客所在的空間想成連成一體的玻璃艙，讓這個體積先回應乘坐、視野與出入，再畫車身的外層。從側面看，後座上方的頂線保有高度；三人後排與平整的地板也直接反映了這個設計起點。如果從傳統低鼻長引擎蓋起筆，前端和更高的乘員空間容易變成兩種迥異的體量，因此團隊把車頭也納入連續的座艙外形。"
+            ]
+          },
+          {
+            "h": "用可見的間隙把兩層分開",
+            "p": [
+              "外層鋁製鈑件從輪拱向車頭、車尾包覆座艙。在相接的位置，設計留下實際間隙，讓玻璃、深色內層與車漆之間有可辨認的陰影。光線轉向時，陰影仍能維持層次。車頭中央低下去，兩側翼面仍帶出前端的寬度。從後方看，尾翼與下方的外殼呼應，讓藏在中間的透明量體顯得更窄。間隙有助於讀清各個表面，也讓前後的空力部件有明確位置。"
+            ]
+          },
+          {
+            "h": "讓翼面參與整體比例",
+            "p": [
+              "訪談中，Newson 把中央艙與外殼視為共同工作的兩個構成。正側視圖可以同時沿著玻璃艙的連續輪廓讀到車頭和車頂，也可以沿著較低的鈑件邊緣從前輪走到後輪。前後翼面因此成了輪廓的一部分。比較平視與俯視照片會更容易看出這層關係。平視時先看到厚實的輪拱與低鼻，俯視時才看清外層和中央艙之間的縫。對五座車而言，這讓相對高的座艙有清楚的視覺邊界。"
+            ]
+          },
+          {
+            "h": "座艙也以使用方式分配空間",
+            "p": [
+              "內裝延續同樣的拆解。駕駛儀表靠近視線前方，中央顯示負責資訊和介面，常用的手部操作由獨立控制件承擔。中控區的厚度和金屬邊緣分開標出零件，讓手接觸的地方一目了然。這輛車值得觀察的地方是，設計團隊先用空間定義零件的責任，再用接縫和材料讓那些責任在外觀與內裝上都看得見。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-luce-side.jpg",
+            "alt": "Ferrari Luce 側面，顯示玻璃與鋁製外層的交界",
+            "credit": "Ferrari (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/marc-newson-ferrari-luce-interview",
+            "section": 0
+          },
+          {
+            "file": "column-luce-wing.jpg",
+            "alt": "Ferrari Luce 的外層車身與空力翼面",
+            "credit": "Ferrari (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/marc-newson-ferrari-luce-interview",
+            "section": 1
+          },
+          {
+            "file": "column-luce-body.jpg",
+            "alt": "Ferrari Luce 車體與乘員艙的交界",
+            "credit": "Ferrari (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/marc-newson-ferrari-luce-interview",
+            "section": 2
+          },
+          {
+            "file": "column-luce-cockpit.jpg",
+            "alt": "Ferrari Luce 中央通道的實體操作件",
+            "credit": "Ferrari (via Top Gear)",
+            "credit_url": "https://www.topgear.com/car-news/big-reads/a-large-touchscreen-doesnt-work-a-car-sir-jony-ive-designing-ferrari-luces",
+            "section": 3
+          }
+        ],
+        "note": "依 Marc Newson 與 LoveFrom 團隊的訪談重點整理，圖文背景請見 Wallpaper* 原文。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "cmf-car-et5t-pink-cabin",
+      "kind": "car",
+      "car": "NIO ET5 Touring",
+      "tag": "內裝 CMF",
+      "title": "ET5T 的粉米色座艙與深紫光帶",
+      "date": "2026-12-19",
+      "points": [
+        "暖粉米色大面積鋪在座椅與儀表下部，坐入車內先看到柔和的明度。抱枕和座椅縫線維持同一套色階。",
+        "深色上罩和螢幕框保留前方視覺邊界，夜間氛圍燈沿儀表與門板相接的位置變成一條紫色細線。",
+        "淺色皮面、消光飾面與發光部位以不同寬度分工。車廠的實際皮料規格依配置表確認。"
+      ],
+      "image": {
+        "file": "cmf-nio.jpg",
+        "alt": "ET5 Touring 暖粉米色前艙與紫色氛圍燈帶",
+        "credit": "NIO (via CnEVPost)",
+        "credit_url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/"
+      },
+      "sources": [
+        [
+          "CnEVPost 實車與官方座艙照片（12/19）",
+          "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/"
+        ]
+      ]
+    },
+    {
+      "id": "cmf-paint-amg-orange-pearl",
+      "kind": "paint",
+      "car": "Mercedes-AMG GT 4-Door",
+      "tag": "塗裝",
+      "title": "AMG Orange Pearl 搭配黑色空力件",
+      "date": "2026-12-18",
+      "points": [
+        "Orange Record Package 初期只搭 Orange Pearl 車色。順光時引擎蓋、門板與葉子板的厚度容易觀察。",
+        "前、側、後的黑色空力部件壓低輪廓的下緣，把飽和橙色留在較大的鈑件上。",
+        "德國套件價為 13,090 歐元，含外觀與空力組件。顏料配方與塗層結構未公布。"
+      ],
+      "image": {
+        "file": "cmf-amg.jpg",
+        "alt": "AMG GT 4-Door Orange Record Package 的 Orange Pearl 塗裝",
+        "credit": "Mercedes-AMG (via Carscoops)",
+        "credit_url": "https://www.carscoops.com/2348154/mercedes-amg-gt-4-door-orange-record-package/"
+      },
+      "sources": [
+        [
+          "Carscoops（12/18）",
+          "https://www.carscoops.com/2348154/mercedes-amg-gt-4-door-orange-record-package/"
+        ]
+      ]
+    },
+    {
+      "id": "cmf-material-tesa-adhesive-laser",
+      "kind": "material",
+      "car": "tesa／TRUMPF",
+      "tag": "材料工法",
+      "title": "用可局部解黏膠帶降低電池模組重工範圍",
+      "date": "2026-12-17",
+      "deep": true,
+      "points": [
+        "tesa 與 TRUMPF 共同開發雷射輔助解黏，目標是在電芯裝配後，能在需要返修的位置分離原有膠接。",
+        "流程的設計方向是讓加熱集中於預定黏結界面，控制周圍結構與相鄰零件受到的影響。",
+        "案例對材料選擇的啟發是，同步定義製程黏結強度、重工拆解路徑及鄰近表面的容許條件。",
+        "官方所示為電池相關的試驗應用。材料選型仍要以個別膠帶以及量產線驗證為準。"
+      ],
+      "image": {
+        "file": "cmf-tesa.jpg",
+        "alt": "tesa 與 TRUMPF 公開的電池電芯解黏製程應用",
+        "credit": "tesa／TRUMPF (via PR Newswire)",
+        "credit_url": "https://www.prnewswire.com/news-releases/secure-bonding-targeted-debonding-tesa-and-trumpf-combine-adhesive-and-laser-expertise-for-ev-batteries-302969189.html"
+      },
+      "sources": [
+        [
+          "tesa 與 TRUMPF 聯合公告（12/16）",
+          "https://www.prnewswire.com/news-releases/secure-bonding-targeted-debonding-tesa-and-trumpf-combine-adhesive-and-laser-expertise-for-ev-batteries-302969189.html"
+        ],
+        [
+          "electrive 製程報導（12/17）",
+          "https://www.electrive.com/2026/12/17/tesa-and-trumpf-aim-to-reduce-rejection-rates-in-battery-cell-production/"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "hmi-et5t-rear-screen",
+      "kind": "case",
+      "brand": "NIO",
+      "tag": "介面與 HMI",
+      "title": "ET5T 把後排娛樂介面移到頂棚",
+      "date": "2026-12-18",
+      "points": [
+        "吸頂式顯示器由車頂翻下，畫面位於後排兩名乘客共享的視野中。",
+        "把共用內容移到中間，前座椅背保留較乾淨的表面，也方便兩側一起觀看。",
+        "後排畫面和前排駕駛介面分在不同視線。設計驗證可再看螢幕展開時的遮擋與不同座姿的可讀性。"
+      ],
+      "image": {
+        "file": "hmi-et5t.jpg",
+        "alt": "蔚來 ET5T 後排吸頂螢幕展開，畫面顯示娛樂介面",
+        "credit": "NIO (via CnEVPost)",
+        "credit_url": "https://cnevpost.com/2026/12/18/nio-reveals-interior-details-all-new-et5t/"
+      },
+      "sources": [
+        [
+          "CnEVPost 座艙報導（12/18）",
+          "https://cnevpost.com/2026/12/18/nio-reveals-interior-details-all-new-et5t/"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "tag": "電動車產業",
+      "region": "台灣／波蘭",
+      "date": "2026-12-17",
+      "title": "鴻海與 ElectroMobility Poland 簽署在地電動車合資協議",
+      "summary": "鴻海將在擬成立的 EMP Auto 持股 32.6%，由波蘭國營背景的 EMP 主導。雙方把在地研發、設計與製造納入專案，規劃中的工廠位於 Jaworzno，交易仍待核准。",
+      "sources": [
+        [
+          "鴻海官方新聞",
+          "https://www.honhai.com/en-us/press-center/press-releases/latest-news?category=EV"
+        ],
+        [
+          "Reuters",
+          "https://www.aol.com/articles/polands-emp-taiwans-foxconn-sign-131451000.html"
+        ]
+      ]
+    },
+    {
+      "tag": "電池工程",
+      "region": "歐洲",
+      "date": "2026-12-17",
+      "title": "Lyten Open Labs 對外提供電池試作、測試與工程服務",
+      "summary": "Lyten 公布新服務，讓外部團隊使用電池原型、測試與工程資源。對材料廠與新創而言，可先以小量試件確認製程是否可行，再決定是否投入自有中試產線。",
+      "sources": [
+        [
+          "Lyten 官方公告",
+          "https://lyten.com/2026/12/17/press-release-lyten-launches-lyten-open-labs-an-rd-and-testing-service-for-the-battery-industry/"
+        ]
+      ]
+    },
+    {
+      "tag": "生產與供應鏈",
+      "region": "中國",
+      "date": "2026-12-18",
+      "title": "Volvo Cars 擬把成都工廠轉讓給吉利汽車旗下公司",
+      "summary": "Volvo Cars 公布成都廠轉讓計畫，交易對價為人民幣 14.28 億元。交易完成後，Volvo Cars 計畫以委託製造方式繼續在成都生產車輛。",
+      "sources": [
+        [
+          "Volvo Cars Media（12/18）",
+          "https://www.volvocars.com/intl/media/press-releases/BD91713BDF25C1C1/"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Passenger cell",
+    "zh": "乘員艙體",
+    "body": "車身設計中的 passenger cell，在這篇 Ferrari 訪談指由擋風玻璃、側窗與車頂連成的乘員空間輪廓。Ferrari Luce 讓這層外形保持連續，再以接縫把外側鈑件與空力翼面分開。下圖以 Luce 側形示意兩者交界。",
+    "source": [
+      [
+        "Wallpaper*：Marc Newson 訪談",
+        "https://www.wallpaper.com/transportation/marc-newson-ferrari-luce-interview"
+      ],
+      [
+        "Ferrari 設計影片",
+        "https://www.youtube.com/watch?v=BhVjIw9cv_4"
+      ]
+    ],
+    "diagram": "term.svg"
+  },
+  "color_data": {
+    "interior": {
+      "theme": "Rose & Graphite",
+      "zh": "煙粉與夜岩灰",
+      "intro": "以 ET5T 官圖的煙粉內裝與暗色水平飾帶為靈感。HEX 為本期配置示意。",
+      "parts": [
+        [
+          "上儀表板／門上飾板",
+          "夜岩灰（示意）",
+          "#303844",
+          false,
+          "ip-upper"
+        ],
+        [
+          "飾條",
+          "霧銀（示意）",
+          "#9B9D9F",
+          false,
+          "ip-decor"
+        ],
+        [
+          "座椅中央",
+          "煙粉（示意）",
+          "#C09AA3",
+          false,
+          "seat-center"
+        ],
+        [
+          "座椅側翼",
+          "莓灰（示意）",
+          "#7F5668",
+          false,
+          "seat-bolster"
+        ],
+        [
+          "門板嵌飾",
+          "乾燥玫瑰（示意）",
+          "#9B7785",
+          false,
+          "door-insert"
+        ],
+        [
+          "縫線",
+          "霧紫（示意）",
+          "#C1A7BF",
+          false,
+          "stitch"
+        ]
+      ],
+      "evidence": [],
+      "mood": [
+        "沉靜",
+        "明度對比",
+        "霧面"
+      ],
+      "mood_text": "深灰沿著前方視野排成一圈，煙粉用在座面和門板，霧銀維持狹長水平輪廓。",
+      "vars": {
+        "ip-upper": "#303844",
+        "ip-decor": "#9B9D9F",
+        "ip-lower": "#9B7785",
+        "door-upper": "#303844",
+        "door-insert": "#9B7785",
+        "armrest": "#7F5668",
+        "door-lower": "#38333D",
+        "stitch": "#C1A7BF",
+        "console": "#32333C",
+        "seat": "#C09AA3",
+        "seat-center": "#C09AA3",
+        "seat-bolster": "#7F5668",
+        "steering": "#2B2F35",
+        "headliner": "dark"
+      }
+    }
+  }
+}

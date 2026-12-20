@@ -1680,5 +1680,29 @@
   "angle": "透明水性 PU 讓門板表面能變色",
   "url": "https://solutions.covestro.com/en/highlights/articles/cases/2026/functional-surfaces-for-auto-interiors",
   "image": "cmf-covestro-selected.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "car",
+  "car_key": "cmf-car-et5t-pink-cabin",
+  "angle": "ET5T 的粉米色座艙與深紫光帶",
+  "url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/",
+  "image": "cmf-nio.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "paint",
+  "car_key": "cmf-paint-amg-orange-pearl",
+  "angle": "AMG Orange Pearl 搭配黑色空力件",
+  "url": "https://www.carscoops.com/2348154/mercedes-amg-gt-4-door-orange-record-package/",
+  "image": "cmf-amg.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "kind": "material",
+  "car_key": "cmf-material-tesa-adhesive-laser",
+  "angle": "用可局部解黏膠帶降低電池模組重工範圍",
+  "url": "https://www.prnewswire.com/news-releases/secure-bonding-targeted-debonding-tesa-and-trumpf-combine-adhesive-and-laser-expertise-for-ev-batteries-302969189.html",
+  "image": "cmf-tesa.jpg"
  }
 ]

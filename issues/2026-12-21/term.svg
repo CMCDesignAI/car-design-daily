@@ -1,0 +1,30 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 375" role="img" aria-labelledby="term-title term-desc">
+  <title id="term-title">Ferrari Luce 乘員艙體示意</title>
+  <desc id="term-desc">Ferrari Luce 側視比例。藍色區域為擋風玻璃至後窗連續的乘員艙，上方用連接線標示。米灰區域是外層鈑件與翼面。</desc>
+  <rect width="940" height="375" rx="17" fill="#161923"/>
+  <text x="44" y="48" fill="#efeff5" font-family="system-ui, sans-serif" font-size="23" font-weight="700">Ferrari Luce · 乘員艙體</text>
+  <text x="45" y="76" fill="#a1a6b5" font-family="system-ui, sans-serif" font-size="13">PASSENGER CELL · 側視示意</text>
+  <path d="M72 306H875" fill="none" stroke="#535a6b" stroke-dasharray="4 7"/>
+  <path d="M105 257 Q112 230 168 219 L257 211 332 153 Q368 127 418 117 Q515 98 609 113 Q648 119 668 143 L725 205 789 212 Q831 217 851 245 L857 275 Q854 293 835 296 L111 296 Q88 290 95 274Z"
+        fill="#ccc9c3" stroke="#eeeeef" stroke-width="2.5"/>
+  <path d="M257 211 L332 153 Q368 127 418 117 Q515 98 609 113 Q648 119 668 143 L725 205 Q618 205 565 202 L317 210 Z"
+        fill="#33516f" stroke="#9bd5f2" stroke-width="3.5"/>
+  <path d="M354 151 L322 207 M475 111 L476 203 M602 113 L623 203 M725 205 L760 225 M121 247 L177 244 M777 224 L843 228"
+        fill="none" stroke="#313c4b" stroke-width="4"/>
+  <path d="M288 229 Q474 217 664 226 M313 273 L624 273 M475 222 L476 275 M633 224 L644 254"
+        fill="none" stroke="#7d807f" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M137 280 Q143 217 200 217 Q250 217 266 286 M661 285 Q671 217 727 217 Q788 217 797 286" fill="none" stroke="#85847d" stroke-width="2.6"/>
+  <g fill="#151924" stroke="#717786" stroke-width="3">
+    <circle cx="202" cy="269" r="42"/><circle cx="729" cy="269" r="42"/>
+  </g>
+  <g fill="#778190" stroke="#a5adba" stroke-width="3">
+    <circle cx="202" cy="269" r="25"/><circle cx="729" cy="269" r="25"/>
+  </g>
+  <g fill="#2e3e50"><circle cx="202" cy="269" r="10"/><circle cx="729" cy="269" r="10"/></g>
+  <path d="M535 149 L563 73 H639" fill="none" stroke="#9bd5f2" stroke-width="1.8"/>
+  <circle cx="535" cy="149" r="3.8" fill="#9bd5f2"/>
+  <text x="651" y="77" fill="#b7e3fa" font-family="system-ui, sans-serif" font-size="16">連續的玻璃艙輪廓</text>
+  <path d="M794 243 L836 338 H755" fill="none" stroke="#ccc9c3" stroke-width="1.8"/>
+  <circle cx="794" cy="243" r="3.8" fill="#ccc9c3"/>
+  <text x="742" y="344" text-anchor="end" fill="#e0ded8" font-family="system-ui, sans-serif" font-size="16">外層車身與翼面</text>
+</svg>
