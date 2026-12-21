@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-22",
+  "weekday": "週二",
+  "issue_no": 75,
+  "lede": "一輛拿掉後座，一輛保留前座後方的拱架。Suzuki Spacia Base 用兩片板變出床和桌子，Microverdi 則讓三米長的小休旅換上四種車身。今天從兩輛小車看空間怎麼分。",
+  "design_news": [
+    {
+      "id": "suzuki-spacia-base-two-seater",
+      "brand": "Suzuki",
+      "tag": "大改款 · 日本",
+      "date": "2026-12-21",
+      "title": "新一代 Suzuki Spacia Base 改雙座，兩塊板就能把貨艙變成雙人床",
+      "orig": "スズキ、軽商用車 新型「スペーシア ベース」を発売",
+      "summary": "Suzuki 12 月 21 日在日本推出新一代 Spacia Base。車長只有 3,395 mm，這次索性拿掉後座，把滑門到尾門之間整段留給使用者。全車系換上渦輪引擎搭配輕油電，前驅版 197 萬 5,600 日圓起。",
+      "analysis": [
+        [
+          "從哪裡上貨",
+          "打開尾門，平整的底板一路通到前座椅背。前驅版最大載重增至 250 kg，比前代多了 50 kg。"
+        ],
+        [
+          "桌腳少一根",
+          "兩片標配層板附長短腳管各四支。側桌模式只用三支腳，從滑門或尾門伸手進去，桌下都留了取物的空隙。"
+        ],
+        [
+          "一人跟兩人怎麼睡",
+          "一人用時放倒副駕座，兩片板縱向接起來。兩人用時把兩張前座都放倒，板子轉九十度橫放。"
+        ],
+        [
+          "車身的四個角",
+          "圓燈收進橫向黑框，後燈貼著尾門兩側往上拉。從後方看，近乎直立的側窗把空間留到車頂邊緣。"
+        ]
+      ],
+      "sources": [
+        [
+          "Suzuki 新車公告",
+          "https://www.suzuki.co.jp/release/a/2026/1221/"
+        ],
+        [
+          "Car Watch 實車與空間配置",
+          "https://car.watch.impress.co.jp/docs/news/2165107.html"
+        ]
+      ],
+      "image": {
+        "file": "news-suzuki.webp",
+        "alt": "Spacia Base 圓形頭燈、黑色輪拱與高頂車身",
+        "credit": "Car Watch",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2165107.html"
+      },
+      "more_images": [
+        {
+          "file": "news-space-hi.webp",
+          "alt": "由尾門望向兩張前座，平坦底板兩側設有層板支點",
+          "credit": "Car Watch",
+          "credit_url": "https://car.watch.impress.co.jp/docs/news/2165107.html"
+        },
+        {
+          "file": "news-base-012.webp",
+          "alt": "兩張前座放倒，與橫置層板銜接成雙人床",
+          "credit": "Car Watch",
+          "credit_url": "https://car.watch.impress.co.jp/docs/news/2165107.html"
+        },
+        {
+          "file": "news-base-015.webp",
+          "alt": "層板靠一側架起，另一側仍能放長件行李",
+          "credit": "Car Watch",
+          "credit_url": "https://car.watch.impress.co.jp/docs/news/2165107.html"
+        }
+      ]
+    },
+    {
+      "id": "aiva-me7-presales",
+      "brand": "Aiva",
+      "tag": "純電新車 · 中國",
+      "date": "2026-12-21",
+      "title": "Aiva ME7 開放預售，近五米的斜背休旅把軸距拉到 3,050 mm",
+      "orig": "Seres-backed Aiva begins pre-sales for ByteDance AI-powered ME7 electric SUV",
+      "summary": "賽力斯參與的 Aiva 首款量產車 ME7，五座純電版預售價為人民幣 25 萬至 35 萬元。首批展車預定 12 月底前進駐中國 17 座城市，車機整合字節跳動的豆包模型。",
+      "analysis": [
+        [
+          "車側",
+          "車長 4,999 mm、車寬 1,999 mm。前輪後緣到後輪前緣之間留出很長的一段平整門面。"
+        ],
+        [
+          "車頂",
+          "前擋上方的光達先微微凸起，頂線經過後座再向下收，最後接上一小截翹起的尾緣。"
+        ],
+        [
+          "車頭",
+          "細長日行燈沿著引擎蓋外緣往後掃，主燈藏進下方黑色開口。換成紅色車漆，兩組燈的高低差尤其清楚。"
+        ]
+      ],
+      "sources": [
+        [
+          "CnEVPost 預售與規格",
+          "https://cnevpost.com/2026/12/21/seres-aiva-pre-sales-me7/"
+        ]
+      ],
+      "image": {
+        "file": "news-me7.webp",
+        "alt": "紅色 Aiva ME7 的前燈與低斜車頂",
+        "credit": "Aiva (via CnEVPost)",
+        "credit_url": "https://cnevpost.com/2026/12/21/seres-aiva-pre-sales-me7/"
+      },
+      "more_images": [
+        {
+          "file": "news-aiva.webp",
+          "alt": "ME7 正側面與後輪上方收束的頂線",
+          "credit": "Aiva (via CnEVPost)",
+          "credit_url": "https://cnevpost.com/2026/12/21/seres-aiva-pre-sales-me7/"
+        }
+      ]
+    },
+    {
+      "id": "mazda-spirit-racing-3-prototype-tas",
+      "brand": "Mazda",
+      "tag": "東京改裝車展 · 預告",
+      "date": "2026-12-21",
+      "title": "Mazda 預告 SPIRIT RACING 3 原型車，CX-5 同場演繹兩種戶外風格",
+      "orig": "マツダ、「東京オートサロン2027」の出展概要を発表",
+      "summary": "Mazda 公布 2027 年 1 月東京改裝車展陣容。SPIRIT RACING 3 原型車將和跑過超級耐久賽的 Future concept 同台，原廠正評估把前者列為性能子品牌的第二款特仕車。",
+      "analysis": [
+        [
+          "掀背比例",
+          "灰色原型車的後側窗短，後輪拱上方留著一整片弧面。黑輪圈與下緣小包圍把視覺重量壓在輪軸附近。"
+        ],
+        [
+          "ADVENTURE",
+          "CX-5 的前保桿外角加上折線狀燈具，車頂行李架、粗胎和輪拱護板一起向車外擴張。"
+        ],
+        [
+          "TREKKING",
+          "另一輛 CX-5 把橘色集中在下護板與輪圈，視線沿著車身下緣移動，上半部由黑色車頂裝備收尾。"
+        ]
+      ],
+      "sources": [
+        [
+          "Mazda 日本新聞室",
+          "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261221a.html"
+        ],
+        [
+          "Car Watch",
+          "https://car.watch.impress.co.jp/docs/news/2166457.html"
+        ]
+      ],
+      "image": {
+        "file": "news-mazda.webp",
+        "alt": "灰色 MAZDA SPIRIT RACING 3 原型車",
+        "credit": "Mazda",
+        "credit_url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261221a.html"
+      },
+      "more_images": [
+        {
+          "file": "news-cx5.webp",
+          "alt": "CX-5 ADVENTURE 前保桿與車頂架",
+          "credit": "Mazda",
+          "credit_url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261221a.html"
+        },
+        {
+          "file": "news-cx5t.webp",
+          "alt": "CX-5 TREKKING 的橘色細節",
+          "credit": "Mazda",
+          "credit_url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261221a.html"
+        }
+      ]
+    },
+    {
+      "id": "geely-eva-cab-test",
+      "brand": "Geely",
+      "tag": "路試偵察 · 中國",
+      "date": "2026-12-21",
+      "title": "吉利 Eva Cab 測試車現身，頭燈從擋風玻璃下緣往下移",
+      "orig": "Pre-produced Geely Eva Cab robotaxi spotted ahead of commercial rollout",
+      "summary": "CarNewsChina 刊出兩輛重度偽裝的 Eva Cab 路試照。和 4 月北京車展的無人計程車概念版相比，車頭幾個最容易認車的位置都動過，量產規格仍待吉利公布。",
+      "analysis": [
+        [
+          "擋風玻璃",
+          "概念車前擋向左右包覆，兩側立柱幾乎融進黑色玻璃。測試車前擋與側窗之間已有清楚的轉角。"
+        ],
+        [
+          "燈具",
+          "原來緊貼前擋下緣的一對燈，移到前艙蓋下方。兩車並排時，視線會先落在燈與下氣口之間的高度。"
+        ],
+        [
+          "車外附件",
+          "實體後視鏡從側窗前端伸出，車頂和車身四周另有感測器。偽裝仍蓋著鈑件接縫，細部曲面要等實車揭曉。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarNewsChina 偵察照與概念版對照",
+          "https://carnewschina.com/2026/12/21/pre-produced-geely-eva-cab-robotaxi-spotted-ahead-of-commercial-rollout/"
+        ]
+      ],
+      "image": {
+        "file": "news-geely.webp",
+        "alt": "兩輛披覆偽裝的吉利 Eva Cab 測試車",
+        "credit": "SugarDesign (via CarNewsChina)",
+        "credit_url": "https://carnewschina.com/2026/12/21/pre-produced-geely-eva-cab-robotaxi-spotted-ahead-of-commercial-rollout/"
+      },
+      "more_images": [
+        {
+          "file": "news-robot.webp",
+          "alt": "北京車展 Eva Cab 概念車的弧形前擋",
+          "credit": "Li Yongqi (via CarNewsChina)",
+          "credit_url": "https://carnewschina.com/2026/12/21/pre-produced-geely-eva-cab-robotaxi-spotted-ahead-of-commercial-rollout/"
+        }
+      ]
+    },
+    {
+      "id": "zeekr-001-2027-preorder",
+      "brand": "ZEEKR",
+      "tag": "年式更新 · 中國",
+      "date": "2026-12-21",
+      "title": "2027 年式極氪 001 敲定 12 月 24 日預售，測試車尾翼多了一道黃邊",
+      "orig": "Zeekr sets January 8 launch for 2027 001, following Nio’s new ET5T roll-out",
+      "summary": "極氪公布新年式 001 將於 12 月 24 日預售，2027 年 1 月 8 日上市並開始交付，全系導入 900 V 兆瓦級快充。官方先放出側影，實車細節則來自媒體刊出的偵察照。",
+      "analysis": [
+        [
+          "車頂線",
+          "預告把光打在側窗與尾翼上緣。車頂過了後門仍維持高度，直到尾端才急收。"
+        ],
+        [
+          "黃線的位置",
+          "偵察照裡，亮黃色沿前下巴、側裙一路出現在尾翼。深色車體上，細線把幾片空力件的外緣勾得很清楚。"
+        ],
+        [
+          "車尾",
+          "從斜後方看，尾翼和下方尾燈之間多了一層突出的平面。照片中的套件是否列為標配仍待確認。"
+        ]
+      ],
+      "sources": [
+        [
+          "CnEVPost 發表時程",
+          "https://cnevpost.com/2026/12/21/zeekr-sets-jan-8-launch-2027-001/"
+        ],
+        [
+          "CarNewsChina 偵察照",
+          "https://carnewschina.com/2026/12/21/2027-zeekr-001-to-launch-on-january-8-to-oppose-the-next-gen-nio-et5-touring/"
+        ]
+      ],
+      "image": {
+        "file": "news-001-tease.webp",
+        "alt": "極氪 001 官方側影預告",
+        "credit": "ZEEKR (via CnEVPost)",
+        "credit_url": "https://cnevpost.com/2026/12/21/zeekr-sets-jan-8-launch-2027-001/"
+      },
+      "more_images": [
+        {
+          "file": "news-001-rear.webp",
+          "alt": "測試車尾翼的黃色飾邊與尾燈",
+          "credit": "CarNewsChina",
+          "credit_url": "https://carnewschina.com/2026/12/21/2027-zeekr-001-to-launch-on-january-8-to-oppose-the-next-gen-nio-et5-touring/"
+        }
+      ]
+    },
+    {
+      "id": "hks-r32-dimension-z",
+      "brand": "HKS",
+      "tag": "改裝車 · 日本",
+      "date": "2026-12-21",
+      "title": "HKS 為 R32 GT-R 開發帶 DRS 的乾式碳纖維空力套件",
+      "orig": "HKS、究極形の「THE HKS スカイライン GT-R BNR32 Dimension Z」など東京オートサロン2027に出展",
+      "summary": "HKS 公開 Skyline GT-R BNR32 Dimension Z 的輪廓圖，預定東京改裝車展亮相。車上換用 RB26 3.0L STEP3 V CAM 引擎、新開發的 GT4955 渦輪，也一併強化冷卻。",
+      "analysis": [
+        [
+          "原車辨識",
+          "示意圖只留下輪廓線，仍看得出 R32 較低的車鼻、方正燈框和細長的後側窗。"
+        ],
+        [
+          "空力件",
+          "HKS 以保留原車比例為前提，另做乾式碳纖維套件，並納入可以降低阻力的 DRS 機構。"
+        ],
+        [
+          "開口",
+          "車頭下緣分成中央大開口與左右兩側小開口。實際風道如何接到冷卻器，還要等展車公開。"
+        ]
+      ],
+      "sources": [
+        [
+          "Car Watch 展前報導",
+          "https://car.watch.impress.co.jp/docs/news/2166571.html"
+        ]
+      ],
+      "image": {
+        "file": "news-hks.webp",
+        "alt": "HKS 公布的 R32 Dimension Z 輪廓預告圖",
+        "credit": "HKS (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166571.html"
+      }
+    },
+    {
+      "id": "rely-hi800-diesel-cabin",
+      "brand": "奇瑞威麟",
+      "tag": "皮卡 · 中國",
+      "date": "2026-12-19",
+      "title": "威麟 Hi800 公開柴油插混座艙規格，方形燈框裡藏著一對圓燈",
+      "orig": "Chery Stockman twin Rely Hi800 reveals 1,350 km range and cabin specs ahead of 2027 launch",
+      "summary": "奇瑞在蕪湖展示威麟 Hi800 柴油插電式混合動力皮卡，與澳洲市場的 Stockman 共用平台。原廠公布的 NEDC 綜合續航超過 1,350 公里，預計 2027 年第一季在中國上市。",
+      "analysis": [
+        [
+          "燈組",
+          "左右兩組圓燈各自包進圓角方框。靠近中央格柵的一側切得平直，兩端順著葉子板轉彎。"
+        ],
+        [
+          "車身防護",
+          "黑色輪拱包住大顆粒胎塊，側踏板接在兩個輪拱之間。車頭下方的淺色護板把寬度往外帶。"
+        ],
+        [
+          "座艙",
+          "駕駛前方配 10.25 吋儀表，中央是 15.6 吋觸控螢幕。兩塊螢幕的尺寸差距，讓主操作區往車室中央集中。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarNewsChina 展車報導",
+          "https://carnewschina.com/2026/12/19/chery-stockman-rely-hi800-diesel-phev-showcased/"
+        ]
+      ],
+      "image": {
+        "file": "news-hi800.webp",
+        "alt": "威麟 Hi800 展車的方框圓燈、粗輪拱與下護板",
+        "credit": "CarNewsChina",
+        "credit_url": "https://carnewschina.com/2026/12/19/chery-stockman-rely-hi800-diesel-phev-showcased/"
+      }
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "microverdi-sonza-hoop-20261221",
+      "source": "Auto&Design",
+      "column": "設計師訪談",
+      "design_tag": "設計手法",
+      "date": "2026-12-21",
+      "url": "https://autodesignmagazine.com/en/2026/12/microverdi-big-ambitions/",
+      "orig": "MICROVERDI, BIG AMBITIONS",
+      "title": "Microverdi 的白色後拱，怎麼讓三米小車變出四種車身？",
+      "points": [
+        "Micro Design Lab 主管 Roberto Sonza 談新平台，從 1976 年的 Monteverdi Safari 找回小休旅的方正比例。",
+        "車門填滿兩輪之間的空間，四顆圓燈排進橫向黑框，車頭還看得出 Micro 的家族表情。",
+        "前座後方留一道承重拱架，硬頂、敞篷、沙灘車與皮卡四種配置，構想中購車後還能換。"
+      ],
+      "image": {
+        "file": "column-0.jpg",
+        "alt": "Microverdi 藍色車身、白色車頂與四顆圓燈",
+        "credit": "Auto&Design",
+        "credit_url": "https://autodesignmagazine.com/en/2026/12/microverdi-big-ambitions/"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "車長三米，先看車門有多長",
+            "p": [
+              "把 Microverdi 的側視照縮小，遮住前後兩個輪子，光看門把到前擋的距離，很難猜到這輛車全長才三米左右。車門幾乎占滿兩個輪拱之間的空間，後面只剩一小截車身。設計主管 Roberto Sonza 在訪談裡提到，團隊拿到一副比 Microlino 稍大的新平台，可以重新安排比例，卻又得守住 Micro 對小尺碼的堅持。他想讓人第一眼就聯想到早年的小休旅，帶點運動味，還要有一點倔強。"
+            ]
+          },
+          {
+            "h": "把圓留下來，四個角拉直",
+            "p": [
+              "車名借自瑞士車廠 Monteverdi，致意的對象是 1976 年的 Safari。看看發表會投影幕上的開發草圖，幾個小小的正面視圖反覆試著把圓燈塞進一個寬扁的框。成車把兩端的大圓燈和內側兩顆小燈放在同一片黑底上，燈罩外角還帶著圓弧，往下到了保桿，折角就硬了起來。再沿引擎蓋看到輪拱，幾段短直線讓車身多了稜角，也留住了 Micro 那張很容易認的臉。"
+            ]
+          },
+          {
+            "h": "白色後拱，剛好落在椅背後方",
+            "p": [
+              "Sonza 談到四種車身變化時，點出了前座後方那道承重拱架。從側面看，白色立柱緊靠車門後緣，往上接到車頂，往下剛好落在後輪之前。它在構造上撐住這一段車身，視覺上也替座艙畫下句點。試著用手遮住白柱後方的側窗，立刻就看得到小皮卡的樣子。再把上方的頂蓋遮住，剩下的前擋、車門和後拱仍然清楚交代了乘員坐在哪裡。"
+            ]
+          },
+          {
+            "h": "同一輛車，車主日後還能改主意",
+            "p": [
+              "依團隊公開的構想，硬頂休旅、敞篷、沙灘車和皮卡四種配置，買回家之後還可以互換。從斜後方看，直立尾燈退到最外側，圓形備胎罩留在尾門中央，這些辨識特徵都集中在窗台以下。當車頂和後艙的組合跟著用途改變，路上從後面追上來的人，還是很容易認出它。雙馬達四驅和長軸四座版也在規劃中，屆時車門、後拱與後輪的相對位置會怎麼調整，值得再看。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-6.jpg",
+            "alt": "正側面看車門、白色後拱和後輪的位置",
+            "credit": "Auto&Design",
+            "credit_url": "https://autodesignmagazine.com/en/2026/12/microverdi-big-ambitions/",
+            "section": 0
+          },
+          {
+            "file": "column-4.jpg",
+            "alt": "發表會展示的設計草圖與車頭方案",
+            "credit": "Auto&Design",
+            "credit_url": "https://autodesignmagazine.com/en/2026/12/microverdi-big-ambitions/",
+            "section": 1
+          },
+          {
+            "file": "column-5.jpg",
+            "alt": "斜後方可見白色拱架、直立尾燈和外掛備胎罩",
+            "credit": "Auto&Design",
+            "credit_url": "https://autodesignmagazine.com/en/2026/12/microverdi-big-ambitions/",
+            "section": 2
+          }
+        ],
+        "note": "依 Filippo Einaudi 訪問 Roberto Sonza 的報導整理，並搭配公開照片作造型觀察。完整訪談見 Auto&Design。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "junior-bonaventura-red",
+      "kind": "car",
+      "car": "Alfa Romeo Junior",
+      "tag": "內裝 CMF",
+      "title": "Junior 座椅中間的一抹紅",
+      "points": [
+        "日本限定 Essenza 版共 50 部。",
+        "紅色從椅背中央往坐墊延伸，兩側留黑。",
+        "聯名腳踏墊以銀色縫線配上雙品牌標誌。",
+        "車頂也漆成車身同色的 Brera Red。"
+      ],
+      "date": "2026-12-21",
+      "image": {
+        "file": "cmf-red.jpg",
+        "alt": "Junior 黑色前座椅中央的紅色織面細節",
+        "credit": "Car Watch",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166224.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/21）",
+          "https://car.watch.impress.co.jp/docs/news/2166224.html"
+        ]
+      ]
+    },
+    {
+      "id": "kangoo-couleur-four",
+      "kind": "paint",
+      "car": "Renault Grand Kangoo Couleur",
+      "tag": "塗裝",
+      "title": "七座 Grand Kangoo 的四種法式色彩",
+      "points": [
+        "日本預告四種限定車色，合計 300 輛。",
+        "藍、灰、巧克力棕與普羅旺斯黃並列。",
+        "四車都保留深色保桿與側面防擦條。",
+        "黃色車身上，滑門下方的黑色橫條最搶眼。"
+      ],
+      "date": "2026-12-21",
+      "image": {
+        "file": "cmf-renault.jpg",
+        "alt": "Grand Kangoo Couleur 藍、灰、棕、黃四車對照",
+        "credit": "Renault Japon (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166421.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/21）",
+          "https://car.watch.impress.co.jp/docs/news/2166421.html"
+        ]
+      ]
+    },
+    {
+      "id": "lexus-tz-premial-r70",
+      "kind": "material",
+      "car": "LIXIL × Lexus TZ",
+      "tag": "材料工法",
+      "title": "TZ 行李廂遮簾用上七成再生鋁",
+      "points": [
+        "LIXIL 首度向 Toyota 供應這款鋁材。",
+        "PremiAL R70 的再生鋁占比為 70%。",
+        "用於行李廂遮簾與車門捲簾盒。",
+        "原廠估算製造碳排較全新鋁型材少約 55%。"
+      ],
+      "date": "2026-12-21",
+      "image": {
+        "file": "cmf-cover.jpg",
+        "alt": "Lexus TZ 後廂遮簾展開狀態",
+        "credit": "Lexus (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166592.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/21）",
+          "https://car.watch.impress.co.jp/docs/news/2166592.html"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "navitime-jp-ic-fee-map",
+      "kind": "case",
+      "brand": "NAVITIME",
+      "date": "2026-12-21",
+      "tag": "介面與 HMI",
+      "title": "哪一站下高速公路？先把過路費攤在地圖上",
+      "points": [
+        "選好起點，約 200 公里內各出口直接標價。",
+        "從調布出發，高井戶 420 圓，永福 720 圓。",
+        "點選出口，再看途經的交流道和所需時間。",
+        "可切換一般、假日與深夜費率，地圖位置保留。"
+      ],
+      "image": {
+        "file": "hmi3.jpg",
+        "alt": "NAVITIME 高速道路收費地圖與出口路線選擇介面",
+        "credit": "NAVITIME (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166527.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/21）",
+          "https://car.watch.impress.co.jp/docs/news/2166527.html"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "tag": "海外市場",
+      "region": "中國／中東",
+      "date": "2026-12-21",
+      "title": "Freelander 8 首批海外左駕車從廣州啟航",
+      "summary": "奇瑞與 JLR 合作的 Freelander 品牌選定中東為首個海外市場。首批左駕版 Freelander 8 於 12 月 20 日從廣州新沙港出運，預計 2027 年 1 月在當地上市。中國版由常熟工廠生產，已供應五座和六座兩種配置。",
+      "sources": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/21/first-freelander-8-ships-middle-east-jan-2027-launch/"
+        ],
+        [
+          "CarNewsChina",
+          "https://carnewschina.com/2026/12/21/first-freelander-8-suvs-leave-china-for-uae-middle-east-launch/"
+        ]
+      ]
+    },
+    {
+      "tag": "售後服務",
+      "region": "中國",
+      "date": "2026-12-21",
+      "title": "電池保固有爭議，車主想拿到哪些檢測資料？",
+      "summary": "中國車質網統計，今年前八月動力電池相關投訴年增近六成。報導中的一名車主要求取得個別電芯電壓、容量以及完整路試紀錄，經銷商提供的是檢測摘要。雙方卡在如何核對結果，也提醒車廠在顯示電池健康度時，把測試條件交代清楚。",
+      "sources": [
+        [
+          "CarNewsChina 調查整理",
+          "https://carnewschina.com/2026/12/21/china-ev-battery-complaints-jump-60-percent-warranty-disputes-2026/"
+        ]
+      ]
+    },
+    {
+      "tag": "製造與出口",
+      "region": "中國",
+      "date": "2026-12-19",
+      "title": "長安馬自達中國製電動車累積出口達 7 萬輛",
+      "summary": "長安馬自達 12 月 18 日在上海港公布出口里程碑。11 月底廣州車展公布的累計數字為 5.3 萬輛，兩次公告相差約 1.7 萬輛。這組數字記錄車輛出口進度，海外終端交車還有運輸與通路作業的時間差。",
+      "sources": [
+        [
+          "CarNewsChina",
+          "https://carnewschina.com/2026/12/19/mazdas-china-built-ev-exports-hit-70000-after-december-surge/"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Tumblehome",
+    "zh": "側窗內傾",
+    "diagram": "term.svg",
+    "layout": "compact",
+    "body": [
+      "從車尾正後方看，側窗越往車頂靠近車身中心，和垂直線的夾角就越大，這就是圖中橘色標出的側窗內傾。",
+      "本期 Spacia Base 的側窗接近直立，車室上方較寬，而側窗內傾明顯的掀背車，後輪上方的車肩更顯寬。",
+      "圖為 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "CarNewsCafe 設計名詞",
+        "https://www.carnewscafe.com/2015/05/10-automotive-design-terms-every-car-buff-should-know/"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "Granato & Graphite",
+      "zh": "石榴紅與石墨黑",
+      "intro": "取材自 Alfa Romeo Junior 聯名車的紅黑座椅與銀色縫線，延伸成一組運動化座艙配色。色名和 HEX 為設計示意。",
+      "parts": [
+        [
+          "上儀表板／門板上緣",
+          "石墨黑（示意）",
+          "#28282D",
+          false,
+          "ip-upper"
+        ],
+        [
+          "飾條",
+          "霧銀（示意）",
+          "#AFAFAC",
+          false,
+          "ip-decor"
+        ],
+        [
+          "座椅中央",
+          "石榴紅（示意）",
+          "#9F303A",
+          false,
+          "seat-center"
+        ],
+        [
+          "座椅側翼",
+          "炭灰（示意）",
+          "#312F32",
+          false,
+          "seat-bolster"
+        ],
+        [
+          "門板嵌飾",
+          "酒紅（示意）",
+          "#582E35",
+          false,
+          "door-insert"
+        ],
+        [
+          "縫線",
+          "暖銀（示意）",
+          "#D3C8BD",
+          false,
+          "stitch"
+        ]
+      ],
+      "evidence": [],
+      "mood": [
+        "運動",
+        "沉穩",
+        "對比"
+      ],
+      "mood_text": "把最鮮明的紅色留給座椅中央。門板的紅色加深一階，細銀線沿著深色座艙走一圈。",
+      "vars": {
+        "ip-upper": "#28282D",
+        "ip-decor": "#AFAFAC",
+        "ip-lower": "#3B373A",
+        "door-upper": "#28282D",
+        "door-insert": "#582E35",
+        "armrest": "#332D31",
+        "door-lower": "#232326",
+        "stitch": "#D3C8BD",
+        "console": "#242427",
+        "seat": "#393538",
+        "seat-center": "#9F303A",
+        "seat-bolster": "#312F32",
+        "steering": "#222124",
+        "headliner": "dark"
+      }
+    }
+  }
+}

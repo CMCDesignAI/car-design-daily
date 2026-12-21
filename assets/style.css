@@ -116,6 +116,18 @@ section{padding:clamp(44px,5vw,72px) 0 10px}
 .diagram{margin-top:16px;max-width:420px}
 .term p.tsrc{margin-top:14px;font-family:var(--sans);font-size:13px;line-height:1.7;opacity:.7}
 .term .tsrc a{color:inherit}
+.term.term-compact{padding:clamp(18px,2vw,28px);gap:14px clamp(20px,2.5vw,36px);align-items:start}
+.term-compact .term-heading{grid-column:1/-1}
+.term-compact .term-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-top:6px}
+.term-compact h3{margin:0;font-size:clamp(26px,3vw,32px)}
+.term-compact .diagram{display:block;width:100%;max-width:340px;height:auto;margin:0}
+.term-compact p{max-width:none}
+.term-compact p.tsrc{margin-top:8px}
+@media (min-width:768px){
+  .term.term-compact{grid-template-columns:minmax(220px,340px) minmax(0,1fr);column-gap:0;padding-inline-end:0}
+  .term-compact .term-copy{justify-self:center;width:max-content;max-width:calc(100% - 40px)}
+  .term-compact .term-sentence{display:block;text-wrap:balance;overflow-wrap:normal;word-break:normal}
+}
 
 /* ---------- mood boards ---------- */
 .board{margin-bottom:clamp(44px,5vw,72px)}

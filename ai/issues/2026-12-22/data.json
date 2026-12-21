@@ -1,0 +1,720 @@
+{
+ "date": "2026-12-22",
+ "weekday": "週二",
+ "issue_no": 75,
+ "lede": "一張動畫設定稿，換個鏡位還看得到什麼？OpenAI 公開 GPT-Ada 參與的兩款遊戲原型。今天也看 Instinct 如何替人選購商品，以及 Windows 版 Skydive 的試用方式。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "voyager-ada-editable-3d",
+   "org": "OpenAI",
+   "tag": "3D 生成",
+   "date": "2026-12-21",
+   "title": "OpenAI 推出 Voyager，首款模型 GPT-Ada 用電影設定稿搭出能玩的 3D 場景",
+   "short_title": "GPT-Ada 把設定稿變成遊戲場景",
+   "orig": "The next generation of game development",
+   "one": "同一間閣樓，玩家可以走進去、換視角，開發者還能回頭修改燈光和物件。",
+   "summary": "OpenAI 與 Native Foreign、Amersia 合作，讓 GPT-Ada 參考動畫電影 CRITTERZ 的片段與概念圖，重建角色和環境。另一組人用 Unreal Engine 試做數十個原型，讓玩家能打碎場景裡數百件各自建模的物品。Voyager 先向獲選企業和研究機構提供模型，官方另釋出 Mac 與 Windows 版遊戲供體驗。",
+   "links": [
+    [
+     "OpenAI 遊戲開發案例",
+     "https://openai.com/index/next-generation-game-development/"
+    ],
+    [
+     "Voyager 官方介紹",
+     "https://openai.com/index/voyager/"
+    ]
+   ],
+   "image": {
+    "file": "ai-room.webp",
+    "alt": "OpenAI 公布的 CRITTERZ 閣樓場景，光線從斜屋頂落在木地板上",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/next-generation-game-development/"
+   },
+   "gloss": [
+    [
+     "原型",
+     "先做一個能操作的版本，用來測試玩法和動線。"
+    ]
+   ]
+  },
+  {
+   "id": "instinct-amazon-catalog",
+   "org": "Instinct",
+   "tag": "購物助理",
+   "date": "2026-12-21",
+   "title": "Instinct 接入 Amazon 商品目錄，從聊天選品到商城結帳",
+   "short_title": "Instinct 能從 Amazon 挑商品",
+   "orig": "Instinct is the first AI agent given access to Amazon listings",
+   "one": "可以直接描述用途和偏好，讓助理把 Amazon 商品納入清單。",
+   "summary": "Instinct 表示，啟用商品推薦時無須另外綁定 Amazon 帳號。助理依對話中的需求篩選商品，使用者決定購買後再前往 Amazon 網站或 App 完成結帳。以採買工作室設備為例，可以先在對話裡整理桌面尺寸與預算，再到商品頁核對規格和運費。",
+   "links": [
+    [
+     "The Verge 報導",
+     "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    ],
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    ]
+   ],
+   "image": {
+    "file": "ai-instinct.webp",
+    "alt": "The Verge 報導 Amazon 商品目錄開放 Instinct 使用的插圖",
+    "credit": "The Verge",
+    "credit_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+   },
+   "gloss": [
+    [
+     "商品目錄",
+     "供搜尋與比對的商品資料，通常包含品名、規格與售價。"
+    ]
+   ]
+  },
+  {
+   "id": "gpt-ada-physics-papers",
+   "org": "OpenAI",
+   "tag": "研究應用",
+   "date": "2026-12-21",
+   "title": "物理學家如何用 GPT-Ada 檢查宇宙加速膨脹模型？",
+   "short_title": "GPT-Ada 參與兩篇物理預印本",
+   "orig": "GPT-Ada helps physicists make progress on decades-old problems",
+   "one": "其中一組研究人員請模型協助處理量子漲落帶來的細微影響。",
+   "summary": "OpenAI 介紹兩篇物理研究預印本。其中一篇在 M 理論的架構下，嘗試用更精簡的方式描述加速膨脹的宇宙。不同作用力之間的平衡會影響推導能否成立，作者以 GPT-Ada 協助計算部分修正項。研究細節與假設可由官方文章連回論文查閱。",
+   "links": [
+    [
+     "OpenAI 研究說明與論文",
+     "https://openai.com/index/gpt-ada-physics/"
+    ]
+   ],
+   "image": {
+    "file": "ai-ada.webp",
+    "alt": "GPT-Ada 參與物理研究的圖表與示意",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/gpt-ada-physics/"
+   },
+   "gloss": [
+    [
+     "預印本",
+     "研究者先行公開的論文版本，內容仍可能在審查與討論後修訂。"
+    ]
+   ]
+  },
+  {
+   "id": "chatgpt-skydive-windows",
+   "org": "OpenAI",
+   "tag": "延伸 · 桌面操作",
+   "date": "2026-12-18",
+   "title": "Skydive 登上 Windows，ChatGPT Plus 與 Business Standard 開放限時試用",
+   "short_title": "Windows 也能用語音操作桌面",
+   "orig": "ChatGPT’s Skydive voice control is now on Windows",
+   "one": "先前在 Mac 示範的語音桌面控制，這次擴大到 Windows。",
+   "summary": "據 The Verge 報導，使用者授予螢幕及操作權限後，就能用語音交代桌面工作。Plus 與 Business Standard 訂戶可在 1 月 2 日前每週試用一小時。實際入口與剩餘時間依桌面程式及帳戶顯示為準。",
+   "links": [
+    [
+     "The Verge 平台更新",
+     "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    ]
+   ],
+   "image": {
+    "file": "ai-sky.webp",
+    "alt": "The Verge 的 Skydive 桌面語音操作示意照片",
+    "credit": "The Verge",
+    "credit_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+   },
+   "gloss": [
+    [
+     "桌面控制",
+     "讓助理根據目前畫面，在使用者允許的程式中執行點選或輸入。"
+    ]
+   ]
+  },
+  {
+   "id": "hf-qwen4-pi-adapter",
+   "org": "Hugging Face",
+   "tag": "開放權重",
+   "date": "2026-12-18",
+   "title": "Hugging Face 用同一組 Qwen4 權重調整檔，測試三種推理強度",
+   "short_title": "同一個 LoRA 跑三檔推理強度",
+   "orig": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "one": "團隊在程式修復測試中，同時比較解題率與每次成功解題的輸出量。",
+   "summary": "在 SWE-bench Pro Hard 測試裡，Qwen4-35B-A3B 原版和加裝調整檔的版本都選 high 時，三次嘗試的平均解題率同為 69.3%。換一組比較，加裝後開 high，每次成功解題所用的輸出 token 比原版開 low 少 21%。這兩組數字採用的比較基準不同。",
+   "links": [
+    [
+     "Hugging Face 測試與模型下載",
+     "https://huggingface.co/blog/qwen4-harness-adapters"
+    ]
+   ],
+   "image": {
+    "file": "ai-qwen.webp",
+    "alt": "Hugging Face 將一組 Qwen4 調整檔用於 low、high、xhigh 的測試",
+    "credit": "Hugging Face",
+    "credit_url": "https://huggingface.co/blog/qwen4-harness-adapters"
+   },
+   "gloss": [
+    [
+     "LoRA",
+     "在原模型上加一小組可訓練權重，調整模型處理特定任務的方式。"
+    ]
+   ]
+  },
+  {
+   "id": "anthropic-next-opus-research-policy",
+   "org": "Anthropic",
+   "tag": "模型使用政策",
+   "date": "2026-12-18",
+   "title": "Anthropic 預告下一版 Opus 將限制大型語言模型預訓練研究",
+   "short_title": "下一版 Opus 的研究使用範圍",
+   "orig": "Expanding our safeguards on AI research",
+   "one": "官方把限制範圍列到大型語言模型的初始訓練階段，並說明可能誤判的情境。",
+   "summary": "Anthropic 表示，從下一版 Opus 起，Claude 會攔下針對大型語言模型預訓練的研究請求。一般程式開發、推薦系統與金融模型等工作仍在支援範圍。若觸發限制，使用者會在介面看到提示。對需要規劃團隊研究工具的人，公告附有案例與評估圖表。",
+   "links": [
+    [
+     "Anthropic 官方說明",
+     "https://www.anthropic.com/news/expanding-safeguards-ai-research?googsrc=ai-uk"
+    ]
+   ],
+   "image": {
+    "file": "ai-claude.webp",
+    "alt": "Anthropic 公布兩項研究任務的模型比較圖",
+    "credit": "Anthropic",
+    "credit_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research?googsrc=ai-uk"
+   },
+   "gloss": [
+    [
+     "預訓練",
+     "先讓模型從大量資料學習通用規律的階段。"
+    ]
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-gemini-agent-drive-notebooks",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-18",
+   "title": "AI超元域實測 Gemini Agent：找論文、存進 Drive，再補回 Notebook",
+   "short_title": "Gemini 跨工具整理論文",
+   "orig": "🚀谷歌王炸智能体Gemini Agent深度实测！零配置打通Gmail、Drive与Notebooks，后台多任务并行，无需MCP接管日常工作，效率拉满！ 自然语言调教推送，高风险操作自动停下等确认!",
+   "one": "作者以模型微調筆記為起點，示範讓 Gemini 接續處理搜尋、歸檔和更新來源。",
+   "points": [
+    "作者先請 Gemini 找出討論微調的 Notebook，再從 arXiv 搜尋策略蒸餾相關論文。",
+    "把找到的論文存進 Google Drive，接著加入原先的 Notebook，後續可以沿用同一組資料提問。",
+    "作者另示範從 Activity 檢視背景工作，並在移動檔案到垃圾桶前確認操作。"
+   ],
+   "url": "https://www.youtube.com/watch?v=mp2tNs_GBFY",
+   "image": {
+    "file": "col-gem-agent.webp",
+    "alt": "AI超元域 Gemini Agent 桌面工作流程實測",
+    "credit": "AI超元域（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=mp2tNs_GBFY"
+   },
+   "links": [
+    [
+     "AI超元域實測影片",
+     "https://www.youtube.com/watch?v=mp2tNs_GBFY"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "fibo-lighting-comparison",
+   "title": "ComfyUI 用 FIBO 2.0 做車身打光比較",
+   "learn": "用同一份構圖和種子，觀察光源位置如何改變車門上的反射。",
+   "level": "中階",
+   "vram": "使用雲端節點，需要 Comfy 帳戶和點數。",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "結構化提示詞",
+     "把鏡頭、光線、構圖等描述分成獨立欄位，方便逐項調整。"
+    ]
+   ],
+   "steps": [
+    "從官方範例載入 Bria FIBO 2.0 文生圖工作流。",
+    "輸入「銀色五門掀背車，正側面，攝影棚白色背景」，執行並保留 seed 和輸出的 structured_prompt。",
+    "把這份 JSON 接回結構化提示詞欄，固定 seed，只將照明描述由頂部柔光改成左側低角度條燈。",
+    "並排放大前後兩張圖，先核對輪心位置，再看門板亮帶有沒有沿腰線移動。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方 FIBO 2.0 範例",
+     "https://docs.comfy.org/tutorials/partner-nodes/bria/fibo"
+    ]
+   ]
+  },
+  {
+   "id": "kontext-pro-scene-study",
+   "title": "用 FLUX.1 Kontext 把同一輛車移到不同場景",
+   "learn": "從自己的車輛渲染圖做兩種背景，檢查車身辨識特徵能否保留。",
+   "level": "入門",
+   "vram": "使用 ComfyUI 付費雲端節點，模型在遠端執行。",
+   "kind": "常青教學",
+   "gloss": [
+    [
+     "圖像編輯",
+     "提供原圖，再用文字指示模型要修改的區域或內容。"
+    ]
+   ],
+   "steps": [
+    "載入官方 Kontext Pro 圖像編輯範例，登入有點數的 Comfy 帳戶。",
+    "在 Load Image 放入自己有權使用的車輛渲染圖。",
+    "輸入「將背景換成清晨的地下停車場，保留車漆、輪圈、鏡頭高度及車身朝向」。",
+    "再從同一張原圖出發，把場景改成午後街道。比對車燈、輪輻與接地陰影，挑出適合簡報的版本。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方 Kontext Pro／Max 教學",
+     "https://docs.comfy.org/tutorials/partner-nodes/black-forest-labs/flux-1-kontext"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "從動畫設定稿走進可玩的閣樓，GPT-Ada 如何協助開發遊戲",
+  "orig": "The future of game development",
+  "channel": "OpenAI",
+  "youtube_id": "Fe1KhJWR-UI",
+  "date": "2026-12-21",
+  "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+  "thumb": {
+   "file": "yt-openai.webp",
+   "alt": "OpenAI 遊戲開發官方影片縮圖",
+   "credit": "OpenAI（YouTube 縮圖）"
+  },
+  "one": "搭配本期頭條，觀察製作團隊如何把原本為固定鏡位設計的空間，延伸到玩家可以自由走動的範圍。"
+ },
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "",
+   "updates": [
+    {
+     "title": "Grok Bot 3D 檢視器可以沿三軸切開模型",
+     "short_title": "用剖面檢視模型內部",
+     "date": "2026-12-16",
+     "one": "想看外殼底下的零件位置，可以在全螢幕模式開啟 Cross-section。",
+     "summary": "Grok Bot 1.12.1 的 3D 檢視器新增剖面工具。打開模型、切到全螢幕，選擇 Cross-section，再依要看的方向選 X、Y 或 Z 軸。以車內扶手為例，若檔案包含內部結構，就可以從剖面查看置物槽與外殼的相對位置。",
+     "links": [
+      [
+       "Grok 官方更新紀錄",
+       "https://grok.com/product/changelog"
+      ],
+      [
+       "GrokShelf 操作整理",
+       "https://grokshelf.com/news/grok-bot-1-12-1-update"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "caveats": [
+  "資料核對至台灣時間 12 月 21 日晚間。Voyager 採選定機構先行體驗，遊戲預覽版可另行下載。",
+  "榜單依各站公開盲測結果整理，票數和參賽模型不同，跨榜分數不宜直接比較。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-22",
+  "compared_to": "2026-12-21",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "as_of": "2026-12-21",
+    "metric": "Arena score",
+    "fetched": "2026-12-21",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1552,
+      "ci": 10,
+      "delta": 2
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 6,
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1523,
+      "ci": 5
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1514,
+      "ci": 6
+     },
+     {
+      "rank": 5,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1514,
+      "ci": 5,
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2 (Max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 7,
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "Claude Fable 5 (High)",
+      "org": "Anthropic",
+      "score": 1504,
+      "ci": 4
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 5,
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "Claude Opus 4.6 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 3
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5.1 (Max)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 5,
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-21",
+    "diff": {
+     "summary": [
+      "GPT-6.3 Astra (Max): #1→#1 (0 名), 1550→1552 (+2)",
+      "Gemini 4 Carbon (High): #2→#2 (0 名), 1527→1528 (+1)",
+      "Muse Wonder (Max): #5→#5 (0 名), 1513→1514 (+1)",
+      "Claude Fable 5.2 (Max): #6→#6 (0 名), 1507→1506 (-1)",
+      "Claude Opus 5.5 (High): #8→#8 (0 名), 1504→1503 (-1)",
+      "NEW #10 Claude Fable 5.1 (Max) (Anthropic) 1501",
+      "OUT Claude Opus 4.7 (High) (前次 #10 1501)"
+     ],
+     "dropped": [
+      {
+       "model": "Claude Opus 4.7 (High)",
+       "org": "Anthropic",
+       "rank": 10,
+       "score": 1501
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Claude Opus 4.7 (High)",
+      "org": "Anthropic",
+      "rank": 10,
+      "score": 1501
+     }
+    ],
+    "analysis": "GPT-6.3 Astra（Max）以 1,552 分居首，比第二名 Gemini 4 Carbon（High）多 24 分。Claude Fable 5.1（Max）以 1,501 分進入第十，與榜外第一位 Claude Opus 4.7（High）同分。兩者顯示分數相同，名次以 Arena 原表為準。",
+    "analysis_short": "GPT-6.3 Astra（Max）以 1,552 分居首，比第二名 Gemini 4 Carbon（High）多 24 分。Claude Fable 5.1（Max）以 1,501 分進入第十，與榜外第一位 Claude Opus 4.7（High）同分。"
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "as_of": "2026-12-21",
+    "metric": "Elo",
+    "fetched": "2026-12-21",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 11,
+      "released": "Nov 2026",
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 4,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1213,
+      "ci": 10,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 5,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1213,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 12,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "released": "Apr 2026"
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "Muse Image 2",
+      "org": "Meta",
+      "score": 1185,
+      "ci": 15,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1182,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-21",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Flare (max): #2→#2 (0 名), 1227→1228 (+1)",
+      "GPT Image 2.5 Flare (max): #5→#4 (+1 名), 1211→1213 (+2)",
+      "Nano Banana 3: #4→#5 (-1 名), 1212→1213 (+1)",
+      "FLUX 3.1 Image (Fast): #8→#8 (0 名), 1186→1185 (-1)",
+      "NEW #9 Muse Image 2 (Meta) 1185",
+      "FLUX 3.1 Image (Quality): #9→#10 (-1 名), 1183→1182 (-1)",
+      "OUT Kling Image 4.0 (前次 #10 1178)"
+     ],
+     "dropped": [
+      {
+       "model": "Kling Image 4.0",
+       "org": "Kuaishou",
+       "rank": 10,
+       "score": 1178
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "Kling Image 4.0",
+      "org": "Kuaishou",
+      "rank": 10,
+      "score": 1178
+     }
+    ],
+    "analysis": "GPT Image 2.6 Sunburst（max）以 1,266 分維持第一。Muse Image 2 以 1,185 分進入第九，Kling Image 4.0 跌出前十。第四名 GPT Image 2.5 Flare 與第五名 Nano Banana 3 都是 1,213 分，兩者本次對調名次。",
+    "analysis_short": "GPT Image 2.6 Sunburst（max）以 1,266 分維持第一。Muse Image 2 以 1,185 分進入第九，Kling Image 4.0 跌出前十。"
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-17",
+    "metric": "Elo",
+    "fetched": "2026-12-21",
+    "carried_from": "2026-12-17",
+    "latest_as_of": "2026-12-21",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1260,
+      "ci": 13,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1209,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 3,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 4,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 5,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1171,
+      "ci": 11,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1169,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 8,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-21",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   }
+  ]
+ }
+}

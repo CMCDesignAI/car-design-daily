@@ -521,10 +521,15 @@ def issues():
 
 def term_text(t):
     """Term body; optional t["source"] = [[name, url], ...] rendered as a small 出處 line."""
+    body = t["body"]
+    if isinstance(body, list):
+        body_html = ' '.join(f'<span class="term-sentence">{e(sentence)}</span>' for sentence in body)
+    else:
+        body_html = e(body)
     if not t.get("source"):
-        return f'<p>{e(t["body"])}</p>'
+        return f'<p>{body_html}</p>'
     src = "、".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in t["source"])
-    return f'<div><p>{e(t["body"])}</p><p class="tsrc">出處：{src}</p></div>'
+    return f'<div><p>{body_html}</p><p class="tsrc">出處：{src}</p></div>'
 
 def term_diagram(d, all_issues):
     """Per-issue term illustration: issues/<date>/<term.diagram> (inline SVG, class="diagram").
@@ -545,6 +550,19 @@ def term_diagram(d, all_issues):
         if os.path.exists(op) and open(op, encoding="utf-8").read().strip() == svg and o["term"]["name"] != t["name"]:
             sys.exit(f"[build] ERROR {date}: term '{t['name']}' reuses the illustration of {o['date']} ('{o['term']['name']}'). Draw a new one.")
     return svg
+
+
+def term_card(d, all_issues):
+    t = d["term"]
+    label = '<div class="lab">今日設計名詞 · Term of the Day</div>'
+    title = f'<h3>{e(t["name"])}</h3><div class="zh">{e(t["zh"])}</div>'
+    diagram = term_diagram(d, all_issues)
+    description = term_text(t)
+    if t.get("layout") == "compact":
+        return (f'<div class="term term-compact"><div class="term-heading">{label}'
+                f'<div class="term-title">{title}</div></div>{diagram}'
+                f'<div class="term-copy">{description}</div></div>')
+    return f'<div class="term"><div>{label}{title}{diagram}</div>{description}</div>'
 
 
 def page(d, base, all_issues, is_root):
@@ -708,7 +726,7 @@ def page(d, base, all_issues, is_root):
         src = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)} ↗</a>' for n, u in k["sources"])
         H.append(f'<article class="k"><span class="tag">{e(k["tag"])}</span><span class="date" style="font-size:12px;color:var(--muted);margin-left:8px">{e(k["date"])}</span><h3>{e(k["title"])}</h3><p>{e(k["summary"])}</p><div class="src">{src}</div></article>')
     t = d["term"]
-    H.append(f'</div><div class="term"><div><div class="lab">今日設計名詞 · Term of the Day</div><h3>{e(t["name"])}</h3><div class="zh">{e(t["zh"])}</div>{term_diagram(d, all_issues)}</div>{term_text(t)}</div></section>')
+    H.append(f'</div>{term_card(d, all_issues)}</section>')
     # mood boards (legacy issues only; issues with color_data merge colour data into 色彩與材質)
     cd = d.get("color_data")
     if not cd:

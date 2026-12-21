@@ -1704,5 +1704,29 @@
   "angle": "用可局部解黏膠帶降低電池模組重工範圍",
   "url": "https://www.prnewswire.com/news-releases/secure-bonding-targeted-debonding-tesa-and-trumpf-combine-adhesive-and-laser-expertise-for-ev-batteries-302969189.html",
   "image": "cmf-tesa.jpg"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "car",
+  "car_key": "junior-bonaventura-red",
+  "angle": "Junior 座椅中間的一抹紅",
+  "url": "https://car.watch.impress.co.jp/docs/news/2166224.html",
+  "image": "cmf-red.jpg"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "paint",
+  "car_key": "kangoo-couleur-four",
+  "angle": "七座 Grand Kangoo 的四種法式色彩",
+  "url": "https://car.watch.impress.co.jp/docs/news/2166421.html",
+  "image": "cmf-renault.jpg"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "material",
+  "car_key": "lexus-tz-premial-r70",
+  "angle": "TZ 行李廂遮簾用上七成再生鋁",
+  "url": "https://car.watch.impress.co.jp/docs/news/2166592.html",
+  "image": "cmf-cover.jpg"
  }
 ]

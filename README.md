@@ -19,7 +19,7 @@ archive/index.html          ← build.py 產生
 assets/style.css            ← 共用樣式（深淺色、RWD、CJK 字體）
 issues/YYYY-MM-DD/
   data.json                 ← 手寫的內容檔
-  term.svg                  ← 今日設計名詞的線稿示意圖（每期新畫，build 會內嵌）
+  term.svg                  ← 今日設計名詞的示意圖（每期製作，build 會內嵌）
   img/*.webp                ← 情緒板圖像（≤1400px WebP）
   index.html                ← build.py 產生
 ai/
@@ -84,7 +84,10 @@ tools/
    - 日期照抄來源，不可推測；舊於 30 天的案例只有在當天沒有新案例時才用，並照實標日期。
    - 去重（30 天）：寫入 `hmi-log.json`（`{date, key(=id), url, image}`），30 天內同 key 或同 url 不再放。發布前跑 `python3 tools/check_hmi.py <日期>`。
 2. **汽車新知（3–5 則）**：EV、電池、自駕、法規、製造、市場；摘要＋連結。
-   **今日設計名詞（必要步驟，每期都要畫新圖）**：寫一則和當期新聞呼應的名詞（`term.name / zh / body / source`），並**為這個名詞手繪一張新的線稿示意圖**：
+   **今日設計名詞（必要步驟，每期製作新圖）**。寫一則和當期新聞呼應的名詞（`term.name / zh / body / source`），搭配 GPT 生成的概念示意圖。
+   - **版型（第 75 期起）**。在 `term` 設定 `"layout": "compact"`。中英文名詞同列，桌機版說明與圖片頂端對齊。說明置中於圖片右緣與卡片右緣之間，維持兩側留白等寬。窄螢幕採圖上文下。
+   - **斷行**。`body` 可填字串陣列，每項放一個完整句子或意思完整的短段。桌機寬度足夠時，讓前兩項各占一行、長度盡量接近。保留英文單字，不用空格或強制換行硬對齊。來源放在說明下方。
+   - **GPT 插圖**。以清楚的車輛視角和強調色標出名詞所指的位置，在內文註明「GPT 生成的概念示意」。把 WebP 嵌入下述 `term.svg` 的 `<image>`，沿用 `class="diagram"`、`viewBox` 和中文 `aria-label`。以下線稿規格供沿用 SVG 手繪流程時參考。
    - **選詞**：只用汽車設計圈公認、查得到用法的術語（例：lighting signature、DRG／down-the-road graphic、dash-to-axle、greenhouse、DLO、shoulder line、C-pillar、heritage cue）。來源以 Car Design News、Interior Motives、車廠設計新聞稿或設計師訪談為準；**不可自創名詞**，也不要用某位設計師的一次性口語（例如 Jaguar 的「strike-through graphic」）當主詞條，必要時改用它所屬的通用術語。
    - **內文寫法（約 100–150 字，白話繁體中文）**：① 第一句直接定義「它是什麼」；② 接著舉一台**本期新聞裡的真實車款**，具體說是哪個部位、長什麼樣子；③ 最多再一句說設計師為什麼這樣做。不用比喻（如「劃破」「同一筆簽名」）、不堆砌術語（如「面處理」「母題」「顯影」）；寫完自己讀一遍，一般讀者一次看得懂才算數。
    - **出處**：`"source": [["來源名稱：簡述", "URL"], ...]`（1–2 個，實際讀過的頁面），頁面會在內文下方顯示一行「出處：…」。
