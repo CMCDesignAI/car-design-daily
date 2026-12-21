@@ -41,6 +41,8 @@ tools/
 
 ## 產生下一期（每日流程）
 
+**頁首重點節錄（`lede`）**。完稿後回看全刊，選出 3–5 則重要新車消息，每則寫出車名與新進展。接著交代設計專欄的主角及具體手法，並擇要納入色彩材質、介面或汽車新知。通常約 160–220 字，可依當期素材調整。掃一眼就應該能知道這期有哪幾件事值得往下看。可參考 12/16 至 12/18 的往期頁首。
+
 > **圖片下載與審圖（2026-12-16 起）**：請依 `tools/IMG_HELPERS.md` 使用快取（`tools/img_fetch.py`：每來源上限、去重、同日重跑不重抓）與拼圖重用（`tools/sheet.py`）；腳本失敗時沿用舊方法（`page_digest.py` + `contact_sheet.py`）並在回報註明 fallback。
 1. **蒐集設計新聞（5–8 則，近 24–72 小時）**：用 WebSearch/WebFetch 實際讀過原文才收錄；不得杜撰日期、引言。
    - **固定 7 則（自 2026-10-13 起；10-12 已補到 7 則）**：第 1 則是全寬 feature 卡，其後 6 則在 ≥1200px 三欄格線排成 3＋3，剛好填滿；build.py／CSS 不需改動（卡片數不寫死）。
@@ -150,7 +152,7 @@ tools/
      5. 某個榜抓不到（JS 渲染、被擋）時，先試公開 API／資料檔或其他可信彙整站（如 BenchLeader）；仍失敗就**不要放進 fresh.json**（該榜那天不顯示），並在 caveats 註明。不要拿舊資料假裝是當天抓的。
    - 同一天重跑 `lb_diff.py` 沒問題：它永遠和「今天以前」的最新快照比較，並覆寫今天的快照；已寫好的 `analysis` 只要該榜仍是 `changed` 就會保留。
 5. **寫 `ai/issues/YYYY-MM-DD/data.json`**（可複製上一期再改）：
-   - `date`、`weekday`、`issue_no`、`lede`（1–2 句）
+   - `date`、`weekday`、`issue_no`、`lede`。AI 版頁首先節錄 2–4 則主要消息，再擇要點出有變動的榜單、名家專欄或教學。每則寫出具體更新或讀者能學到的做法。
    - `ainews[]`：`{id, org, tag, date, title, orig, summary, links[[名稱, url]], image|null, short_title, one, gloss?}`；`closed`／`open`／`news` 留空陣列
    - `tutorials[]`：見上方教學區欄位
    - `leaderboards`：由 `tools/lb_diff.py` 產生，**不要手寫**；status = changed 時補 `analysis`（3–5 句）與 `analysis_short`（1–2 句，頁面顯示這個）
