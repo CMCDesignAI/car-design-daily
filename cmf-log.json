@@ -1728,5 +1728,29 @@
   "angle": "TZ 行李廂遮簾用上七成再生鋁",
   "url": "https://car.watch.impress.co.jp/docs/news/2166592.html",
   "image": "cmf-cover.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "car",
+  "car_key": "rr-cullinan-dreamland-cabin",
+  "angle": "一圈藍色滾邊，勾出粉紅座椅的輪廓",
+  "url": "https://car.watch.impress.co.jp/docs/news/2166728.html",
+  "image": "cmf-rolls.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "paint",
+  "car_key": "arca-shikon-pearl",
+  "angle": "ARCA 的「紫紺」，正面看是藍，轉個角度透出紫",
+  "url": "https://global.nissannews.com/ja-JP/releases/261222-01-j",
+  "image": "cmf-paint.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "material",
+  "car_key": "dsport-rocky-raize-hood",
+  "angle": "掀開引擎蓋，支撐桿也有碳纖維紋理",
+  "url": "https://car.watch.impress.co.jp/docs/news/2166723.html",
+  "image": "cmf-ds20.jpg"
  }
 ]

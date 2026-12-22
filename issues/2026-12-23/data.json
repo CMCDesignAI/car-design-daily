@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-23",
+  "weekday": "週三",
+  "issue_no": 76,
+  "lede": "日產京都校學生把 Fairlady Z 改成 ARCA，移植 Ariya 頭燈，還替車尾做了一截行李廂。Honda 預告 HRC Civic Type R 準量產車，Nissan 公布巴西版 Primera 與 Arizon，Maybach S 580 e 在日本開賣。設計專欄比較歐規 Kia Seltos 與 Sportage，車身短 11 公分，軸距卻多 1 公分。色彩與材質看 Cullinan 的粉紅座艙與 ARCA 的紫紺珠光漆，另有三菱 Delica Mini 導航更新與小鵬廣州自駕叫車服務。",
+  "design_news": [
+    {
+      "id": "nissan-college-arca-z34",
+      "brand": "Nissan",
+      "tag": "學生作品 · 東京改裝車展",
+      "date": "2026-12-22",
+      "title": "日產京都校學生打造 ARCA，讓 Fairlady Z 有了 Silvia 的稜角",
+      "orig": "「シルビア」を目指した新FRスポーツ「アルカ」などカスタムカー3台を日産・自動車大学校が東京オートサロン2027出展",
+      "summary": "如果今天還有 Silvia，車尾應該怎麼收？日產京都自動車大學校的學生花了半年，替圓潤的 Z34 另做一截行李廂。這輛前置後驅的 ARCA 將和另外兩件學生作品一起登上 2027 東京改裝車展。",
+      "analysis": [
+        [
+          "車頭借自 Ariya",
+          "學生把電動休旅的燈組與保桿移到低矮的跑車上，再收窄進氣口。細長的燈帶沿著引擎蓋前緣往下折，勾出尖銳的車鼻。"
+        ],
+        [
+          "車尾借自房車",
+          "後方以 Tiida Latio 的行李廂蓋為藍本，讓急斜的後窗接上一小段平面，末端再翹起一道鴨尾。"
+        ],
+        [
+          "鈑金怎麼接",
+          "不同車型的鈑件要焊在一起，受熱後還會變形。學生先練習從手感和焊接聲判斷接點，再逐段校正位置。"
+        ],
+        [
+          "同場兩部房車",
+          "京都校把 Y33 Cima 左右各加寬 88 mm，做成「貴魅者」。愛知校則替 C32 Laurel 加長前後保桿，連後門也跟著加寬。"
+        ]
+      ],
+      "sources": [
+        [
+          "Nissan 日本新聞室",
+          "https://global.nissannews.com/ja-JP/releases/261222-01-j"
+        ],
+        [
+          "auto sport web 製作圖輯",
+          "https://www.as-web.jp/info/1385739"
+        ]
+      ],
+      "image": {
+        "file": "arca21.webp",
+        "alt": "藍紫色 ARCA 的細長燈組、低車鼻和後輪拱",
+        "credit": "Nissan (via auto sport web)",
+        "credit_url": "https://www.as-web.jp/info/1385739/attachment/261222-01_arca_l"
+      },
+      "more_images": [
+        {
+          "file": "arca18.webp",
+          "alt": "從另一側看 Z34 的車頂弧線與新做的車尾",
+          "credit": "Nissan (via auto sport web)",
+          "credit_url": "https://www.as-web.jp/info/1385739/attachment/261222-01_arca_l"
+        },
+        {
+          "file": "arca19.webp",
+          "alt": "製作過程中校整車身鈑件",
+          "credit": "Nissan (via auto sport web)",
+          "credit_url": "https://www.as-web.jp/info/1385739/attachment/261222-01_arca_l"
+        },
+        {
+          "file": "arca20.webp",
+          "alt": "車尾施工中的行李廂蓋與後葉子板",
+          "credit": "Nissan (via auto sport web)",
+          "credit_url": "https://www.as-web.jp/info/1385739/attachment/261222-01_arca_l"
+        }
+      ]
+    },
+    {
+      "id": "hrc-civic-type-r-tas27",
+      "brand": "Honda",
+      "tag": "量產預告 · 日本",
+      "date": "2026-12-22",
+      "title": "HRC Civic Type R 準量產車將首度亮相，另有原廠改裝版",
+      "orig": "ホンダ、市販予定モデル「HRCシビックTYPE R」を東京オートサロン2027で世界初公開",
+      "summary": "Honda 預告明年 1 月 15 日在幕張展出三種 Civic Type R。最受矚目的是 HRC 以今年初概念車為基礎開發的準量產車，另兩款分別是小改款與加裝性能部品的版本。",
+      "analysis": [
+        [
+          "整車開發",
+          "HRC 把賽事經驗用在整車調校。這次公布的是展場示意圖，量產外形仍待揭曉。"
+        ],
+        [
+          "內外裝更新",
+          "小改款 Type R 將在日本首度展出。Honda 特別提到內外裝的視覺質感，以及手摸到的表面。"
+        ],
+        [
+          "車主選配",
+          "第三輛展示 HRC 與 Honda Access 共同開發的 Performance Parts，現有車主也能參考這套改裝方案。"
+        ]
+      ],
+      "sources": [
+        [
+          "Honda 全球新聞室",
+          "https://global.honda/en/newsroom/news/2026/c261222eng.html"
+        ]
+      ],
+      "image": {
+        "file": "news-honda-1.webp",
+        "alt": "Honda 公布的東京改裝車展展台示意圖，車輛輪廓覆著車罩",
+        "credit": "Honda",
+        "credit_url": "https://global.honda/en/newsroom/news/2026/c261222eng.html"
+      }
+    },
+    {
+      "id": "primera-arizon-brazil",
+      "brand": "Nissan",
+      "tag": "純電雙車 · 巴西",
+      "date": "2026-12-22",
+      "title": "Primera 與 Arizon 明年首季進巴西，同一張車臉分配給房車與休旅",
+      "orig": "Don't Be Fooled By The Badges, Nissan's New Primera And Arizon EVs Are Pure China",
+      "summary": "Nissan 公布巴西市場的兩款新電動車。Primera 沿用東風日產 N7 的房車造型，Arizon 源自 NX8 休旅。兩款車都在中國生產，巴西版動力與電池規格尚待公布。",
+      "analysis": [
+        [
+          "上下分燈",
+          "兩車都用一條細燈劃過車鼻，主燈收在兩側下方，中央大片鈑金保留車身色。"
+        ],
+        [
+          "房車的弧線",
+          "Primera 從前擋到車尾畫出一條長弧線，後側窗一路收尖，行李廂蓋只露出短短一截。"
+        ],
+        [
+          "休旅的黑邊",
+          "Arizon 將車頂延伸到後輪上方，再以黑色窗框銜接尾柱。沿車側下緣的黑色護板也更厚。"
+        ]
+      ],
+      "sources": [
+        [
+          "Carscoops 巴西產品報導",
+          "https://www.carscoops.com/2353655/nissan-primera-arizon-chinese-evs-brazil/"
+        ]
+      ],
+      "image": {
+        "file": "news-cs4-4.webp",
+        "alt": "藍色 Arizon 休旅與銀色 Primera 房車的車頭對照",
+        "credit": "Nissan (via Carscoops)",
+        "credit_url": "https://www.carscoops.com/2353655/nissan-primera-arizon-chinese-evs-brazil/"
+      },
+      "more_images": [
+        {
+          "file": "news-cs4-3.webp",
+          "alt": "紅色 Arizon 和深藍色 Primera 並列",
+          "credit": "Nissan (via Carscoops)",
+          "credit_url": "https://www.carscoops.com/2353655/nissan-primera-arizon-chinese-evs-brazil/"
+        }
+      ]
+    },
+    {
+      "id": "maybach-jp-s580e",
+      "brand": "Mercedes-Maybach",
+      "tag": "插電式油電 · 日本",
+      "date": "2026-12-22",
+      "title": "日本開賣 Maybach S 580 e，發光格柵連字樣一起點亮",
+      "orig": "メルセデス・マイバッハSクラス初のPHEVモデル「S 580 e」追加 価格3500万円",
+      "summary": "Mercedes-Benz 日本為 Maybach S-Class 加入插電式油電車型，售價 3,500 萬日圓。直六引擎搭配電動馬達，綜效輸出 585 PS，日本 WLTC 換算純電續航約 102 公里。",
+      "analysis": [
+        [
+          "車頭",
+          "格柵面積放大約兩成，細直條密集排在鍍鉻框內，頂端的 Maybach 字樣也會發光。"
+        ],
+        [
+          "車尾",
+          "每側尾燈各排入三枚星形圖案，再用一圈鍍鉻框把整組燈包起來。"
+        ],
+        [
+          "輪圈",
+          "標配新款 20 吋鋁圈，也能選配大面積封閉的碟形輪圈，讓輪面看起來更完整。"
+        ]
+      ],
+      "sources": [
+        [
+          "Car Watch 日本上市報導",
+          "https://car.watch.impress.co.jp/docs/news/2166844.html"
+        ]
+      ],
+      "image": {
+        "file": "news-jp9-0.webp",
+        "alt": "歐規 S 580 e 的直瀑格柵、引擎蓋立標與頭燈",
+        "credit": "Mercedes-Benz (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166844.html"
+      },
+      "more_images": [
+        {
+          "file": "news-jp9-21.webp",
+          "alt": "歐規 S 580 e 的白色菱格後座與中央扶手",
+          "credit": "Mercedes-Benz (via Car Watch)",
+          "credit_url": "https://car.watch.impress.co.jp/docs/news/2166844.html"
+        }
+      ]
+    },
+    {
+      "id": "captiva-xl-gulf",
+      "brand": "Chevrolet",
+      "tag": "休旅新車 · 中東",
+      "date": "2026-12-22",
+      "title": "中東版 Captiva XL 登場，五菱星光 560 換上 Chevrolet 金領結",
+      "orig": "Chevrolet Captiva XL Is A Rebadged Chinese SUV For The Middle East",
+      "summary": "Chevrolet 在中東推出 Captiva XL，車長 4,745 mm、軸距 2,810 mm。這款休旅以五菱星光 560 為基礎，當地採用 1.5 升渦輪汽油引擎。",
+      "analysis": [
+        [
+          "正面",
+          "車頭沿用燃油版的蜂巢格柵。細長頭燈和格柵上緣連成一線，中央換上金色廠徽。"
+        ],
+        [
+          "下緣",
+          "黑色輪拱向下接到側裙，保桿底端露出一小段銀色護板，車身色集中在兩道黑邊之間。"
+        ],
+        [
+          "座艙",
+          "中央螢幕從儀表板上方獨立立起，窄長的出風口留在下方，副駕前方保有一整段水平面。"
+        ]
+      ],
+      "sources": [
+        [
+          "Carscoops 中東版圖輯",
+          "https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge/"
+        ]
+      ],
+      "image": {
+        "file": "news-cs6-3.webp",
+        "alt": "藍色 Captiva XL 的蜂巢格柵與黑色輪拱",
+        "credit": "Chevrolet (via Carscoops)",
+        "credit_url": "https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge/"
+      },
+      "more_images": [
+        {
+          "file": "news-cs6-4.webp",
+          "alt": "Captiva XL 前座視角與橫向中央螢幕",
+          "credit": "Chevrolet (via Carscoops)",
+          "credit_url": "https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge/"
+        }
+      ]
+    },
+    {
+      "id": "qashqai-glory-display",
+      "brand": "東風日產",
+      "tag": "座艙更新 · 中國",
+      "date": "2026-12-22",
+      "title": "第二代 Qashqai 在中國再更新，逍客榮譽換上 14.6 吋中控螢幕",
+      "orig": "Old Nissan Qashqai Refuses To Die, Gains Larger Screens In China",
+      "summary": "歐洲已經換代的第二代 Qashqai，在中國仍以逍客榮譽之名銷售。這回保留上次改款的車頭，更新重點移到駕駛和副駕每天都會看見的兩塊螢幕。",
+      "analysis": [
+        [
+          "儀表",
+          "部分車型將 10.25 吋數位儀表搭配 14.6 吋中控螢幕。大螢幕橫向延伸到副駕一側。"
+        ],
+        [
+          "版本差別",
+          "部分等級保留指針儀表與中央 5 吋小螢幕，配上 12.3 吋中控螢幕。"
+        ],
+        [
+          "色彩",
+          "座艙新增櫻桃紅選項。外觀則有紫、淺藍與灰色，另可見黑色塗裝的 18 吋輪圈。"
+        ]
+      ],
+      "sources": [
+        [
+          "Carscoops 改款報導",
+          "https://www.carscoops.com/2353669/old-nissan-qashqai-gets-larger-screens-china/"
+        ]
+      ],
+      "image": {
+        "file": "news-cs7-3.webp",
+        "alt": "東風日產逍客榮譽的紫色車身與新中控顯示幕",
+        "credit": "東風日產 (via Carscoops)",
+        "credit_url": "https://www.carscoops.com/2353669/old-nissan-qashqai-gets-larger-screens-china/"
+      },
+      "more_images": [
+        {
+          "file": "news-cs7-4.webp",
+          "alt": "逍客榮譽座艙的櫻桃紅飾面與車內空間",
+          "credit": "東風日產 (via Carscoops)",
+          "credit_url": "https://www.carscoops.com/2353669/old-nissan-qashqai-gets-larger-screens-china/"
+        }
+      ]
+    },
+    {
+      "id": "caterham-supersprint-tas",
+      "brand": "Caterham",
+      "tag": "限量車展出 · 日本",
+      "date": "2026-12-21",
+      "title": "Caterham 把日本限定 27 輛的 Seven 340 SuperSprint 帶到東京",
+      "orig": "ケータハム、日本限定27台の特別限定車「セブン340スーパースプリントエディション」など東京オートサロン2027に展示",
+      "summary": "Caterham 宣布明年東京改裝車展的陣容，六月發表的 Seven 340 SuperSprint Edition 將與跑完今年賽季的 Seven 170 Cup 同台。兩輛車各自保留了 Seven 車身最醒目的窄車鼻與外露前輪。",
+      "analysis": [
+        [
+          "車頭配色",
+          "限定車以 340R 為基礎，車鼻外圈與輪圈同樣漆成象牙白，從正面就能看出兩者的呼應。"
+        ],
+        [
+          "座艙用料",
+          "棕色皮椅縫出菱格紋，駕駛手上握的是木質方向盤，靈感來自六〇年代的賽車。"
+        ],
+        [
+          "前輪輪廓",
+          "車鼻比前輪間距窄得多。左右擋泥板各自繞著輪胎上方走，兩邊懸吊連桿就露在車鼻外。"
+        ]
+      ],
+      "sources": [
+        [
+          "Car Watch 展車介紹",
+          "https://car.watch.impress.co.jp/docs/news/2166636.html"
+        ]
+      ],
+      "image": {
+        "file": "news-jp11-20.webp",
+        "alt": "不同車色的 Seven 340 SuperSprint，象牙白車鼻與獨立前擋泥板",
+        "credit": "Caterham Cars Japan (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166636.html"
+      },
+      "more_images": [
+        {
+          "file": "news-jp11-21.webp",
+          "alt": "Seven 170 Cup 在賽道上可見前輪和車鼻間的懸吊",
+          "credit": "Caterham Cars Japan (via Car Watch)",
+          "credit_url": "https://car.watch.impress.co.jp/docs/news/2166636.html"
+        }
+      ]
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "ad-kia-seltos-the-suv-that-reinvents-space",
+      "source": "Auto&Design",
+      "column": "造型解析",
+      "design_tag": "比例與空間",
+      "date": "2026-12-04",
+      "url": "https://autodesignmagazine.com/en/2026/12/kia-seltos-the-suv-that-reinvents-space/",
+      "orig": "KIA SELTOS, THE SUV THAT REINVENTS SPACE",
+      "title": "Kia Seltos 比 Sportage 短了 11 公分，為什麼軸距還多 1 公分？",
+      "points": [
+        "拿歐規兩車對照，Seltos 前後懸加起來少了 12 公分，兩軸之間反倒更長。",
+        "車頂越過後座才往下收，斜線留給門板，側窗依舊開闊。",
+        "熄燈時燈殼融入格柵，點亮後兩道直立日行燈才畫出車頭的邊界。",
+        "換檔移到方向機柱，兩張前座中間空出一整段置物空間。"
+      ],
+      "image": {
+        "file": "column-ad12-0.jpg",
+        "alt": "Kia Seltos 車頭的深色格柵與直立燈組",
+        "credit": "Kia (via Auto&Design)",
+        "credit_url": "https://autodesignmagazine.com/en/2026/12/kia-seltos-the-suv-that-reinvents-space/"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "少了十一公分，從哪裡省下來？",
+            "p": [
+              "把歐規 Seltos 和 Sportage 的側面照片放在一起，先對齊前輪中心，暫時別看車頭。依 Auto&Design 列出的尺寸，車身短了十一公分的 Seltos，後輪中心反而比 Sportage 遠了一公分。兩個數字合起來，前、後輪以外的車身總共少了十二公分。這也是看這輛小休旅最好的起點。設計師把車輪推向四角，接下來得想辦法讓車裡的人也感覺得到這段長度。"
+            ]
+          },
+          {
+            "h": "後輪上方，車頂還留在高處",
+            "p": [
+              "從前門窗框的上緣往後看，黑色車頂走過後門，直到行李廂上方才折下來。下方的窗台線微微抬高，沒有太早碰到車頂，後座乘客往外看時，眼前仍有一大塊玻璃。讓視線往上走的斜線移到了鈑金上。前輪拱後方一道折痕斜切進車門，到了後輪前面，厚實的深色輪拱又把視線接走。把照片縮小，最先讀到的還是座艙方整的輪廓。"
+            ]
+          },
+          {
+            "h": "燈熄了，格柵看起來有多寬？",
+            "p": [
+              "Auto&Design 的觀察很適合拿來做個小實驗。先看深色車的正面，找出格柵在哪裡結束、頭燈又從哪裡開始。熄燈時，深色燈殼裡的直條和格柵連成一片，車頭看起來幾乎和兩側輪拱一樣寬。再看亮燈照，直立的日行燈沿著外角往下走，把兩端清楚地框出來。同一輛車在停車場與道路上，靠的是兩套不同的明暗邊界。"
+            ]
+          },
+          {
+            "h": "手伸過去，先碰到什麼？",
+            "p": [
+              "坐進車內，換檔的位置移到方向機柱旁。原本擋在兩張前座中間的排檔桿消失了，杯架、置物槽和扶手便能沿著中央排開。再往上看，儀表板壓得低，螢幕下方仍留著一排按鍵。駕駛伸手調整溫度時，有固定的位置可以摸索。從後座窗戶多留的那片玻璃，到前座兩人手肘之間空出來的平面，這些都是軸距表上讀不到的空間。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-ad12-5.jpg",
+            "alt": "Seltos 正側面，前後輪伸向車身兩端",
+            "credit": "Kia (via Auto&Design)",
+            "credit_url": "https://autodesignmagazine.com/en/2026/12/kia-seltos-the-suv-that-reinvents-space/",
+            "section": 0
+          },
+          {
+            "file": "column-kia-15.jpg",
+            "alt": "從正後方看車頂與直立尾燈",
+            "credit": "Kia",
+            "credit_url": "https://www.hyundaimotorgroup.com/en/news/the-all-new-kia-seltos-combines-bold-suv-design-with-intelligent-everyday-versatility",
+            "section": 1
+          },
+          {
+            "file": "column-kia-17.jpg",
+            "alt": "深色格柵外角的直立燈具與下護板",
+            "credit": "Kia",
+            "credit_url": "https://www.hyundaimotorgroup.com/en/news/the-all-new-kia-seltos-combines-bold-suv-design-with-intelligent-everyday-versatility",
+            "section": 2
+          },
+          {
+            "file": "column-kia-7.jpg",
+            "alt": "方向機柱旁的換檔裝置、按鍵與中央置物區",
+            "credit": "Kia",
+            "credit_url": "https://www.hyundaimotorgroup.com/en/news/the-all-new-kia-seltos-combines-bold-suv-design-with-intelligent-everyday-versatility",
+            "section": 3
+          }
+        ],
+        "note": "依 Auto&Design 的歐規車型比較與 Kia 原廠設計說明整理，造型觀察及前後懸合計差值為本刊分析。原廠圖示車型配備依市場而異。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "rr-cullinan-dreamland-cabin",
+      "kind": "car",
+      "car": "Rolls-Royce Cullinan Dreamland",
+      "tag": "內裝 CMF",
+      "title": "一圈藍色滾邊，勾出粉紅座椅的輪廓",
+      "points": [
+        "一對日本父女從喜歡的遊戲角色開始選色。",
+        "座椅以 Blushing Pink 皮革為底，中央嵌入 Jasmine 色塊。",
+        "Charles Blue 沿椅面滾邊與縫線走，頭枕的弧度跟著浮出來。",
+        "抬頭還有 1,344 顆光纖點出的粉紅星光。"
+      ],
+      "date": "2026-12-22",
+      "image": {
+        "file": "cmf-rolls.jpg",
+        "alt": "Cullinan Dreamland 的粉紅色座艙與深色儀表板上緣",
+        "credit": "Rolls-Royce (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166728.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/22）",
+          "https://car.watch.impress.co.jp/docs/news/2166728.html"
+        ]
+      ]
+    },
+    {
+      "id": "arca-shikon-pearl",
+      "kind": "paint",
+      "car": "Nissan ARCA",
+      "tag": "車身塗裝",
+      "title": "ARCA 的「紫紺」，正面看是藍，轉個角度透出紫",
+      "points": [
+        "學生從 GT-R 歷代藍色與午夜紫找靈感。",
+        "以藍為底，靠三塗層珠光漆做出角度色。",
+        "噴塗手法和出漆量都會影響最後的色調。",
+        "沿前輪拱看到車門，曲面轉折正好顯出色差。"
+      ],
+      "date": "2026-12-22",
+      "image": {
+        "file": "cmf-paint.jpg",
+        "alt": "京都校團隊與三層珠光紫紺色 ARCA",
+        "credit": "Nissan (via auto sport web)",
+        "credit_url": "https://www.as-web.jp/info/1385739/attachment/261222-01_arca_l"
+      },
+      "sources": [
+        [
+          "Nissan 日本新聞室（12/22）",
+          "https://global.nissannews.com/ja-JP/releases/261222-01-j"
+        ]
+      ]
+    },
+    {
+      "id": "dsport-rocky-raize-hood",
+      "kind": "material",
+      "car": "D-SPORT × Rocky／Raize",
+      "tag": "材料工法",
+      "title": "掀開引擎蓋，支撐桿也有碳纖維紋理",
+      "points": [
+        "D-SPORT 替 Rocky 和 Raize 設計引擎蓋撐桿。",
+        "碳纖維用在筒身，編織紋沿著圓柱面轉折。",
+        "兩端接頭維持素黑，留出中央一整段紋理。",
+        "依車型設計固定位置，安裝時不必另行加工。"
+      ],
+      "date": "2026-12-22",
+      "image": {
+        "file": "cmf-ds20.jpg",
+        "alt": "兩支引擎蓋撐桿，中央可見碳纖維筒身",
+        "credit": "D-SPORT (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166723.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/22）",
+          "https://car.watch.impress.co.jp/docs/news/2166723.html"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "pioneer-cocchi-delica-mini",
+      "kind": "case",
+      "brand": "Pioneer",
+      "date": "2026-12-22",
+      "tag": "介面與 HMI",
+      "title": "「第幾個紅綠燈轉彎？」Delica Mini 也能用 COCCHi 導航",
+      "points": [
+        "Pioneer 新增三菱 Delica Mini 和日產五款車。",
+        "支援內建 Google 的指定車型，可從車機下載。",
+        "語音以沿途號誌數量提示轉彎位置，方便對照實景。",
+        "雲端地圖結合壅塞資訊規劃路線，日本月費 700 日圓。"
+      ],
+      "image": {
+        "file": "hmi-pioneer.jpg",
+        "alt": "COCCHi 車載地圖與路線顯示",
+        "credit": "Pioneer (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2166903.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/22）",
+          "https://car.watch.impress.co.jp/docs/news/2166903.html"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "tag": "動力技術",
+      "region": "日本",
+      "date": "2026-12-22",
+      "title": "Daihatsu 把油電變速驅動總成縮短 71 mm，準備裝進輕自動車",
+      "summary": "第二代 e-SMART HYBRID 將 660 c.c. 引擎用來發電，車輪全程由馬達帶動。引擎與發電機改成同軸直連，省去增速齒輪，驅動總成比第一代短 71 mm、輕 19 公斤。首款搭載新車預計 2027 年春季推出。",
+      "sources": [
+        [
+          "Car Watch",
+          "https://car.watch.impress.co.jp/docs/news/2166782.html"
+        ]
+      ]
+    },
+    {
+      "tag": "自動駕駛",
+      "region": "中國",
+      "date": "2026-12-22",
+      "title": "小鵬 Yoyo 在廣州開放民眾叫車",
+      "summary": "小鵬表示，完成逾一萬趟內部試乘後，12 月 22 日起在廣州對外提供自動駕駛計程車服務。團隊打算先在當地驗證營運方式，再把車輛與服務整套提供給海外合作夥伴。",
+      "sources": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/22/xpeng-opens-robotaxi-service-to-public/"
+        ]
+      ]
+    },
+    {
+      "tag": "車燈技術",
+      "region": "日本／美國",
+      "date": "2026-12-22",
+      "title": "小糸將用車頭模型示範，車燈如何向行人傳達意圖",
+      "summary": "小糸製作所預告在 CES 2027 用車頭模型與影像展示「光的傳接球」。系統先辨識周圍情況，再用燈光向行人或其他車輛傳遞訊息。另一組展品則以三面螢幕重現夜間道路，展示可分 16,000 區調整亮度的遠光燈。",
+      "sources": [
+        [
+          "Car Watch",
+          "https://car.watch.impress.co.jp/docs/news/2166679.html"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Cycle wings",
+    "zh": "獨立式前輪擋泥板",
+    "diagram": "term.svg",
+    "layout": "compact",
+    "body": [
+      "圖中兩片橘色的獨立式擋泥板與車身分開，沿著左右前輪的上緣，各自彎成一道短弧。",
+      "正面看 Caterham Seven，從窄車鼻和前輪之間的空隙，還能看見上下懸吊支臂。",
+      "圖為 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "Caterham 原廠配備表",
+        "https://caterhamcars.com/assets/Documents/Price-Lists/EU/340-Price-Specification_EU_RRP_V1.3.pdf#page=3"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "Blush & Navy",
+      "zh": "薔薇粉與海軍藍",
+      "intro": "取材自 Cullinan Dreamland 座艙的粉紅皮革、茉莉色椅面與藍色滾邊。此處為延伸配色，色名與色碼均為示意。",
+      "parts": [
+        [
+          "上儀表板／門板上緣",
+          "海軍藍（示意）",
+          "#22283C",
+          false,
+          "ip-upper"
+        ],
+        [
+          "飾條",
+          "霧銀（示意）",
+          "#B4BBC9",
+          false,
+          "ip-decor"
+        ],
+        [
+          "座椅中央",
+          "茉莉米黃（示意）",
+          "#F4DABC",
+          false,
+          "seat-center"
+        ],
+        [
+          "座椅側翼",
+          "薔薇粉（示意）",
+          "#E798B3",
+          false,
+          "seat-bolster"
+        ],
+        [
+          "門板嵌飾",
+          "淺櫻粉（示意）",
+          "#EBA4B9",
+          false,
+          "door-insert"
+        ],
+        [
+          "縫線",
+          "瓷藍（示意）",
+          "#648BC2",
+          false,
+          "stitch"
+        ]
+      ],
+      "evidence": [],
+      "mood": [
+        "浪漫",
+        "柔和",
+        "對比"
+      ],
+      "mood_text": "把粉紅色安排在坐下來伸手可及的地方。深藍壓住儀表板上緣，細藍線沿著座椅收邊。",
+      "vars": {
+        "ip-upper": "#22283C",
+        "ip-decor": "#B4BBC9",
+        "ip-lower": "#D983A5",
+        "door-upper": "#22283C",
+        "door-insert": "#EBA4B9",
+        "armrest": "#D984A1",
+        "door-lower": "#25283D",
+        "stitch": "#648BC2",
+        "console": "#292B40",
+        "seat": "#E798B3",
+        "seat-center": "#F4DABC",
+        "seat-bolster": "#E798B3",
+        "steering": "#1D2232",
+        "headliner": "dark"
+      }
+    }
+  }
+}

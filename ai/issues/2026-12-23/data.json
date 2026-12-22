@@ -1,0 +1,657 @@
+{
+ "date": "2026-12-23",
+ "weekday": "週三",
+ "issue_no": 76,
+ "lede": "Anthropic 發表 Claude Opus 5.6 與 Sonnet 5.6，使用者能用文字修改 3D 模型再匯出。Meta 讓兩個 Muse 互相協調行程，Proton 推出支援 75 種語言的翻譯工具，NVIDIA 示範如何讓機器人先在虛擬桌面試走。三榜前十名次不變。名家專欄看 AI超元域轉動錶冠、測試齒輪連動，兩篇教學則用 Firefly 製作透明 PNG 和向量車輛圖示。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "claude-56-3d-builds",
+   "org": "Anthropic",
+   "tag": "模型與設計",
+   "date": "2026-12-21",
+   "title": "Claude Opus 5.6 與 Sonnet 5.6 發表，3D Builds 讓模型可以反覆修改再匯出",
+   "short_title": "Claude 能做可匯出的 3D 模型",
+   "orig": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "one": "先說明想做的物件，看到立體模型後再指定哪裡要改，最後可以匯出做成實體。",
+   "summary": "Anthropic 將空間辨識列為這次更新的重點，並在 Claude 加入名為 3D Builds 的作品類型。以桌上型手機架為例，可以先請它做出底座與靠背，再要求加大穿線孔，最後匯出準備列印。送印前仍要用切片軟體檢查尺寸、壁厚與懸空處。",
+   "links": [
+    [
+     "Anthropic 發表說明",
+     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ],
+    [
+     "TechCrunch 報導",
+     "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    ]
+   ],
+   "image": {
+    "file": "ai-opus-0.webp",
+    "alt": "Claude Opus 5.6 與 Sonnet 5.6 官方發表圖",
+    "credit": "Anthropic",
+    "credit_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   "gloss": [
+    [
+     "切片軟體",
+     "將立體模型分成一層層路徑，供 3D 印表機使用。"
+    ]
+   ]
+  },
+  {
+   "id": "meta-muse-network",
+   "org": "Meta",
+   "tag": "個人助理",
+   "date": "2026-12-22",
+   "title": "Meta 推出 Muse Network，兩個人的助理可以互相協調行程",
+   "short_title": "讓兩位助理商量接送時間",
+   "orig": "Meta Muses can now talk to each other",
+   "one": "兩人各自保留自己的行程偏好，只分享這次協調需要的資訊。",
+   "summary": "Meta 示範父母分配接送、朋友安排旅行等情境。使用者先決定要和誰連線，以及助理可以分享哪些資訊，接著雙方的 Muse 就能在背景交換訊息。若一方班機延後，兩個助理便能配合新的抵達時間協調安排。",
+   "links": [
+    [
+     "The Verge 報導",
+     "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+    ]
+   ],
+   "image": {
+    "file": "ai-verge7-0.webp",
+    "alt": "Meta 示範兩個 Muse 協調接送安排",
+    "credit": "Meta (via The Verge)",
+    "credit_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+   },
+   "gloss": [
+    [
+     "分享範圍",
+     "事先指定哪些資料可以交給對方的助理。"
+    ]
+   ]
+  },
+  {
+   "id": "proton-translate-files",
+   "org": "Proton",
+   "tag": "文件翻譯",
+   "date": "2026-12-21",
+   "title": "Proton Translate 支援 75 種語言，可直接翻譯圖片、PDF 與簡報",
+   "short_title": "整份簡報也能交給 Proton 翻譯",
+   "orig": "Proton takes on Google Translate with a privacy-focused translation service",
+   "one": "看外文型錄時，可以先快速讀過全文，再針對需要細看的段落切換模式。",
+   "summary": "Proton 把自家 Lumo 助理用在翻譯服務，支援 Word、PowerPoint、PDF 與圖片等格式。翻譯時可以選擇速度較快的模式，或改用較慢的 Careful，還能指定直譯、口語或中性語氣。文件會傳到伺服器處理，工作檔案仍須遵守公司的資料使用規定。",
+   "links": [
+    [
+     "TechCrunch 產品報導",
+     "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    ]
+   ],
+   "image": {
+    "file": "ai-tech8-0.webp",
+    "alt": "Proton Translate 文件上傳與翻譯畫面",
+    "credit": "Proton (via TechCrunch)",
+    "credit_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+   },
+   "gloss": [
+    [
+     "直譯",
+     "盡量保留原句的措辭和結構，方便逐句對照。"
+    ]
+   ]
+  },
+  {
+   "id": "earendil-pi-roam-team",
+   "org": "Earendil",
+   "tag": "開源工具",
+   "date": "2026-12-21",
+   "title": "Pi Roam 讓團隊遠端共用持續執行的 AI 助理",
+   "short_title": "同一項長任務，讓同事接著做",
+   "orig": "Earendil releases Pi Roam, an open source agentic operating system",
+   "one": "啟動任務的人離開電腦後，其他成員仍可從遠端加入同一個工作空間。",
+   "summary": "Earendil 先前推出 Pi Durable，讓助理持續處理耗時的工作。這次推出的開源平台 Pi Roam 增加多人協作，團隊可以一起建立、分享和執行助理，並依角色分配不同權限。對於需要輪班查看處理進度的工作，交接時可以沿用原來的任務。",
+   "links": [
+    [
+     "TechCrunch 專訪",
+     "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    ]
+   ],
+   "image": {
+    "file": "ai-tech9-0.webp",
+    "alt": "Pi Roam 開發團隊合照",
+    "credit": "Daniel Koller／Earendil (via TechCrunch)",
+    "credit_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+   },
+   "gloss": [
+    [
+     "長任務",
+     "一次啟動後持續執行，可能需要多次檢查和調整的工作。"
+    ]
+   ]
+  },
+  {
+   "id": "liquid-lfm3-dflash2",
+   "org": "Liquid AI",
+   "tag": "本機模型",
+   "date": "2026-12-21",
+   "title": "Liquid AI 為 LFM3 推出草稿模型，手機測試生成速度達原來的 4.5 倍",
+   "short_title": "手機上的 LFM3 先猜字再核對",
+   "orig": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "one": "讓小模型先猜接下來的幾個字，再交給主模型一次核對多個位置。",
+   "summary": "兩款 DFlash2 草稿模型分別搭配 LFM3-1.7B 與可看圖的 LFM3-VL-2B，針對 4 位元版本調校。依團隊測試，文字版在 Galaxy S26 Ultra 每秒生成 178 個 token，在 M5 Max 達 1,353 個，分別為單跑主模型的 4.5 倍與 3.4 倍。這組數字只比較生成階段。",
+   "links": [
+    [
+     "Liquid AI 實測圖表",
+     "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    ]
+   ],
+   "image": {
+    "file": "ai-dflash.webp",
+    "alt": "Liquid AI 在 M5 Max 上比較不同任務的生成速度",
+    "credit": "Liquid AI",
+    "credit_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+   },
+   "gloss": [
+    [
+     "Token",
+     "模型處理文字的單位，可能是一個字，也可能只是單字的一部分。"
+    ]
+   ]
+  },
+  {
+   "id": "nvidia-microduck-sim",
+   "org": "NVIDIA",
+   "tag": "機器人模擬",
+   "date": "2026-12-21",
+   "title": "NVIDIA 示範在 Isaac Sim 練習操控 Microduck，再接上實體機器人",
+   "short_title": "小機器人先在虛擬桌上試走",
+   "orig": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "one": "在模擬器裡測試機器人看見什麼、如何移動，再把同一套操作程式接到真機。",
+   "summary": "Isaac Sim 開始支援 Microduck 原生介面。教學示範如何從虛擬攝影機取得畫面，讀取感測器和機器人狀態，並讓 Jetson Orin Nano 上的助理結合文字要求與視覺資訊，回答場景問題、規劃移動。切換至實體機器人時可以沿用呼叫方式。",
+   "links": [
+    [
+     "NVIDIA 團隊教學",
+     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    ]
+   ],
+   "image": {
+    "file": "ai-hug1-0.webp",
+    "alt": "桌上的 Microduck 與 Jetson 開發板",
+    "credit": "NVIDIA",
+    "credit_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+   },
+   "gloss": [
+    [
+     "模擬器",
+     "用軟體重現機器和周圍環境，讓開發者先在虛擬場景試跑。"
+    ]
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-mechanical-watch-3d",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=fwu7R0gBLR8",
+   "title": "AI超元域測試互動式機械錶，轉動錶冠會帶動哪些齒輪？",
+   "short_title": "拖動錶冠，看齒輪有沒有跟著轉",
+   "orig": "🚀实测Claude Opus 5.6前端效果超出预期，实力真能抗衡GPT-6.3 Astra？7项复杂项目涵盖3D建模、游戏开发、复杂跨尺度工程！细节拉满！ 仅靠Claude桌面版构建大型3D交互场景",
+   "one": "作者在 Claude 桌面版裡試跑七個 3D 專案，除了繞著模型看，也直接操作裡面的零件。",
+   "points": [
+    "影片 13 分 47 秒起，作者用聖家堂的彩窗比較三個時段的室內光線。",
+    "19 分 05 秒切到機械錶，旋轉視角拆看內部，再用滑鼠拖動錶冠，觀察齒輪如何連動。",
+    "作者推測自己取得新版的分批測試資格，畫面中選用的是 Opus 5.5。影片早於官方發表，無法據此確認後端版本。"
+   ],
+   "image": {
+    "file": "col-watch.webp",
+    "alt": "AI超元域測試七個 3D 互動專案的影片封面",
+    "credit": "AI超元域（YouTube）",
+    "credit_url": "https://www.youtube.com/watch?v=fwu7R0gBLR8"
+   },
+   "links": [
+    [
+     "Anthropic 正式公告",
+     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    ]
+   ]
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "firefly-transparent-vehicle",
+   "title": "Firefly 替車輛插圖去背，輸出透明 PNG",
+   "learn": "讓同一張車輛插圖放進深淺兩種版面，輪胎和後視鏡周圍都不冒白邊。",
+   "level": "入門",
+   "kind": "常青教學",
+   "vram": "使用 Adobe Firefly 網頁版，免安裝本機模型。",
+   "gloss": [
+    [
+     "透明通道",
+     "記錄每個像素的不透明程度，讓背景顏色能從留空處透出來。"
+    ]
+   ],
+   "steps": [
+    "從 Firefly 首頁選擇「影像」與「編輯影像」，上傳一張自己有權使用的車輛圖。車身與背景明暗差距越大，越容易辨識。",
+    "在左側選擇「移除背景」。放大檢查後視鏡下方、輪圈孔洞與車底，確認細小零件仍在。",
+    "保持背景留空，點選「下載」儲存透明 PNG。",
+    "將同一張 PNG 分別放到深灰和米白底上。若輪胎周圍出現淡色光圈，回到編輯畫面修整邊緣再輸出。"
+   ],
+   "links": [
+    [
+     "Adobe 去背教學",
+     "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/remove-background.html"
+    ]
+   ]
+  },
+  {
+   "id": "firefly-vector-car-pictogram",
+   "title": "Firefly 文字轉向量，畫一枚可縮放的車輛圖示",
+   "learn": "把造型特徵寫進提示詞，匯出可繼續修改的 SVG。",
+   "level": "入門",
+   "kind": "常青教學",
+   "vram": "使用 Firefly 網頁版，後續可用向量編輯軟體。",
+   "gloss": [
+    [
+     "SVG",
+     "以路徑和形狀描述圖案，放大仍能保持線條清楚。"
+    ]
+   ],
+   "steps": [
+    "進入 Firefly 的「文字轉向量」，選擇支援的模型，將內容類型設為 Subject（主體）。",
+    "輸入「從正面看的雙座敞篷跑車，窄車鼻、兩顆圓燈、左右分離的前輪，黑橘雙色平面圖示，無文字」。",
+    "按下生成，從候選圖挑一張縮小後兩顆頭燈仍然分開、輪胎也看得清楚的版本。",
+    "從匯出選單下載 SVG。用向量編輯器開啟，將兩片前輪擋泥板改為同一個橘色，再縮至 32 像素檢查辨識度。"
+   ],
+   "links": [
+    [
+     "Adobe 文字轉向量教學",
+     "https://helpx.adobe.com/firefly/web/generate-vectors/text-to-vector/generate-vectors-using-text-prompts.html"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "同一組題目測 Claude Opus 5.6，從 Blender 短片看到 Three.js 互動場景",
+  "orig": "🔴 Live - Claude Opus 5.6 Is Here, Testing It in 3D & Games",
+  "channel": "Stefan 3D AI",
+  "youtube_id": "8m2xg4GdbSQ",
+  "date": "2026-12-21",
+  "url": "https://www.youtube.com/watch?v=8m2xg4GdbSQ",
+  "thumb": {
+   "file": "yt-test.webp",
+   "alt": "Stefan 3D AI 的 Opus 5.6 直播測試縮圖",
+   "credit": "Stefan 3D AI（YouTube）"
+  },
+  "one": "作者沿用先前交給 GPT-6.3 Astra 和 Claude Fable 5.2 的題目。可以留意鏡頭轉到物件背面時，造型是否依舊完整。"
+ },
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "截稿前未見可核實的新動態。",
+   "updates": []
+  }
+ ],
+ "caveats": [
+  "資料核對至台灣時間 12 月 22 日晚間。名家專欄影片錄於正式公告之前，模型版本以作者當時畫面為準。",
+  "文字榜最近一次更新為 12 月 21 日。圖片與影片榜部分分數變動 1 分，依本刊規則沿用上次榜表。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-23",
+  "compared_to": "2026-12-22",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "as_of": "2026-12-21",
+    "metric": "Arena score",
+    "fetched": "2026-12-22",
+    "carried_from": "2026-12-22",
+    "latest_as_of": "2026-12-21",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1552,
+      "ci": 10,
+      "delta": 2
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 6,
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1523,
+      "ci": 5
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1514,
+      "ci": 6
+     },
+     {
+      "rank": 5,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1514,
+      "ci": 5,
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2 (Max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 7,
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "Claude Fable 5 (High)",
+      "org": "Anthropic",
+      "score": 1504,
+      "ci": 4
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 5,
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "Claude Opus 4.6 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 3
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5.1 (Max)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 5,
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-22",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "as_of": "2026-12-21",
+    "metric": "Elo",
+    "fetched": "2026-12-22",
+    "carried_from": "2026-12-22",
+    "latest_as_of": "2026-12-22",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 11,
+      "released": "Nov 2026",
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 4,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1213,
+      "ci": 10,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 5,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1213,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 12,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "released": "Apr 2026"
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "Muse Image 2",
+      "org": "Meta",
+      "score": 1185,
+      "ci": 15,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1182,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-22",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1266→1265 (-1)",
+      "GPT Image 2.5 Flare (max): #4→#4 (0 名), 1213→1214 (+1)",
+      "GPT Image 2 (high): #7→#7 (0 名), 1198→1199 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-17",
+    "metric": "Elo",
+    "fetched": "2026-12-22",
+    "carried_from": "2026-12-17",
+    "latest_as_of": "2026-12-22",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1260,
+      "ci": 13,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1209,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 3,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 4,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 5,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1171,
+      "ci": 11,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1169,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1
+     },
+     {
+      "rank": 7,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1161,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 8,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1156,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1
+     },
+     {
+      "rank": 9,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1151,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "score": 1149,
+      "ci": 12,
+      "released": "Oct 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-22",
+    "diff": {
+     "summary": [
+      "PixVerse V7: #2→#2 (0 名), 1209→1208 (-1)",
+      "Agnes Video 3.0 Preview: #4→#4 (0 名), 1174→1173 (-1)",
+      "Utopai X: #5→#5 (0 名), 1171→1172 (+1)"
+     ]
+    }
+   }
+  ]
+ }
+}
