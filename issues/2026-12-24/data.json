@@ -1,0 +1,689 @@
+{
+  "date": "2026-12-24",
+  "weekday": "週四",
+  "issue_no": 77,
+  "lede": "Aston Martin AMR Dreadnought 把座艙推向前軸，改善達卡賽車的近處視野。Geely 純電轎車 E281 將赴布魯塞爾亮相，SC01 公布義大利組裝版的歐洲預購辦法，Suzuki 以輕型貨車 Carry 接替巴基斯坦的 Ravi。專欄看 Bentley Torcal 如何保留長車頭、改畫格柵和頭燈。CMF 看 Spectre 如何把 Baccarat 酒吧的棋盤格搬到皮革上。",
+  "design_news": [
+    {
+      "id": "aston-amr-dreadnought-engineering",
+      "brand": "Aston Martin",
+      "tag": "賽車開發",
+      "date": "2026-12-21",
+      "title": "AMR Dreadnought 公開達卡實車細節，座艙移向前軸",
+      "orig": "Prodrive Reveals Engineering of Aston Martin Dreadnought",
+      "summary": "Prodrive 公開 Aston Martin 首部達卡拉力賽車 AMR Dreadnought 的開發細節。團隊把遊戲概念車的長車頭改短，將擋風玻璃和乘員往前移，改善翻越起伏時的近處視野。",
+      "analysis": [
+        [
+          "車頭縮短",
+          "前輪更靠近車鼻，讓賽車接近陡坡時有較大的前方淨空。"
+        ],
+        [
+          "視野下探",
+          "前方車身留出一道低位開口，讓駕駛能看到更靠近車頭的地面。"
+        ],
+        [
+          "冷卻分兩端",
+          "車頭空間有限，團隊把較大的散熱器組移往後方，由後車身側面通風。"
+        ],
+        [
+          "上翹的車尾",
+          "尾端向上翻起，讓下壓力偏向後軸，配合車頭減少升力的設定。"
+        ]
+      ],
+      "sources": [
+        [
+          "Prodrive",
+          "https://www.prodrive.com/news/prodrive-reveals-engineering-of-aston-martin-dreadnought/"
+        ],
+        [
+          "CarScoops",
+          "https://www.carscoops.com/2354067/aston-martin-dreadnought-dakar/"
+        ]
+      ],
+      "image": {
+        "file": "news-aston.webp",
+        "alt": "Aston Martin AMR Dreadnought 的短車頭與前移座艙",
+        "credit": "Prodrive (via CarScoops)",
+        "credit_url": "https://www.carscoops.com/2354067/aston-martin-dreadnought-dakar/"
+      }
+    },
+    {
+      "id": "geely-e281-brussels-preview",
+      "brand": "Geely 吉利",
+      "tag": "歐洲首展預告",
+      "date": "2026-12-23",
+      "title": "Geely E281 預告亮相布魯塞爾，外形指向銀河 TT",
+      "orig": "Geely Galaxy TT sedan to debut at the Brussels Motor Show on January 8",
+      "summary": "Geely 中東歐行銷主管透露，代號 E281 的純電轎車將於 2027 年 1 月 8 日在布魯塞爾車展亮相。當地媒體比對預告圖後指出，車尾與中國已上市的銀河 TT 相符。歐規車名與細節有待現場公布。",
+      "analysis": [
+        [
+          "近五米車身",
+          "以中國版 TT 為例，約 2.92 公尺的軸距讓低矮車頂有足夠長度向後收。"
+        ],
+        [
+          "車尾延伸線",
+          "預告露出窄長的橫向尾燈，從兩側帶出寬車尾，便於辨認歐洲預告與中國版的關聯。"
+        ],
+        [
+          "可動空力件",
+          "中國版在前端配置主動進氣口，車尾則有可升降尾翼。收起時保留完整的尾廂輪廓。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarNewsChina",
+          "https://carnewschina.com/2026/12/23/geely-galaxy-tt-sedan-to-debut-at-the-brussels-motor-show-on-january-8/"
+        ],
+        [
+          "Autonieuws",
+          "https://autonieuws.be/geely-e281-ontmaskerd-nieuwe-elektrische-berline-voor-europa-is-wellicht-de-chinese-galaxy-tt/"
+        ]
+      ],
+      "image": {
+        "file": "news-geely.webp",
+        "alt": "Geely 銀河 TT 中國版的低車頂和活動式尾翼",
+        "credit": "Geely (via CarNewsChina)",
+        "credit_url": "https://carnewschina.com/2026/12/23/geely-galaxy-tt-sedan-to-debut-at-the-brussels-motor-show-on-january-8/"
+      }
+    },
+    {
+      "id": "sc01-fipa-europe-orders",
+      "brand": "SC01／FIPA",
+      "tag": "歐洲預購",
+      "date": "2026-12-23",
+      "title": "SC01 兩座電動跑車將在義大利組裝，首批開放選配車架色",
+      "orig": "SC01 Chinese electric roadster opens presales in Europe at 75,000 EUR",
+      "summary": "義大利 FIPA 公布 SC01 歐洲首發版的預購辦法，12 月 25 日起接受預訂，首批 100 輛。FIPA 規劃 2027 年在義大利組裝，首批交車預計從 5 月開始。",
+      "analysis": [
+        [
+          "低車頂",
+          "這部雙門跑車長約 4.11 公尺，高約 1.17 公尺。低矮座艙讓車頂與輪拱佔據相近的視覺高度。"
+        ],
+        [
+          "管狀車架",
+          "車體採管狀車架，車主可為車架和外鈑件分別指定顏色，讓結構色成為外觀搭配的一環。"
+        ],
+        [
+          "輪組延伸配色",
+          "首發版也能分別選輪圈與煞車卡鉗色，輪拱下的深淺對比可與車身呼應。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarNewsChina",
+          "https://carnewschina.com/2026/12/23/sc01-chinese-electric-roadster-opens-presales-in-europe-at-75000-eur/"
+        ]
+      ],
+      "image": {
+        "file": "news-sc01.webp",
+        "alt": "SC01 雙門電動跑車的低車頂與前輪拱",
+        "credit": "CarNewsChina",
+        "credit_url": "https://carnewschina.com/2026/12/23/sc01-chinese-electric-roadster-opens-presales-in-europe-at-75000-eur/"
+      }
+    },
+    {
+      "id": "suzuki-carry-pakistan-660",
+      "brand": "Suzuki",
+      "tag": "區域新車",
+      "date": "2026-12-23",
+      "title": "Suzuki Carry 以日本輕型車尺碼接替巴基斯坦 Ravi",
+      "orig": "スズキ、パキスタンで660㏄のエンジンを搭載した軽自動車サイズの新型「キャリイ」を発表",
+      "summary": "Pak Suzuki 發表新一代 Carry，接替長期在當地販售的小貨車 Ravi。新車採用日本輕型車尺碼及 660 c.c. 引擎，由喀拉蚩工廠生產，預計 2027 年 1 月上旬在巴基斯坦販售。",
+      "analysis": [
+        [
+          "前移駕駛室",
+          "座位在前輪上方，車頭幾乎貼著擋風玻璃往下收，讓後方留出更長的載貨平面。"
+        ],
+        [
+          "窄車寬",
+          "車身寬度約 1.48 公尺。原廠表示，這代保留了 Ravi 易於迴轉的特性。"
+        ],
+        [
+          "貨斗與車室分開",
+          "獨立式平斗採直立欄板，輪拱留在載台以下，較容易用到貨斗邊角。"
+        ]
+      ],
+      "sources": [
+        [
+          "Suzuki",
+          "https://www.suzuki.co.jp/release/d/2026/1223/"
+        ],
+        [
+          "Response.jp",
+          "https://response.jp/article/2026/12/23/420600.html"
+        ]
+      ],
+      "image": {
+        "file": "news-carry.webp",
+        "alt": "巴基斯坦版 Suzuki Carry 的短車頭、前移駕駛室與獨立貨斗",
+        "credit": "Suzuki",
+        "credit_url": "https://www.suzuki.co.jp/release/d/2026/1223/"
+      }
+    },
+    {
+      "id": "bmw-m3-electric-paul-ricard",
+      "brand": "BMW M",
+      "tag": "原型車測試",
+      "date": "2026-12-22",
+      "title": "BMW 純電 M3 原型跑上 Paul Ricard，公開兩組輪胎的圈速差",
+      "orig": "The Electric BMW M3 Is Quicker Around A Racetrack Than An M4 GT4",
+      "summary": "BMW 公開純電 M3 原型與 M4 GT4 EVO 賽車同場測試的影片。原型車換上預定另售的輪胎與輪圈組後，單圈由 2 分 07.81 秒縮短到 2 分 04.66 秒。新 M3 將於 2027 年 CES 首展。",
+      "analysis": [
+        [
+          "房車比例",
+          "原型沿用四門座艙與獨立尾廂的輪廓。從同場畫面可看出它與雙門 M4 賽車的車頂和後側窗配置差異。"
+        ],
+        [
+          "四輪分配",
+          "原型車以四顆馬達分別驅動四輪，BMW 的設定讓動力分配偏重後軸。"
+        ],
+        [
+          "輪組取捨",
+          "同車換用另一組輪胎和輪圈後，圈速差了 3.15 秒。M4 GT4 EVO 在減速彎與高速長彎的分項仍較快。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarScoops",
+          "https://www.carscoops.com/2354084/bmw-m3-electric-vs-m4-gt4-test/"
+        ],
+        [
+          "BMW Group",
+          "https://newsroom.bmwgroup.com/emea/ces-2027-world-premiere-of-the-new-bmw-m3/"
+        ]
+      ],
+      "image": {
+        "file": "news-bmw.webp",
+        "alt": "偽裝中的純電 BMW M3 原型與 M4 GT4 EVO 同場測試",
+        "credit": "BMW M (via CarScoops)",
+        "credit_url": "https://www.carscoops.com/2354084/bmw-m3-electric-vs-m4-gt4-test/"
+      }
+    },
+    {
+      "id": "lamborghini-revuelto-sv-tokyo-first",
+      "brand": "Lamborghini",
+      "tag": "日本首展預告",
+      "date": "2026-12-23",
+      "title": "Revuelto SV 將在東京改裝車展首度對日本公眾亮相",
+      "orig": "ブリヂストン、東京オートサロン2027でランボルギーニ「レヴエルト SV」を国内一般初公開",
+      "summary": "Bridgestone 宣布在 2027 年 1 月的東京改裝車展展示 Revuelto SV，這是該車在日本首次向公眾亮相。展車搭載專為 SV 開發的 Potenza Race R，現場也開放入座拍照。",
+      "analysis": [
+        [
+          "車身材質分界",
+          "原廠以碳纖維製作多數外鈑件，並讓淺色上部與深色下緣在車側形成分界。"
+        ],
+        [
+          "側面進氣口",
+          "前輪後方留出大面積進氣開口，往後銜接門下深色空力件。"
+        ],
+        [
+          "車尾層次",
+          "後翼向上抬高，底部擴散器向下展開，兩者之間露出排氣口與寬大的後輪。"
+        ]
+      ],
+      "sources": [
+        [
+          "Car Watch",
+          "https://car.watch.impress.co.jp/docs/news/2167394.html"
+        ],
+        [
+          "Lamborghini",
+          "https://www.lamborghini.com/original/DAM/lamborghini/0_facelift_2025/model_details_new/revuelto_sv/brochure/10_16_empco/Lamborghini_Revuelto_SV_WCAG_ENG.pdf"
+        ]
+      ],
+      "image": {
+        "file": "news-lambo.webp",
+        "alt": "Lamborghini Revuelto SV 的車身與空力套件",
+        "credit": "Lamborghini (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2167394.html"
+      }
+    },
+    {
+      "id": "dk-engineering-enzo-gated-manual",
+      "brand": "Ferrari／DK Engineering",
+      "tag": "改裝原型",
+      "date": "2026-12-22",
+      "title": "DK Engineering 曝光手排 Enzo，車內出現第三踏板",
+      "orig": "This UK Firm Is Building A Ferrari Enzo With A Manual",
+      "summary": "英國 DK Engineering 的工坊影片曝光一部正在改裝的 Ferrari Enzo，車內已可看到金屬排檔座與離合器踏板。原廠 Enzo 採方向盤撥片操作的六速自手排，工坊仍未公開這次改裝採用的變速箱。",
+      "analysis": [
+        [
+          "換檔移回中央",
+          "方向盤後方的指尖操作轉到座椅之間，換檔時右手要重新分配動作。"
+        ],
+        [
+          "開放式排檔槽",
+          "金屬格板讓駕駛能看見各檔位的路徑，排檔桿也因此成為中控造型的一部分。"
+        ],
+        [
+          "踏板布局",
+          "左側新增離合器踏板，換檔變成左腳和右手的協同操作。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarScoops",
+          "https://www.carscoops.com/2353625/ferrari-enzo-manual-swap/"
+        ]
+      ],
+      "image": {
+        "file": "news-enzo.webp",
+        "alt": "拆開外鈑件的 Ferrari Enzo，工坊人員正檢查紅色座椅旁的中央通道",
+        "credit": "DK Engineering (via CarScoops)",
+        "credit_url": "https://www.carscoops.com/2353625/ferrari-enzo-manual-swap/"
+      }
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "mf-1683489",
+      "source": "Motor Fan",
+      "column": "GENROQ",
+      "design_tag": "設計師專訪",
+      "date": "2026-12-02",
+      "url": "https://motor-fan.jp/article/1683489/",
+      "orig": "イギリスの名門ベントレー初のEV「トルカル」開発者とデザイナーにインタビュー",
+      "title": "Bentley Torcal：先定長車頭，再用柔和曲面改寫細節",
+      "points": [
+        "Robin Page 接手時儀表板已有主題，團隊接著細修表面和零件交界。",
+        "保留直立車鼻與長引擎蓋，讓第一部純電 Bentley 延續品牌比例。",
+        "拉寬格柵，以 Continental R 為參照重新畫出頭燈外形。",
+        "開發團隊以真實樂器採樣製作加速聲，借鑑早期 V8 的聽覺印象。"
+      ],
+      "image": {
+        "file": "column-torcal-cover.jpg",
+        "alt": "Bentley Torcal 前方三分之四視角，可見寬格柵與長前蓋",
+        "credit": "Bentley Motors (via Auto Express)",
+        "credit_url": "https://www.autoexpress.co.uk/bentley/370504/new-bentley-torcal-revealed-2026-pictures"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "從既有草案往下做",
+            "p": [
+              "Bentley 設計總監 Robin Page 在 2023 年回到品牌時，新設計語言還在早期，儀表板已有大致方向。他在 Motor Fan 訪談回憶，接下來的工作集中在曲面、工藝與細節：既定配置決定車室的第一印象，飾件、收邊和相接的表面則決定靠近後看到什麼。這個時間點讓團隊能保留初稿的配置，同時試出更適合量產的表面與交界。"
+            ]
+          },
+          {
+            "h": "先讓遠處看得出品牌",
+            "p": [
+              "Torcal 採純電架構，Page 仍選擇相對長的前蓋和直立的車鼻。從正側面看，這兩項會和同樣直立的尾門一起定出車身的前後界線。Bentley 把辨識留在這些遠看依然明顯的比例上，才有空間將原本銳利的鈑件折邊改為柔和過渡。光線反射能沿著曲面連續移動，觀看者轉換角度時，仍能看出前後輪拱與車肩的量感。"
+            ]
+          },
+          {
+            "h": "改的是格柵和燈的關係",
+            "p": [
+              "Page 把格柵視為 Bentley 車頭最容易認出的部分。Torcal 的格柵比傳統做法更寬，讓車頭視線向左右展開，兩側燈具的外緣則重新參考 Continental R。團隊留下可和舊車互相對照的輪廓，再用新格柵改變整張車頭的重心。這種做法讓觀者讀得出參考來源，同時辨認當代車款自己的臉。"
+            ]
+          },
+          {
+            "h": "聲音也有材質感",
+            "p": [
+              "開發負責人 Martin Page 說，團隊討論過讓車室保持安靜，也試過偏音樂化或根據驅動系統訊號放大的做法。最後以早期 Bentley V8 的印象為方向，採集鼓、中提琴與低音樂器的演奏，再整理成隨車輛加速改變的聲音。真人演奏裡細微的起伏是團隊刻意保留的特質。輪廓先交代車是哪一家做的，聲音則延續一段駕駛記憶。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-torcal-cabin.jpg",
+            "alt": "Torcal 前座、橫向木飾板和儀表板的銜接方式",
+            "credit": "Bentley Motors (via Auto Express)",
+            "credit_url": "https://www.autoexpress.co.uk/bentley/370504/new-bentley-torcal-revealed-2026-pictures",
+            "section": 0
+          },
+          {
+            "file": "column-torcal-side.jpg",
+            "alt": "Torcal 正側面，長前蓋與直立尾門定出前後比例",
+            "credit": "Bentley Motors (via Auto Express)",
+            "credit_url": "https://www.autoexpress.co.uk/bentley/370504/new-bentley-torcal-revealed-2026-pictures",
+            "section": 1
+          },
+          {
+            "file": "column-torcal-front.jpg",
+            "alt": "Torcal 點亮頭燈與寬格柵，由低角度拍攝",
+            "credit": "Bentley Motors (via Motor Fan)",
+            "credit_url": "https://motor-fan.jp/article/1683489/",
+            "section": 2
+          },
+          {
+            "file": "column-torcal-speaker.jpg",
+            "alt": "Torcal 車室的圓形音響格柵近照",
+            "credit": "Bentley Motors (via Motor Fan)",
+            "credit_url": "https://motor-fan.jp/article/1683489/",
+            "section": 3
+          }
+        ],
+        "note": "本文依 Motor Fan 的 GENROQ 訪談重點整理改寫。曲面反光與視覺重心為本刊觀察，完整訪談請見原文。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "rr-spectre-baccarat-cabin",
+      "kind": "car",
+      "car": "Rolls-Royce Spectre Series II",
+      "tag": "內裝 CMF",
+      "title": "把 Baccarat 酒吧的棋盤格畫進座艙",
+      "date": "2026-12-22",
+      "points": [
+        "Grace White 與 Black 皮革取自酒吧的黑白地坪。",
+        "座椅之間的皮革上也畫了同樣的棋盤格。",
+        "方向盤的 Ardent Red 來自 Baccarat 紅水晶。",
+        "頂棚 960 個星點重現婚禮當晚的夜空。"
+      ],
+      "image": {
+        "file": "cmf-rolls.jpg",
+        "alt": "Spectre 座椅之間的紅黑棋盤格彩繪皮革",
+        "credit": "Rolls-Royce (via TestMiles)",
+        "credit_url": "https://testmiles.com/bespoke-rolls-royce-spectre-baccarat/"
+      },
+      "sources": [
+        [
+          "Motor1（12/22）",
+          "https://www.motor1.com/news/819745/rolls-royce-spectre-baccarat-commission/"
+        ],
+        [
+          "TestMiles（12/21）",
+          "https://testmiles.com/bespoke-rolls-royce-spectre-baccarat/"
+        ]
+      ]
+    },
+    {
+      "id": "defender-atlas-japan-2027",
+      "kind": "paint",
+      "car": "Defender",
+      "tag": "車色與塗裝",
+      "title": "Defender 日本導入六款 Atlas 車色",
+      "date": "2026-12-23",
+      "points": [
+        "Aira Green 取色自英國湖區瀑布旁的苔岸。",
+        "Jenolan Gold 取意於澳洲藍山的石灰岩洞。",
+        "Nitra 工廠以可自動換噴嘴的機器人上漆。",
+        "日本版標配黑車頂，部分等級可改選白頂。"
+      ],
+      "image": {
+        "file": "cmf-defender.jpg",
+        "alt": "Aira Green 車身搭配淺色車頂的 Defender",
+        "credit": "JLR (via Car Watch)",
+        "credit_url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+      },
+      "sources": [
+        [
+          "Car Watch（12/23）",
+          "https://car.watch.impress.co.jp/docs/news/2167146.html"
+        ]
+      ],
+      "more_images": [
+        {
+          "file": "cmf-defender-gold.jpg",
+          "alt": "岩壁旁的 Jenolan Gold Defender",
+          "credit": "JLR (via Car Watch)",
+          "credit_url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+        }
+      ]
+    },
+    {
+      "id": "porsche-gt3-cup-grey-amplitex-trim",
+      "kind": "material",
+      "car": "Bcomp／Porsche 911 GT3 Cup",
+      "tag": "表面材質",
+      "title": "讓亞麻纖維外板呈現冷灰色",
+      "date": "2025-06-19",
+      "points": [
+        "灰色 ampliTex 改變亞麻原本的金褐外觀。",
+        "Bcomp 把已用在座艙的著色織物帶到賽車。",
+        "導流片、尾翼端板和前蓋都用這款亞麻織物。",
+        "外板採烤漆收面，對照賽車常用的貼膜。"
+      ],
+      "image": {
+        "file": "cmf-bcomp.jpg",
+        "alt": "Porsche 911 GT3 Cup 的灰色亞麻纖維外板細節",
+        "credit": "Four Motors／Gruppe C Photography (via Bcomp)",
+        "credit_url": "https://www.bcomp.com/news/bcomp-porsche-motorsport-and-four-motors-launch-new-natural-composites-at-24h-nurbugring/"
+      },
+      "sources": [
+        [
+          "Bcomp（06/19）",
+          "https://www.bcomp.com/news/bcomp-porsche-motorsport-and-four-motors-launch-new-natural-composites-at-24h-nurbugring/"
+        ]
+      ],
+      "deep": true
+    }
+  ],
+  "hmi": [
+    {
+      "id": "gm-onstar-ai-2027-lyriq",
+      "kind": "case",
+      "brand": "Cadillac／OnStar",
+      "date": "2026-12-22",
+      "tag": "介面與 HMI",
+      "title": "Lyriq 把查電量與除霧放進同一個語音入口",
+      "points": [
+        "駕駛可用喚醒詞、方向盤實體鍵或螢幕圖示進入助理。",
+        "可以直接說擋風玻璃起霧了，請助理操作除霧。",
+        "詢問續航與附近充電站時，助理可讀取即時電池資訊。",
+        "初次使用須主動啟用，並可分別選擇要開放的權限。"
+      ],
+      "image": {
+        "file": "hmi-gm.jpg",
+        "alt": "Cadillac Lyriq 車機上的 OnStar AI Assistant 畫面",
+        "credit": "Cadillac (via Motor1)",
+        "credit_url": "https://www.motor1.com/news/819845/cadillac-lyriq-onstar-ai-assistant/"
+      },
+      "sources": [
+        [
+          "GM Newsroom（12/22）",
+          "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html"
+        ],
+        [
+          "Motor1（12/23）",
+          "https://www.motor1.com/news/819845/cadillac-lyriq-onstar-ai-assistant/"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "tag": "電池",
+      "region": "中國",
+      "date": "2026-12-23",
+      "title": "Nio 與 CATL 合作開發大圓柱電池",
+      "summary": "雙方把合作擴大到電芯設計、熱管理和電池系統整合，並續做換電與長壽命電池。Nio 先前表示，46 系列大圓柱電芯計畫從 2027 年第 4 季起逐步量產。",
+      "sources": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/"
+        ]
+      ]
+    },
+    {
+      "tag": "自動駕駛",
+      "region": "德國",
+      "date": "2026-12-23",
+      "title": "Pony AI、Verne 與 Uber 規劃在柏林測試自駕接送",
+      "summary": "三方預計 2027 年初先在柏林市中心進行非營運道路測試。依合作計畫，Verne 負責營運車隊，Pony AI 提供自駕技術，未來乘客可透過 Verne 或 Uber 預約。",
+      "sources": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/"
+        ]
+      ]
+    },
+    {
+      "tag": "製造",
+      "region": "日本",
+      "date": "2026-12-23",
+      "title": "Toyota 元町工廠規劃停線四年改造量產設備",
+      "summary": "Toyota 預計 2029 年暫停元町工廠的量產線，2033 年恢復。改造將把現場技能與既有生產方式結合 AI 和機器人。停線期間，Toyota 計畫以日本其他工廠維持供應。",
+      "sources": [
+        [
+          "Car Watch",
+          "https://car.watch.impress.co.jp/docs/news/2167257.html"
+        ]
+      ]
+    },
+    {
+      "tag": "油電技術",
+      "region": "日本",
+      "date": "2026-12-23",
+      "title": "Toyota 讓新 1.5 升引擎變矮，為多種動力騰出空間",
+      "summary": "Toyota 在技術簡報展示新款四缸 1.5 升引擎與更緊湊的油電系統。相同排氣量改用四缸並縮短活塞行程，目標是降低引擎高度，方便同一平台配置不同動力。",
+      "sources": [
+        [
+          "Car Watch",
+          "https://car.watch.impress.co.jp/docs/news/2167250.html"
+        ]
+      ]
+    },
+    {
+      "tag": "車室聲學",
+      "region": "德國",
+      "date": "2026-12-22",
+      "title": "ZF 用懸吊感測器驅動車內揚聲器降低路噪",
+      "summary": "ZF 的 Road Noise Control 讀取底盤感測器量到的振動，再讓車內喇叭輸出抵銷聲波。ZF 表示，系統在 20 到 500 Hz 頻帶最多可降低 6 分貝，尚未公布搭載車型。",
+      "sources": [
+        [
+          "Motor1",
+          "https://www.motor1.com/news/819698/zf-road-noise-control-chassis/"
+        ]
+      ]
+    },
+    {
+      "tag": "市場",
+      "region": "中國",
+      "date": "2026-12-23",
+      "title": "中國 12 月前 20 天新能源乘用車零售年減 4%",
+      "summary": "依中國乘聯分會統計，12 月 1 到 20 日新能源乘用車零售 71.2 萬輛，較上年同期減少 4%，占同期乘用車零售 68.8%。同期新能源乘用車批售 89.2 萬輛，年增 21%。",
+      "sources": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/23/china-nev-retail-dec-1-20-2026/"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Cab-over",
+    "zh": "前置平頭式駕駛室",
+    "layout": "compact",
+    "diagram": "term.svg",
+    "body": [
+      "前置平頭式駕駛室把座位設在前軸上方，讓車頭可以做得更短。",
+      "從側面看巴基斯坦版 Suzuki Carry，前輪就在車門下，擋風玻璃離車鼻很近。短車頭可在既定車長內留出載貨空間。",
+      "橘色為駕駛室，圖為 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "Isuzu Australia：貨車術語",
+        "https://prd1.isuzu.com.au/media/twienkfr/isuzu-truck-buyers-guide.pdf#page=33"
+      ],
+      [
+        "Suzuki：Carry 外觀",
+        "https://www.suzuki.co.jp/release/d/2026/1223/"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "苔岸綠與石灰岩金",
+      "zh": "苔岸綠與石灰岩金",
+      "intro": "取材自 Atlas 色系的 Aira Green 與 Jenolan Gold，把戶外車漆的地景靈感轉成車室配色。色票為本刊示意。",
+      "parts": [
+        [
+          "上儀表板／門板上緣",
+          "苔岸深綠",
+          "#273730",
+          false,
+          "ip-upper",
+          {
+            "src": "Car Watch",
+            "url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+          }
+        ],
+        [
+          "儀表板與門板飾條",
+          "石灰岩淺金",
+          "#B89B68",
+          false,
+          "ip-decor",
+          {
+            "src": "Car Watch",
+            "url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+          }
+        ],
+        [
+          "座椅中央",
+          "岩層暖灰",
+          "#B3AB9A",
+          false,
+          "seat-center",
+          {
+            "src": "Car Watch",
+            "url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+          }
+        ],
+        [
+          "座椅側翼",
+          "蕨影灰綠",
+          "#5C6B57",
+          false,
+          "seat-bolster",
+          {
+            "src": "Car Watch",
+            "url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+          }
+        ],
+        [
+          "門板嵌飾",
+          "潮苔綠",
+          "#728164",
+          false,
+          "door-insert",
+          {
+            "src": "Car Watch",
+            "url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+          }
+        ],
+        [
+          "縫線",
+          "砂岩米白",
+          "#D8C8A6",
+          false,
+          "stitch",
+          {
+            "src": "Car Watch",
+            "url": "https://car.watch.impress.co.jp/docs/news/2167146.html"
+          }
+        ]
+      ],
+      "evidence": [
+        [
+          "Car Watch：Aira Green 與 Jenolan Gold",
+          "https://car.watch.impress.co.jp/docs/news/2167146.html"
+        ]
+      ],
+      "mood": [
+        "沉穩",
+        "自然",
+        "溫暖"
+      ],
+      "mood_text": "讓視野下緣維持深綠，在門板和座面換成較淺的綠灰，靠近手邊再用淺金收出細節。",
+      "vars": {
+        "ip-upper": "#273730",
+        "ip-decor": "#B89B68",
+        "seat-center": "#B3AB9A",
+        "seat-bolster": "#5C6B57",
+        "door-insert": "#728164",
+        "stitch": "#D8C8A6",
+        "ip-lower": "#474A42",
+        "door-upper": "#273730",
+        "armrest": "#515C4D",
+        "door-lower": "#303731",
+        "console": "#343D35",
+        "seat": "#5C6B57",
+        "steering": "#262B27",
+        "headliner": "light"
+      }
+    }
+  }
+}

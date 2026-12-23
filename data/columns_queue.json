@@ -9010,6 +9010,23 @@
       "added": "2026-12-18",
       "used": false,
       "language": "ja"
+    },
+    "mf-1683489": {
+      "id": "mf-1683489",
+      "source": "Motor Fan",
+      "credit": "Bentley Motors (via Motor Fan)",
+      "paywalled": false,
+      "kind": "interview",
+      "column": "GENROQ",
+      "title_en": "イギリスの名門ベントレー初のEV「トルカル」開発者とデザイナーにインタビュー",
+      "date": "2026-12-02",
+      "url": "https://motor-fan.jp/article/1683489/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/11/2611grqw_Interview_02-1024x682.jpg",
+      "added": "2026-12-24",
+      "used": true,
+      "language": "ja",
+      "craft_ok": true,
+      "design_tag": "設計師專訪"
     }
   }
 }

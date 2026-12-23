@@ -1752,5 +1752,29 @@
   "angle": "掀開引擎蓋，支撐桿也有碳纖維紋理",
   "url": "https://car.watch.impress.co.jp/docs/news/2166723.html",
   "image": "cmf-ds20.jpg"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "car",
+  "car_key": "rr-spectre-baccarat-cabin",
+  "angle": "把 Baccarat 酒吧的棋盤格畫進座艙",
+  "url": "https://www.motor1.com/news/819745/rolls-royce-spectre-baccarat-commission/",
+  "image": "cmf-rolls.jpg"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "paint",
+  "car_key": "defender-atlas-japan-2027",
+  "angle": "Defender 日本導入六款 Atlas 車色",
+  "url": "https://car.watch.impress.co.jp/docs/news/2167146.html",
+  "image": "cmf-defender.jpg"
+ },
+ {
+  "date": "2026-12-24",
+  "kind": "material",
+  "car_key": "porsche-gt3-cup-grey-amplitex-trim",
+  "angle": "讓亞麻纖維外板呈現冷灰色",
+  "url": "https://www.bcomp.com/news/bcomp-porsche-motorsport-and-four-motors-launch-new-natural-composites-at-24h-nurbugring/",
+  "image": "cmf-bcomp.jpg"
  }
 ]
