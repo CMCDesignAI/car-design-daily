@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "key": "col-songyin-sprite-stacking",
-  "creator_key": "dseditor",
-  "url": "https://www.facebook.com/dseditorlab/posts/pfbid023dgCANNojiBVy9V6cL2bFahZQfMpuWV1sDk9Ptp7fVLTS4fsy1e31XJU6YfrQjk6l",
-  "topic": "sprite-stacking-fake-3d-rpg-map"
- },
- {
   "date": "2026-11-26",
   "key": "col-aisd-antigravity-swarm",
   "creator_key": "aisuperdomain",
@@ -271,5 +264,19 @@
   "creator_key": "aisuperdomain",
   "url": "https://www.youtube.com/watch?v=fwu7R0gBLR8",
   "topic": "拖動錶冠，看齒輪有沒有跟著轉"
+ },
+ {
+  "date": "2026-12-24",
+  "key": "col-t8-realita-v2",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=9rGvf9iX3Qc",
+  "topic": "同一張肖像比較三種語音驅動方式"
+ },
+ {
+  "date": "2026-12-24",
+  "key": "col-aisuperdomain-opus56-camera-tests",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/watch?v=poxbtG6zaCM",
+  "topic": "把鏡頭推近，檢查 3D 場景的反光與動作"
  }
 ]

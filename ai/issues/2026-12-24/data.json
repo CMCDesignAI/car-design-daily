@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-24",
+ "weekday": "週四",
+ "issue_no": 77,
+ "lede": "OpenAI 的 Voyager 示範從文字搭出可編輯的 Blender 拉力賽車座艙，Ideogram 4.6 Layerize 可分開修改車身、背景與標題，Leonardo.Ai 則把既有素材排成動態短片。Kling 4.5 Preview 新登文生影片榜首，本期也用 LTX 示範如何保留灰模運鏡，換上不同的車漆與光線。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "voyager-blender-rally-cockpit",
+   "org": "OpenAI",
+   "tag": "延伸 · 汽車設計視覺化",
+   "date": "2026-12-21",
+   "title": "Voyager 用文字搭出 Blender 拉力賽車座艙，可調整天候與鏡頭",
+   "orig": "Introducing OpenAI Voyager",
+   "short_title": "Voyager 搭出可編輯的雨中拉力賽車座艙",
+   "one": "用同一個 3D 場景比較不同天候下的座艙反光、視野與鏡頭抖動。",
+   "summary": "OpenAI 公開另一個 Voyager 候選模型示範。模型依文字說明在 Blender 建立雨中林道與拉力賽車座艙，撰寫模擬來連動輪胎、懸吊和攝影機，並配上雨刷與雨聲。官網可切換線框和完稿。這是可編輯的視覺化場景，工程驗證仍須另做。",
+   "links": [
+    [
+     "OpenAI",
+     "https://openai.com/index/voyager/"
+    ],
+    [
+     "OpenAI／X",
+     "https://x.com/OpenAI/status/2135014455620846027"
+    ],
+    [
+     "Tom’s Hardware",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model"
+    ]
+   ],
+   "image": {
+    "file": "voyager-rally.webp",
+    "alt": "OpenAI 的雨中拉力賽車座艙模擬畫面",
+    "credit": "OpenAI",
+    "credit_url": "https://openai.com/index/voyager/"
+   },
+   "gloss": [
+    [
+     "線框",
+     "只顯示物件幾何結構的邊線，方便看清造型與位置。"
+    ]
+   ]
+  },
+  {
+   "id": "ideogram-46-layerize",
+   "org": "Ideogram",
+   "tag": "圖像編輯",
+   "date": "2026-12-22",
+   "title": "Ideogram 4.6 Layerize 把合成圖拆成物件、背景與可編輯文字",
+   "orig": "Ideogram 4.6 Layerize",
+   "short_title": "Ideogram 拆開車身、背景和標題",
+   "one": "只有一張平面提案圖時，也能先拆出車身和字標，再分別改版。",
+   "summary": "Ideogram 把 4.6 Layerize 帶到自家工具和 API。輸入平面圖後，API 會回傳各圖層的位置和堆疊順序，還可把文字輸出成可編輯的 SVG。官方例示每張圖 0.04 美元、每個前景圖層另計 0.03 美元。移動物件後露出的區域由模型推補，改完可放大檢查遮擋處與陰影。",
+   "links": [
+    [
+     "Ideogram",
+     "https://ideogram.ai/models/ideogram-4.6-layerize/"
+    ],
+    [
+     "DigiAlps",
+     "https://digialps.com/ideogram-4-6-layerize-api-price/"
+    ]
+   ],
+   "image": {
+    "file": "ideogram-layerize.webp",
+    "alt": "鐵路海報原圖與分層重組差異的官方熱圖",
+    "credit": "Ideogram",
+    "credit_url": "https://ideogram.ai/models/ideogram-4.6-layerize/"
+   },
+   "gloss": [
+    [
+     "SVG",
+     "用路徑和文字描述圖案的檔案格式，可放大與編輯。"
+    ]
+   ]
+  },
+  {
+   "id": "kling45-aa-t2v-first",
+   "org": "Kling AI",
+   "tag": "延伸 · 影片盲測",
+   "date": "2026-12-23",
+   "title": "Kling 4.5 Preview 登上 Artificial Analysis 文生影片榜首",
+   "orig": "AA-Video-T2V v2.1 Leaderboard",
+   "short_title": "Kling 4.5 Preview 首次登上本刊影片榜首",
+   "one": "新入榜的 Kling 比第二名 Muse Video 2 高 7 分，兩者的信賴區間重疊。",
+   "summary": "截稿時，Artificial Analysis 的含音訊文生影片總榜顯示 Kling 4.5 Preview 為 1,269 分，Muse Video 2（720p）為 1,262 分。Kling 的官網仍標示為預覽版，支援最長 45 秒，並可先用 480p 草稿試鏡頭。盲測分數反映受評片段的偏好，檢查車身比例和輪圈細節仍要回到自己的素材。",
+   "links": [
+    [
+     "Artificial Analysis",
+     "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+    ],
+    [
+     "Kling AI",
+     "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+    ]
+   ],
+   "image": {
+    "file": "kling-preview.webp",
+    "alt": "Kling 4.5 Preview 的官方發表主視覺",
+    "credit": "Kling AI",
+    "credit_url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
+   },
+   "gloss": [
+    [
+     "信賴區間",
+     "榜單用來表示估計分數不確定程度的範圍。"
+    ]
+   ]
+  },
+  {
+   "id": "leonardo-lucid-motion-beta",
+   "org": "Leonardo.Ai",
+   "tag": "影片工具",
+   "date": "2026-12-21",
+   "title": "Leonardo.Ai 的 Lucid Motion 測試版可把車輛提案素材編成動態圖文",
+   "orig": "Lucid Motion",
+   "short_title": "Lucid Motion 用秒數安排動態簡報",
+   "one": "把現有棚拍、車款名稱和配色依時間排進一段 5 至 30 秒的短片。",
+   "summary": "Lucid Motion 測試版透過 Leonardo.Ai 的 API 生成每秒 30 影格的動態圖文，可使用自備的圖片、影片、音樂或 3D 素材。官方建議逐段寫明畫面、螢幕上的文字與時間，已生成的片段也可作為修訂參考。",
+   "links": [
+    [
+     "Leonardo.Ai",
+     "https://docs.leonardo.ai/docs/lucid-motion"
+    ],
+    [
+     "AI-Weekly",
+     "https://ai-weekly.ai/newsletter-12-22-2026/"
+    ]
+   ],
+   "image": null,
+   "gloss": [
+    [
+     "API",
+     "讓其他軟體用固定格式呼叫服務的介面。"
+    ]
+   ]
+  },
+  {
+   "id": "kimi-k32-flash",
+   "org": "Moonshot AI",
+   "tag": "多模態模型",
+   "date": "2026-12-22",
+   "title": "Kimi K3.2 Flash 開放網頁與 App，可讀圖片和影片",
+   "orig": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+   "short_title": "Kimi K3.2 Flash 支援圖像與影片輸入",
+   "one": "可用較輕量的模型做大量素材分類、鏡頭整理與資訊擷取。",
+   "summary": "Moonshot AI 的首款 Flash 模型支援 100 萬詞元的上下文與原生圖像、影片輸入，先推出至 Kimi 網頁、App、Kimi Work 和 Kimi Code。官方稱高難度任務仍以 K3.1 Pro 較強，並預告未來幾週開放模型權重與 API。公布的 API 牌價為每百萬輸入詞元 0.30 美元、每百萬輸出詞元 1.20 美元。",
+   "links": [
+    [
+     "Kimi",
+     "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    ]
+   ],
+   "image": {
+    "file": "kimi-flash.webp",
+    "alt": "Moonshot AI 的 Kimi K3.2 Flash 發表主視覺",
+    "credit": "Kimi",
+    "credit_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+   },
+   "gloss": [
+    [
+     "詞元",
+     "模型用來切分與計量文字的單位。"
+    ]
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "grok-bot-tips",
+   "model": "Grok Bot 教學與實用資訊",
+   "kind": "使用教學",
+   "status": "1 則教學",
+   "updates": [
+    {
+     "title": "Grok Bot 桌面版 1.14.0：指著設計程式提問，送出後可回去繼續畫",
+     "date": "2026-12-20",
+     "short_title": "用 Point and Chat 問介面，邊畫邊等回答",
+     "one": "指向一個不熟悉的材質面板或控制項，送出問題後可切回原程式工作。",
+     "summary": "升級桌面版 1.14.0 後，在訊息框加號選單開啟 Point and Chat，指向畫面上要問的區域，確認選取內容已附在草稿再送出。可試問「這個粗糙度滑桿把數值調高後，會怎麼改變反光？」新版會讓對話維持在前方，你可以先回到設計程式。",
+     "links": [
+      [
+       "Grok Bot",
+       "https://grok.com/product/bot/changelog#2026-12-20"
+      ],
+      [
+       "TEKI English／YouTube",
+       "https://www.youtube.com/watch?v=YXYnM2O3WWE"
+      ]
+     ],
+     "image": {
+      "file": "grok-point-chat.webp",
+      "alt": "Grok Bot Point and Chat 的操作教學縮圖",
+      "credit": "TEKI English／YouTube",
+      "credit_url": "https://www.youtube.com/watch?v=YXYnM2O3WWE"
+     },
+     "gloss": [
+      [
+       "Point and Chat",
+       "把指到的桌面內容帶進對話的功能。"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-t8-realita-v2",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-21",
+   "title": "T8star-Aix 示範 SenseNova Realita 的三種語音驅動流程",
+   "short_title": "同一張肖像比較三種語音驅動方式",
+   "orig": "T8開源4.5倍加速數字人！商湯SenseNova Realita加速版整合包及節點，支持語音驅動及音色參考",
+   "one": "已有錄音就拿來驅動嘴形，只有文字或參考音色時可換另一套節點。",
+   "points": [
+    "Ref2VA 從圖片、動作描述與台詞生成聲音和畫面。RefA2V 加入既有錄音，RefA2VA 則用參考音色說新台詞。",
+    "作者的 ComfyUI 節點可即時預覽和分段編輯動作，輸出接到 SaveVideo 可存成每秒 24 影格的有聲影片。",
+    "專案文件記載，Q4_0 搭配 Triton 曾在 24 GiB 顯示記憶體的 RTX 5090 Laptop 上測試。首次下載 Q4_0 權重約需 41.12 GB 磁碟空間。"
+   ],
+   "url": "https://www.youtube.com/watch?v=9rGvf9iX3Qc",
+   "image": {
+    "file": "col-t8-realita.webp",
+    "alt": "T8star-Aix 的 SenseNova Realita 教學影片縮圖",
+    "credit": "T8star-Aix／YouTube",
+    "credit_url": "https://www.youtube.com/watch?v=9rGvf9iX3Qc"
+   },
+   "links": [
+    [
+     "GitHub",
+     "https://github.com/T8mars/Comfyui-SenseNova-Realita-T8"
+    ]
+   ]
+  },
+  {
+   "id": "col-aisuperdomain-opus56-camera-tests",
+   "creator": "AI超元域",
+   "creator_key": "aisuperdomain",
+   "platform": "YouTube",
+   "date": "2026-12-22",
+   "title": "AI超元域用三個互動場景檢查 Claude Opus 5.6 的近景細節",
+   "short_title": "把鏡頭推近，檢查 3D 場景的反光與動作",
+   "orig": "🚀深度實測Claude Opus 5.6超越GPT-6.3 Astra！我又用3個高難度前端項目實測它的編程能力，從《清明上河圖》到一滴池塘水裏的微觀世界，再到1.5億年前的侏羅紀！編程開發效率翻倍",
+   "one": "可把示範中的近景觀察方法用於設計視覺化，走近查看反光、遮擋與活動部件。",
+   "points": [
+    "作者沿用前一輪的提示詞和推理設定，回到《清明上河圖》橋面近看人物的外觀、衣著和步態。",
+    "池塘場景由水蚤放大至鞭毛的分子動畫，示範可沿物件改變觀察尺度。",
+    "作者在侏羅紀場景降低鏡頭，檢查河面反光，再跟著劍龍觀察步態與關節。"
+   ],
+   "url": "https://www.youtube.com/watch?v=poxbtG6zaCM",
+   "image": {
+    "file": "col-ai-opus.webp",
+    "alt": "AI超元域測試 Claude Opus 5.6 互動場景的影片縮圖",
+    "credit": "AI超元域／YouTube",
+    "credit_url": "https://www.youtube.com/watch?v=poxbtG6zaCM"
+   },
+   "links": []
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "ideogram-layerize-car-presentation",
+   "title": "用 Ideogram Layerize 拆出平面車稿的車身與標題",
+   "learn": "把一張合成提案圖拆成可移動的車身、可改寫的文字與獨立背景。",
+   "level": "入門",
+   "kind": "本週新教學",
+   "vram": "使用 Ideogram 雲端服務，無須下載本機模型。",
+   "steps": [
+    "在 Ideogram 官方頁先試拖曳範例的物件，從圖層列表切換顯示，觀察移走物件後背景怎麼補上。",
+    "在支援 Layerize 的 Ideogram 工具中，準備一張有車身、場景與標題的 JPEG、PNG 或 WebP。若走 API，可在提示寫明「保留車徽與車身在同一層，標題獨立」。",
+    "若要修改字句，啟用可編輯文字。依回傳位置與堆疊順序重組畫面，再把標題移到車頂輪廓以外。",
+    "放大檢查車徽、輪圈孔洞、玻璃邊緣和接地陰影。對照原圖，確認移走物件後露出的修補區能用於提案。"
+   ],
+   "links": [
+    [
+     "Ideogram",
+     "https://ideogram.ai/models/ideogram-4.6-layerize/"
+    ],
+    [
+     "Ideogram API Docs",
+     "https://developer.ideogram.ai/v2/ideogram-api/quickstart"
+    ]
+   ]
+  },
+  {
+   "id": "ltx25-layout-to-render-car-shot",
+   "title": "用 LTX Layout to Render 做一段固定運鏡的繞車短片",
+   "learn": "用同一段灰模運鏡，測試兩種車漆與打光，再比對車身比例有沒有漂移。",
+   "level": "中階",
+   "kind": "常青教學",
+   "vram": "本機 ComfyUI 需求依模型與輸出設定，以 LTX 官方文件為準。可先用 LTX Explore 線上試做。",
+   "gloss": [
+    [
+     "灰模",
+     "用單一中性色呈現造型和體積的簡化 3D 模型。"
+    ]
+   ],
+   "steps": [
+    "在 Blender 用簡單車身和四輪排出構圖，輸出一段短繞車灰模影片，保留固定焦段與一條平緩的攝影路徑。",
+    "從灰模影片第一格做一張上色參考圖。輪距、輪拱與鏡頭構圖保持一致，只改車漆、材質和光線。",
+    "在 LTX Explore 或官方 ComfyUI Layout to Render 工作流載入影片與參考首格。提示詞說明想要的完稿外觀，例如「深藍緞面車漆，側上方柔光，略帶霧氣的背景」。",
+    "先做一個版本並逐格對照輪心、車窗與分件線，再只換首格的車漆和燈位做第二個版本。"
+   ],
+   "links": [
+    [
+     "LTX Documentation",
+     "https://docs.ltx.io/open-source-model/vfx-post-production/layout-to-render/"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "LTX 示範如何保留灰模的運鏡，同步換上材質與打光",
+  "orig": "How to Use Layout to Render | LTX VFX Tutorial",
+  "channel": "LTX_io",
+  "youtube_id": "GSrEcB8AfcA",
+  "date": "2026-11-03",
+  "url": "https://www.youtube.com/watch?v=GSrEcB8AfcA",
+  "thumb": {
+   "file": "yt-ltx-layout.webp",
+   "alt": "LTX Layout to Render 官方操作影片縮圖",
+   "credit": "LTX_io／YouTube"
+  },
+  "one": "先看原始 3D 動畫與上色首格如何配對，再比對生成結果是否沿著原本的鏡頭路徑移動。"
+ },
+ "caveats": [
+  "資料核對至台灣時間 12 月 23 日晚間。文字榜以 Arena 官方頁和 Hugging Face 公開資料集核對。",
+  "Artificial Analysis 圖片與影片榜未標資料更新日，以實際查詢日記錄。小幅波動依本刊規則沿用前一期榜表。"
+ ],
+ "leaderboards": {
+  "snapshot": "2026-12-24",
+  "compared_to": "2026-12-23",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "metric": "Arena score",
+    "as_of": "2026-12-21",
+    "fetched": "2026-12-23",
+    "carried_from": "2026-12-22",
+    "latest_as_of": "2026-12-21",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1552,
+      "ci": 10,
+      "delta": 2
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 6,
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1523,
+      "ci": 5
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1514,
+      "ci": 6
+     },
+     {
+      "rank": 5,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1514,
+      "ci": 5,
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "Claude Fable 5.2 (Max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 7,
+      "delta": -1
+     },
+     {
+      "rank": 7,
+      "model": "Claude Fable 5 (High)",
+      "org": "Anthropic",
+      "score": 1504,
+      "ci": 4
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 5,
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "Claude Opus 4.6 (High)",
+      "org": "Anthropic",
+      "score": 1503,
+      "ci": 3
+     },
+     {
+      "rank": 10,
+      "model": "Claude Fable 5.1 (Max)",
+      "org": "Anthropic",
+      "score": 1501,
+      "ci": 5,
+      "new": true
+     }
+    ],
+    "compared_to": "2026-12-23",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-21",
+    "fetched": "2026-12-23",
+    "carried_from": "2026-12-22",
+    "latest_as_of": "2026-12-23",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1266,
+      "ci": 13,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1228,
+      "ci": 11,
+      "released": "Nov 2026",
+      "delta": 1
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1227,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 4,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1213,
+      "ci": 10,
+      "released": "Sep 2026",
+      "move": 1,
+      "delta": 2
+     },
+     {
+      "rank": 5,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1213,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 12,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1198,
+      "ci": 11,
+      "released": "Apr 2026"
+     },
+     {
+      "rank": 8,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": -1
+     },
+     {
+      "rank": 9,
+      "model": "Muse Image 2",
+      "org": "Meta",
+      "score": 1185,
+      "ci": 15,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "score": 1182,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-23",
+    "diff": {
+     "summary": [
+      "GPT Image 2.6 Sunburst (max): #1→#1 (0 名), 1266→1265 (-1)",
+      "GPT Image 2.5 Flare (max): #4→#4 (0 名), 1213→1214 (+1)",
+      "GPT Image 2 (high): #7→#7 (0 名), 1198→1199 (+1)"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-23",
+    "fetched": "2026-12-23",
+    "metric": "Elo",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Kling 4.5 Preview",
+      "org": "KlingAI",
+      "score": 1269,
+      "ci": 15,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 2,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1262,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": 2
+     },
+     {
+      "rank": 3,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1208,
+      "ci": 13,
+      "released": "Dec 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 4,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 5,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 6,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 11,
+      "released": "Sep 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 7,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1168,
+      "ci": 11,
+      "released": "Aug 2026",
+      "move": -1,
+      "delta": -1
+     },
+     {
+      "rank": 8,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1162,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 9,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1157,
+      "ci": 12,
+      "released": "Sep 2026",
+      "move": -1,
+      "delta": 1
+     },
+     {
+      "rank": 10,
+      "model": "Dreamina Seedance 2.5",
+      "org": "ByteDance Seed",
+      "score": 1152,
+      "ci": 11,
+      "released": "Jul 2026",
+      "move": -1,
+      "delta": 1
+     }
+    ],
+    "compared_to": "2026-12-23",
+    "diff": {
+     "summary": [
+      "NEW #1: Kling 4.5 Preview 取代 Muse Video 2 (720p)",
+      "NEW #1 Kling 4.5 Preview (KlingAI) 1269",
+      "Muse Video 2 (720p): #1→#2 (-1 名), 1260→1262 (+2)",
+      "PixVerse V7: #2→#3 (-1 名), 1209→1208 (-1)",
+      "HappyWan: #3→#4 (-1 名), 1197→1197 (+0)",
+      "Agnes Video 3.0 Preview: #4→#5 (-1 名), 1174→1174 (+0)",
+      "Utopai X: #5→#6 (-1 名), 1171→1172 (+1)",
+      "Wan 3.0: #6→#7 (-1 名), 1169→1168 (-1)",
+      "MiniMax H3 (768p): #7→#8 (-1 名), 1161→1162 (+1)",
+      "Hyperflow H3: #8→#9 (-1 名), 1156→1157 (+1)",
+      "Dreamina Seedance 2.5: #9→#10 (-1 名), 1151→1152 (+1)",
+      "OUT FLUX 3 Max (前次 #10 1149)"
+     ],
+     "dropped": [
+      {
+       "model": "FLUX 3 Max",
+       "org": "Fal",
+       "rank": 10,
+       "score": 1149
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "FLUX 3 Max",
+      "org": "Fal",
+      "rank": 10,
+      "score": 1149
+     }
+    ],
+    "analysis": "Kling 4.5 Preview 新入前十，以 1,269 分登上榜首。上期第一的 Muse Video 2（720p）加 2 分至 1,262 分，退居第二。PixVerse V7 由第二落到第三，MiniMax H3（768p）由第七移至第八，FLUX 3 Max 跌出前十。榜首與第二名只差 7 分，兩者的信賴區間重疊，排名仍可能隨盲測結果變動。",
+    "analysis_short": "Kling 4.5 Preview 新入榜即以 1,269 分居首，領先 Muse Video 2（720p）7 分。兩者的信賴區間重疊，FLUX 3 Max 跌出前十。"
+   }
+  ]
+ }
+}
