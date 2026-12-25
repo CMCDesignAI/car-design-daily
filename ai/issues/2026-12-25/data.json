@@ -1,0 +1,681 @@
+{
+  "date": "2026-12-25",
+  "weekday": "週五",
+  "issue_no": 78,
+  "lede": "騰訊混元開源 220B MoE 輕量主力模型 Hy4.1 flash，Dreamina Seedance 2.6 空降文生影片榜第 3 名。ComfyUI v0.50.0 原生整合 Kandinsky ImageSR 2.0 一鍵 4 倍放大與 Hi3D 3.0 拆件 3D 建模，Google DeepMind 亦在 Antigravity 推出 Gemini Helium 新外掛。",
+  "closed": [],
+  "open": [],
+  "news": [],
+  "ainews": [
+    {
+      "id": "tencent-hy41-flash-open",
+      "org": "Tencent Hunyuan",
+      "tag": "重磅開源",
+      "date": "2026-12-24",
+      "title": "騰訊混元開源 Hy4.1 flash：220B 總參數僅啟用 12B，瞄準電腦操作與前端任務",
+      "orig": "腾讯混元发布并开源 Hy4.1 flash，瞄准高频生产力任务",
+      "short_title": "騰訊混元開源 Hy4.1 flash（220B／啟用 12B）",
+      "one": "高頻辦公、前端與電腦操作專用開源 MoE 模型，API 維持超低價並已原地升級。",
+      "summary": "騰訊混元於 12 月 24 日發布並開源 Hy4.1 flash，採用 220B 總參數、僅啟用 12B 參數的稀疏混合專家（MoE）架構，支援 1M 上下文視窗。官方強調擴大後訓練規模後，在日常工作、前端開發與電腦操作（Computer Use）較 Hy4 flash 明顯進步；騰訊雲 TokenHub 已自動原地升級（原 model 參數不變），API 定價維持每百萬輸入 0.07 美元／輸出 0.281 美元。",
+      "links": [
+        [
+          "騰訊新聞（官方發布）",
+          "https://news.qq.com/rain/a/20261224A0A1R500"
+        ],
+        [
+          "騰訊雲 TokenHub 動態",
+          "https://cloud.tencent.com/document/product/1823/130675"
+        ],
+        [
+          "AI Model DB 規格整理",
+          "https://aimodeldb.com/news/2026-12-tencent-hy4-1-flash-open-weight"
+        ]
+      ],
+      "gloss": [
+        [
+          "MoE（混合專家）",
+          "模型總參數很大，但每次回答只喚醒一小部分參數，兼顧能力與推論速度。"
+        ],
+        [
+          "Computer Use",
+          "讓 AI 直接看螢幕並操作滑鼠與鍵盤完成跨軟體工作流程。"
+        ]
+      ]
+    },
+    {
+      "id": "seedance-26-aa-t2v-third",
+      "org": "ByteDance / Dreamina",
+      "tag": "影片生成 · 榜單異動",
+      "date": "2026-12-24",
+      "title": "Dreamina Seedance 2.6 空降文生影片榜第 3 名，ComfyUI 同步上架 Flash 版",
+      "orig": "Artificial Analysis Text-to-Video Leaderboard & ComfyUI v0.50.0 Partner Nodes",
+      "short_title": "Seedance 2.6 空降影片榜第 3 名並登陸 ComfyUI",
+      "one": "盲測分數直衝 1238 Elo 僅次於 Kling 4.5 與 Muse Video 2，並提供較省成本的 720p/1080p Flash 節點。",
+      "summary": "字節跳動旗下 Dreamina Seedance 2.6 於 Artificial Analysis 文生影片盲測榜（AA-Video-T2V v2.1）首度上榜即拿下第 3 名（1238 Elo），將原本第 3 名的 PixVerse V7 與第 8 名的 MiniMax H3 (768p) 各往後推一名。同週 ComfyUI v0.50.0 亦在 Partner Nodes 新增較低價位的 Seedance 2.6 Flash（支援 720p／1080p），方便創作者直接在節點畫布內測試短片生成。",
+      "links": [
+        [
+          "Artificial Analysis 影片榜",
+          "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        ],
+        [
+          "ComfyUI What's New",
+          "https://docs.comfy.org/whats-new"
+        ],
+        [
+          "Reveo（ComfyUI v0.50.0 整理）",
+          "https://reveo.news/comfyui-v0-50-0-update"
+        ]
+      ],
+      "gloss": [
+        [
+          "Partner Nodes",
+          "ComfyUI 內建的雲端 API 節點，不必下載模型權重就能在同一個工作流呼叫商用模型。"
+        ]
+      ]
+    },
+    {
+      "id": "comfyui-v050-kandinsky-hi3d",
+      "org": "Comfy-Org",
+      "tag": "汽車設計與 3D 工作流",
+      "date": "2026-12-22",
+      "title": "ComfyUI v0.50.0 支援 Kandinsky ImageSR 2.0 一鍵 4 倍放大與 Hi3D 3.0 拆件建模",
+      "orig": "ComfyUI v0.50.0 Changelog & What's New (Week of Dec 20, 2026)",
+      "short_title": "ComfyUI v0.50.0 加入 1 步 4 倍放大與 3D 拆件節點",
+      "one": "本機出圖後免寫提示詞就能 4 倍補細節，還能從多視角圖生成 3D 網格並拆分成零件。",
+      "summary": "ComfyUI 釋出 v0.50.0，本機開源模型新增 Kandinsky ImageSR 2.0（免提示詞、單步擴散即可完成最高 4 倍放大並自動切片省顯存）與 Muse-Glimmer-1.5-30B（支援 DFlash 推測解碼），Comfy Agent 亦新增 Skills 功能。同週官方教學與 Partner Nodes 新增 Hi3D 3.0 與 Seed3D 3.0，可由單圖或多視角圖建立 3D 模型、重繪材質、拆分零件並整理為 3D 列印網格，相當貼近汽車外型與零件提案流程。",
+      "links": [
+        [
+          "ComfyUI Changelog",
+          "https://docs.comfy.org/changelog"
+        ],
+        [
+          "Kandinsky ImageSR 2.0 官方教學",
+          "https://docs.comfy.org/tutorials/utility/kandinsky-imagesr-2-0"
+        ],
+        [
+          "ComfyUI What's New",
+          "https://docs.comfy.org/whats-new"
+        ]
+      ],
+      "gloss": [
+        [
+          "單步擴散放大（One-step Diffusion Upscaler）",
+          "只跑一步推論就補回高解析紋理並鎖回原圖色彩，速度遠快於傳統多步重繪。"
+        ]
+      ]
+    },
+    {
+      "id": "deepmind-antigravity-helium-plugins",
+      "org": "Google DeepMind",
+      "tag": "平台與開發工具",
+      "date": "2026-12-24",
+      "title": "Google DeepMind 以 Gemini Helium 驅動 Antigravity 新外掛，跨足機器人與科研工具",
+      "orig": "Google DeepMind (@GoogleDeepMind) on X — Antigravity Human-Robot Interaction & Research Tools",
+      "short_title": "Google Antigravity 推出 Gemini Helium 人機互動與科研外掛",
+      "one": "在 Antigravity 裡可直接將音訊轉成節拍同步的機器人動作，並新增 PDF 轉試算表與引文查核工具。",
+      "summary": "Google DeepMind 於 12 月 24 日在 X 展示 Google Antigravity 最新外掛：以 Gemini Helium 驅動的人機互動（Human-Robot Interaction）外掛，能把音樂節拍即時轉譯為四台小型機器人的同步舞蹈動作。前一晚團隊亦回顧 Antigravity 新增兩款日常研究工具：Dataset Curator 可將雜亂 PDF 與圖表整理為附來源連結的試算表，Citation Checker 則可自動查核引用文獻是否真實存在。",
+      "links": [
+        [
+          "Google DeepMind／X（人機互動外掛）",
+          "https://x.com/GoogleDeepMind/status/2136144985380864079"
+        ],
+        [
+          "Google DeepMind／X（科研工具整理）",
+          "https://x.com/GoogleDeepMind/status/2135813347052536029"
+        ]
+      ]
+    },
+    {
+      "id": "comfyui-partner-deprecations-1224",
+      "org": "Comfy-Org",
+      "tag": "平台與服務異動",
+      "date": "2026-12-24",
+      "title": "ComfyUI 更新 Partner 節點異動：新增 Nano Banana 3 Upscale 與 Ideogram Layerize，公布舊模型退役表",
+      "orig": "ComfyUI Partner model deprecations & pricing updates (Dec 24, 2026)",
+      "short_title": "ComfyUI 雲端節點新增拆層與放大，同步更新舊版模型下架表",
+      "one": "原本用舊版 gpt-image-1.5 或 Claude 4.5 節點的工作流需切換替代版本，並新增 Nano Banana 3 放大選項。",
+      "summary": "ComfyUI 於 12 月 24 日更新 Partner Nodes 退役與定價清單：確認 OpenAI gpt-image-1.5 已由 gpt-image-2.5-sunburst 取代、Anthropic claude-sonnet-4-5 由 claude-sonnet-5-5 接替；同時於本週新增 Nano Banana 3 Upscale、Ideogram Layerize（將平面圖拆成背景與透明物件層）、Claude Opus 5.6／Sonnet 5.6 與 Gemini Helium 自動影片模式等雲端節點。",
+      "links": [
+        [
+          "ComfyUI 模型退役對照表",
+          "https://docs.comfy.org/tutorials/partner-nodes/deprecations"
+        ],
+        [
+          "ComfyUI What's New",
+          "https://docs.comfy.org/whats-new"
+        ],
+        [
+          "Reveo 整理",
+          "https://reveo.news/comfyui-v0-50-0-update"
+        ]
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "id": "minimax-h3",
+      "model": "MiniMax H3",
+      "kind": "影片生成",
+      "status": "今天沒有新消息。",
+      "updates": []
+    },
+    {
+      "id": "qwen-image-2.1",
+      "model": "Qwen Image 2.1",
+      "kind": "圖像生成",
+      "status": "今天沒有新消息。",
+      "updates": []
+    },
+    {
+      "id": "krea-2",
+      "model": "Krea 2",
+      "kind": "圖像生成",
+      "status": "今天沒有新消息。",
+      "updates": []
+    },
+    {
+      "id": "moss-image",
+      "model": "MOSS-Image",
+      "kind": "圖像生成",
+      "status": "1 則更新",
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "one": "ComfyUI v0.50.0 新增 MOSS Image 節點支援，可在文生圖時指定選用邊界框（bounding boxes）控制構圖。",
+          "links": [
+            [
+              "ComfyUI Changelog",
+              "https://docs.comfy.org/changelog"
+            ]
+          ],
+          "title": "ComfyUI v0.50.0 新增 MOSS Image 節點支援",
+          "short_title": "ComfyUI v0.50.0 原生支援 MOSS Image（含邊界框控制）",
+          "summary": "ComfyUI v0.50.0 官方更新日誌列入 MOSS Image 節點（PR #18564），支援在文生圖流程中選用邊界框（bounding boxes）指定畫面物件位置，方便與既有 ComfyUI 工作流串接。"
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-tips",
+      "model": "Grok Bot 教學與實用資訊",
+      "kind": "使用教學",
+      "status": "1 則實例",
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "one": "Elon Musk 在 X 分享短片時註明直接用 Grok Bot 完成影片壓縮、加速並加上配樂，展現本機影音後製指令的日常用法。",
+          "links": [
+            [
+              "Elon Musk／X",
+              "https://x.com/elonmusk/status/2136252695493132309"
+            ]
+          ],
+          "title": "用 Grok Bot 完成影片壓縮、加速與配樂",
+          "short_title": "Grok Bot 本機影音指令實例：壓縮、加速與加配樂",
+          "summary": "Elon Musk 於 12 月 25 日在 X 分享遊戲短片時附註，該片是以 Grok Bot 直接完成影片壓縮、加速並疊加配樂，示範透過對話指令呼叫本機影音處理工具的實用流程。"
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "col-dseditor-kbcjN6el",
+      "creator": "松音",
+      "creator_key": "dseditor",
+      "platform": "Facebook",
+      "date": "2026-12-20",
+      "title": "松音實測開源圖片模型：Ideogram 4.6 編輯穩定度勝過 H3 圖片，Tela 已支援直接跑",
+      "short_title": "松音比較 Ideogram 4.6 與 H3 圖片：製圖與編輯怎麼選",
+      "orig": "稍微比一下新的開源圖片模型。",
+      "one": "實測認為 Ideogram 4.6 生圖與參考編輯都較穩，H3 圖片需拉到 16MP 才夠清晰；且 Tela 已支援 Ideogram 4.6 並可接進 ComfyUI。",
+      "points": [
+        "實測對比後，Ideogram 4.6 在文字生圖與參考圖編輯的表現都具備實用穩定度，建議優先用於製圖與改圖。",
+        "MiniMax H3 圖片在一般解析度下表現偏弱，必須拉高到 16MP 才比較理想，且參考圖一致性仍不如預期。",
+        "Tela 已跟進支援 Ideogram 4.6，策略鎖定 ComfyUI 客群的熱門模型專屬最佳化，部分 ComfyUI 導演台也已能直接串接 Tela。"
+      ],
+      "url": "https://www.facebook.com/dseditorlab/posts/pfbid09mW3eXRqDiP4wcvdB1NznE37aUXCZ2HnkxijCdWiUv3tQwQ1aA1vP119jkbcjN6el",
+      "image": {
+        "file": "col-dseditor-kbcjN6el.webp",
+        "alt": "松音測試開源圖片模型（Ideogram 4.6 與 H3 圖片）的生成與編輯對照組圖",
+        "credit": "松音（Facebook 貼文附圖）",
+        "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid09mW3eXRqDiP4wcvdB1NznE37aUXCZ2HnkxijCdWiUv3tQwQ1aA1vP119jkbcjN6el"
+      },
+      "links": [
+        [
+          "松音（Facebook）",
+          "https://www.facebook.com/dseditorlab/posts/pfbid09mW3eXRqDiP4wcvdB1NznE37aUXCZ2HnkxijCdWiUv3tQwQ1aA1vP119jkbcjN6el"
+        ]
+      ]
+    },
+    {
+      "id": "col-t8-flash-models-pk",
+      "creator": "T8star-Aix",
+      "creator_key": "t8star-aix",
+      "platform": "YouTube",
+      "date": "2026-12-24",
+      "title": "T8star-Aix 輕量模型實測對比：DeepSeek V4.1 Flash 1214、SenseNova V6.9 Flash 與 Gemini Helium",
+      "short_title": "三款最新輕量模型橫評：DeepSeek、SenseNova 與 Gemini Helium",
+      "orig": "国内外顶尖轻量模型PK测评，DeepSeek V4.1 Flash 1214 Vs SenseNova V6.9 Flash Vs Gemini Helium",
+      "one": "用同組實戰題目比較三款 12 月新出的高速低價模型，幫你決定日常聊天、寫程式與多工自動化該挑哪一顆。",
+      "points": [
+        "鎖定 12 月最新三款高性價比 Flash 級模型：DeepSeek V4.1 Flash 1214、商湯 SenseNova V6.9 Flash 與 Google Gemini Helium。",
+        "從推理準確度、輸出速度與長任務穩定度實測對照，觀察輕量模型在低成本下的實際可用邊界。",
+        "適合正在評估 API 降本或挑選日常主力輕量模型的開發者與一般使用者參考。"
+      ],
+      "url": "https://www.youtube.com/watch?v=zuGltlcj7SI",
+      "image": {
+        "file": "col-t8-flash-models-pk.jpg",
+        "alt": "T8star-Aix 三款輕量模型 PK 測評影片封面",
+        "credit": "T8star-Aix (via YouTube)",
+        "credit_url": "https://www.youtube.com/watch?v=zuGltlcj7SI"
+      },
+      "links": [
+        [
+          "T8star-Aix（YouTube）",
+          "https://www.youtube.com/watch?v=zuGltlcj7SI"
+        ]
+      ]
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "kandinsky-imagesr-2-comfyui-4x",
+      "title": "在 ComfyUI 用 Kandinsky ImageSR 2.0 做 1 步 4 倍放大（免寫提示詞）",
+      "learn": "把本機算出的中解析度車圖或影片截圖，不重畫構圖、不寫提示詞直接放大 4 倍補回材質細節。",
+      "level": "入門",
+      "kind": "本週新教學",
+      "vram": "官方 BF16 權重約 7.39 GiB（支援自動切片）；社群剪枝版 2.7B 僅約 4.45 GiB，8–12 GB 顯卡皆可跑。",
+      "steps": [
+        "將 ComfyUI 更新至 v0.50.0 以上，開啟官方 Kandinsky ImageSR 2.0 範例工作流。",
+        "從 Hugging Face 下載官方權重（kandinskylab/Kandinsky-ImageSR-2.0）；若顯存只有 8–12 GB，可改用社群剪枝版 Kandinsky-ImageSR-2.0-Prune-2.7B（顯存需求降約 44%）。",
+        "載入待放大圖片，選擇 ×1（原尺寸精修）、×2 或 ×4 放大倍率，無需填寫文字提示詞。",
+        "放大至高解析度時開啟內建切片（Tiling）選項避免爆顯存，輸出後對照原圖檢查車漆反光、輪圈與織布紋理是否自然。"
+      ],
+      "links": [
+        [
+          "ComfyUI 官方教學",
+          "https://docs.comfy.org/tutorials/utility/kandinsky-imagesr-2-0"
+        ],
+        [
+          "Hugging Face 官方模型卡",
+          "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+        ],
+        [
+          "Hugging Face 2.7B 剪枝版",
+          "https://huggingface.co/lvladikov/Kandinsky-ImageSR-2.0-Prune-2.7B"
+        ]
+      ]
+    },
+    {
+      "id": "minimax-h3-image-comfyui-16mp",
+      "title": "在 ComfyUI 本機執行 MiniMax H3 Image：6 步生圖與參考編輯",
+      "learn": "共用原本 MiniMax H3 影片模型的文字編碼器，在 ComfyUI 用固定 6 步產出最高 16MP 的高解析圖或做參考改圖。",
+      "level": "中階",
+      "kind": "追蹤模型教學",
+      "vram": "依原頁為準（可本機載入開源權重，或於顯存不足時改走 ComfyUI Partner Node）。",
+      "steps": [
+        "若本機已裝過 MiniMax H3 影片模型，可直接沿用同一個 Qwen3-VL 文字編碼器，不必重複下載。",
+        "依 ComfyUI 官方教學放入 MiniMax H3 Image 權重檔並載入官方工作流範本。",
+        "模型已做 CFG 蒸餾，維持固定 6 步採樣與 guidance = 1，不需調整負面提示詞。",
+        "視需求輸入單純文生圖提示詞，或接上參考圖做細節編輯；若想避免低解析糊化，建議輸出較高解析度或搭配上方放大流程。"
+      ],
+      "links": [
+        [
+          "ComfyUI 官方教學",
+          "https://docs.comfy.org/tutorials/image/minimax/minimax-h3-image"
+        ],
+        [
+          "ComfyUI 官方介紹文",
+          "https://blog.comfy.org/p/minimax-h3-image-is-now-available"
+        ]
+      ]
+    }
+  ],
+  "video": {
+    "title": "Strata AI 提速實測：12GB 顯存本機跑 DeepSeek-V4.1-Flash-1214 表現如何？",
+    "orig": "Strata AI 速度暴涨，RTX 3060 竟反超 4090？12GB 显存也能跑 DeepSeek-V4.1-Flash-1214，实测效果如何？| 零度解说",
+    "channel": "零度解說",
+    "youtube_id": "ypnovfFX_As",
+    "date": "2026-12-24",
+    "url": "https://www.youtube.com/watch?v=ypnovfFX_As",
+    "thumb": {
+      "file": "video-strata-12gb.jpg",
+      "alt": "零度解說實測 Strata AI 在 12GB 顯存本機執行 DeepSeek-V4.1-Flash-1214 的影片封面",
+      "credit": "零度解說 (via YouTube)",
+      "credit_url": "https://www.youtube.com/watch?v=ypnovfFX_As"
+    },
+    "one": "實測 12GB 顯存顯示卡在 Strata AI 新版最佳化下本機跑 DeepSeek-V4.1-Flash-1214 的速度與部署步驟。"
+  },
+  "caveats": [
+    "Text Arena 來源資料集最新快照為 2026-12-23，Image 與 Video 榜單為 2026-12-25 即時抓取。",
+    "ComfyUI 雲端 Partner Nodes 屬按次計費服務；本機 12GB 顯存使用 Kandinsky ImageSR 2.0 建議開啟 Tiling 或改用 2.7B 剪枝版。"
+  ],
+  "leaderboards": {
+    "snapshot": "2026-12-25",
+    "compared_to": "2026-12-24",
+    "boards": [
+      {
+        "id": "text",
+        "title": "文字 LLM 總榜",
+        "en": "Text Arena · Overall",
+        "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+        "source_url": "https://arena.ai/leaderboard/chat/text",
+        "as_of": "2026-12-23",
+        "fetched": "2026-12-25",
+        "metric": "Arena score",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT-6.3 Astra (Max)",
+            "org": "OpenAI",
+            "score": 1548,
+            "ci": 10,
+            "delta": -4
+          },
+          {
+            "rank": 2,
+            "model": "Gemini 4 Carbon (High)",
+            "org": "Google",
+            "score": 1539,
+            "ci": 6,
+            "delta": 11
+          },
+          {
+            "rank": 3,
+            "model": "Gemini 4 Argon (High)",
+            "org": "Google",
+            "score": 1531,
+            "ci": 5,
+            "delta": 8
+          },
+          {
+            "rank": 4,
+            "model": "Gemini 4 Neon (xHigh)",
+            "org": "Google",
+            "score": 1527,
+            "ci": 6,
+            "delta": 13
+          },
+          {
+            "rank": 5,
+            "model": "Claude Fable 5.1 (Max)",
+            "org": "Anthropic",
+            "score": 1511,
+            "ci": 5,
+            "delta": 10
+          },
+          {
+            "rank": 6,
+            "model": "Claude Opus 5.5 (High)",
+            "org": "Anthropic",
+            "score": 1510,
+            "ci": 5,
+            "delta": 7
+          },
+          {
+            "rank": 7,
+            "model": "Gemini 4 Hydrogen (xHigh)",
+            "org": "Google",
+            "score": 1506,
+            "ci": 6
+          },
+          {
+            "rank": 8,
+            "model": "Claude Opus 5 (Max)",
+            "org": "Anthropic",
+            "score": 1506,
+            "ci": 5
+          },
+          {
+            "rank": 9,
+            "model": "Muse Wonder (Max)",
+            "org": "Meta",
+            "score": 1505,
+            "ci": 5,
+            "delta": -9
+          },
+          {
+            "rank": 10,
+            "model": "Gemini Helium (xHigh)",
+            "org": "Google",
+            "score": 1504,
+            "ci": 10
+          }
+        ],
+        "compared_to": "2026-12-24",
+        "status": "changed",
+        "diff": {
+          "summary": [
+            "Gemini 4 Carbon (High) 維持 #2（1528→1539）",
+            "Gemini 4 Argon (High) 維持 #3（1523→1531）",
+            "Gemini 4 Neon (xHigh) 維持 #4（1514→1527）",
+            "Claude Fable 5.1 (Max) 上升 5 名至 #5（1511）"
+          ]
+        },
+        "analysis_short": "Text Arena 12/23 快照更新：Claude Fable 5.1 (Max) 從第 10 名躍升至第 5 名，Google 新發表的輕量模型 Gemini Helium (xHigh) 首度進榜第 10 名，GPT-6.3 Astra (Max) 仍居榜首。"
+      },
+      {
+        "id": "image",
+        "title": "文生圖排行",
+        "en": "Text-to-Image · AA-Image-T2I v2.1",
+        "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-25",
+        "metric": "Elo",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT Image 2.6 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1265,
+            "ci": 13,
+            "released": "Nov 2026",
+            "delta": -1
+          },
+          {
+            "rank": 2,
+            "model": "GPT Image 2.6 Flare (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 11,
+            "released": "Nov 2026",
+            "delta": 1
+          },
+          {
+            "rank": 3,
+            "model": "GPT Image 2.5 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 2
+          },
+          {
+            "rank": 4,
+            "model": "GPT Image 2.5 Flare (max)",
+            "org": "OpenAI",
+            "score": 1214,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 1
+          },
+          {
+            "rank": 5,
+            "model": "Nano Banana 3",
+            "org": "Google",
+            "score": 1214,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 6,
+            "model": "MAI-Image-2.7",
+            "org": "Microsoft AI",
+            "score": 1206,
+            "ci": 12,
+            "released": "Nov 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "GPT Image 2 (high)",
+            "org": "OpenAI",
+            "score": 1200,
+            "ci": 11,
+            "released": "Apr 2026",
+            "delta": 2
+          },
+          {
+            "rank": 8,
+            "model": "Muse Image 2",
+            "org": "Meta",
+            "score": 1186,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 9,
+            "model": "FLUX 3.1 Image (Fast)",
+            "org": "Black Forest Labs",
+            "score": 1185,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "FLUX 3.1 Image (Quality)",
+            "org": "Black Forest Labs",
+            "score": 1183,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 1
+          }
+        ],
+        "compared_to": "2026-12-24",
+        "status": "changed",
+        "diff": {
+          "summary": [
+            "Muse Image 2 上升 1 名至 #8（1186）",
+            "FLUX 3.1 Image (Fast) 退 1 名至 #9（1185）"
+          ]
+        },
+        "analysis_short": "文生圖前 7 名不變，GPT Image 2.6 Sunburst 續居第一；第 8、9 名由 Muse Image 2 以 1 分之差小幅超越 FLUX 3.1 Image (Fast)。"
+      },
+      {
+        "id": "video",
+        "title": "文生影片排行",
+        "en": "Text-to-Video · AA-Video-T2V v2.1",
+        "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-25",
+        "metric": "Elo",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "Kling 4.5 Preview",
+            "org": "KlingAI",
+            "score": 1269,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 2,
+            "model": "Muse Video 2 (720p)",
+            "org": "Meta",
+            "score": 1262,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 3,
+            "model": "Dreamina Seedance 2.6",
+            "org": "ByteDance Seed",
+            "score": 1238,
+            "ci": 14,
+            "released": "Dec 2026"
+          },
+          {
+            "rank": 4,
+            "model": "PixVerse V7",
+            "org": "PixVerse",
+            "score": 1208,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 5,
+            "model": "HappyWan",
+            "org": "Alibaba",
+            "score": 1197,
+            "ci": 14,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 6,
+            "model": "Agnes Video 3.0 Preview",
+            "org": "Sapiens AI",
+            "score": 1174,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "Utopai X",
+            "org": "Utopai Studios",
+            "score": 1172,
+            "ci": 11,
+            "released": "Sep 2026",
+            "delta": 0
+          },
+          {
+            "rank": 8,
+            "model": "Wan 3.0",
+            "org": "Alibaba",
+            "score": 1168,
+            "ci": 11,
+            "released": "Aug 2026",
+            "delta": 0
+          },
+          {
+            "rank": 9,
+            "model": "MiniMax H3 (768p)",
+            "org": "MiniMax",
+            "score": 1162,
+            "ci": 11,
+            "released": "Jul 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "Hyperflow H3",
+            "org": "Video Rebirth",
+            "score": 1157,
+            "ci": 12,
+            "released": "Sep 2026",
+            "delta": 0
+          }
+        ],
+        "compared_to": "2026-12-24",
+        "status": "changed",
+        "diff": {
+          "summary": [
+            "新進榜 #3 Dreamina Seedance 2.6（1238）",
+            "PixVerse V7 退 1 名至 #4（1208）",
+            "HappyWan 退 1 名至 #5（1197）",
+            "Agnes Video 3.0 Preview 退 1 名至 #6（1174）"
+          ]
+        },
+        "analysis_short": "Dreamina Seedance 2.6 首度進榜空降第 3 名（1238 Elo），僅次於 Kling 4.5 Preview 與 Muse Video 2；原第 3 至第 9 名集體順延一名，MiniMax H3 (768p) 移至第 9 名。"
+      }
+    ]
+  }
+}
