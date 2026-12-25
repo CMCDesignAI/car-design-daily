@@ -424,5 +424,11 @@
   "key": "gm-onstar-ai-2027-lyriq",
   "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1222-onstar-ai.html",
   "image": "hmi-gm.jpg"
+ },
+ {
+  "date": "2026-12-25",
+  "key": "tesla-holiday-rear-screen-icon",
+  "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes",
+  "image": "hmi-tesla.jpg"
  }
 ]

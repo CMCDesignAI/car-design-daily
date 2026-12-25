@@ -1,0 +1,714 @@
+{
+  "date": "2026-12-25",
+  "weekday": "週五",
+  "issue_no": 78,
+  "lede": "Daihatsu 公開 Move SR-XX，粉黑配色與新側裙讓高頂輕型車更貼地。極氪 001 蝙蝠俠套件把黃卡鉗、鍛造碳纖維尾翼與聯名儀表做成全車系選配，IMPUL 則公開 Elgrand 的低置空力套件。設計專欄拆解 Citroën ELO 如何從休息、出遊與工作的情境出發，把座椅搬到車外，並以回收聚酯熱壓門板飾件。另看 Volvo EX30 如何將舊窗框做成飾板，以及台灣核定的 Tesla 輔助駕駛道路測試。",
+  "design_news": [
+    {
+      "id": "move-sr-xx",
+      "brand": "Daihatsu",
+      "tag": "概念車",
+      "date": "2026-12-24",
+      "title": "Daihatsu Move SR-XX 用粉黑雙色重畫輕型高頂車",
+      "orig": "東京オートサロン2027に個性あふれるコンセプトカーを展示",
+      "summary": "Daihatsu 揭曉東京改裝車展的參考展車 Move SR-XX，為原本方正的輕型車加上專用前保桿、側裙與尾翼。同場還會展出以中古 Mira Tocot 改製的 Gino。",
+      "sources": [
+        [
+          "Daihatsu（原廠公告）",
+          "https://prtimes.com/main/html/rd/p/000000417.000016361.html"
+        ],
+        [
+          "Best Car",
+          "https://bestcarweb.jp/tokyo-autosalon/1706143"
+        ]
+      ],
+      "image": {
+        "file": "news-move-sr-xx.webp",
+        "alt": "粉紅車頭與黑色車頂的 Daihatsu Move SR-XX 概念車",
+        "credit": "Daihatsu (via Best Car)",
+        "credit_url": "https://bestcarweb.jp/tokyo-autosalon/1706143"
+      },
+      "analysis": [
+        [
+          "粉黑雙色",
+          "粉紅覆蓋車鼻與門板前半，黑色從車頂和後側延伸到車尾。"
+        ],
+        [
+          "側裙貼地",
+          "側裙把兩個輪拱之間的下緣接起來，讓高頂車看起來更貼地。"
+        ],
+        [
+          "車頭邊界",
+          "低而寬的進氣口與兩側直向燈條，讓方正車頭保有清楚的邊界。"
+        ],
+        [
+          "同場復古",
+          "Mira Tocot Gino 改用圓燈、淺色車頂和亮面保桿，呈現另一種復古方向。"
+        ]
+      ]
+    },
+    {
+      "id": "zeekr-001-batman",
+      "brand": "極氪",
+      "tag": "舊題新訊・限量套件",
+      "date": "2026-12-24",
+      "title": "極氪 001 公開蝙蝠俠套件，黑黃配色一路做到車機",
+      "orig": "白天通勤 夜晚守护城市？极氪001化身“蝙蝠战车”从外观帅到车机",
+      "summary": "2027 年式極氪 001 開放預售，這次新增的蝙蝠俠套件可由全車系選配。極氪公布外觀、座艙與介面細節，確認黃邊尾翼所屬的聯名方案。",
+      "sources": [
+        [
+          "汽車之家（官圖）",
+          "https://www.autohome.com.cn/news/202612/1319177.html"
+        ],
+        [
+          "汽車之家（預售與套件）",
+          "https://chejiahao.m.autohome.com.cn/info/27171032"
+        ]
+      ],
+      "image": {
+        "file": "news-zeekr-001-batman.webp",
+        "alt": "黑色極氪 001 蝙蝠俠套件車身與黃底官圖",
+        "credit": "極氪 (via 汽車之家)",
+        "credit_url": "https://www.autohome.com.cn/news/202612/1319177.html"
+      },
+      "analysis": [
+        [
+          "黑輪黃鉗",
+          "21 或 22 吋深色輪圈露出黃色卡鉗，讓黑車身保有明顯的輪部焦點。"
+        ],
+        [
+          "低趴包圍",
+          "前唇、側裙和後擴散器一起壓低車身下緣，維持原車的獵跑輪廓。"
+        ],
+        [
+          "鍛造碳纖",
+          "進階套件把同一種鍛造碳纖維紋理用在尾翼和後視鏡外殼。"
+        ],
+        [
+          "座艙聯名",
+          "頭枕、門檻、迎賓投影和儀表主題一起延伸蝙蝠標誌。"
+        ]
+      ]
+    },
+    {
+      "id": "impul-elgrand",
+      "brand": "IMPUL",
+      "tag": "改裝首展",
+      "date": "2026-12-24",
+      "title": "IMPUL Elgrand 首發前公開官圖，低置空力件收緊車身",
+      "orig": "IMPUL、「東京オートサロン2027」に出展",
+      "summary": "IMPUL 公開 Elgrand E53 改裝車的首批照片，實車將於東京改裝車展首次亮相。展場另有 SDG 設計的升高版 Elgrand，讓同一款大型廂型車呈現兩種姿態。",
+      "sources": [
+        [
+          "IMPUL（原廠公告）",
+          "https://prtimes.com/main/html/rd/p/000000005.000188878.html"
+        ]
+      ],
+      "image": {
+        "file": "news-impul-elgrand.webp",
+        "alt": "灰色 IMPUL Elgrand E53 改裝車的車頭與門下緣空力套件",
+        "credit": "IMPUL (via PR TIMES)",
+        "credit_url": "https://prtimes.com/main/html/rd/p/000000005.000188878.html"
+      },
+      "analysis": [
+        [
+          "下緣薄片",
+          "原車的大面積黑色車頭留在上方，新增的下緣薄片把視線拉低。"
+        ],
+        [
+          "側裙連線",
+          "沿門下緣伸出的側裙，把前後保桿新增的低邊連成一條線。"
+        ],
+        [
+          "輪拱貼地",
+          "新式輪圈搭配低置包圍，讓照片中輪拱與車身下緣更接近地面。"
+        ],
+        [
+          "同場對照",
+          "SDG 參考展車採升高車身與加寬輪圈，突出輪拱和下方的留白。"
+        ]
+      ]
+    },
+    {
+      "id": "sunrise-sr01",
+      "brand": "Sunrise Motor",
+      "tag": "原型車",
+      "date": "2026-12-23",
+      "title": "SR-01 PROTO 以 MX-5 為底，重做前後燈組",
+      "orig": "日の出自動車、NDロードスターベースのオリジナルモデル「SR-01 PROTO」を東京オートサロン2027に出展",
+      "summary": "前 Nissan 設計師田子日出貴創立的 Sunrise Motor 將在東京改裝車展展出首款原型車 SR-01 PROTO。它沿用 ND 世代 MX-5 的骨架，換上以 Suzuki Hayabusa 為基礎調校的自然進氣引擎。",
+      "sources": [
+        [
+          "Sunrise Motor（出展公告）",
+          "https://www.tokyoautosalon.jp/news/detail/101655"
+        ],
+        [
+          "くるまのニュース（12/23）",
+          "https://kuruma-news.jp/post/1160544"
+        ]
+      ],
+      "image": {
+        "file": "news-sunrise-sr01.webp",
+        "alt": "Sunrise Motor 公開的銀白色 SR-01 PROTO 外觀預告圖",
+        "credit": "Sunrise Motor (via Tokyo Auto Salon)",
+        "credit_url": "https://www.tokyoautosalon.jp/news/detail/101655"
+      },
+      "analysis": [
+        [
+          "敞篷比例",
+          "車身仍以短敞篷、雙座和後移的座艙定出比例。"
+        ],
+        [
+          "細窄頭燈",
+          "預告圖裡，細窄的頭燈沿著車鼻外側橫向伸展。"
+        ],
+        [
+          "前蓋導線",
+          "前蓋兩塊深色區域把視線由燈組往擋風玻璃引。"
+        ],
+        [
+          "尾燈與座艙",
+          "團隊也重做尾燈，並以專用儀表外框和排檔頭區分座艙。"
+        ]
+      ]
+    },
+    {
+      "id": "levorg-sti-r",
+      "brand": "Subaru",
+      "tag": "改款預覽",
+      "date": "2026-12-24",
+      "title": "Subaru Levorg STI Sport R 回歸，長車頂下換上新控制設定",
+      "orig": "新型スバル レヴォーグ登場へ！ 2.4リッターターボが復活だ！",
+      "summary": "Subaru 公開 Levorg 2.4 升渦輪改款的技術概要，預計 2027 年初春正式發表。先亮相的是 Ceramic White 的 STI Sport R EX 原型車，另規劃加入 Moonlit Sand Metallic。",
+      "sources": [
+        [
+          "GQ Japan",
+          "https://www.gqjapan.jp/article/20261224-subaru-levorg-news"
+        ]
+      ],
+      "image": {
+        "file": "news-levorg-sti-r.webp",
+        "alt": "Subaru Levorg STI Sport R EX 原型車迎面行駛，可見前蓋進氣口",
+        "credit": "Subaru (via GQ Japan)",
+        "credit_url": "https://www.gqjapan.jp/article/20261224-subaru-levorg-news"
+      },
+      "analysis": [
+        [
+          "長頂比例",
+          "車側保持低而長的車頂與旅行車尾門，延續既有車身比例。"
+        ],
+        [
+          "前蓋進氣",
+          "前蓋上的進氣口位於格柵上方，讓正面容易辨識 STI Sport 車型。"
+        ],
+        [
+          "月沙新色",
+          "Moonlit Sand Metallic 以月光下的沙地為靈感，給性能旅行車一個低彩度選項。"
+        ],
+        [
+          "整合模式",
+          "駕駛模式整合電子阻尼、轉向與四驅設定，可用同一入口切換整車反應。"
+        ]
+      ]
+    },
+    {
+      "id": "kicks-rock-creek",
+      "brand": "Nissan",
+      "tag": "日本上市",
+      "date": "2026-12-23",
+      "title": "Nissan Kicks Rock Creek 日本開賣，熔岩紅從車標一路點到座椅",
+      "orig": "新型キックス「ROCK CREEK」を発表",
+      "summary": "日本版 Kicks Rock Creek 於 12 月 23 日上市，配有專用保桿、下護板及防水座椅。Nissan 同時提供配有黑色車頂架和環景顯示的 Utility Spec。",
+      "sources": [
+        [
+          "Nissan Newsroom",
+          "https://global.nissannews.com/ja-JP/releases/260820-01-j"
+        ],
+        [
+          "Carview（12/23）",
+          "https://carview.yahoo.co.jp/news/detail/cd1ca27eb6c46db1784a5f344e7b608bc4e796a9/"
+        ]
+      ],
+      "image": {
+        "file": "news-kicks-rock-creek.webp",
+        "alt": "棕色日本規格 Kicks Rock Creek 與帶紅色細節的黑色前保桿",
+        "credit": "Nissan Newsroom",
+        "credit_url": "https://global.nissannews.com/ja-JP/releases/260820-01-j"
+      },
+      "analysis": [
+        [
+          "黑色套件",
+          "黑色保桿、門把和門檻飾板呼應戶外取向。"
+        ],
+        [
+          "低位紅點",
+          "Lava Red 集中在車標、前下護板和 17 吋輪圈，亮色分布在車身低處。"
+        ],
+        [
+          "內外呼應",
+          "同一紅色也進到座椅、門飾和方向盤，串連內外視覺。"
+        ],
+        [
+          "雙色車頂",
+          "深金屬灰與黑車頂可選雙色，讓上半部與下護板形成呼應。"
+        ]
+      ]
+    },
+    {
+      "id": "hayabusa-juri",
+      "brand": "Suzuki",
+      "tag": "特仕車",
+      "date": "2026-12-23",
+      "title": "Suzuki Hayabusa JURI 版定案，日本限量 30 輛",
+      "orig": "スズキ、「Hayabusa Tuned by JURI」を日本国内で発売",
+      "summary": "Suzuki 確定把《Street Fighter 6》聯名展車帶入日本市場，限量 30 輛，明年 2 月開放抽籤。量產版取材自角色 JURI 的第二玩家配色。",
+      "sources": [
+        [
+          "Suzuki（原廠公告）",
+          "https://www.suzuki.co.jp/release/b/2026/1223/"
+        ],
+        [
+          "Suzuki（實車圖集）",
+          "https://www1.suzuki.co.jp/motor/hayabusa-tunedbyjuri/"
+        ]
+      ],
+      "image": {
+        "file": "news-hayabusa-juri.webp",
+        "alt": "白黑車身配紫色隼字的 Hayabusa Tuned by JURI",
+        "credit": "Suzuki",
+        "credit_url": "https://www.suzuki.co.jp/release/b/2026/1223/"
+      },
+      "analysis": [
+        [
+          "白黑紫隼",
+          "整流罩以白黑分區，大面積紫色「隼」字落在側罩中央。"
+        ],
+        [
+          "螢光細線",
+          "螢光黃綠只放在數道細圖形，讓深色前半部保有明暗層次。"
+        ],
+        [
+          "油箱連貫",
+          "油箱上緣延續白色圖塊，和側整流罩的亮色連成一組。"
+        ],
+        [
+          "單座後罩",
+          "原廠提供單座後罩選配，讓後座區可改為連續的外殼輪廓。"
+        ]
+      ]
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "wp-behind-the-design-of-citroen-elo-concept-car",
+      "source": "Wallpaper*",
+      "column": "Design interview",
+      "design_tag": "設計師專訪",
+      "date": "2026-01-13",
+      "url": "https://www.wallpaper.com/transportation/behind-the-design-of-citroen-elo-concept-car",
+      "orig": "We delve behind the design of Citroën’s eccentric ELO concept car",
+      "title": "Citroën ELO：先安排生活動線，再畫出六座概念車",
+      "points": [
+        "Citroën 與 Decathlon 先盤點休息、遊玩和工作情境，再決定車室如何變換。",
+        "座椅可移到車外，車門打開後，低門檻還能直接當作座位。",
+        "團隊把 Oli 留下的聚酯毛氈打碎，混入新纖維後熱壓成門板飾材。",
+        "前後保桿採共件，發泡聚丙烯的顆粒紋理直接留在可見表面。"
+      ],
+      "image": {
+        "file": "column-elo-cover.jpg",
+        "alt": "橘色 Citroën ELO 概念車",
+        "credit": "Citroën (via Wallpaper*)",
+        "credit_url": "https://www.wallpaper.com/transportation/behind-the-design-of-citroen-elo-concept-car"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "先觀察人怎麼使用車",
+            "p": [
+              "Citroën 的概念車團隊通常會先確認車款級距、競品和這一代要改善的項目。ELO 則由 Citroën 和 Decathlon 一起盤點使用情境。Decathlon 產品設計主管 Charles Cambianica 說，他們習慣觀察人在運動前、運動中和運動後會做什麼。Citroën 先進設計主管 Pierre Sabas 把這個方法帶進提案，先問乘客到達目的地後會怎麼活動，再決定車內需要哪些功能。"
+            ]
+          },
+          {
+            "h": "把座位和車門一起設計",
+            "p": [
+              "概念車把駕駛位放在中央，最多可容納六人。Cambianica 特別喜歡可以搬到車外的座椅，這個做法取材自早期 2CV。打開車門後，門檻可直接坐，人也可倚靠車身一圈較平的表面。團隊因而把車門與門檻視為車室延伸的一部分：一扇門打開，乘客就有了坐下、換裝或和車外的人交談的位置。"
+            ]
+          },
+          {
+            "h": "把上一台概念車的毛氈再做一次",
+            "p": [
+              "色彩材質設計師 Madeleine Ternisien 說，團隊從 Oli 專案剩下的毛氈取材，先打碎再混合纖維。成品全為聚酯，其中六成來自回收纖維、四成為新纖維，以維持零件所需的物理性能。混合後的材料置入兩片加熱的金屬模具之間，一次壓出門板飾件的形狀。ELO 的地板則借鑑泳帽所用的技術，再提高耐用性，以便清潔。"
+            ]
+          },
+          {
+            "h": "讓保桿顯露材料本來的表面",
+            "p": [
+              "Decathlon 的自行車安全帽提供了另一個製法：用蒸氣使聚丙烯顆粒膨脹並互相黏合，留下有空氣的內部結構。Ternisien 將這種輕質材料做進外露保桿，讓顆粒紋理成為設計的一部分。前後使用同一款保桿也減少了零件種類。從座椅移出車外到保桿共件，ELO 用一台概念車同時測試生活安排、材料表面和零件製造。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-elo-studio.jpg",
+            "alt": "Citroën ELO 在設計工作室的開發照片",
+            "credit": "Citroën (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/behind-the-design-of-citroen-elo-concept-car",
+            "section": 0
+          },
+          {
+            "file": "column-elo-seats.jpg",
+            "alt": "Citroën ELO 概念車的座椅與座艙模組",
+            "credit": "Citroën (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/behind-the-design-of-citroen-elo-concept-car",
+            "section": 1
+          },
+          {
+            "file": "column-elo-material.jpg",
+            "alt": "Citroën ELO 概念車的面料與材料樣品",
+            "credit": "Citroën (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/behind-the-design-of-citroen-elo-concept-car",
+            "section": 2
+          },
+          {
+            "file": "column-elo-bumper.jpg",
+            "alt": "Citroën ELO 概念車的車身與保桿材質",
+            "credit": "Citroën (via Wallpaper*)",
+            "credit_url": "https://www.wallpaper.com/transportation/behind-the-design-of-citroen-elo-concept-car",
+            "section": 3
+          }
+        ],
+        "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "ghost-savile-row-cabin",
+      "kind": "car",
+      "car": "Rolls-Royce Ghost Savile Row",
+      "tag": "內裝 CMF",
+      "title": "把倫敦西裝的細條紋縫進座椅",
+      "date": "2026-07-08",
+      "deep": true,
+      "points": [
+        "Navy Blue 與 Arctic White 皮革取色自西裝。",
+        "Selby Grey 直線縫紋依每張椅背的曲線排列。",
+        "後扶手後方藏有七色刺繡，取意於西裝內裡。",
+        "Open Pore White Wood 用於門板與儀表台。"
+      ],
+      "image": {
+        "file": "cmf-ghost.jpg",
+        "alt": "Ghost Savile Row 的雙色座椅與細條紋車室",
+        "credit": "Rolls-Royce Motor Cars",
+        "credit_url": "https://newsroom.rolls-roycemotorcars.com/rolls-royce-ghost-savile-row-a-celebration-of-bespoke-tailoring-and-personal-style/"
+      },
+      "sources": [
+        [
+          "Rolls-Royce Motor Cars（07/08）",
+          "https://newsroom.rolls-roycemotorcars.com/rolls-royce-ghost-savile-row-a-celebration-of-bespoke-tailoring-and-personal-style/"
+        ]
+      ]
+    },
+    {
+      "id": "bentley-spectral-verdant",
+      "kind": "paint",
+      "car": "Bentley Continental GT S",
+      "tag": "車色與塗裝",
+      "title": "深綠車漆迎光透出藍紫色",
+      "date": "2026-06-23",
+      "deep": true,
+      "points": [
+        "Spectral Verdant 從 Bentley 原有深綠色延伸。",
+        "Spectraflair 顏料隨照明角度映出藍紫光澤。",
+        "Continental GT S 的外板率先採用此漆。",
+        "引擎蓋上的 Ghost White Pearlescent 條紋由人工噴塗。"
+      ],
+      "image": {
+        "file": "cmf-bentley.jpg",
+        "alt": "Continental GT S 前蓋上可見深綠車漆與角度色差",
+        "credit": "Bentley (via carpaints.co)",
+        "credit_url": "https://www.carpaints.co/blog/detail/bentley-introduces-spectraflair-finishes-as-new-paint-shop-opens-in-crewe"
+      },
+      "sources": [
+        [
+          "carpaints.co（06/23）",
+          "https://www.carpaints.co/blog/detail/bentley-introduces-spectraflair-finishes-as-new-paint-shop-opens-in-crewe"
+        ],
+        [
+          "Bentley Motors（塗裝製程）",
+          "https://www.youtube.com/watch?v=Z0prppSHsyc"
+        ]
+      ]
+    },
+    {
+      "id": "volvo-ex30-particle-decor",
+      "kind": "material",
+      "car": "Volvo EX30／Particle",
+      "tag": "表面材質",
+      "title": "舊窗框碎片留在 EX30 飾板表面",
+      "deep": true,
+      "points": [
+        "Particle 的原料包含廢棄 PVC 窗框與捲簾。",
+        "回收塑膠粉碎成細片，保留在飾板的表層。",
+        "Breeze 微風藍座艙選用帶有斑點的藍色飾板。",
+        "EX30 將這款表面用在儀表台與車門飾板。"
+      ],
+      "image": {
+        "file": "cmf-volvo.jpg",
+        "alt": "Volvo EX30 Breeze 座艙的藍色儀表台與門板飾件",
+        "credit": "Volvo Cars (via Auto Catalog Archive)",
+        "credit_url": "https://autocatalogarchive.com/wp-content/uploads/2023/09/Volvo-EX30-2023-BE.pdf#page=12"
+      },
+      "sources": [
+        [
+          "Volvo Cars（材料說明）",
+          "https://www.volvocars.com/uk/sustainability/materials/"
+        ],
+        [
+          "Volvo EX30（型錄）",
+          "https://autocatalogarchive.com/wp-content/uploads/2023/09/Volvo-EX30-2023-BE.pdf#page=12"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "tesla-holiday-rear-screen-icon",
+      "kind": "case",
+      "brand": "Tesla",
+      "tag": "介面與 HMI",
+      "title": "Tesla 前排小播放器標出後排螢幕",
+      "date": "2026-12-24",
+      "points": [
+        "後排播放影片時，前排小播放器會顯示後排螢幕圖示。",
+        "圖示與影片名稱並列，前排可迅速辨認播放位置。",
+        "同一圖示也能點按，直接打開後排螢幕的控制頁。",
+        "這是車主在 2026.44.25.15 更新中觀察到的介面。"
+      ],
+      "image": {
+        "file": "hmi-tesla.jpg",
+        "alt": "Tesla 前排畫面的小播放器顯示後排螢幕圖示與 Rear 字樣",
+        "credit": "Tesla／@blktsla (via Not a Tesla App)",
+        "credit_url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"
+      },
+      "sources": [
+        [
+          "Not a Tesla App（12/24）",
+          "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "tag": "駕駛輔助",
+      "region": "台灣",
+      "date": "2026-12-24",
+      "title": "交通部核定 Tesla 輔助駕駛道路測試",
+      "summary": "Tesla 預計 12 月 28 日開始在台北及高雄等四條路線測試，總里程至少 5,600 公里，涵蓋多岔路口等約 40 種情境。這次核定的範圍限業者道路測試。",
+      "sources": [
+        [
+          "中央社（交通部說明）",
+          "https://www.cna.com.tw/news/ahel/202612240227.aspx"
+        ],
+        [
+          "中央社（Tesla 台灣說明）",
+          "https://www.cna.com.tw/news/ahel/202612240228.aspx"
+        ]
+      ]
+    },
+    {
+      "tag": "市場",
+      "region": "歐洲",
+      "date": "2026-12-22",
+      "title": "歐盟前 11 個月純電新車掛牌占 24.2%",
+      "summary": "ACEA 統計，歐盟今年 1 至 11 月新乘用車掛牌年增 5.6%。純電新車達約 252 萬輛，占 24.2%，高於去年同期的 16.9%，一般油電車仍以 35.7% 居首。",
+      "sources": [
+        [
+          "ACEA",
+          "https://www.acea.auto/files/Press_release_car_registrations_November_2026.pdf"
+        ]
+      ]
+    },
+    {
+      "tag": "充電",
+      "region": "英國",
+      "date": "2026-12-24",
+      "title": "曼徹斯特先導入 BYD 1,500 kW 快充",
+      "summary": "BYD 與 Be.EV 將從 Manchester Charging Oasis 部署 Flash Charging。充電樁可由站內電池補足瞬時用電，單槍峰值 1,500 kW，充電速度取決於車輛能接受的功率。",
+      "sources": [
+        [
+          "BYD（合作公告）",
+          "https://media.byd.com/byd-group-announces-first-public-five-minute-electric-car-chargers-for-uk/?lang=eng"
+        ],
+        [
+          "TechRadar",
+          "https://www.techradar.com/transport/hybrid-electric-vehicles/byds-insane-1-500kw-ev-chargers-are-coming-to-manchester-first-and-they-can-add-200-miles-of-range-in-five-minutes"
+        ]
+      ]
+    },
+    {
+      "tag": "消費契約",
+      "region": "台灣",
+      "date": "2026-12-23",
+      "title": "中古車買賣契約修正草案納入電動車資訊",
+      "summary": "行政院消保會通過修正草案，增列中古電動車資訊揭露義務，也調整泡水分級。草案以水位有否超過腳踏墊、座椅或機油尺、引擎蓋等位置區分三級。",
+      "sources": [
+        [
+          "中央社",
+          "https://www.cna.com.tw/news/ahel/202612230360.aspx"
+        ]
+      ]
+    },
+    {
+      "tag": "製造",
+      "region": "日本／印度",
+      "date": "2026-12-22",
+      "title": "橫濱橡膠將擴充印度乘用車輪胎產線",
+      "summary": "橫濱橡膠計畫在維沙卡帕特南廠增設年產 170 萬條的產線，預定 2028 年第三季開始生產。完工後，印度兩座工廠的乘用車胎合計年產能將增至 620 萬條。",
+      "sources": [
+        [
+          "橫濱橡膠",
+          "https://www.y-yokohama.com/release/?category=0100&id=4931&lang=ja"
+        ]
+      ]
+    },
+    {
+      "tag": "電池供應鏈",
+      "region": "中國",
+      "date": "2026-12-24",
+      "title": "中國碳酸鋰產量下降，電芯端庫存續增",
+      "summary": "上海有色網觀察到中國碳酸鋰產量下降。材料廠備貨迎接一月，材料端庫存持續下降，但去化速度放慢，電芯端則繼續累積庫存。",
+      "sources": [
+        [
+          "上海有色網 SMM",
+          "https://news.metal.com/newscontent/GP5S2KEYDK5XOX4E3XEXRJPFZQW4QZMT3T56DFI-chinas-lithium-carbonate-output-declines-prices-and-inventory-show-mixed-trends"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Side skirt",
+    "zh": "側裙",
+    "layout": "compact",
+    "diagram": "term.svg",
+    "body": [
+      "側裙是裝在車門下方、前後輪之間的長條飾板，從側面看會把車身下緣延伸得更靠近地面。",
+      "本期 Daihatsu Move SR-XX 的粉黑側裙貼著門板下方，和前後保桿的下緣一起收低了視覺重心。",
+      "圖中橘色標示側裙，為 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "Subaru 南非：側裙的部位",
+        "https://www.subaru.co.za/models/pros-and-cons-of-side-skirts-side-spoilers/"
+      ],
+      [
+        "Daihatsu：Move SR-XX 展車",
+        "https://prtimes.com/main/html/rd/p/000000417.000016361.html"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "港霧與淺水藍綠",
+      "zh": "港霧與淺水藍綠",
+      "intro": "以 Pantone 2027 年度色 Aqua Splash 的藍綠方向為靈感，搭配深色儀表板與淺灰座面。這組色票為本刊示意。",
+      "parts": [
+        [
+          "上儀表板／門板上緣",
+          "深海藍綠",
+          "#203B40",
+          false,
+          "ip-upper",
+          {
+            "src": "Pantone 色彩靈感",
+            "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+          }
+        ],
+        [
+          "儀表板與門板飾條",
+          "淺水藍綠",
+          "#80BCB7",
+          false,
+          "ip-decor",
+          {
+            "src": "Pantone 色彩靈感",
+            "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+          }
+        ],
+        [
+          "座椅中央",
+          "港霧淺灰",
+          "#BFC9C6",
+          false,
+          "seat-center",
+          {
+            "src": "Pantone 色彩靈感",
+            "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+          }
+        ],
+        [
+          "座椅側翼",
+          "潮汐灰藍",
+          "#54777D",
+          false,
+          "seat-bolster",
+          {
+            "src": "Pantone 色彩靈感",
+            "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+          }
+        ],
+        [
+          "門板嵌飾",
+          "海玻璃綠",
+          "#639A98",
+          false,
+          "door-insert",
+          {
+            "src": "Pantone 色彩靈感",
+            "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+          }
+        ],
+        [
+          "縫線",
+          "貝殼暖白",
+          "#DDCDB6",
+          false,
+          "stitch",
+          {
+            "src": "Pantone 色彩靈感",
+            "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+          }
+        ]
+      ],
+      "evidence": [
+        [
+          "Pantone：Aqua Splash",
+          "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+        ]
+      ],
+      "mood": [
+        "清爽",
+        "安靜",
+        "通透"
+      ],
+      "mood_text": "藍綠集中在門板與窄飾條，座面保留明度較高的灰色，暖白縫線只用在近看才會注意的地方。",
+      "vars": {
+        "ip-upper": "#203B40",
+        "ip-decor": "#80BCB7",
+        "seat-center": "#BFC9C6",
+        "seat-bolster": "#54777D",
+        "door-insert": "#639A98",
+        "stitch": "#DDCDB6",
+        "ip-lower": "#3B5255",
+        "door-upper": "#203B40",
+        "armrest": "#355055",
+        "door-lower": "#2B3C3E",
+        "console": "#33474B",
+        "seat": "#54777D",
+        "steering": "#202B2C",
+        "headliner": "light"
+      }
+    }
+  }
+}
