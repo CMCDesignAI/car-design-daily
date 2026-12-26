@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-26",
+  "weekday": "週六",
+  "issue_no": 79,
+  "lede": "TensorWorld 用 GPT Astra 和物理模型迭代車身，案例預測壓力阻力降 16.19%；ChatGPT 與 Codex 加入立體聲生成，DeepSeek API 可圈選圖片局部找相似圖。文字榜 Muse Wonder 升至第 7，本期有零度解說的分秒運鏡提示，以及把多視角車稿做成可旋轉灰模的教學。",
+  "closed": [],
+  "open": [],
+  "news": [],
+  "ainews": [
+    {
+      "id": "tensoraxiom-car-pressure-drag",
+      "org": "TensorWorld",
+      "tag": "AI 輔助汽車設計",
+      "date": "2026-12-23",
+      "short_title": "TensorAxiom 加速車身空力迭代，案例預測壓力阻力降 16.19%",
+      "title": "TensorWorld 用 TensorAxiom 與 GPT Astra 反覆修改車身，案例預測壓力阻力降 16.19%",
+      "orig": "TensorAxiom: Learning the Foundations of the Physical World",
+      "one": "GPT Astra 提出幾何改法，TensorAxiom 快速預測氣流，讓設計團隊能在早期多比較幾版車身。",
+      "summary": "TensorWorld 把 GPT Astra 接進 CAD 設計流程，由 Astra 建立幾何、規劃修改方向，再由 TensorAxiom 預測改動後的物理表現。團隊公布的汽車案例經多輪迭代後，TensorAxiom 預測壓力阻力減少 16.19%，另用 OpenFOAM 模擬估計總阻力降低 14.89%。兩個數字分別指壓力阻力與總阻力，都是這次案例的模擬值。 圖為同份報告中的 DrivAer 氣流模擬示例。",
+      "links": [
+        [
+          "TensorWorld 技術報告",
+          "https://www.tensorworld.com/blog/axiom/v1.0/"
+        ],
+        [
+          "Pandaily 案例報導",
+          "https://pandaily.com/tensorworld-tensoraxiom-physics-foundation-model-industrial-simulation"
+        ]
+      ],
+      "image": {
+        "file": "tensoraxiom.webp",
+        "alt": "TensorWorld 技術報告中的 DrivAer 測試車氣流渦流分布圖，色階標示沿車身方向的流速。",
+        "credit": "TensorWorld",
+        "credit_url": "https://www.tensorworld.com/blog/axiom/v1.0/"
+      },
+      "gloss": [
+        [
+          "壓力阻力",
+          "車身前後的氣壓差所造成的阻力，是整車空氣阻力的其中一部分。"
+        ]
+      ]
+    },
+    {
+      "id": "openai-chatgpt-codex-sound",
+      "org": "OpenAI",
+      "tag": "產品更新",
+      "date": "2026-12-23",
+      "short_title": "ChatGPT 與 Codex 加入立體聲生成",
+      "title": "ChatGPT 與 Codex 可用文字生成立體聲，再按時間點疊進既有影片",
+      "orig": "Add sound to your projects in ChatGPT and Codex",
+      "one": "從 ChatGPT Go 起的付費用戶可用文字指定車門聲、展間環境音等音效，以及它們出現的時間。",
+      "summary": "OpenAI 在 ChatGPT 的 Work 模式與 Codex 推出專用音訊模型，可生成音效、環境音、器樂與依照腳本朗讀的語音。網頁與桌面端陸續開放，ChatGPT 需使用較高推理設定，目前尚無 API。Sulat 用 3 段短音訊測試 9 個指定時間點，實測誤差在 0.2 秒內，結果來自單輪小樣本。",
+      "links": [
+        [
+          "OpenAI 使用說明",
+          "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+        ],
+        [
+          "OpenAI 模型說明",
+          "https://deploymentsafety.openai.com/sound"
+        ],
+        [
+          "Sulat 實測",
+          "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/"
+        ]
+      ],
+      "image": null
+    },
+    {
+      "id": "deepseek-search-api-image-search",
+      "org": "DeepSeek",
+      "tag": "API 更新",
+      "date": "2026-12-25",
+      "short_title": "DeepSeek 搜尋 API 支援文字找圖與以圖找圖",
+      "title": "DeepSeek Search API 開放以圖找圖，還能圈定畫面範圍搜尋",
+      "orig": "Search API now supports image search",
+      "one": "設計團隊可用一張參考照、車燈局部或材質關鍵字，查找網路上的相似圖片及來源。",
+      "summary": "DeepSeek 的 Search API 加入文字找圖與以圖找圖兩種模式。以圖找圖可傳入圖片網址或 Base64，並選填描述與圖片上的矩形範圍，查詢回傳圖片和文字資訊。官方更新紀錄顯示，圖片搜尋按既有文字搜尋費率計費。",
+      "links": [
+        [
+          "DeepSeek 更新紀錄",
+          "https://api-docs.deepseek.com/updates/#search-api-now-supports-image-search"
+        ],
+        [
+          "DeepSeek 搜尋開發文件",
+          "https://api-docs.deepseek.com/guides/search/index.html#image-search"
+        ]
+      ],
+      "image": null
+    },
+    {
+      "id": "mistral-vibe-harness-and-max",
+      "org": "Mistral AI",
+      "tag": "訂閱方案與工具更新",
+      "date": "2026-12-24",
+      "short_title": "Mistral Vibe 升級程式代理框架，新增 Max 方案",
+      "title": "Mistral 更新 Vibe 程式代理框架，Max 月費 74.99 美元、用量為 Pro 的 5 倍",
+      "orig": "Mistral Vibe agent harness update and Max plan",
+      "one": "寫程式時，Vibe 新框架能讓原有模型在評測拿到更高分，重度用戶也有更高用量的方案。",
+      "summary": "Mistral 公布 Vibe 的新版程式代理執行框架，在 Artificial Analysis Coding Agent Index 的測試中，Mistral 5 Nano 由 31 升至 42 分，Flash 由 43 升至 47 分。同週推出的 Max 月費為 74.99 美元未稅，提供 Pro 方案 5 倍的 Vibe 用量，涵蓋命令列、IDE 與網頁，並含尖峰優先存取。",
+      "links": [
+        [
+          "Mistral 官方方案",
+          "https://mistral.ai/pricing/"
+        ],
+        [
+          "Mistral 公告／X",
+          "https://x.com/MistralAI/status/2136113685974421903"
+        ],
+        [
+          "DailyCited 框架與方案整理",
+          "https://dailycited.com/stories/companies/mistral/"
+        ]
+      ],
+      "image": null,
+      "gloss": [
+        [
+          "代理執行框架",
+          "負責把模型接上檔案、終端機等工具，並安排執行步驟的軟體。"
+        ]
+      ]
+    },
+    {
+      "id": "ant-agent-venus-open-weights",
+      "org": "Ant Group",
+      "tag": "重磅開放權重",
+      "date": "2026-12-23",
+      "short_title": "螞蟻集團開放 Agent-Venus 兩款多模態模型權重",
+      "title": "螞蟻集團開放 Agent-Venus 35B 與 125B 權重，支援操作檔案、網頁與桌面程式",
+      "orig": "Agent-Venus: Advancing the Capability–Safety Frontier in Efficient Agentic Intelligence",
+      "one": "開發者可下載兩個尺寸的模型，在自己的運算環境做文件、瀏覽器與桌面流程測試。",
+      "summary": "Agent-Venus-35BA3B 每次推論啟用約 30 億參數，125BA6B 啟用約 60 億，兩者都能處理文字與圖片。團隊公布的 OSWorld 2.1 桌面操作評測分別為 68.5% 和 70.4%，並於 12 月 25 日補上 macOS 點擊示例。35B 適用 Apache 2.0，125B 採 Qwen Community License。",
+      "links": [
+        [
+          "Venus Team 專案",
+          "https://www.inclusion-ai.org/Agent-Venus/"
+        ],
+        [
+          "35B 模型卡",
+          "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B"
+        ],
+        [
+          "125B 模型卡",
+          "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
+        ]
+      ],
+      "image": {
+        "file": "agent-venus.webp",
+        "alt": "Agent-Venus 專案圖，展示工具使用、終端機與檔案、瀏覽器和桌面操作四類任務",
+        "credit": "Venus Team（Ant Group）",
+        "credit_url": "https://www.inclusion-ai.org/Agent-Venus/"
+      },
+      "gloss": [
+        [
+          "開放權重",
+          "模型可下載到自己的設備或伺服器運行，使用與再散布依各模型授權。"
+        ]
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "id": "minimax-h3",
+      "model": "MiniMax H3",
+      "kind": "影片與圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "title": "H3 Image 實測海報：大字可用，密集小字失真",
+          "short_title": "H3 Image 實測海報：大字可用，密集小字失真",
+          "one": "同一組海報測試中，H3 Image 可排出整齊的資訊圖，但內文仍得另外排版。",
+          "summary": "作者在 Comfy Cloud 用 BF16、6 步和提示詞擴寫測試 H3 Image。少量文字的雜誌封面拼字正確，不過直排側欄與插圖重疊；四欄資訊圖雖有版面，正文多處無法辨讀。這是同一位作者的少量案例。",
+          "links": [
+            [
+              "社群實測與比較圖",
+              "https://www.reddit.com/r/comfyui/comments/1yrgg28/testing_small_text_and_poster_layouts/"
+            ],
+            [
+              "H3 Image 模型卡",
+              "https://huggingface.co/Comfy-Org/MiniMax-H3-Image"
+            ]
+          ],
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "qwen-image-2.1",
+      "model": "Qwen Image 2.1",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "title": "用輪廓圖與石灰岩參考照做 3D 概念圖",
+          "short_title": "用輪廓圖與石灰岩參考照做 3D 概念圖",
+          "one": "創作者用 Qwen Image 2.1 先試動物剪影和材質，再把概念圖帶進 3D 製作。",
+          "summary": "Krifton 的博物館短片製作筆記指出，作者先用 Pillow 畫輪廓引導圖，配一張石灰岩的材質參考圖，透過 Qwen Image 2.1 圖片編輯生成動物概念圖。作品另外比較四種圖生 3D 模型，將網格在中性灰模打光下並排檢查。",
+          "links": [
+            [
+              "製作筆記和比較圖",
+              "https://www.reddit.com/r/comfyui/comments/1yt6uez/i_tested_four_imageto3d_models_in_comfyui_on_the/"
+            ],
+            [
+              "Krifton 成片與製作花絮",
+              "https://www.youtube.com/watch?v=5YUUllyktos"
+            ]
+          ],
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "krea-2",
+      "model": "Krea 2",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "title": "Krea 2 十節點流程實跑街景與產品照",
+          "short_title": "Krea 2 十節點流程實跑街景與產品照",
+          "one": "LoRAtech 從空白畫布接起 Krea 2，只用 10 個節點示範人像、街道、景觀與產品照。",
+          "summary": "作者在 5:57 介紹所需的三個模型檔，7:29 起逐一加入節點，14:32 說明 KSampler 設定，17:30 展示其他題材的輸出。可跟著建立基本流程，再用固定設定比較同一物件在不同場景下的構圖。",
+          "links": [
+            [
+              "LoRAtech 實作影片",
+              "https://www.youtube.com/watch?v=g5xoRZRw_L0"
+            ],
+            [
+              "Comfy-Org 權重",
+              "https://huggingface.co/Comfy-Org/Krea-2"
+            ]
+          ],
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "moss-image",
+      "model": "MOSS-Image",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "title": "MOSS-Image-SFT 海報實測：封面配置接近草稿",
+          "short_title": "MOSS-Image-SFT 海報實測：封面配置接近草稿",
+          "one": "作者用 MOSS-Image-SFT 試排雜誌封面，少量文字可讀，密集資訊圖的小字仍需另外製作。",
+          "summary": "比較使用 Comfy Cloud 文生圖與提示詞擴寫，MOSS-Image-SFT 採 BF16、25 步。作者認為它的雜誌封面配置最接近草稿，四欄資訊圖雖整齊，卻未能可靠生成可讀的內文。",
+          "links": [
+            [
+              "社群實測與比較圖",
+              "https://www.reddit.com/r/comfyui/comments/1yrgg28/testing_small_text_and_poster_layouts/"
+            ],
+            [
+              "MOSS-Image 模型卡",
+              "https://huggingface.co/Comfy-Org/MOSS-Image"
+            ]
+          ],
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "grok-bot-tips",
+      "model": "Grok Bot 教學與實用資訊",
+      "kind": "使用教學",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "title": "Grok Bot 例行工作實例：每日晨報與漏跑補件",
+          "short_title": "Grok Bot 例行工作實例：每日晨報與漏跑補件",
+          "one": "社群作者用排程製作每日晨報，再設一項補跑工作，把漏掉的任務排到前面。",
+          "summary": "作者分享自己的 Grok Bot 工作分配，包括每天早上交付新聞摘要，以及讓另一項例行工作找出卡住或漏跑的任務、先補回再往下執行。這是單一使用者的自述，提供了可參考的工作拆分方式。",
+          "links": [
+            [
+              "Grok Bot 社群工作流",
+              "https://www.reddit.com/r/GrokBot/comments/1yt00mi/an_aitinkering_miffed_lab_assistants_sprawling/"
+            ]
+          ],
+          "image": null
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "col-lingdu-muse-video-2-timed-references",
+      "creator": "零度解說",
+      "creator_key": "lingdujieshuo",
+      "platform": "YouTube",
+      "date": "2026-12-22",
+      "title": "零度解說用 Muse Video 2 試拍長鏡頭，把分工參考圖和秒數寫進提示",
+      "short_title": "零度解說用 Muse Video 2 排一鏡到底的動作",
+      "orig": "Muse Video 2 最强视频模型？一键复刻，效果逼真到离谱！每周10亿Tokens接着送，最新开源替代方案来了！| 零度解说",
+      "one": "先標明每張參考圖控制哪一部分，再分段指定焦點、移動和台詞的時間。",
+      "points": [
+        "作者展示的 30 秒連拍提示詞，要求全程維持同一人物的臉孔、髮型和服裝。",
+        "參考圖按附檔順序分工，人物圖用來維持外觀，場景圖用來固定空間布局及光線，其餘特寫圖只補臉部資訊。",
+        "提示詞把拉焦、鏡頭拉遠與開口說話分配在不同秒段，方便對照成片逐段檢查。"
+      ],
+      "url": "https://www.youtube.com/watch?v=RjYnfLAHGb8",
+      "image": null,
+      "links": [
+        [
+          "零度解說原片",
+          "https://www.youtube.com/watch?v=RjYnfLAHGb8"
+        ],
+        [
+          "Meta 官方模型介紹",
+          "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+        ]
+      ],
+      "note": "原片縮圖主打其他示範，本卡聚焦 Muse Video 2 的參考圖與運鏡。"
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "hi3d-3-multi-view-car-mesh",
+      "title": "用 Hi3D 3.0 把正、側、後視圖做成可旋轉的灰模",
+      "learn": "在 ComfyUI 補上單張正視圖看不到的側面與車尾，輸出 GLB 檢查各視角是否一致。",
+      "level": "入門",
+      "kind": "本週新教學",
+      "vram": "Partner Nodes 為雲端 API，顯存依原頁為準。",
+      "gloss": [
+        [
+          "GLB",
+          "把 3D 網格與材質打包成單一檔案的格式，可直接匯入 Blender 等工具。"
+        ]
+      ],
+      "steps": [
+        "在 ComfyUI 的 Template Library 開啟 Hi3D 3.0: Multi-View to Model。",
+        "接上正視圖，視素材補入後、左、右視圖；用同一套提案圖對齊輪距、車高與輪廓。",
+        "選擇 Quality 或 Master；若要先看造型，選 geometry only 省去貼圖。",
+        "將 GLB 匯入檢視器，旋轉檢查輪拱、車尾與相鄰面的接合。"
+      ],
+      "links": [
+        [
+          "ComfyUI 官方多視角工作流",
+          "https://docs.comfy.org/tutorials/partner-nodes/hi3d/hi3d-3-0"
+        ]
+      ]
+    },
+    {
+      "id": "qwen-image-21-sketch-local-edit-pixaroma",
+      "title": "用 Qwen Image 2.1 的草圖編輯範本改一處造型",
+      "learn": "載入現有概念圖，在圖上標記要改的位置，再用一句指令做局部造型變體。",
+      "level": "入門",
+      "kind": "追蹤模型教學",
+      "vram": "依原頁為準。",
+      "gloss": [],
+      "steps": [
+        "從 Pixaroma 下載第 36 集的工作流，選 One Image Edit 下的 Image Edit – Sketch 範本。",
+        "按範本提示補齊缺少的節點與模型，載入一張原始概念圖並在指定位置畫出改動。",
+        "在文字指令說明要改的位置和形狀，例如只調整前燈外輪廓。保留原圖，比較改動前後的車身輪廓與其他細節。"
+      ],
+      "links": [
+        [
+          "Pixaroma 範本與輸入範例",
+          "https://workflows.pixaroma.com/ep/36/"
+        ]
+      ]
+    }
+  ],
+  "video": {
+    "title": "Code Bear 實測 Codex 音效：把聲音對準氣閘門與遊戲事件",
+    "orig": "GPT 6.3 Astra can now Generate VOICE, SFX, MUSIC all in codex",
+    "channel": "Code Bear",
+    "youtube_id": "_yCtO-8YrDk",
+    "url": "https://www.youtube.com/watch?v=_yCtO-8YrDk",
+    "date": "2026-12-24",
+    "thumb": {
+      "file": "video-codebear-sound.webp",
+      "alt": "Code Bear 測試 Codex 音效生成的影片封面",
+      "credit": "Code Bear（YouTube 縮圖）",
+      "credit_url": "https://www.youtube.com/watch?v=_yCtO-8YrDk"
+    },
+    "one": "影片示範用開罐聲做氣閘門音效，並把撿金幣的聲音放進遊戲事件，呈現從生成素材到配進作品的步驟。"
+  },
+  "caveats": [
+    "文字榜採 Arena 官方資料集的 12 月 24 日快照；文生圖與文生影片均於 12 月 26 日複查，沿用 12 月 25 日顯示資料。",
+    "Mistral 的 Vibe 評測變動依 DailyCited 轉述官方公告，方案用量與價格依 Mistral 官網。"
+  ],
+  "leaderboards": {
+    "snapshot": "2026-12-26",
+    "compared_to": "2026-12-25",
+    "boards": [
+      {
+        "id": "text",
+        "title": "文字 LLM 總榜",
+        "en": "Text Arena · Overall",
+        "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+        "source_url": "https://arena.ai/leaderboard/chat/text",
+        "metric": "Arena score",
+        "as_of": "2026-12-24",
+        "fetched": "2026-12-26",
+        "status": "changed",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT-6.3 Astra (Max)",
+            "org": "OpenAI",
+            "score": 1548,
+            "ci": 10
+          },
+          {
+            "rank": 2,
+            "model": "Gemini 4 Carbon (High)",
+            "org": "Google",
+            "score": 1539,
+            "ci": 6
+          },
+          {
+            "rank": 3,
+            "model": "Gemini 4 Argon (High)",
+            "org": "Google",
+            "score": 1531,
+            "ci": 5
+          },
+          {
+            "rank": 4,
+            "model": "Gemini 4 Neon (xHigh)",
+            "org": "Google",
+            "score": 1528,
+            "ci": 6,
+            "delta": 1
+          },
+          {
+            "rank": 5,
+            "model": "Claude Fable 5.1 (Max)",
+            "org": "Anthropic",
+            "score": 1511,
+            "ci": 5
+          },
+          {
+            "rank": 6,
+            "model": "Claude Opus 5.5 (High)",
+            "org": "Anthropic",
+            "score": 1510,
+            "ci": 5
+          },
+          {
+            "rank": 7,
+            "model": "Muse Wonder (Max)",
+            "org": "Meta",
+            "score": 1507,
+            "ci": 5,
+            "move": 2,
+            "delta": 2
+          },
+          {
+            "rank": 8,
+            "model": "Gemini 4 Hydrogen (xHigh)",
+            "org": "Google",
+            "score": 1506,
+            "ci": 6,
+            "move": -1
+          },
+          {
+            "rank": 9,
+            "model": "Claude Opus 5 (Max)",
+            "org": "Anthropic",
+            "score": 1506,
+            "ci": 5,
+            "move": -1
+          },
+          {
+            "rank": 10,
+            "model": "Gemini Helium (xHigh)",
+            "org": "Google",
+            "score": 1504,
+            "ci": 10
+          }
+        ],
+        "compared_to": "2026-12-25",
+        "diff": {
+          "summary": [
+            "Gemini 4 Neon (xHigh): #4→#4 (0 名), 1527→1528 (+1)",
+            "Muse Wonder (Max): #9→#7 (+2 名), 1505→1507 (+2)",
+            "Gemini 4 Hydrogen (xHigh): #7→#8 (-1 名), 1506→1506 (+0)",
+            "Claude Opus 5 (Max): #8→#9 (-1 名), 1506→1506 (+0)"
+          ],
+          "dropped": []
+        },
+        "dropped": [],
+        "analysis": "Meta 的 Muse Wonder（Max）從第 9 名升至第 7 名，Arena 分數從 1,505 增至 1,507。Gemini 4 Hydrogen（xHigh）和 Claude Opus 5（Max）各退一名，四捨五入後同為 1,506 分，三者的誤差區間高度重疊。GPT-6.3 Astra（Max）以 1,548 分續居榜首，前十名單沒有進出。",
+        "analysis_short": "Muse Wonder（Max）從第 9 升至第 7，來到 1,507 分，與後兩名僅差 1 分。GPT-6.3 Astra（Max）以 1,548 分續居榜首。"
+      },
+      {
+        "id": "image",
+        "title": "文生圖排行",
+        "en": "Text-to-Image · AA-Image-T2I v2.1",
+        "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+        "metric": "Elo",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-26",
+        "carried_from": "2026-12-25",
+        "latest_as_of": "2026-12-26",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT Image 2.6 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1265,
+            "ci": 13,
+            "released": "Nov 2026",
+            "delta": -1
+          },
+          {
+            "rank": 2,
+            "model": "GPT Image 2.6 Flare (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 11,
+            "released": "Nov 2026",
+            "delta": 1
+          },
+          {
+            "rank": 3,
+            "model": "GPT Image 2.5 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 2
+          },
+          {
+            "rank": 4,
+            "model": "GPT Image 2.5 Flare (max)",
+            "org": "OpenAI",
+            "score": 1214,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 1
+          },
+          {
+            "rank": 5,
+            "model": "Nano Banana 3",
+            "org": "Google",
+            "score": 1214,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 6,
+            "model": "MAI-Image-2.7",
+            "org": "Microsoft AI",
+            "score": 1206,
+            "ci": 12,
+            "released": "Nov 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "GPT Image 2 (high)",
+            "org": "OpenAI",
+            "score": 1200,
+            "ci": 11,
+            "released": "Apr 2026",
+            "delta": 2
+          },
+          {
+            "rank": 8,
+            "model": "Muse Image 2",
+            "org": "Meta",
+            "score": 1186,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 9,
+            "model": "FLUX 3.1 Image (Fast)",
+            "org": "Black Forest Labs",
+            "score": 1185,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "FLUX 3.1 Image (Quality)",
+            "org": "Black Forest Labs",
+            "score": 1183,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 1
+          }
+        ],
+        "compared_to": "2026-12-25",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      },
+      {
+        "id": "video",
+        "title": "文生影片排行",
+        "en": "Text-to-Video · AA-Video-T2V v2.1",
+        "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-26",
+        "metric": "Elo",
+        "carried_from": "2026-12-25",
+        "latest_as_of": "2026-12-26",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "Kling 4.5 Preview",
+            "org": "KlingAI",
+            "score": 1269,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 2,
+            "model": "Muse Video 2 (720p)",
+            "org": "Meta",
+            "score": 1262,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 3,
+            "model": "Dreamina Seedance 2.6",
+            "org": "ByteDance Seed",
+            "score": 1238,
+            "ci": 14,
+            "released": "Dec 2026"
+          },
+          {
+            "rank": 4,
+            "model": "PixVerse V7",
+            "org": "PixVerse",
+            "score": 1208,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 5,
+            "model": "HappyWan",
+            "org": "Alibaba",
+            "score": 1197,
+            "ci": 14,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 6,
+            "model": "Agnes Video 3.0 Preview",
+            "org": "Sapiens AI",
+            "score": 1174,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "Utopai X",
+            "org": "Utopai Studios",
+            "score": 1172,
+            "ci": 11,
+            "released": "Sep 2026",
+            "delta": 0
+          },
+          {
+            "rank": 8,
+            "model": "Wan 3.0",
+            "org": "Alibaba",
+            "score": 1168,
+            "ci": 11,
+            "released": "Aug 2026",
+            "delta": 0
+          },
+          {
+            "rank": 9,
+            "model": "MiniMax H3 (768p)",
+            "org": "MiniMax",
+            "score": 1162,
+            "ci": 11,
+            "released": "Jul 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "Hyperflow H3",
+            "org": "Video Rebirth",
+            "score": 1157,
+            "ci": 12,
+            "released": "Sep 2026",
+            "delta": 0
+          }
+        ],
+        "compared_to": "2026-12-25",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      }
+    ]
+  }
+}
