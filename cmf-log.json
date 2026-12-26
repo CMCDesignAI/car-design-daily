@@ -1776,5 +1776,29 @@
   "angle": "讓亞麻纖維外板呈現冷灰色",
   "url": "https://www.bcomp.com/news/bcomp-porsche-motorsport-and-four-motors-launch-new-natural-composites-at-24h-nurbugring/",
   "image": "cmf-bcomp.jpg"
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "car",
+  "car_key": "lexus-ls-kiriko-door",
+  "angle": "切子玻璃與手褶布同在一扇門",
+  "url": "https://media.lexus.co.uk/lexus-ls-meet-the-takumi/",
+  "image": "cmf-lexus-kiriko.jpg"
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "paint",
+  "car_key": "mazda-artisan-red-takuminuri",
+  "angle": "深紅車漆用鋁片與黑顏料控制光影",
+  "url": "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.html",
+  "image": "cmf-mazda-artisan-red.jpg"
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "material",
+  "car_key": "vw-id-buzz-seaqual-seat",
+  "angle": "ID. Buzz 把回收聚酯織進座椅",
+  "url": "https://www.volkswagen-commercial-vehicles.be/idhub/content/dam/onehub_nfz/importers/be/models/id-buzz/Volkswagen-Commercial-Vehicles-Sustainability-Brochure-ID-Buzz.pdf#page=6",
+  "image": "cmf-buzz-seaqual.jpg"
  }
 ]

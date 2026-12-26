@@ -4742,7 +4742,7 @@
       "image": "https://motor-fan.jp/wp-content/uploads/2026/10/main_subaru.jpg?v=1792921284",
       "excerpt": "2025年のコンセプトカーが走り出した！ 次世代BEVの技術検証車に試乗 スバルは2026年10月17日に栃木県佐野市のスバル研究実験センター（SKC）で「SUBARU 開発戦略 説明・取材会」を開催した。この […]",
       "added": "2026-11-06",
-      "used": false,
+      "used": true,
       "language": "ja",
       "craft": 6,
       "craft_news": 0,
@@ -9269,6 +9269,22 @@
       "excerpt": "Citroën’s interior, packaging and material design process, with sketches and studio photos.",
       "added": "2026-12-25",
       "used": true
+    },
+    "mft-1716305": {
+      "id": "mft-1716305",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "応答時間150ms未満の電動ピストン昇圧。Leekr Technologyが無人搬送車や電動トレーラーへ展開する油圧完全脱結合ブレーキ「DHB-P」の構造",
+      "date": "2026-12-25",
+      "url": "https://motor-fan.jp/article/1716305/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/ad09091a2da006b7b37e2cef1f26f85b.jpg?v=1798155050",
+      "excerpt": "一般的に、構内搬送車、無人配送車、清掃ロボットなどの低速自動運転車（LSAV）は、乗用車のような人間によるペダル操作がなく、車両の積載重量が「空荷（数kg）」から「荷物満載（数百kg〜数トン）」まで走行中に激しく変動する […]",
+      "added": "2026-12-26",
+      "used": false,
+      "language": "ja"
     }
   }
 }
