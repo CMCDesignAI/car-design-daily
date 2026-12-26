@@ -1,729 +1,730 @@
 {
-  "date": "2026-12-26",
-  "weekday": "週六",
-  "issue_no": 79,
-  "lede": "Toyota GR Celica Rally1 敲定東京改裝車展首展，Audi 衍生自 Concept C 的跑車原型也已披著偽裝上路。上汽大眾 ID.ERA 9X 在越南上市，是品牌首次出口在中國開發的新能源車。EMTA 則公開首款日本規格純電輕型車的剪影。專欄拆解 Subaru 如何靠薄電池保留自然坐姿，並讓供應商提早加入開發。另看 Mazda 深紅車漆如何控制光影、Golf GTI 把空調入口移到哪裡，以及知本新設的兩格快充車位。",
-  "design_news": [
-    {
-      "id": "gr-celica-rally1",
-      "brand": "Toyota",
-      "tag": "世界首展預告",
-      "date": "2026-12-24",
-      "title": "Toyota GR Celica Rally1 將在東京改裝車展首展",
-      "orig": "GAZOO Racing to Exhibit at Tokyo Auto Salon 2027",
-      "summary": "Toyota 確認 1 月 15 日開幕的東京改裝車展將展出 GR Celica Rally1。這是先前已確認加入 2027 年 WRC 的賽車，本次公布首展時程，同場也將首次亮相兩款 GR 道路車特別版。",
-      "sources": [
-        [
-          "Toyota 歐洲新聞室",
-          "https://newsroom.toyota.eu/gazoo-racing-to-exhibit-at-tokyo-auto-salon-2027/"
-        ],
-        [
-          "Toyota GAZOO Racing（賽車開發）",
-          "https://toyotagazooracing.com/pressrelease/2026/1103-01/"
-        ],
-        [
-          "Motor1",
-          "https://www.motor1.com/news/820009/toyota-gr-celica-rally1-tokyo/"
-        ]
-      ],
-      "image": {
-        "file": "news-gr-celica-rally1.webp",
-        "alt": "Toyota GR Celica Rally1 偽裝測試車",
-        "credit": "Toyota（經 Top Gear）",
-        "credit_url": "https://www.topgear.com/car-news/motorsport/new-celica-nearly-here-and-a-wrc-version-will-compete-next-year"
-      },
-      "analysis": [
-        [
-          "低車頂",
-          "原型的車頂在前後輪拱之間壓得很低，乘員艙在側面占的高度較小。"
-        ],
-        [
-          "寬輪拱",
-          "前後輪拱向外撐開，讓輪胎與車側鈑件連成明確的寬體輪廓。"
-        ],
-        [
-          "車尾翼面",
-          "高架尾翼在車頂之後獨立成形，和低矮車身拉出清楚的高差。"
-        ],
-        [
-          "賽車先行",
-          "這次首展的主角是 Rally1 賽車，Toyota 的賽事公告也將它與同級的 GR Yaris 分列。"
-        ]
-      ]
-    },
-    {
-      "id": "id-era-9x-vietnam",
-      "brand": "Volkswagen",
-      "tag": "海外上市",
-      "date": "2026-12-25",
-      "title": "上汽大眾 ID.ERA 9X 登陸越南，六座增程休旅首次出口",
-      "orig": "大众在华开发新能源车型首次出口，上汽大众 ID.ERA 9X 登陆越南",
-      "summary": "上汽大眾宣布 ID.ERA 9X 在越南上市，這是 Volkswagen 首次出口在中國開發的新能源車型。越南版為三排六座，保留低置頭燈與依冷卻需求開合的前氣口。",
-      "sources": [
-        [
-          "IT之家",
-          "https://www.ithome.com/1/047/493.htm"
-        ],
-        [
-          "Tuổi Trẻ（越南上市現場）",
-          "https://www.vietnam.vn/zh-cn/viet-nam-don-mau-xe-dien-sac-bang-may-xang-thu-hai-day-binh-du-chay-ha-noi-tp-hcm"
-        ]
-      ],
-      "image": {
-        "file": "news-id-era-9x-vietnam.webp",
-        "alt": "上汽大眾 ID.ERA 9X 原廠側前方照片",
-        "credit": "上汽大眾（經汽車之家）",
-        "credit_url": "https://www.autohome.com.cn/news/202601/1311693.html"
-      },
-      "analysis": [
-        [
-          "分層燈具",
-          "細長日行燈靠上，主頭燈移到車頭兩側下方，視覺上把寬度與照明功能分開。"
-        ],
-        [
-          "直立車尾",
-          "平直車頂延伸到第三排上方，尾窗也收得較直，側面保有完整的三排座輪廓。"
-        ],
-        [
-          "降溫才開",
-          "前氣口可依冷卻需求開閉，外觀仍保留大面積封閉的車頭表面。"
-        ],
-        [
-          "前後分配",
-          "前排用中控與副駕雙聯屏，第二排另有可折起的吸頂螢幕。"
-        ]
-      ]
-    },
-    {
-      "id": "audi-c-sport-prototype",
-      "brand": "Audi",
-      "tag": "舊題新訊 · 原型路試",
-      "date": "2026-12-23",
-      "title": "報導：Audi Concept C 衍生跑車上路，保留窄直立車頭",
-      "orig": "Audi's New Sports Car Caught Testing On The Road",
-      "summary": "Motor1 報導，Concept C 衍生的偽裝原型在 Ingolstadt 上路，量產版本預計 2027 年登場。這次路試讓人看到概念車的低車頂、寬輪拱和窄直立車頭如何落到原型上。",
-      "sources": [
-        [
-          "Motor1（原型路試報導）",
-          "https://www.motor1.com/news/819831/audi-sports-car-spy-video/"
-        ],
-        [
-          "Audi（Concept C 設計）",
-          "https://www.audi.com/en/media-releases/audi-concept-c-manifestation-of-a-new-design-philosophy-16808?node=36670"
-        ]
-      ],
-      "image": {
-        "file": "news-audi-c-sport-prototype.webp",
-        "alt": "Audi Concept C 原廠概念車，供對照報導中的偽裝原型",
-        "credit": "Audi",
-        "credit_url": "https://www.audi.com/en/media-releases/audi-concept-c-manifestation-of-a-new-design-philosophy-16808?node=36670"
-      },
-      "analysis": [
-        [
-          "直立開口",
-          "車頭中央開口縱向延伸，左右細長燈具與其形成方向對比。"
-        ],
-        [
-          "乘員艙內縮",
-          "低矮車頂與外凸的輪拱之間留有落差，讓車側重心下移。"
-        ],
-        [
-          "可開式硬頂",
-          "原型使用的車身形式延續概念車的 Targa 構想，開頂機構收在車尾。"
-        ],
-        [
-          "實體控制",
-          "概念車以鋁製實體控制件搭配可收起的螢幕，量產介面仍待公開。"
-        ]
-      ]
-    },
-    {
-      "id": "emta-kei-ev",
-      "brand": "EMTA",
-      "tag": "品牌首款車預告",
-      "date": "2026-12-25",
-      "title": "EMTA 公開首款純電輕自動車剪影，1 月東京首展",
-      "orig": "EMTA 「東京オートサロン2027」出展内容を公開",
-      "summary": "由中日五家公司共同出資的 EMT 確認，首款 EMTA 輕型純電車將於 1 月 15 日在東京改裝車展公開。品牌先釋出剪影，車名、造型及主要功能會在首展說明。",
-      "sources": [
-        [
-          "EMT（原廠公告）",
-          "https://prtimes.com/main/html/rd/p/000000013.000181425.html"
-        ],
-        [
-          "汽車之家",
-          "https://www.autohome.com.cn/news/202612/1319212.html"
-        ]
-      ],
-      "image": {
-        "file": "news-emta-kei-ev.webp",
-        "alt": "EMTA 首款輕型純電車的官方車身預告",
-        "credit": "EMT（經汽車之家）",
-        "credit_url": "https://www.autohome.com.cn/news/202612/1319212.html"
-      },
-      "analysis": [
-        [
-          "高頂輪廓",
-          "側面保留高而方正的車室，以有限的車長容納較完整的乘員空間。"
-        ],
-        [
-          "燈組保留邊界",
-          "初步車頭圖把燈具集中在一條深色飾板內，讓小車正面的輪廓更好辨識。"
-        ],
-        [
-          "日常用途",
-          "首款車依日本輕自動車規格開發，原廠把購物、接送等短程需求放在前面。"
-        ]
-      ]
-    },
-    {
-      "id": "scion-sxs-japan",
-      "brand": "Scion by Toyota",
-      "tag": "日本首展預告",
-      "date": "2026-12-24",
-      "title": "Scion SxS Concept 將在日本首展，外露管架界定座艙",
-      "orig": "SCION BY TOYOTA「SxS Concept」を日本初公開",
-      "summary": "Land Cruiser BASE 宣布，將在東京改裝車展把曾於美國展出的 Scion SxS Concept 首度帶到日本。Toyota 北美工程團隊與 CALTY 以並排座位的越野載具為題，試做短車身與長行程懸吊的組合。",
-      "sources": [
-        [
-          "Car Watch",
-          "https://car.watch.impress.co.jp/docs/news/2167767.html"
-        ],
-        [
-          "Toyota 美國新聞室（概念車背景）",
-          "https://pressroom.toyota.com/introducing-toyotas-bold-new-side-by-side-concept-the-scion-01/"
-        ]
-      ],
-      "image": {
-        "file": "news-scion-sxs-japan.webp",
-        "alt": "Scion SxS Concept 在土路轉向，外露管架環繞座艙",
-        "credit": "Toyota（經 Car Watch）",
-        "credit_url": "https://car.watch.impress.co.jp/docs/news/2167767.html"
-      },
-      "analysis": [
-        [
-          "管架外露",
-          "車頭和後段由鈑件包覆，座艙上方則看得到連接前後的管架。"
-        ],
-        [
-          "輪胎外張",
-          "輪胎向車身外側展開，窄車體與寬輪距在正面形成明顯層次。"
-        ],
-        [
-          "輪拱留空",
-          "輪拱與輪胎之間留出高度，讓長行程懸吊有活動空間。"
-        ],
-        [
-          "橫向車頭",
-          "細長前燈橫跨車鼻上緣，下方仍看得到懸吊周圍的開放結構。"
-        ]
-      ]
-    },
-    {
-      "id": "baic-xingtan-5x-ice",
-      "brand": "北汽",
-      "tag": "燃油版上市",
-      "date": "2026-12-25",
-      "title": "北汽星鉭 5X 燃油版上市，改用直瀑格柵",
-      "orig": "限时焕新价10.69万起 北汽星钽5X燃油版上市 搭载2.0T发动机",
-      "summary": "北汽星鉭 5X 在中國新增兩款 2.0T 燃油版本。車身延續方盒輪廓，燃油版改以一排直向格柵飾條區分新能源版本。",
-      "sources": [
-        [
-          "汽車之家",
-          "https://www.autohome.com.cn/news/202612/1319202.html"
-        ]
-      ],
-      "image": {
-        "file": "news-baic-xingtan-5x-ice.webp",
-        "alt": "黑色星鉭 5X 燃油版的直瀑格柵與方正輪拱",
-        "credit": "汽車之家",
-        "credit_url": "https://www.autohome.com.cn/news/202612/1319202.html"
-      },
-      "analysis": [
-        [
-          "動力辨識",
-          "亮面直條集中在車頭中央，兩側燈具維持車系既有位置。"
-        ],
-        [
-          "方正側影",
-          "平直車頂、近直立的尾門和深色輪拱外飾，維持原有的越野休旅比例。"
-        ],
-        [
-          "側開尾門",
-          "外掛收納盒裝在側開尾門上，直立尾燈則分到左右兩側。"
-        ],
-        [
-          "中控分工",
-          "8.8 吋儀表獨立顯示駕駛資訊，15.6 吋中控擔任操作介面。"
-        ]
-      ]
-    },
-    {
-      "id": "aion-n60-510-pro",
-      "brand": "廣汽埃安",
-      "tag": "新增入門車",
-      "date": "2026-12-25",
-      "title": "AION N60 新增 510 Pro，保留貫穿燈與近直角後門",
-      "orig": "限时9.98万元 纯电续航510公里 埃安N60 510 Pro上市",
-      "summary": "廣汽埃安在中國推出 AION N60 新入門車型 510 Pro，取消光達，保留前後貫穿燈。後門最大開角接近 90 度，第二排靠背仍可無段調整。",
-      "sources": [
-        [
-          "汽車之家",
-          "https://www.autohome.com.cn/news/202612/1319195.html"
-        ],
-        [
-          "IT之家",
-          "https://www.ithome.com/1/047/323.htm"
-        ]
-      ],
-      "image": {
-        "file": "news-aion-n60-510-pro.webp",
-        "alt": "銀色 AION N60 車頭及貫穿式燈組",
-        "credit": "汽車之家",
-        "credit_url": "https://www.autohome.com.cn/news/202612/1319195.html"
-      },
-      "analysis": [
-        [
-          "車頭連成一線",
-          "日行燈沿車鼻上緣拉成一條橫線，前保桿的開口集中在較低處。"
-        ],
-        [
-          "後門開角",
-          "後門接近直角全開，搭配低門檻，方便乘客上下車與整理後座。"
-        ],
-        [
-          "尾部下緣",
-          "尾燈橫跨尾門，銀色護板放在視覺較低的下緣。"
-        ]
-      ]
-    }
-  ],
-  "autodesign": [
-    {
-      "id": "mft-1661512",
-      "source": "Motor-Fan TECH",
-      "column": "Motor-Fan TECH",
-      "design_tag": "人因工程",
-      "date": "2026-10-25",
-      "url": "https://motor-fan.jp/article/1661512/",
-      "orig": "「まだ味つけ前」それでも走りはすでにスバルらしい！ 次世代BEV試験車が示した開発期間半減の実力",
-      "title": "Subaru Performance-E STI：從坐姿往下安排電池與馬達",
-      "points": [
-        "薄型電池放低地板，讓設計團隊在壓低車頂時，仍可保留前後座頭部空間。",
-        "前後電驅總成都做小、放低，讓乘員空間和車身重心能同時納入布局。",
-        "試驗車先讓駕駛調整髖點與腳跟的相對高度，實際確認坐姿是否自然。",
-        "跨部門與供應商共用開發資料，把試驗車提早送上路，留出後續調校時間。"
-      ],
-      "image": {
-        "file": "column-subaru-cover.jpg",
-        "alt": "Subaru Performance-E STI Concept 的車身與座艙比例",
-        "credit": "Motor-Fan TECH",
-        "credit_url": "https://motor-fan.jp/article/1661512/"
-      },
-      "detail": {
-        "sections": [
-          {
-            "h": "先驗證一台可以開的車",
-            "p": [
-              "Subaru 在 2025 年日本移動展展出 Performance-E STI Concept，隔年在栃木縣的研究試驗中心讓媒體駕駛它的量產開發試驗車。這輛車用來驗證新開發流程、乘員布局與底盤基礎。Subaru 表示，依新流程做出第一輛可供體驗的實車，約花了舊流程一半的時間。底盤與回生煞車個性仍有待細調。"
-            ]
-          },
-          {
-            "h": "用薄電池爭取車內高度",
-            "p": [
-              "開發從可調到舒適駕駛姿勢、後座也有空間這兩件事著手。電池採自研的薄型三元鋰電池，前後兩組電驅總成則把馬達、逆變器與減速機集中在小體積內，安放在低處。電池變薄之後，地板不用為了容納電池向上抬得太多。設計團隊因此可以在保留頭部空間的同時壓低車身，兼顧迎風面積和重心。",
-              "前後電驅總成放低，也讓較重的零件集中在車身低處。動力配置、地板和車頂弧線因而能在同一張布局圖上一起調整。"
-            ]
-          },
-          {
-            "h": "座面與腳跟要一起看",
-            "p": [
-              "試駕者上車後，能像在 Levorg 一樣調到習慣的駕駛姿勢，頭頂也留有餘裕。他特別提到，臀部高度與腳跟落點相配，膝蓋沒有因地板偏高而被頂起。這個觀察發生在開發車上。對布局來說，它比只看座椅離地有多高更具體，因為座椅和踏板一併決定腿部如何伸展，也影響駕駛在車內前後調整的範圍。"
-            ]
-          },
-          {
-            "h": "把整合問題留在造車階段解決",
-            "p": [
-              "Subaru 把車身、底盤等不同部門及供應商拉進同一個開發環境，讓各方對著同一套數位資料討論。工程師回憶，過去按部門逐一詢問，有些回覆得等一兩個月。共同開發後，能當面解決的問題最快當天就能處理。以試驗車提早驗證坐姿和轉向反應，團隊便可把省下的時間用來微調回生、懸吊及轉向手感。",
-              "試驗車採接近燃油車 D 檔的減速設定。報導指出，量產開發另在評估用方向盤撥片調整回生強度，讓駕駛可以依路段自行改變減速感。"
-            ]
-          }
-        ],
-        "images": [
-          {
-            "file": "column-subaru-concept.jpg",
-            "alt": "Subaru 純電開發試驗車的車頭與外觀",
-            "credit": "Motor-Fan TECH",
-            "credit_url": "https://motor-fan.jp/article/1661512/",
-            "section": 0
-          },
-          {
-            "file": "column-subaru-profile.jpg",
-            "alt": "Performance-E STI Concept 的低車頂與車側比例",
-            "credit": "Motor-Fan TECH",
-            "credit_url": "https://motor-fan.jp/article/1661512/",
-            "section": 1
-          },
-          {
-            "file": "column-subaru-cabin.jpg",
-            "alt": "Subaru 純電開發試驗車的中控與駕駛位置",
-            "credit": "Motor-Fan TECH",
-            "credit_url": "https://motor-fan.jp/article/1661512/",
-            "section": 2
-          },
-          {
-            "file": "column-subaru-test.jpg",
-            "alt": "Subaru 純電開發試驗車在測試道路上行駛",
-            "credit": "Motor-Fan TECH",
-            "credit_url": "https://motor-fan.jp/article/1661512/",
-            "section": 3
-          }
-        ],
-        "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
-      }
-    }
-  ],
-  "design_fallback": {
-    "reason": "待用 ADP 快取為空，本次候選缺少符合車款開發題材的設計師專訪或草圖深度稿，改採 Motor-Fan TECH 對 Subaru 開發試驗車的實地報導。"
-  },
-  "cmf": [
-    {
-      "id": "lexus-ls-kiriko-door",
-      "kind": "car",
-      "car": "Lexus LS",
-      "tag": "內裝 CMF",
-      "title": "切子玻璃與手褶布同在一扇門",
-      "date": "2017-11-24",
-      "deep": true,
-      "points": [
-        "Kiriko 取材自日本傳統切子玻璃。",
-        "AGC 用多道製程重現切子玻璃的稜面。",
-        "手褶布沿門板起伏，讓光影能連到玻璃。",
-        "玻璃飾件置於門把上方，形成局部反光。"
-      ],
-      "image": {
-        "file": "cmf-lexus-kiriko.jpg",
-        "alt": "Lexus LS 門板的切子玻璃、手褶布與門把",
-        "credit": "AGC／Lexus",
-        "credit_url": "https://www.agc.com/en/hub/solutions/kiriko.html"
-      },
-      "sources": [
-        [
-          "Lexus UK（11/24）",
-          "https://media.lexus.co.uk/lexus-ls-meet-the-takumi/"
-        ],
-        [
-          "AGC（開發訪談）",
-          "https://www.agc.com/en/hub/solutions/kiriko.html"
-        ]
-      ]
-    },
-    {
-      "id": "mazda-artisan-red-takuminuri",
-      "kind": "paint",
-      "car": "Mazda",
-      "tag": "塗料工法",
-      "title": "深紅車漆用鋁片與黑顏料控制光影",
-      "date": "2022-11-15",
-      "deep": true,
-      "points": [
-        "Artisan Red Premium 取意於熟成紅酒。",
-        "高彩度紅顏料位於透明面漆下方。",
-        "反射層排列鋁片，受光時提高亮度。",
-        "吸光黑顏料加深車身陰影，凸顯曲面。"
-      ],
-      "image": {
-        "file": "cmf-mazda-artisan-red.jpg",
-        "alt": "Mazda Artisan Red Premium 原廠車漆照片",
-        "credit": "Mazda",
-        "credit_url": "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.pdf"
-      },
-      "sources": [
-        [
-          "Mazda（11/15）",
-          "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.html"
-        ],
-        [
-          "Mazda 原廠圖文",
-          "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.pdf"
-        ]
-      ]
-    },
-    {
-      "id": "vw-id-buzz-seaqual-seat",
-      "kind": "material",
-      "car": "Volkswagen 商用車",
-      "tag": "回收織物",
-      "title": "ID. Buzz 把回收聚酯織進座椅",
-      "date": "2022-03-08",
-      "deep": true,
-      "points": [
-        "SEAQUAL® 紗線含一成海洋廢棄料。",
-        "其餘九成為再生聚酯纖維。",
-        "回收原料包含廢棄寶特瓶及海洋塑膠。",
-        "織物用於 ID. Buzz 指定等級座椅表面。"
-      ],
-      "image": {
-        "file": "cmf-buzz-seaqual.jpg",
-        "alt": "Volkswagen ID. Buzz 原廠永續手冊中的座椅面料",
-        "credit": "Volkswagen 商用車",
-        "credit_url": "https://www.volkswagen-commercial-vehicles.be/idhub/content/dam/onehub_nfz/importers/be/models/id-buzz/Volkswagen-Commercial-Vehicles-Sustainability-Brochure-ID-Buzz.pdf#page=6"
-      },
-      "sources": [
-        [
-          "Volkswagen 商用車永續手冊",
-          "https://www.volkswagen-commercial-vehicles.be/idhub/content/dam/onehub_nfz/importers/be/models/id-buzz/Volkswagen-Commercial-Vehicles-Sustainability-Brochure-ID-Buzz.pdf#page=6"
-        ],
-        [
-          "Volkswagen Group 2024 年報",
-          "https://www.volkswagen-group.com/en/publications/more/annual-report-2024-2931/download?disposition=attachment#page=336"
-        ],
-        [
-          "Electric Cars Report（03/08）",
-          "https://electriccarsreport.com/2022/03/volkswagen-id-buzz-sustainable-with-plenty-of-attention-to-detail/"
-        ]
-      ]
-    }
-  ],
-  "hmi": [
-    {
-      "id": "golf-gti-cns3-screen",
-      "kind": "case",
-      "brand": "一汽大眾",
-      "tag": "介面與 HMI",
-      "title": "Golf GTI 把常用控制移進畫面下緣",
-      "date": "2026-12-23",
-      "points": [
-        "新官圖的中央螢幕取消螢幕下方的獨立觸控條。",
-        "空調與應用程式入口集中在畫面下緣，和上方的主要內容分開。",
-        "首頁把天氣和捷徑疊在左側，右邊保留車輛圖像。",
-        "車質網指新版為智慧車聯 CNS 3.0 GP 介面。"
-      ],
-      "image": {
-        "file": "hmi-gti-cns3.jpg",
-        "alt": "中國版 Golf GTI 新螢幕首頁與下緣的空調和應用入口",
-        "credit": "一汽大眾 (via 汽車之家)",
-        "credit_url": "https://www.autohome.com.cn/news/202612/1319170.html"
-      },
-      "sources": [
-        [
-          "汽車之家（12/23）",
-          "https://www.autohome.com.cn/news/202612/1319170.html"
-        ],
-        [
-          "車質網（12/24）",
-          "https://www.12365auto.com/xcdg/20261224/581595.shtml"
-        ]
-      ]
-    }
-  ],
-  "knowledge": [
-    {
-      "tag": "車身工程",
-      "region": "日本",
-      "date": "2026-12-24",
-      "title": "Suzuki e SKY 兩件車頭骨架減重",
-      "summary": "日本製鐵公布 e SKY 所用的兩種高強度鋼。前方吸能用的側構件較原件減重約 15%，承受碰撞荷重的前保桿橫樑約減重 21%。",
-      "sources": [
-        [
-          "日本製鐵",
-          "https://www.nipponsteel.com/newsroom/news/2026/20261224_100.html"
-        ]
-      ]
-    },
-    {
-      "tag": "充電設施",
-      "region": "台灣",
-      "date": "2026-12-24",
-      "title": "知本森林遊樂區開放兩格快充車位",
-      "summary": "林業保育署台東分署公告，知本國家森林遊樂區停車場的兩格電動車充電專用位自 12 月 25 日啟用，提供 DC 直流快充。",
-      "sources": [
-        [
-          "林業保育署臺東分署",
-          "https://www.cna.com.tw/postwrite/chi/453967"
-        ],
-        [
-          "中央社",
-          "https://www.cna.com.tw/news/aloc/202612240052.aspx"
-        ]
-      ]
-    },
-    {
-      "tag": "產業供應鏈",
-      "region": "歐洲",
-      "date": "2026-12-24",
-      "title": "歐洲車廠引入更多中國電動車零件",
-      "summary": "《世界報》報導，歐洲車廠在電動化過程中使用更多中國電池、馬達與零組件。法國供應商 OPmobility 也提到，隨中國車廠赴西班牙生產，當地出現新的合作機會。",
-      "sources": [
-        [
-          "Le Monde",
-          "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
-        ]
-      ]
-    },
-    {
-      "tag": "自動駕駛",
-      "region": "美國",
-      "date": "2026-12-24",
-      "title": "首輛私人 Cybercab 交付德州買家",
-      "summary": "Motor1 根據買家 Matt Holm 公開的影像報導，Tesla 首輛交付私人車主的 Cybercab 自行駛到他在奧斯汀的住處，車內沒有方向盤與踏板。",
-      "sources": [
-        [
-          "Motor1",
-          "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/"
-        ]
-      ]
-    },
-    {
-      "tag": "快充網路",
-      "region": "中國",
-      "date": "2026-12-25",
-      "title": "比亞迪閃充高速站第 3,000 座落腳吉林",
-      "summary": "比亞迪預告，12 月 26 日將在吉林松原查干湖服務區舉行第 3,000 座閃充高速站的落成儀式，公布高速公路補能網路的新節點。",
-      "sources": [
-        [
-          "觀點網（經新浪財經）",
-          "https://finance.sina.com.cn/stock/estate/integration/2026-12-25/doc-inkfiepr7193303.shtml"
-        ]
-      ]
-    },
-    {
-      "tag": "車用感測",
-      "region": "日本",
-      "date": "2026-12-24",
-      "title": "小糸與 JAXA 開發月面車用光達",
-      "summary": "小糸製作所與 JAXA 啟動有人加壓月面探測車的光達試作，目標是支援 2030 年代前半的月面任務。雙方將依月面環境驗證感測器。",
-      "sources": [
-        [
-          "Car Watch",
-          "https://car.watch.impress.co.jp/docs/news/2167680.html"
-        ]
-      ]
-    }
-  ],
-  "term": {
-    "name": "Roll cage",
-    "zh": "防滾籠",
-    "layout": "compact",
-    "diagram": "term.svg",
-    "body": [
-      "防滾籠是圍住乘員區的管狀骨架，車身翻覆時可幫助保留座艙空間。",
-      "Scion SxS Concept 的管架從前方斜柱往上延伸，越過座椅後再以斜撐接回車身。",
-      "圖中橘色標出防滾籠管件，為 GPT 生成的概念示意。"
+ "date": "2026-12-26",
+ "weekday": "週六",
+ "issue_no": 79,
+ "lede": "Toyota GR Celica Rally1 敲定東京改裝車展首展，Audi 衍生自 Concept C 的跑車原型也已披著偽裝上路。上汽大眾 ID.ERA 9X 在越南上市，是品牌首次出口在中國開發的新能源車。EMTA 則公開首款日本規格純電輕型車的剪影。專欄拆解 Subaru 如何靠薄電池保留自然坐姿，並讓供應商提早加入開發。另看 Mazda 深紅車漆如何控制光影、Golf GTI 把空調入口移到哪裡，以及知本新設的兩格快充車位。",
+ "design_news": [
+  {
+   "id": "gr-celica-rally1",
+   "brand": "Toyota",
+   "tag": "世界首展預告",
+   "date": "2026-12-24",
+   "title": "Toyota GR Celica Rally1 將在東京改裝車展首展",
+   "orig": "GAZOO Racing to Exhibit at Tokyo Auto Salon 2027",
+   "summary": "Toyota 確認 1 月 15 日開幕的東京改裝車展將展出 GR Celica Rally1。這是先前已確認加入 2027 年 WRC 的賽車，本次公布首展時程，同場也將首次亮相兩款 GR 道路車特別版。",
+   "sources": [
+    [
+     "Toyota 歐洲新聞室",
+     "https://newsroom.toyota.eu/gazoo-racing-to-exhibit-at-tokyo-auto-salon-2027/"
     ],
-    "source": [
-      [
-        "Speedhunters：防滾籠的結構",
-        "https://www.speedhunters.online/2017/07/roll-cage-tech"
-      ],
-      [
-        "Car Watch：Scion SxS Concept",
-        "https://car.watch.impress.co.jp/docs/news/2167767.html"
-      ]
+    [
+     "Toyota GAZOO Racing（賽車開發）",
+     "https://toyotagazooracing.com/pressrelease/2026/1103-01/"
+    ],
+    [
+     "Motor1",
+     "https://www.motor1.com/news/820009/toyota-gr-celica-rally1-tokyo/"
     ]
+   ],
+   "image": {
+    "file": "news-gr-celica-rally1.webp",
+    "alt": "Toyota GR Celica Rally1 偽裝測試車",
+    "credit": "Toyota（經 Top Gear）",
+    "credit_url": "https://www.topgear.com/car-news/motorsport/new-celica-nearly-here-and-a-wrc-version-will-compete-next-year"
+   },
+   "analysis": [
+    [
+     "低車頂",
+     "原型的車頂在前後輪拱之間壓得很低，乘員艙在側面占的高度較小。"
+    ],
+    [
+     "寬輪拱",
+     "前後輪拱向外撐開，讓輪胎與車側鈑件連成明確的寬體輪廓。"
+    ],
+    [
+     "車尾翼面",
+     "高架尾翼在車頂之後獨立成形，和低矮車身拉出清楚的高差。"
+    ],
+    [
+     "賽車先行",
+     "這次首展的主角是 Rally1 賽車，Toyota 的賽事公告也將它與同級的 GR Yaris 分列。"
+    ]
+   ]
   },
-  "color_data": {
-    "interior": {
-      "theme": "煙栗與熟成酒紅",
-      "zh": "煙栗與熟成酒紅",
-      "intro": "以 PPG 年度色 Country Soil 的暖土棕為底，取 Mazda Artisan Red Premium 的深酒紅作少量點綴。色值為本刊示意。",
-      "parts": [
-        [
-          "上儀表板／門上緣",
-          "煙燻栗木",
-          "#3C2D2C",
-          false,
-          "ip-upper",
-          {
-            "src": "PPG 色彩靈感",
-            "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
-          }
-        ],
-        [
-          "儀表板與門板飾條",
-          "暗酒紅",
-          "#71323C",
-          false,
-          "ip-decor",
-          {
-            "src": "Mazda 色彩靈感",
-            "url": "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.html"
-          }
-        ],
-        [
-          "座椅中央織物",
-          "暖砂褐",
-          "#C2A792",
-          false,
-          "seat-center",
-          {
-            "src": "PPG 色彩靈感",
-            "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
-          }
-        ],
-        [
-          "座椅側翼",
-          "烘焙棕",
-          "#876955",
-          false,
-          "seat-bolster",
-          {
-            "src": "PPG 色彩靈感",
-            "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
-          }
-        ],
-        [
-          "門板嵌飾",
-          "灰陶褐",
-          "#9C7972",
-          false,
-          "door-insert",
-          {
-            "src": "PPG 色彩靈感",
-            "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
-          }
-        ],
-        [
-          "縫線",
-          "淡燕麥",
-          "#E1C8B2",
-          false,
-          "stitch",
-          {
-            "src": "PPG 色彩靈感",
-            "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
-          }
-        ]
-      ],
-      "evidence": [
-        [
-          "PPG：Country Soil",
-          "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
-        ],
-        [
-          "Mazda：Artisan Red Premium",
-          "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.html"
-        ]
-      ],
-      "mood": [
-        "沉靜",
-        "溫暖",
-        "細緻"
-      ],
-      "mood_text": "用煙栗色壓低前艙的明度，座面用較淺的暖褐提亮。暗酒紅集中於狹長飾條，讓視線沿著儀表板延伸到兩側門板。",
-      "vars": {
-        "ip-upper": "#3C2D2C",
-        "ip-decor": "#71323C",
-        "seat-center": "#C2A792",
-        "seat-bolster": "#876955",
-        "door-insert": "#9C7972",
-        "stitch": "#E1C8B2",
-        "door-lower": "#30292B",
-        "armrest": "#594143",
-        "console": "#493838",
-        "steering": "#30282B",
-        "headliner": "light"
-      }
-    }
+  {
+   "id": "id-era-9x-vietnam",
+   "brand": "Volkswagen",
+   "tag": "海外上市",
+   "date": "2026-12-25",
+   "title": "上汽大眾 ID.ERA 9X 登陸越南，六座增程休旅首次出口",
+   "orig": "大众在华开发新能源车型首次出口，上汽大众 ID.ERA 9X 登陆越南",
+   "summary": "上汽大眾宣布 ID.ERA 9X 在越南上市，這是 Volkswagen 首次出口在中國開發的新能源車型。越南版為三排六座，保留低置頭燈與依冷卻需求開合的前氣口。",
+   "sources": [
+    [
+     "IT之家",
+     "https://www.ithome.com/1/047/493.htm"
+    ],
+    [
+     "Tuổi Trẻ（越南上市現場）",
+     "https://www.vietnam.vn/zh-cn/viet-nam-don-mau-xe-dien-sac-bang-may-xang-thu-hai-day-binh-du-chay-ha-noi-tp-hcm"
+    ]
+   ],
+   "image": {
+    "file": "news-id-era-9x-vietnam.webp",
+    "alt": "上汽大眾 ID.ERA 9X 原廠側前方照片",
+    "credit": "上汽大眾（經汽車之家）",
+    "credit_url": "https://www.autohome.com.cn/news/202601/1311693.html"
+   },
+   "analysis": [
+    [
+     "分層燈具",
+     "細長日行燈靠上，主頭燈移到車頭兩側下方，視覺上把寬度與照明功能分開。"
+    ],
+    [
+     "直立車尾",
+     "平直車頂延伸到第三排上方，尾窗也收得較直，側面保有完整的三排座輪廓。"
+    ],
+    [
+     "降溫才開",
+     "前氣口可依冷卻需求開閉，外觀仍保留大面積封閉的車頭表面。"
+    ],
+    [
+     "前後分配",
+     "前排用中控與副駕雙聯屏，第二排另有可折起的吸頂螢幕。"
+    ]
+   ]
+  },
+  {
+   "id": "audi-c-sport-prototype",
+   "brand": "Audi",
+   "tag": "舊題新訊 · 原型路試",
+   "date": "2026-12-23",
+   "title": "報導：Audi Concept C 衍生跑車上路，保留窄直立車頭",
+   "orig": "Audi's New Sports Car Caught Testing On The Road",
+   "summary": "Motor1 報導，Concept C 衍生的偽裝原型在 Ingolstadt 上路，量產版本預計 2027 年登場。這次路試讓人看到概念車的低車頂、寬輪拱和窄直立車頭如何落到原型上。",
+   "sources": [
+    [
+     "Motor1（原型路試報導）",
+     "https://www.motor1.com/news/819831/audi-sports-car-spy-video/"
+    ],
+    [
+     "Audi（Concept C 設計）",
+     "https://www.audi.com/en/media-releases/audi-concept-c-manifestation-of-a-new-design-philosophy-16808?node=36670"
+    ]
+   ],
+   "image": {
+    "file": "news-audi-c-sport-prototype.webp",
+    "alt": "Audi Concept C 原廠概念車，供對照報導中的偽裝原型",
+    "credit": "Audi",
+    "credit_url": "https://www.audi.com/en/media-releases/audi-concept-c-manifestation-of-a-new-design-philosophy-16808?node=36670"
+   },
+   "analysis": [
+    [
+     "直立開口",
+     "車頭中央開口縱向延伸，左右細長燈具與其形成方向對比。"
+    ],
+    [
+     "乘員艙內縮",
+     "低矮車頂與外凸的輪拱之間留有落差，讓車側重心下移。"
+    ],
+    [
+     "可開式硬頂",
+     "原型使用的車身形式延續概念車的 Targa 構想，開頂機構收在車尾。"
+    ],
+    [
+     "實體控制",
+     "概念車以鋁製實體控制件搭配可收起的螢幕，量產介面仍待公開。"
+    ]
+   ]
+  },
+  {
+   "id": "emta-kei-ev",
+   "brand": "EMTA",
+   "tag": "品牌首款車預告",
+   "date": "2026-12-25",
+   "title": "EMTA 公開首款純電輕自動車剪影，1 月東京首展",
+   "orig": "EMTA 「東京オートサロン2027」出展内容を公開",
+   "summary": "由中日五家公司共同出資的 EMT 確認，首款 EMTA 輕型純電車將於 1 月 15 日在東京改裝車展公開。品牌先釋出剪影，車名、造型及主要功能會在首展說明。",
+   "sources": [
+    [
+     "EMT（原廠公告）",
+     "https://prtimes.com/main/html/rd/p/000000013.000181425.html"
+    ],
+    [
+     "汽車之家",
+     "https://www.autohome.com.cn/news/202612/1319212.html"
+    ]
+   ],
+   "image": {
+    "file": "news-emta-kei-ev.webp",
+    "alt": "EMTA 首款輕型純電車的官方車身預告",
+    "credit": "EMT（經汽車之家）",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319212.html"
+   },
+   "analysis": [
+    [
+     "高頂輪廓",
+     "側面保留高而方正的車室，以有限的車長容納較完整的乘員空間。"
+    ],
+    [
+     "燈組保留邊界",
+     "初步車頭圖把燈具集中在一條深色飾板內，讓小車正面的輪廓更好辨識。"
+    ],
+    [
+     "日常用途",
+     "首款車依日本輕自動車規格開發，原廠把購物、接送等短程需求放在前面。"
+    ]
+   ]
+  },
+  {
+   "id": "scion-sxs-japan",
+   "brand": "Scion by Toyota",
+   "tag": "日本首展預告",
+   "date": "2026-12-24",
+   "title": "Scion SxS Concept 將在日本首展，外露管架界定座艙",
+   "orig": "SCION BY TOYOTA「SxS Concept」を日本初公開",
+   "summary": "Land Cruiser BASE 宣布，將在東京改裝車展把曾於美國展出的 Scion SxS Concept 首度帶到日本。Toyota 北美工程團隊與 CALTY 以並排座位的越野載具為題，試做短車身與長行程懸吊的組合。",
+   "sources": [
+    [
+     "Car Watch",
+     "https://car.watch.impress.co.jp/docs/news/2167767.html"
+    ],
+    [
+     "Toyota 美國新聞室（概念車背景）",
+     "https://pressroom.toyota.com/introducing-toyotas-bold-new-side-by-side-concept-the-scion-01/"
+    ]
+   ],
+   "image": {
+    "file": "news-scion-sxs-japan.webp",
+    "alt": "Scion SxS Concept 在土路轉向，外露管架環繞座艙",
+    "credit": "Toyota（經 Car Watch）",
+    "credit_url": "https://car.watch.impress.co.jp/docs/news/2167767.html"
+   },
+   "analysis": [
+    [
+     "管架外露",
+     "車頭和後段由鈑件包覆，座艙上方則看得到連接前後的管架。"
+    ],
+    [
+     "輪胎外張",
+     "輪胎向車身外側展開，窄車體與寬輪距在正面形成明顯層次。"
+    ],
+    [
+     "輪拱留空",
+     "輪拱與輪胎之間留出高度，讓長行程懸吊有活動空間。"
+    ],
+    [
+     "橫向車頭",
+     "細長前燈橫跨車鼻上緣，下方仍看得到懸吊周圍的開放結構。"
+    ]
+   ]
+  },
+  {
+   "id": "baic-xingtan-5x-ice",
+   "brand": "北汽",
+   "tag": "燃油版上市",
+   "date": "2026-12-25",
+   "title": "北汽星鉭 5X 燃油版上市，改用直瀑格柵",
+   "orig": "限时焕新价10.69万起 北汽星钽5X燃油版上市 搭载2.0T发动机",
+   "summary": "北汽星鉭 5X 在中國新增兩款 2.0T 燃油版本。車身延續方盒輪廓，燃油版改以一排直向格柵飾條區分新能源版本。",
+   "sources": [
+    [
+     "汽車之家",
+     "https://www.autohome.com.cn/news/202612/1319202.html"
+    ]
+   ],
+   "image": {
+    "file": "news-baic-xingtan-5x-ice.webp",
+    "alt": "黑色星鉭 5X 燃油版的直瀑格柵與方正輪拱",
+    "credit": "汽車之家",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319202.html"
+   },
+   "analysis": [
+    [
+     "動力辨識",
+     "亮面直條集中在車頭中央，兩側燈具維持車系既有位置。"
+    ],
+    [
+     "方正側影",
+     "平直車頂、近直立的尾門和深色輪拱外飾，維持原有的越野休旅比例。"
+    ],
+    [
+     "側開尾門",
+     "外掛收納盒裝在側開尾門上，直立尾燈則分到左右兩側。"
+    ],
+    [
+     "中控分工",
+     "8.8 吋儀表獨立顯示駕駛資訊，15.6 吋中控擔任操作介面。"
+    ]
+   ]
+  },
+  {
+   "id": "aion-n60-510-pro",
+   "brand": "廣汽埃安",
+   "tag": "新增入門車",
+   "date": "2026-12-25",
+   "title": "AION N60 新增 510 Pro，保留貫穿燈與近直角後門",
+   "orig": "限时9.98万元 纯电续航510公里 埃安N60 510 Pro上市",
+   "summary": "廣汽埃安在中國推出 AION N60 新入門車型 510 Pro，取消光達，保留前後貫穿燈。後門最大開角接近 90 度，第二排靠背仍可無段調整。",
+   "sources": [
+    [
+     "汽車之家",
+     "https://www.autohome.com.cn/news/202612/1319195.html"
+    ],
+    [
+     "IT之家",
+     "https://www.ithome.com/1/047/323.htm"
+    ]
+   ],
+   "image": {
+    "file": "news-aion-n60-510-pro.webp",
+    "alt": "銀色 AION N60 車頭及貫穿式燈組",
+    "credit": "汽車之家",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319195.html"
+   },
+   "analysis": [
+    [
+     "車頭連成一線",
+     "日行燈沿車鼻上緣拉成一條橫線，前保桿的開口集中在較低處。"
+    ],
+    [
+     "後門開角",
+     "後門接近直角全開，搭配低門檻，方便乘客上下車與整理後座。"
+    ],
+    [
+     "尾部下緣",
+     "尾燈橫跨尾門，銀色護板放在視覺較低的下緣。"
+    ]
+   ]
   }
+ ],
+ "autodesign": [
+  {
+   "id": "mft-1661512",
+   "source": "Motor-Fan TECH",
+   "column": "Motor-Fan TECH",
+   "design_tag": "人因工程",
+   "date": "2026-10-25",
+   "url": "https://motor-fan.jp/article/1661512/",
+   "orig": "「まだ味つけ前」それでも走りはすでにスバルらしい！ 次世代BEV試験車が示した開発期間半減の実力",
+   "title": "Subaru Performance-E STI：從坐姿往下安排電池與馬達",
+   "points": [
+    "薄型電池放低地板，讓設計團隊在壓低車頂時，仍可保留前後座頭部空間。",
+    "前後電驅總成都做小、放低，讓乘員空間和車身重心能同時納入布局。",
+    "試驗車先讓駕駛調整髖點與腳跟的相對高度，實際確認坐姿是否自然。",
+    "跨部門與供應商共用開發資料，把試驗車提早送上路，留出後續調校時間。"
+   ],
+   "image": {
+    "file": "column-subaru-cover.jpg",
+    "alt": "Subaru Performance-E STI Concept 的車身與座艙比例",
+    "credit": "Motor-Fan TECH",
+    "credit_url": "https://motor-fan.jp/article/1661512/"
+   },
+   "detail": {
+    "sections": [
+     {
+      "h": "先驗證一台可以開的車",
+      "p": [
+       "Subaru 在 2025 年日本移動展展出 Performance-E STI Concept，隔年在栃木縣的研究試驗中心讓媒體駕駛它的量產開發試驗車。這輛車用來驗證新開發流程、乘員布局與底盤基礎。Subaru 表示，依新流程做出第一輛可供體驗的實車，約花了舊流程一半的時間。底盤與回生煞車個性仍有待細調。"
+      ]
+     },
+     {
+      "h": "用薄電池爭取車內高度",
+      "p": [
+       "開發從可調到舒適駕駛姿勢、後座也有空間這兩件事著手。電池採自研的薄型三元鋰電池，前後兩組電驅總成則把馬達、逆變器與減速機集中在小體積內，安放在低處。電池變薄之後，地板不用為了容納電池向上抬得太多。設計團隊因此可以在保留頭部空間的同時壓低車身，兼顧迎風面積和重心。",
+       "前後電驅總成放低，也讓較重的零件集中在車身低處。動力配置、地板和車頂弧線因而能在同一張布局圖上一起調整。"
+      ]
+     },
+     {
+      "h": "座面與腳跟要一起看",
+      "p": [
+       "試駕者上車後，能像在 Levorg 一樣調到習慣的駕駛姿勢，頭頂也留有餘裕。他特別提到，臀部高度與腳跟落點相配，膝蓋沒有因地板偏高而被頂起。這個觀察發生在開發車上。對布局來說，它比只看座椅離地有多高更具體，因為座椅和踏板一併決定腿部如何伸展，也影響駕駛在車內前後調整的範圍。"
+      ]
+     },
+     {
+      "h": "把整合問題留在造車階段解決",
+      "p": [
+       "Subaru 把車身、底盤等不同部門及供應商拉進同一個開發環境，讓各方對著同一套數位資料討論。工程師回憶，過去按部門逐一詢問，有些回覆得等一兩個月。共同開發後，能當面解決的問題最快當天就能處理。以試驗車提早驗證坐姿和轉向反應，團隊便可把省下的時間用來微調回生、懸吊及轉向手感。",
+       "試驗車採接近燃油車 D 檔的減速設定。報導指出，量產開發另在評估用方向盤撥片調整回生強度，讓駕駛可以依路段自行改變減速感。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "column-subaru-concept.jpg",
+      "alt": "Subaru 純電開發試驗車的車頭與外觀",
+      "credit": "Motor-Fan TECH",
+      "credit_url": "https://motor-fan.jp/article/1661512/",
+      "section": 0
+     },
+     {
+      "file": "column-subaru-profile.jpg",
+      "alt": "Performance-E STI Concept 的低車頂與車側比例",
+      "credit": "Motor-Fan TECH",
+      "credit_url": "https://motor-fan.jp/article/1661512/",
+      "section": 1
+     },
+     {
+      "file": "column-subaru-cabin.jpg",
+      "alt": "Subaru 純電開發試驗車的中控與駕駛位置",
+      "credit": "Motor-Fan TECH",
+      "credit_url": "https://motor-fan.jp/article/1661512/",
+      "section": 2
+     },
+     {
+      "file": "column-subaru-test.jpg",
+      "alt": "Subaru 純電開發試驗車在測試道路上行駛",
+      "credit": "Motor-Fan TECH",
+      "credit_url": "https://motor-fan.jp/article/1661512/",
+      "section": 3
+     }
+    ],
+    "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+   }
+  }
+ ],
+ "design_fallback": {
+  "reason": "待用 ADP 快取為空，本次候選缺少符合車款開發題材的設計師專訪或草圖深度稿，改採 Motor-Fan TECH 對 Subaru 開發試驗車的實地報導。"
+ },
+ "cmf": [
+  {
+   "id": "lexus-ls-kiriko-door",
+   "kind": "car",
+   "car": "Lexus LS",
+   "tag": "內裝 CMF",
+   "title": "切子玻璃與手褶布同在一扇門",
+   "date": "2017-11-24",
+   "deep": true,
+   "points": [
+    "Kiriko 取材自日本傳統切子玻璃。",
+    "AGC 用多道製程重現切子玻璃的稜面。",
+    "手褶布沿門板起伏，讓光影能連到玻璃。",
+    "玻璃飾件置於門把上方，形成局部反光。"
+   ],
+   "image": {
+    "file": "cmf-lexus-kiriko.jpg",
+    "alt": "Lexus LS 門板的切子玻璃、手褶布與門把",
+    "credit": "AGC／Lexus",
+    "credit_url": "https://www.agc.com/en/hub/solutions/kiriko.html"
+   },
+   "sources": [
+    [
+     "Lexus UK（11/24）",
+     "https://media.lexus.co.uk/lexus-ls-meet-the-takumi/"
+    ],
+    [
+     "AGC（開發訪談）",
+     "https://www.agc.com/en/hub/solutions/kiriko.html"
+    ]
+   ]
+  },
+  {
+   "id": "mazda-artisan-red-takuminuri",
+   "kind": "paint",
+   "car": "Mazda",
+   "tag": "塗料工法",
+   "title": "深紅車漆用鋁片與黑顏料控制光影",
+   "date": "2022-11-15",
+   "deep": true,
+   "points": [
+    "Artisan Red Premium 取意於熟成紅酒。",
+    "高彩度紅顏料位於透明面漆下方。",
+    "反射層排列鋁片，受光時提高亮度。",
+    "吸光黑顏料加深車身陰影，凸顯曲面。"
+   ],
+   "image": {
+    "file": "cmf-mazda-artisan-red.jpg",
+    "alt": "Mazda Artisan Red Premium 原廠車漆照片",
+    "credit": "Mazda",
+    "credit_url": "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.pdf"
+   },
+   "sources": [
+    [
+     "Mazda（11/15）",
+     "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.html"
+    ],
+    [
+     "Mazda 原廠圖文",
+     "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "vw-id-buzz-seaqual-seat",
+   "kind": "material",
+   "car": "Volkswagen 商用車",
+   "tag": "回收織物",
+   "title": "ID. Buzz 把回收聚酯織進座椅",
+   "date": "2022-03-08",
+   "deep": true,
+   "points": [
+    "SEAQUAL® 紗線含一成海洋廢棄料。",
+    "其餘九成為再生聚酯纖維。",
+    "回收原料包含廢棄寶特瓶及海洋塑膠。",
+    "織物用於 ID. Buzz 指定等級座椅表面。"
+   ],
+   "image": {
+    "file": "cmf-buzz-seaqual.jpg",
+    "alt": "Volkswagen ID. Buzz 原廠永續手冊中的座椅面料",
+    "credit": "Volkswagen 商用車",
+    "credit_url": "https://www.volkswagen-commercial-vehicles.be/idhub/content/dam/onehub_nfz/importers/be/models/id-buzz/Volkswagen-Commercial-Vehicles-Sustainability-Brochure-ID-Buzz.pdf#page=6"
+   },
+   "sources": [
+    [
+     "Volkswagen 商用車永續手冊",
+     "https://www.volkswagen-commercial-vehicles.be/idhub/content/dam/onehub_nfz/importers/be/models/id-buzz/Volkswagen-Commercial-Vehicles-Sustainability-Brochure-ID-Buzz.pdf#page=6"
+    ],
+    [
+     "Volkswagen Group 2024 年報",
+     "https://www.volkswagen-group.com/en/publications/more/annual-report-2024-2931/download?disposition=attachment#page=336"
+    ],
+    [
+     "Electric Cars Report（03/08）",
+     "https://electriccarsreport.com/2022/03/volkswagen-id-buzz-sustainable-with-plenty-of-attention-to-detail/"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "golf-gti-cns3-screen",
+   "kind": "case",
+   "brand": "一汽大眾",
+   "tag": "介面與 HMI",
+   "title": "Golf GTI 把常用控制移進畫面下緣",
+   "date": "2026-12-23",
+   "points": [
+    "新官圖的中央螢幕取消螢幕下方的獨立觸控條。",
+    "空調與應用程式入口集中在畫面下緣，和上方的主要內容分開。",
+    "首頁把天氣和捷徑疊在左側，右邊保留車輛圖像。",
+    "車質網指新版為智慧車聯 CNS 3.0 GP 介面。"
+   ],
+   "image": {
+    "file": "hmi-gti-cns3.jpg",
+    "alt": "中國版 Golf GTI 新螢幕首頁與下緣的空調和應用入口",
+    "credit": "一汽大眾 (via 汽車之家)",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319170.html"
+   },
+   "sources": [
+    [
+     "汽車之家（12/23）",
+     "https://www.autohome.com.cn/news/202612/1319170.html"
+    ],
+    [
+     "車質網（12/24）",
+     "https://www.12365auto.com/xcdg/20261224/581595.shtml"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "tag": "車身工程",
+   "region": "日本",
+   "date": "2026-12-24",
+   "title": "Suzuki e SKY 兩件車頭骨架減重",
+   "summary": "日本製鐵公布 e SKY 所用的兩種高強度鋼。前方吸能用的側構件較原件減重約 15%，承受碰撞荷重的前保桿橫樑約減重 21%。",
+   "sources": [
+    [
+     "日本製鐵",
+     "https://www.nipponsteel.com/newsroom/news/2026/20261224_100.html"
+    ]
+   ]
+  },
+  {
+   "tag": "充電設施",
+   "region": "台灣",
+   "date": "2026-12-24",
+   "title": "知本森林遊樂區開放兩格快充車位",
+   "summary": "林業保育署台東分署公告，知本國家森林遊樂區停車場的兩格電動車充電專用位自 12 月 25 日啟用，提供 DC 直流快充。",
+   "sources": [
+    [
+     "林業保育署臺東分署",
+     "https://www.cna.com.tw/postwrite/chi/453967"
+    ],
+    [
+     "中央社",
+     "https://www.cna.com.tw/news/aloc/202612240052.aspx"
+    ]
+   ]
+  },
+  {
+   "tag": "產業供應鏈",
+   "region": "歐洲",
+   "date": "2026-12-24",
+   "title": "歐洲車廠引入更多中國電動車零件",
+   "summary": "《世界報》報導，歐洲車廠在電動化過程中使用更多中國電池、馬達與零組件。法國供應商 OPmobility 也提到，隨中國車廠赴西班牙生產，當地出現新的合作機會。",
+   "sources": [
+    [
+     "Le Monde",
+     "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
+    ]
+   ]
+  },
+  {
+   "tag": "自動駕駛",
+   "region": "美國",
+   "date": "2026-12-24",
+   "title": "首輛私人 Cybercab 交付德州買家",
+   "summary": "Motor1 根據買家 Matt Holm 公開的影像報導，Tesla 首輛交付私人車主的 Cybercab 自行駛到他在奧斯汀的住處，車內沒有方向盤與踏板。",
+   "sources": [
+    [
+     "Motor1",
+     "https://www.motor1.com/news/820017/tesla-cybercab-first-driverless-delivery/"
+    ]
+   ]
+  },
+  {
+   "tag": "快充網路",
+   "region": "中國",
+   "date": "2026-12-25",
+   "title": "比亞迪閃充高速站第 3,000 座落腳吉林",
+   "summary": "比亞迪預告，12 月 26 日將在吉林松原查干湖服務區舉行第 3,000 座閃充高速站的落成儀式，公布高速公路補能網路的新節點。",
+   "sources": [
+    [
+     "觀點網（經新浪財經）",
+     "https://finance.sina.com.cn/stock/estate/integration/2026-12-25/doc-inkfiepr7193303.shtml"
+    ]
+   ]
+  },
+  {
+   "tag": "車用感測",
+   "region": "日本",
+   "date": "2026-12-24",
+   "title": "小糸與 JAXA 開發月面車用光達",
+   "summary": "小糸製作所與 JAXA 啟動有人加壓月面探測車的光達試作，目標是支援 2030 年代前半的月面任務。雙方將依月面環境驗證感測器。",
+   "sources": [
+    [
+     "Car Watch",
+     "https://car.watch.impress.co.jp/docs/news/2167680.html"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Roll cage",
+  "zh": "防滾籠",
+  "layout": "compact",
+  "diagram": "term.svg",
+  "body": [
+   "防滾籠是圍住乘員區的管狀骨架，車身翻覆時可幫助保留座艙空間。",
+   "Scion SxS Concept 的管架從前方斜柱往上延伸，越過座椅後再以斜撐接回車身。",
+   "圖中橘色標出防滾籠管件，為 GPT 生成的概念示意。"
+  ],
+  "source": [
+   [
+    "Speedhunters：防滾籠的結構",
+    "https://www.speedhunters.online/2017/07/roll-cage-tech"
+   ],
+   [
+    "Car Watch：Scion SxS Concept",
+    "https://car.watch.impress.co.jp/docs/news/2167767.html"
+   ]
+  ]
+ },
+ "color_data": {
+  "interior": {
+   "theme": "煙栗與熟成酒紅",
+   "zh": "煙栗與熟成酒紅",
+   "intro": "以 PPG 年度色 Country Soil 的暖土棕為底，取 Mazda Artisan Red Premium 的深酒紅作少量點綴。色值為本刊示意。",
+   "parts": [
+    [
+     "上儀表板／門上緣",
+     "煙燻栗木",
+     "#3C2D2C",
+     false,
+     "ip-upper",
+     {
+      "src": "PPG 色彩靈感",
+      "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
+     }
+    ],
+    [
+     "儀表板與門板飾條",
+     "暗酒紅",
+     "#71323C",
+     false,
+     "ip-decor",
+     {
+      "src": "Mazda 色彩靈感",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.html"
+     }
+    ],
+    [
+     "座椅中央織物",
+     "暖砂褐",
+     "#C2A792",
+     false,
+     "seat-center",
+     {
+      "src": "PPG 色彩靈感",
+      "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
+     }
+    ],
+    [
+     "座椅側翼",
+     "烘焙棕",
+     "#876955",
+     false,
+     "seat-bolster",
+     {
+      "src": "PPG 色彩靈感",
+      "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
+     }
+    ],
+    [
+     "門板嵌飾",
+     "灰陶褐",
+     "#9C7972",
+     false,
+     "door-insert",
+     {
+      "src": "PPG 色彩靈感",
+      "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
+     }
+    ],
+    [
+     "縫線",
+     "淡燕麥",
+     "#E1C8B2",
+     false,
+     "stitch",
+     {
+      "src": "PPG 色彩靈感",
+      "url": "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
+     }
+    ]
+   ],
+   "evidence": [
+    [
+     "PPG：Country Soil",
+     "https://investor.ppg.com/news/news-details/2026/PPG-announces-Country-Soil-as-2027-Color-of-the-Year/default.aspx"
+    ],
+    [
+     "Mazda：Artisan Red Premium",
+     "https://newsroom.mazda.com/en/publicity/release/2022/202211/221115a.html"
+    ]
+   ],
+   "mood": [
+    "沉靜",
+    "溫暖",
+    "細緻"
+   ],
+   "mood_text": "用煙栗色壓低前艙的明度，座面用較淺的暖褐提亮。暗酒紅集中於狹長飾條，讓視線沿著儀表板延伸到兩側門板。",
+   "vars": {
+    "ip-upper": "#3C2D2C",
+    "ip-decor": "#71323C",
+    "seat-center": "#C2A792",
+    "seat-bolster": "#876955",
+    "door-insert": "#9C7972",
+    "stitch": "#E1C8B2",
+    "door-lower": "#30292B",
+    "armrest": "#594143",
+    "console": "#493838",
+    "steering": "#30282B",
+    "headliner": "light"
+   }
+  }
+ },
+ "parts_added": 5
 }
