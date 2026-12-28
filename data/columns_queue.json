@@ -9285,6 +9285,52 @@
       "added": "2026-12-26",
       "used": false,
       "language": "ja"
+    },
+    "wp-conceptual-art-transport-editor-jonathan-bell-rounds-up-ten-impressive-show-cars-from-2026": {
+      "id": "wp-conceptual-art-transport-editor-jonathan-bell-rounds-up-ten-impressive-show-cars-from-2026",
+      "source": "Wallpaper*",
+      "credit": "Wallpaper*",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Transportation",
+      "title_en": "Conceptual art: Transport Editor Jonathan Bell rounds up ten impressive show cars from 2026",
+      "date": "2026-12-26",
+      "url": "https://www.wallpaper.com/transportation/conceptual-art-transport-editor-jonathan-bell-rounds-up-ten-impressive-show-cars-from-2026",
+      "image": "https://cdn.mos.cms.futurecdn.net/2PGfpMYCmwL4STiTsyi7bE-1920-80.jpg",
+      "excerpt": "Truly dramatic concept cars were quite thin on the ground in 2026; (European) car makers were too busy trying to build and sell cars rather than showcase a far future that their (mostly Chinese) competitors seem to be delivering in much quicker order. The exceptions were show cars designed to doubled down on well-established brand values, in-house restomods, if you like. Stellantis led the way in this area, showcasing half a dozen visions at the Paris Motor Show in the Autumn, including an important revival of the 2CV. Here are the ten most impactful automotive concepts from 2026. Citroën 2CV",
+      "added": "2026-12-28",
+      "used": false
+    },
+    "mft-1717269": {
+      "id": "mft-1717269",
+      "source": "Motor-Fan TECH",
+      "credit": "Motor-Fan TECH",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Motor-Fan TECH",
+      "title_en": "狭小ノーズで重量増の衝撃をどう受け止めるか。スズキ「e SKY」が採用した破断抑制980MPaと1470MPaハイテンの衝突荷重パス",
+      "date": "2026-12-26",
+      "url": "https://motor-fan.jp/article/1717269/",
+      "image": "https://motor-fan.jp/wp-content/uploads/2026/12/1224_1.jpg?v=1798237519",
+      "excerpt": "軽自動車規格（全長3,400mm以下、全幅1,480mm以下）において、床下に重い駆動用バッテリーを搭載するBEVを仕立てる場合、内燃機関車と比べて車両重量が大幅に増加する。重量が増えるほど衝突時の運動エネルギー（$E […]",
+      "added": "2026-12-28",
+      "used": false,
+      "language": "ja"
+    },
+    "autocarpro-how-tata-motors-balanced-nostalgia-and-modernity-while-redesigning-the-new-sierra-129918": {
+      "id": "autocarpro-how-tata-motors-balanced-nostalgia-and-modernity-while-redesigning-the-new-sierra-129918",
+      "source": "Autocar Professional",
+      "credit": "Autocar Professional",
+      "paywalled": false,
+      "kind": "interview",
+      "column": "設計師專訪",
+      "title_en": "How Tata Motors Balanced Nostalgia and Modernity While Redesigning the New Sierra",
+      "date": "2025-11-25",
+      "url": "https://www.autocarpro.in/news/how-tata-motors-balanced-nostalgia-and-modernity-while-redesigning-the-new-sierra-129918",
+      "image": null,
+      "excerpt": "Martin Uhlarik explains how the Tata Sierra kept a strong B-pillar and reworked the original wraparound glass as a graphic.",
+      "added": "2026-12-28",
+      "used": true
     }
   }
 }

@@ -1,0 +1,762 @@
+{
+  "date": "2026-12-28",
+  "weekday": "週一",
+  "issue_no": 80,
+  "lede": "奇瑞 QQ5 公開量產外觀，把 Q 字做到燈組與後視鏡。東風奕境 X9 純電版首批試駕車進駐中國 55 城，廣汽豐田以剪影預告單廂車，Fiat Grizzly Fastback 則確定赴布魯塞爾展出。專欄由 Tata 設計主管解說 Sierra 如何用深色飾板重現初代的環繞玻璃。另看 Lexus 從蝶翼反光找到 Structural Blue 的發色方法，以及基隆電動公車如何驗證陡坡路線。",
+  "design_news": [
+    {
+      "id": "chery-qq5-production",
+      "brand": "Chery",
+      "tag": "量產官圖",
+      "date": "2026-12-25",
+      "title": "奇瑞 QQ5 首發量產版官圖，把 Q 字做到車頭、車尾與後視鏡",
+      "orig": "奇瑞 QQ5 官图发布：延续家族式圆润造型设计，车顶配备激光雷达",
+      "summary": "奇瑞公開 QQ5 量產版外觀，延續 2025 上海車展概念車的圓角輪廓。黑白雙色車身搭配成組的 Q 字細節，前側車頂可見光達。",
+      "sources": [
+        [
+          "IT之家",
+          "https://www.ithome.com/1/047/456.htm"
+        ],
+        [
+          "汽車之家車家號",
+          "https://chejiahao.m.autohome.com.cn/info/27188049"
+        ],
+        [
+          "CarNewsChina",
+          "https://carnewschina.com/2026/12/25/chery-qq5-ev-revealed-in-official-images-with-lidar-following-qq3s-20000-unit-month/"
+        ]
+      ],
+      "analysis": [
+        [
+          "圓角矩形",
+          "車頭燈帶、側門下方的長飾板與輪拱以圓角收邊，短車身仍有連續的橫向線條。"
+        ],
+        [
+          "Q 字燈號",
+          "黑色橫帶連接左右燈組，雙層燈條與圓形元素一起形成品牌的 Q 字識別。"
+        ],
+        [
+          "後視鏡",
+          "鏡殼採圓角矩形配斜向支座，從車前看呼應 Q 字下方的斜筆。"
+        ],
+        [
+          "頂部布置",
+          "黑色車頂一直延伸至尾翼，前緣的光達與深色車頂並在一起。"
+        ]
+      ],
+      "image": {
+        "file": "news-chery-qq5-production.webp",
+        "alt": "奇瑞 QQ5 量產版官圖，白色車身搭配黑色前飾帶與車頂",
+        "credit": "奇瑞（經 IT之家）",
+        "credit_url": "https://www.ithome.com/1/047/456.htm"
+      }
+    },
+    {
+      "id": "dongfeng-yijing-x9-bev-test",
+      "brand": "東風奕境",
+      "tag": "純電版展開試駕",
+      "date": "2026-12-27",
+      "title": "奕境 X9 純電版開放試駕，首批涵蓋中國 55 城",
+      "orig": "奕境X9纯电试驾车到店，55城可约，27.98万起",
+      "summary": "奕境宣布，純電版 X9 首批試駕車進駐中國 55 座城市的 76 家門市。此版在廣州車展已上市，延續增程版的六座配置與外觀。",
+      "sources": [
+        [
+          "汽車之家車家號",
+          "https://chejiahao.autohome.com.cn/info/27194266"
+        ],
+        [
+          "Chiefs Review Auto",
+          "https://chiefsreview.com/dongfeng-yijing-x9-electric-test-drive-dealers-55-cities-december-2026/"
+        ],
+        [
+          "汽車之家純電版亮相資料",
+          "https://www.autohome.com.cn/news/202611/1318633.html"
+        ]
+      ],
+      "analysis": [
+        [
+          "前燈圖形",
+          "原廠標示車頭燈帶長 1.83 公尺，主照明配置在橫帶下方。"
+        ],
+        [
+          "前後比例",
+          "前輪靠近車身前端，較長的後懸接續第三排座位後方空間。"
+        ],
+        [
+          "尾部顯色",
+          "尾燈橫跨整個尾門，由多顆小燈珠排成同一條發光帶。"
+        ],
+        [
+          "前艙排列",
+          "雙聯螢幕沿儀表板橫向排列，三排六座維持與增程版相同配置。"
+        ]
+      ],
+      "image": {
+        "file": "news-dongfeng-yijing-x9-bev-test.webp",
+        "alt": "奕境 X9 純電版棚拍前側，前端長燈帶與六座休旅車身",
+        "credit": "奕境（經汽車之家）",
+        "credit_url": "https://www.autohome.com.cn/news/202611/1318633.html"
+      }
+    },
+    {
+      "id": "gac-toyota-bullet-mpv",
+      "brand": "廣汽豐田",
+      "tag": "原廠剪影",
+      "date": "2026-12-26",
+      "title": "廣汽豐田預告流線單廂車，剪影呼應初代 Previa",
+      "orig": "Toyota Previa起死回生重啟MPV級距新戰場？廣汽豐田釋出全新「子彈頭」造型新車預告",
+      "summary": "廣汽豐田造型團隊於 12 月 22 日公開剪影，將新舊兩道流線車影並置。U-CAR 在 26 日拆解新車與初代 Previa 的輪廓呼應，車名與動力仍待原廠公布。",
+      "sources": [
+        [
+          "U-CAR",
+          "https://news.u-car.com.tw/news/article/90606"
+        ],
+        [
+          "廣汽豐田預告圖（經車家號）",
+          "https://chejiahao.autohome.com.cn/info/27161280"
+        ],
+        [
+          "Motor1（預告發布日）",
+          "https://www.motor1.com/news/820055/toyota-previa-teaser-revival/"
+        ]
+      ],
+      "analysis": [
+        [
+          "單廂輪廓",
+          "新車前端由低處沿斜線抬高至車頂，車頭與乘員區連成同一條弧線。"
+        ],
+        [
+          "對照手法",
+          "同張預告圖以初代 Previa 風格的輪廓作對照，清楚交代新案造型的歷史參照。"
+        ],
+        [
+          "燈組線索",
+          "剪影只讓車頭的燈光和車尾邊緣透露位置，燈組的具體形狀仍待正式發表確認。"
+        ]
+      ],
+      "image": {
+        "file": "news-gac-toyota-bullet-mpv.webp",
+        "alt": "廣汽豐田預告圖，右側為新車低矮的單廂剪影",
+        "credit": "廣汽豐田（經 U-CAR）",
+        "credit_url": "https://news.u-car.com.tw/news/article/90606"
+      }
+    },
+    {
+      "id": "fiat-grizzly-fastback",
+      "brand": "Fiat",
+      "tag": "布魯塞爾展出",
+      "date": "2026-12-26",
+      "title": "Fiat Grizzly 雙車型赴布魯塞爾，斜背版保留獨立輪廓",
+      "orig": "Fiat à Bruxelles 2027 : deux Grizzly, les 70 ans de la 500 et une surprise le 8 janvier",
+      "summary": "Fiat 將在 2027 年 1 月的布魯塞爾車展並列 Grizzly 和 Grizzly Fastback，3 月安排媒體試駕、4 月上市。兩款都定位為家用休旅，主要的外形差別在車頂後段。",
+      "sources": [
+        [
+          "iTransports（12/26）",
+          "https://www.itransports.fr/fiat-bruxelles-2027-grizzly-grizzly-fastback-70-ans-500/"
+        ],
+        [
+          "Stellantis 布魯塞爾參展公告",
+          "https://www.media.stellantis.com/de-de/fiat/press/fiat-auf-dem-bruesseler-autosalon-2027-ein-italienisches-loft-im-herzen-europas-eine-erneuerte-modellpalette-und-70-jahre-fiat-500"
+        ],
+        [
+          "Fiat 設計發布",
+          "https://www.media.stellantis.com/em-en/fiat/press/fiat-celebrates-its-127th-anniversary-with-the-reveal-of-grizzly-and-grizzly-fastback"
+        ],
+        [
+          "Stellantis 瑞士展出資料",
+          "https://www.media.stellantis.com/ch-de/fiat/press/fiat-grizzly-und-fiat-grizzly-fastback-feiern-schweizer-premiere-an-der-auto-zuerich"
+        ],
+        [
+          "圖片授權 CC BY-SA 4.0",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+      ],
+      "analysis": [
+        [
+          "兩種車頂",
+          "一般版車頂平伸到尾門上方，Fastback 版把後半段車頂與後窗一起往下帶。"
+        ],
+        [
+          "車尾比例",
+          "斜背版尾門玻璃斜置，玻璃下方仍留出一段高度明確的尾部鈑件。"
+        ],
+        [
+          "共通語彙",
+          "兩款都使用厚實的輪拱與下護板，車頂輪廓成為遠看時的主要辨識線索。"
+        ]
+      ],
+      "image": {
+        "file": "news-fiat-grizzly-fastback.webp",
+        "alt": "蘇黎世車展的黃色 Fiat Grizzly Fastback，後窗與車頂向尾門下斜",
+        "credit": "Alexander Migl（Wikimedia Commons，CC BY-SA 4.0，裁切）",
+        "credit_url": "https://commons.wikimedia.org/wiki/File:Fiat_Grizzly_Fastback_Auto_Zuerich_2026_IMG_9135.jpg"
+      }
+    },
+    {
+      "id": "mercedes-c-class-electric",
+      "brand": "Mercedes-Benz",
+      "tag": "英國首試",
+      "date": "2026-12-26",
+      "title": "Mercedes-Benz 純電 C-Class 英國首試，車頭以 1,050 點光源構成",
+      "orig": "Mercedes-Benz C-Class Electric first drive – executive EV elegance",
+      "summary": "T3 在英國試駕 C 400 4MATIC AMG Line Premium Plus，實拍呈現日行燈、主動發光的格柵面板與車尾四個星形燈。英國目前先提供四輪驅動車型。",
+      "sources": [
+        [
+          "T3 英國首試",
+          "https://www.t3.com/auto/electric-vehicles/mercedes-benz-c-class-electric-first-drive-executive-ev-elegance"
+        ],
+        [
+          "Mercedes-Benz 設計說明",
+          "https://media.mercedes-benz.com/en/article/75968d7a-faa7-4687-9119-2a3c2794f748"
+        ]
+      ],
+      "analysis": [
+        [
+          "格柵像素",
+          "封閉格柵面板的 1,050 個發光點會在解鎖、上鎖或充電時顯示動畫。"
+        ],
+        [
+          "前後燈組",
+          "日行燈採三芒星，車尾在左右各重複兩次，中間用黑色飾帶連接。"
+        ],
+        [
+          "車尾比例",
+          "後窗向短行李廂滑落，燈組位置較高，保桿下方保留較厚的車身體量。"
+        ],
+        [
+          "車頂玻璃",
+          "試駕車的全景車頂可切換透明與霧化區段，霧化時浮現三芒星圖案。"
+        ]
+      ],
+      "image": {
+        "file": "news-mercedes-c-class-electric.webp",
+        "alt": "英國試駕的 Mercedes-Benz C 400 4MATIC 純電房車",
+        "credit": "Mat Gallagher／T3",
+        "credit_url": "https://www.t3.com/auto/electric-vehicles/mercedes-benz-c-class-electric-first-drive-executive-ev-elegance"
+      }
+    },
+    {
+      "id": "kgm-rexton-phev-two-tone-showcase",
+      "brand": "KGM",
+      "tag": "展車雙色實拍 · 舊題新訊",
+      "date": "2026-12-27",
+      "title": "KGM Rexton PHEV 展出橘黑雙色實車，原廠用烤漆測反應",
+      "orig": "4390만원 렉스턴 PHEV, 풍부한 기본 사양…효율이 관건[카미경]",
+      "summary": "韓國媒體 Bloter 實拍 KGM 平澤展示會上的橘黑雙色 Rexton PHEV。設計中心主管李康確認雙色來自實際烤漆；這套搭配未列入首批販售的四色車漆。",
+      "sources": [
+        [
+          "Bloter（12/27）",
+          "https://www.bloter.net/news/articleView.html?idxno=682308"
+        ],
+        [
+          "KGM 原廠展車資料",
+          "https://allways.kg-mobility.com/kgm-%EB%A0%89%EC%8A%A4%ED%84%B4-phev-%EC%B5%9C%EC%B4%88-%EA%B3%B5%EA%B0%9C-%EC%82%AC%EC%A0%84-%EA%B3%84%EC%95%BD-%EC%8B%9C%EC%9E%91/"
+        ]
+      ],
+      "analysis": [
+        [
+          "分色邊界",
+          "黑色從車頂延伸至引擎蓋，橘色連接車門下半與前保桿，分界貼著腰線走。"
+        ],
+        [
+          "燈組對比",
+          "淺色燈塊放在黑色前格柵內，橘色漆落在燈組下方，形成兩層清楚的橫帶。"
+        ],
+        [
+          "展示用途",
+          "雙色展車用來觀察顧客反應。KGM 表示，是否納入日後特仕車仍待評估。"
+        ]
+      ],
+      "image": {
+        "file": "news-kgm-rexton-phev-two-tone-showcase.webp",
+        "alt": "KGM Rexton PHEV 於平澤展出的橘黑雙色車，黑色車頂與橘色下車身",
+        "credit": "趙在煥／Bloter",
+        "credit_url": "https://www.bloter.net/news/articleView.html?idxno=682308"
+      }
+    },
+    {
+      "id": "subaru-forester-wilderness-tas",
+      "brand": "Subaru",
+      "tag": "日本參展預告",
+      "date": "2026-12-27",
+      "title": "Subaru Forester Wilderness 原型車預告赴東京改裝車展",
+      "orig": "スバル「“日本未導入”4WD SUV」を東京オートサロンで公開へ！ 黒加飾＆専用タイヤ装着のタフ仕様「フォレスター ウィルダネス」とは",
+      "summary": "日本車媒報導，Subaru 將在 1 月東京改裝車展的戶外展區帶來第六代 Forester Wilderness 原型車。同區還將展出 Outback Wilderness 與 Levorg Layback 的戶外改裝版本。",
+      "sources": [
+        [
+          "くるまのニュース（經 Livedoor）",
+          "https://news.livedoor.com/article/detail/33166554/"
+        ],
+        [
+          "Subaru 參展公告",
+          "https://www.subaru.co.jp/news-en/2026_12_17_123638/"
+        ],
+        [
+          "U-CAR",
+          "https://news.u-car.com.tw/news/article/90608"
+        ]
+      ],
+      "analysis": [
+        [
+          "黑色外裝",
+          "Forester Wilderness 在輪拱與下保桿加大深色包覆，和上半部烤漆形成分界。"
+        ],
+        [
+          "車頭辨識",
+          "上方細燈、中央格柵與厚重下護板各自成層，維持車頭寬度。"
+        ],
+        [
+          "輪胎配置",
+          "較厚的全地形胎搭配深色輪圈，視覺重量更集中在底盤周圍。"
+        ]
+      ],
+      "image": {
+        "file": "news-subaru-forester-wilderness-tas.webp",
+        "alt": "Subaru 展出的藍色 Forester Wilderness 原型車官圖",
+        "credit": "Subaru（經 U-CAR）",
+        "credit_url": "https://news.u-car.com.tw/news/article/90608"
+      }
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "autocarpro-how-tata-motors-balanced-nostalgia-and-modernity-while-redesigning-the-new-sierra-129918",
+      "source": "Autocar Professional",
+      "credit": "Autocar Professional",
+      "kind": "interview",
+      "column": "設計師專訪",
+      "date": "2025-11-25",
+      "url": "https://www.autocarpro.in/news/how-tata-motors-balanced-nostalgia-and-modernity-while-redesigning-the-new-sierra-129918",
+      "orig": "How Tata Motors Balanced Nostalgia and Modernity While Redesigning the New Sierra",
+      "design_tag": "設計師專訪",
+      "title": "Tata Sierra：用深色車柱重現初代的環繞車窗",
+      "points": [
+        "團隊訪談車友與車主，確認初代 Sierra 的大面玻璃與直立 B 柱最有辨識度。",
+        "新版把環繞玻璃拆成多片，以深色車柱與飾面把後窗在視覺上連起來。",
+        "設計把前期概念回饋帶回量產條件，透過數位模擬、油土與實車反覆修整。",
+        "全景車頂與儀表板音響延續初代的採光與多人共乘經驗。"
+      ],
+      "image": {
+        "file": "col-tata-sierra-cover.jpg",
+        "alt": "Tata Sierra 黃色量產車的側後方，深色後窗沿車頂延伸",
+        "credit": "Tata Motors",
+        "credit_url": "https://www.tata.com/newsroom/business/tata-sierra-launch"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "先查清楚車主記得什麼",
+            "p": [
+              "Tata 訂下復活 Sierra 的方向前，先回看車友網站、論壇和 1991 年初代的設計，並直接和車主與俱樂部交談。設計主管 Martin Uhlarik 從訪談發現，不少人童年坐在後排時，記得透過大片側窗看出去的光線與視野。這讓團隊把明亮、開放的乘坐感拉到與外形辨識同等重要的位置。"
+            ]
+          },
+          {
+            "h": "把整片玻璃的印象拆開做",
+            "p": [
+              "初代的環繞玻璃和粗而直立的 B 柱，是 Uhlarik 想留下的兩個外觀特徵。複製原本的一整片玻璃，會遇上現代碰撞、翻滾保護、製造與成本上的限制。團隊改用多片車窗配深色柱件及上緣飾面。從側後方看，玻璃上方的黑色區塊沿著屋頂收邊，把原來的一整片視覺效果保留下來。"
+            ]
+          },
+          {
+            "h": "草圖分頭做，比例與量產一起收斂",
+            "p": [
+              "Uhlarik 在近期接受 HT Auto 採訪時說，Sierra 的早期構想從 2019 年啟動，2020 年展出電動概念車，2023 年再調整比例。普納設計室主導造型，英國和義大利工作室參與草圖與模型。方向定下後，團隊用數位模擬、油土和原型車，跟工程、空間配置及製造一起修整每個曲面與材料選擇。"
+            ]
+          },
+          {
+            "h": "後排視野與聲音也是設計起點",
+            "p": [
+              "量產座艙用全景車頂帶進光線，二排保留大片的側窗視野。儀表板把長條音響做到前方中央，聲音成了各排乘員共同感受到的功能。這些選擇回應了 Uhlarik 聽到的初代車主經驗，也讓復刻工作能具體落到多人同車時的感受。"
+            ]
+          },
+          {
+            "h": "在車系裡留出一個方正選項",
+            "p": [
+              "Tata 原本已在開發同級休旅，但當時還沒定案用 Sierra 車名。2020 年概念發表後收到強烈回饋，才延伸出後續量產案。比起同門 Curvv 偏向斜背，Sierra 以較直立的車身與容易辨認的窗區建立自己的定位，目標同時涵蓋記得舊車的買家與第一次認識 Sierra 的讀者。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "col-tata-sierra-side.jpg",
+            "alt": "Tata Sierra 側面，直立車柱之後由深色區域串接側窗",
+            "credit": "Autocar India",
+            "credit_url": "https://www.autocarindia.com/auto-images-amp/new-tata-sierra-reveal-exterior-interior-image-gallery-438934",
+            "section": 1
+          },
+          {
+            "file": "col-tata-sierra-quarter.jpg",
+            "alt": "Tata Sierra 側後方，尾窗與深色後柱形成連續窗區",
+            "credit": "Autocar India",
+            "credit_url": "https://www.autocarindia.com/auto-images-amp/new-tata-sierra-reveal-exterior-interior-image-gallery-438934",
+            "section": 2
+          },
+          {
+            "file": "col-tata-sierra-light.jpg",
+            "alt": "從後排上方看 Tata Sierra 的全景車頂與淺色內裝",
+            "credit": "Tata Motors",
+            "credit_url": "https://www.tata.com/newsroom/business/tata-sierra-launch",
+            "section": 3
+          },
+          {
+            "file": "col-tata-sierra-dash.jpg",
+            "alt": "Tata Sierra 前艙的橫向儀表板與音響區",
+            "credit": "Tata Motors",
+            "credit_url": "https://www.tata.com/newsroom/business/tata-sierra-launch",
+            "section": 3
+          }
+        ],
+        "sources": [
+          [
+            "HT Auto：Martin Uhlarik 專訪",
+            "https://auto.hindustantimes.com/auto/news/exterior-is-love-at-first-sight-interior-is-the-rationalization-of-whether-you-should-get-married-martin-uhlarik/amp-41798109336205.html"
+          ]
+        ],
+        "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "volvo-es90-nordico",
+      "kind": "car",
+      "car": "Volvo ES90",
+      "tag": "內裝 CMF",
+      "title": "ES90 用真木與無皮革包覆",
+      "date": "2025-07-10",
+      "deep": true,
+      "points": [
+        "Nordico 是可選的無皮革座椅包覆。",
+        "生質歸屬 PVC 搭配回收聚酯背布。",
+        "FSC 認證真木用於座艙飾件。",
+        "Dawn 淺灰米色取材自北歐居家室內。"
+      ],
+      "sources": [
+        [
+          "Volvo Cars 材料報告",
+          "https://www.volvocars.com/intl/media/press-releases/C72DED491BA1877F/"
+        ],
+        [
+          "Volvo Cars 內裝色與搭配",
+          "https://www.volvocars.com/au/cars/es90-electric/interior-design/"
+        ],
+        [
+          "Volvo Cars 材質工法",
+          "https://www.volvocars.com/uk/cars/es90-electric/technology/"
+        ],
+        [
+          "Wallpaper* 座艙實拍",
+          "https://www.wallpaper.com/transportation/volvo-es90-review"
+        ]
+      ],
+      "image": {
+        "file": "cmf-volvo-es90-cabin.jpg",
+        "alt": "Volvo ES90 前艙的淺色飾板、座椅與門板",
+        "credit": "Volvo Cars（經 Wallpaper*）",
+        "credit_url": "https://www.wallpaper.com/transportation/volvo-es90-review"
+      }
+    },
+    {
+      "id": "lexus-lc-structural-blue",
+      "kind": "paint",
+      "car": "Lexus LC",
+      "tag": "車漆工法",
+      "title": "Structural Blue 用微層反射顯色",
+      "date": "2017-10-09",
+      "deep": true,
+      "points": [
+        "Structural Blue 取材自藍色大閃蝶。",
+        "顏料微片的多層結構選擇性反射藍光。",
+        "微片經多次精製再加入車身漆層。",
+        "用於 LC Structural Blue Edition 車身。"
+      ],
+      "sources": [
+        [
+          "Lexus 歐洲新聞室",
+          "https://newsroom.lexus.eu/natures-brillance-captured---new-lexus-structural-blue/"
+        ]
+      ],
+      "image": {
+        "file": "cmf-lexus-structural-blue.jpg",
+        "alt": "行駛中的 Lexus LC，Structural Blue 漆面呈現高光和深色過渡",
+        "credit": "Lexus 歐洲新聞室",
+        "credit_url": "https://newsroom.lexus.eu/natures-brillance-captured---new-lexus-structural-blue/"
+      }
+    },
+    {
+      "id": "bcomp-porsche-gt4-flax-interior",
+      "kind": "material",
+      "car": "Bcomp × Porsche",
+      "tag": "亞麻複合材",
+      "title": "Cayman GT4 賽車座艙改用亞麻",
+      "date": "2021-09-28",
+      "deep": true,
+      "points": [
+        "Bcomp 以亞麻纖維接替九件碳纖內飾。",
+        "ampliTex 提供纖維織物複材表面。",
+        "powerRibs 在薄殼背面以格狀肋補強。",
+        "材料用於導風件、中控台、儀表與頂板。"
+      ],
+      "sources": [
+        [
+          "Bcomp／Porsche Motorsport",
+          "https://www.bcomp.com/news/porsche-gt4-race-car-gains-more-sustainable-interior/"
+        ]
+      ],
+      "image": {
+        "file": "cmf-bcomp-cayman-flax.jpg",
+        "alt": "Porsche Cayman GT4 賽車排檔座旁的亞麻複材織紋",
+        "credit": "Porsche AG（經 Bcomp）",
+        "credit_url": "https://www.bcomp.com/news/porsche-gt4-race-car-gains-more-sustainable-interior/"
+      }
+    }
+  ],
+  "hmi": [
+    {
+      "id": "byd-gods-eye-c-city-screen",
+      "kind": "case",
+      "brand": "BYD",
+      "tag": "介面與 HMI",
+      "title": "天神之眼 C 並排顯示導航與周邊車流",
+      "date": "2026-12-27",
+      "points": [
+        "示範畫面把地圖與附近車流分區並列，路線與周邊動態可同時查看。",
+        "駕駛儀表也保留精簡的環境提示，視線回到方向盤前仍能掌握狀態。",
+        "中央螢幕把主要畫面留給行車資訊，常用入口集中在底部一列。",
+        "比亞迪 12 月 27 日啟動城市領航視覺版更新，依車型分批推送。"
+      ],
+      "image": {
+        "file": "hmi-byd-gods-eye-c.jpg",
+        "alt": "比亞迪道路示範中的駕駛儀表和中央螢幕，中央畫面並列地圖與車流",
+        "credit": "BYD (via 汽車之家)",
+        "credit_url": "https://www.autohome.com.cn/news/202612/1319229.html"
+      },
+      "sources": [
+        [
+          "汽車之家（12/27）",
+          "https://www.autohome.com.cn/news/202612/1319229.html"
+        ],
+        [
+          "IT之家（12/27）",
+          "https://www.ithome.com/1/048/226.htm"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "tag": "能耗認證",
+      "region": "台灣",
+      "date": "2026-12-27",
+      "title": "Qashqai e-Power 台灣認證平均油耗 22.5 km/L",
+      "summary": "U-CAR 整理能源署 11 月進口小客車能耗資料，指出 Nissan Qashqai e-Power 取得能源效率 1 級。這是實驗室認證值，也讓上市前已有可查的油耗基準。",
+      "sources": [
+        [
+          "U-CAR 整理能源署資料",
+          "https://news.u-car.com.tw/news/article/90611"
+        ]
+      ]
+    },
+    {
+      "tag": "電動公車",
+      "region": "台灣",
+      "date": "2026-12-26",
+      "title": "基隆電動公車首批 10 輛載客，先走三條線",
+      "summary": "基隆首批採購 30 輛鴻華先進 Model T，先將 10 輛投入 103、107、203 線。車隊上路前共跑 174 趟測試，包含培德路陡坡與八斗子山莊迴轉點。",
+      "sources": [
+        [
+          "U-CAR",
+          "https://news.u-car.com.tw/news/article/90605"
+        ],
+        [
+          "基隆市政府",
+          "https://www.klcg.gov.tw/tw/klcg1/3168-325979.html"
+        ]
+      ]
+    },
+    {
+      "tag": "產業",
+      "region": "日本",
+      "date": "2026-12-26",
+      "title": "報導：Toyota 與 Nissan 探詢油電動力合作",
+      "summary": "路透報導 Toyota 曾接觸 Nissan，討論引擎與油電技術供應。Toyota 表示目前沒有具體決定，Nissan 對相關市場推測未作評論。",
+      "sources": [
+        [
+          "路透社（經 Fidelity）",
+          "https://www.fidelity.com/news/article/top-news/202612230343RTRSNEWSCOMBINED_KBN3XS0S2-OUSBS_1"
+        ],
+        [
+          "Capital Times（12/26）",
+          "https://capitaltimes.asia/asia/japan/toyota-honda-approach-nissan-hybrid-capital-tie-up/"
+        ]
+      ]
+    },
+    {
+      "tag": "供應鏈",
+      "region": "歐洲",
+      "date": "2026-12-24",
+      "title": "歐洲製電動車如何認列電池來源，成員國仍待協商",
+      "summary": "《世界報》指出，歐盟成員國尚未就新車的歐洲製造認定達成共識。運輸與環境組織 T&E 主張將在地化要求推到電極等上游環節，讓電池供應鏈不只在歐洲組裝成品。",
+      "sources": [
+        [
+          "Le Monde",
+          "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
+        ]
+      ]
+    },
+    {
+      "tag": "製造",
+      "region": "美國",
+      "date": "2026-12-24",
+      "title": "Slate 電動皮卡在印第安納州啟動生產",
+      "summary": "Slate 公開華沙工廠的組裝畫面，首批電動皮卡已開始下線。工廠採單一基本車型，讓選配與外觀個人化留到基本車完成後處理。",
+      "sources": [
+        [
+          "Autoblog",
+          "https://www.autoblog.com/news/slates-25000-electric-truck-is-finally-rolling-off-the-line"
+        ],
+        [
+          "Slate 工廠說明",
+          "https://www.slate.auto/en/where-slate-is-made"
+        ]
+      ]
+    },
+    {
+      "tag": "製造",
+      "region": "中國",
+      "date": "2026-12-26",
+      "title": "第二代騰勢 N8 上市 44 天，累計下線一萬輛",
+      "summary": "騰勢總經理李慧公布第二代 N8 的生產里程碑。新一代改為五座，純電與插電式油電兩條動力線並行；這次公布的數字為工廠產量。",
+      "sources": [
+        [
+          "CarNewsChina",
+          "https://carnewschina.com/2026/12/26/byd-denza-n8-10000-production-units-44-days-china-launch/"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Fastback",
+    "zh": "斜背造型",
+    "layout": "compact",
+    "diagram": "term.svg",
+    "body": [
+      "斜背是指車頂後段沿著後窗一路向下，直到接近車尾的側面造型。",
+      "Fiat Grizzly Fastback 從後門上方開始降低車頂，斜面經過後窗、接到尾門上緣。",
+      "這個做法讓休旅車的車尾看起來更低，圖中橘色為 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "Fiat：兩款 Grizzly 的設計差異",
+        "https://www.media.stellantis.com/em-en/fiat/press/fiat-celebrates-its-127th-anniversary-with-the-reveal-of-grizzly-and-grizzly-fastback"
+      ],
+      [
+        "iTransports：Grizzly Fastback 車側後部實拍",
+        "https://www.itransports.fr/fiat-bruxelles-2027-grizzly-grizzly-fastback-70-ans-500/"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "晨霧灰米與結構藍",
+      "zh": "晨霧灰米與結構藍",
+      "intro": "以 Volvo 的 Dawn 淺灰米為座面靈感，取 Lexus Structural Blue 的冷藍放在前艙飾條。所列色值為本刊示意。",
+      "parts": [
+        [
+          "上儀表板／門上緣",
+          "岩礦灰",
+          "#42494F",
+          false,
+          "ip-upper",
+          {
+            "src": "Volvo Cars：Dawn",
+            "url": "https://www.volvocars.com/au/cars/es90-electric/interior-design/"
+          }
+        ],
+        [
+          "儀表板與門板飾條",
+          "冷光藍",
+          "#386C9A",
+          false,
+          "ip-decor",
+          {
+            "src": "Lexus：Structural Blue",
+            "url": "https://newsroom.lexus.eu/natures-brillance-captured---new-lexus-structural-blue/"
+          }
+        ],
+        [
+          "座椅中央織物",
+          "晨霧米",
+          "#D5CEC1",
+          false,
+          "seat-center",
+          {
+            "src": "Volvo Cars：Dawn",
+            "url": "https://www.volvocars.com/au/cars/es90-electric/interior-design/"
+          }
+        ],
+        [
+          "座椅側翼",
+          "苔灰褐",
+          "#9D958A",
+          false,
+          "seat-bolster",
+          {
+            "src": "Volvo Cars：Dawn",
+            "url": "https://www.volvocars.com/au/cars/es90-electric/interior-design/"
+          }
+        ],
+        [
+          "門板嵌飾",
+          "淺木灰",
+          "#B2A89A",
+          false,
+          "door-insert",
+          {
+            "src": "Volvo Cars：Dawn",
+            "url": "https://www.volvocars.com/au/cars/es90-electric/interior-design/"
+          }
+        ],
+        [
+          "縫線",
+          "霧銀",
+          "#DDE2E3",
+          false,
+          "stitch",
+          {
+            "src": "Volvo Cars：Dawn",
+            "url": "https://www.volvocars.com/au/cars/es90-electric/interior-design/"
+          }
+        ]
+      ],
+      "evidence": [
+        [
+          "Volvo Cars：Dawn 內裝",
+          "https://www.volvocars.com/au/cars/es90-electric/interior-design/"
+        ],
+        [
+          "Lexus：Structural Blue",
+          "https://newsroom.lexus.eu/natures-brillance-captured---new-lexus-structural-blue/"
+        ]
+      ],
+      "mood": [
+        "明淨",
+        "安靜",
+        "清爽"
+      ],
+      "mood_text": "前艙主面用礦灰降低亮度，大面座椅以灰米提亮。冷藍落在窄飾條與局部點綴，讓全車保留柔和的自然色調。",
+      "vars": {
+        "ip-upper": "#42494F",
+        "ip-decor": "#386C9A",
+        "seat-center": "#D5CEC1",
+        "seat-bolster": "#9D958A",
+        "door-insert": "#B2A89A",
+        "stitch": "#DDE2E3",
+        "door-lower": "#33393C",
+        "armrest": "#777576",
+        "console": "#53585A",
+        "steering": "#343B40",
+        "headliner": "light"
+      }
+    }
+  }
+}

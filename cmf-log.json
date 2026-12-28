@@ -1800,5 +1800,29 @@
   "angle": "ID. Buzz 把回收聚酯織進座椅",
   "url": "https://www.volkswagen-commercial-vehicles.be/idhub/content/dam/onehub_nfz/importers/be/models/id-buzz/Volkswagen-Commercial-Vehicles-Sustainability-Brochure-ID-Buzz.pdf#page=6",
   "image": "cmf-buzz-seaqual.jpg"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "car",
+  "car_key": "volvo-es90-nordico",
+  "angle": "ES90 用真木與無皮革包覆",
+  "url": "https://www.volvocars.com/intl/media/press-releases/C72DED491BA1877F/",
+  "image": "cmf-volvo-es90-cabin.jpg"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "paint",
+  "car_key": "lexus-lc-structural-blue",
+  "angle": "Structural Blue 用微層反射顯色",
+  "url": "https://newsroom.lexus.eu/natures-brillance-captured---new-lexus-structural-blue/",
+  "image": "cmf-lexus-structural-blue.jpg"
+ },
+ {
+  "date": "2026-12-28",
+  "kind": "material",
+  "car_key": "bcomp-porsche-gt4-flax-interior",
+  "angle": "Cayman GT4 賽車座艙改用亞麻",
+  "url": "https://www.bcomp.com/news/porsche-gt4-race-car-gains-more-sustainable-interior/",
+  "image": "cmf-bcomp-cayman-flax.jpg"
  }
 ]
