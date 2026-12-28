@@ -1,26 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "key": "col-aisd-antigravity-swarm",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=oz6sPkw6owI",
-  "topic": "antigravity-orchestrator-swarm-dynamic-workflows"
- },
- {
-  "date": "2026-11-26",
-  "key": "col-aisd-t3code",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=efw7W3A6N6E",
-  "topic": "t3code-multi-agent-ide"
- },
- {
-  "date": "2026-11-26",
-  "key": "col-songyin-pi-h3",
-  "creator_key": "dseditor",
-  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02CygtCPKnRx6JU1WPVHcxV1knxnrK94TNN51uDVAXncQsPWR7YaMh1wmJ26a3err5l",
-  "topic": "pi-h3-comfyui-acceleration-benchmark"
- },
- {
   "date": "2026-11-28",
   "key": "col-aisuperdomain-antigravity-6-features",
   "creator_key": "aisuperdomain",
@@ -299,5 +278,70 @@
   "creator_key": "lingdujieshuo",
   "url": "https://www.youtube.com/watch?v=RjYnfLAHGb8",
   "topic": "muse-video-2-multi-reference-timed-camera"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "col-dseditor-8zUBnsTl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid038EVgu5igw4kKeTsDYRChsje1vWBfMF5uXfD7q3fihdc9pnNwpCg78DHiL8zUBnsTl",
+  "topic": "minimax-h3-de-rope-motion-blur"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "col-dseditor-U284YzMl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02TbWDBaCSdH6fmrTiPzEZCQucxQnBvfhWs8VWoXLzB79mmxbvsYy9sLrvJU284YzMl",
+  "topic": "minimax-h3-hybrid-lora-troubleshooting"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "col-t8-yue2-46b-node",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=6GcbAE6idkg",
+  "topic": "yue2-4.6b-comfyui-model-service"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "check-2026-12-28-t8star-aix",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/@T8star-Aix/videos",
+  "topic": "youtube-check",
+  "outcome": "selected",
+  "latest_upload_date": "2026-12-27",
+  "latest_video_id": "6GcbAE6idkg",
+  "note": "YuE2 範例工作流、節點與模型可核對。"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "check-2026-12-28-work-fisher",
+  "creator_key": "work-fisher",
+  "url": "https://www.youtube.com/@Work-Fisher/videos",
+  "topic": "youtube-check",
+  "outcome": "outside_window",
+  "latest_upload_date": "2026-12-11",
+  "latest_video_id": "9_F0ZT4odUU",
+  "note": "最新常規影片已超過七日。"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "check-2026-12-28-aisuperdomain",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/@AIsuperdomain/videos",
+  "topic": "youtube-check",
+  "outcome": "already_published",
+  "latest_upload_date": "2026-12-22",
+  "latest_video_id": "poxbtG6zaCM",
+  "note": "Claude Opus 5.6 前端實測已刊於 12/24。"
+ },
+ {
+  "date": "2026-12-28",
+  "key": "check-2026-12-28-lingdujieshuo",
+  "creator_key": "lingdujieshuo",
+  "url": "https://www.youtube.com/@lingdujieshuo/videos",
+  "topic": "youtube-check",
+  "outcome": "not_selected",
+  "latest_upload_date": "2026-12-27",
+  "latest_video_id": "5hf04rCNOO0",
+  "note": "最新影片主題與說明欄缺少適合本期的實作內容。"
  }
 ]

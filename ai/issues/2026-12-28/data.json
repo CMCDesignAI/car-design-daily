@@ -1,0 +1,805 @@
+{
+  "date": "2026-12-28",
+  "weekday": "週一",
+  "issue_no": 80,
+  "lede": "NVIDIA 開放製作可編輯 Blender 場景的工具，以同一套車體與鏡頭重拍 40 秒拉力賽，展示三種天候；Grok Bot 個人方案暫時加倍每週用量，Claude 託管代理也能從終端機接手。松音比較 H3 快速轉身的修復畫格，本期另有用 Blender 固定車體、只改鏡頭的教學。",
+  "closed": [],
+  "open": [],
+  "news": [],
+  "ainews": [
+    {
+      "id": "nvidia-nano-code2video-rally",
+      "org": "NVIDIA Research",
+      "tag": "AI 輔助汽車設計 · 開源工具",
+      "date": "2026-12-24",
+      "short_title": "NVIDIA 公開 Blender 拉力賽場景製作工具",
+      "title": "NVIDIA 開源 nano-code2video，用可編輯的 Blender 場景重拍 40 秒拉力賽",
+      "orig": "A rally in the rain · nano-code2video",
+      "one": "同一套賽車、懸吊與鏡頭可分別輸出雨天、陰天和晴天，讓團隊能改參數重拍設計展示。",
+      "summary": "NVIDIA 12 月 24 日公開 nano-code2video 的代理執行工具，採 Apache 2.0 授權。團隊用 GPT-6.3 Astra 在 Blender 重作 OpenAI 的拉力賽示範，三種天候共用道路、鏡頭與 19,201 筆車輛狀態資料。官方專案頁可並排看 4K 成片與線框，也能查看輪胎震動如何傳到車身和鏡頭。這是需要叢集運算的研究示範，完整製作流程另需模型用量及 GPU 資源。",
+      "links": [
+        [
+          "NVIDIA 拉力賽案例",
+          "https://nanolize.github.io/nanolize-rally/"
+        ],
+        [
+          "NVIDIA 開源工具與授權",
+          "https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/README.md"
+        ],
+        [
+          "NVIDIA 12 月 24 日開源紀錄",
+          "https://github.com/NVlabs/nanolize/commit/9c29eaff81403f455403a0e87db878cf99be35d2"
+        ]
+      ],
+      "image": {
+        "file": "nvidia-rally.webp",
+        "alt": "NVIDIA 官方渲染畫格，從駕駛肩後看方向盤、儀表與擋風玻璃外的濕滑林道。",
+        "credit": "NVIDIA Research（專案示例）",
+        "credit_url": "https://nanolize.github.io/nanolize-rally/"
+      },
+      "gloss": []
+    },
+    {
+      "id": "grok-bot-grokmas-2026",
+      "org": "xAI",
+      "tag": "產品與方案更新",
+      "date": "2026-12-28",
+      "short_title": "Grok Bot 個人方案每週用量加倍至 1 月 4 日",
+      "title": "Grok Bot 公布 27 項更新，個人方案每週用量加倍至 1 月 4 日",
+      "orig": "Merry Grokmas! 27 new updates for you to try",
+      "one": "可請 Bot 監看網頁降價或補貨，個人方案可在活動期間用較高額度試做例行任務。",
+      "summary": "Holiday 更新彙整列出網頁監看、Slack 串內標記、iMessage、Apple CarPlay，以及 150 多個新增連接項目。Bot 偵測到已連接工具的變動時可先詢問，再執行需要確認的操作。通話支援範圍列為美國、加拿大及英國，個人方案的加倍週額度至 2027 年 1 月 4 日。",
+      "links": [
+        [
+          "Grok Bot 團隊公告／X",
+          "https://x.com/kiaraplds/status/2137232375280967958"
+        ],
+        [
+          "公告文字備查",
+          "https://www.reddit.com/r/GrokBot/comments/1yuy75p/merry_grokmas_27_new_updates_for_you_to_try/"
+        ],
+        [
+          "官方例行任務觸發說明",
+          "https://docs.grok.com/grok-bot/routine-triggers"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    },
+    {
+      "id": "anthropic-cli-live-agent-attach",
+      "org": "Anthropic",
+      "tag": "開發工具更新",
+      "date": "2026-12-26",
+      "short_title": "Claude 託管代理可用終端機接回執行中的任務",
+      "title": "Anthropic 示範從本機終端機接上 Claude Managed Agents，執行中可補指令與審批",
+      "orig": "Advent of Claude Day 26: Claude Platform — ant sessions connect",
+      "one": "長任務在雲端執行時，開發者可從終端機看進度、補充要求並批准或拒絕工具呼叫。",
+      "summary": "Anthropic 在 Advent of Claude 第 26 天示範以 ant beta:sessions connect 接到既有的雲端工作階段。終端機顯示即時紀錄，可傳送補充訊息並回應等候中的工具審批。離開終端機介面後，雲端工作階段會繼續跑，也可加上 --web 用瀏覽器檢視。",
+      "links": [
+        [
+          "Anthropic 團隊示範／X",
+          "https://x.com/adocomplete/status/2136930054898950427"
+        ],
+        [
+          "Anthropic 官方範例庫",
+          "https://github.com/anthropics/launch-your-agent/blob/main/cma-primitives.md"
+        ],
+        [
+          "12 月 27 日產品紀錄",
+          "https://aibriefing.dev/2026-12-27/"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    },
+    {
+      "id": "openai-search-ranking-memory-guide",
+      "org": "OpenAI",
+      "tag": "產品說明更新",
+      "date": "2026-12-24",
+      "short_title": "OpenAI 說明 ChatGPT 搜尋如何排名與套用記憶",
+      "title": "OpenAI 公開 ChatGPT 搜尋排序說明，關掉記憶後對話脈絡仍會影響結果",
+      "orig": "ChatGPT search recommendation, ranking, and personalization",
+      "one": "查找同一個主題時，可用新對話或無個人化選項，比較記憶、當前指令與位置對結果的影響。",
+      "summary": "官方說明列出相關性、資訊時效與查詢意圖等排序因素，外部搜尋供應商的排名也可能影響來源面板。開啟記憶時，已記住的偏好可影響搜尋詞和答案。關掉記憶後，當前對話、自訂指令，以及可用的位置資訊仍可能影響結果。OpenAI 也說明了如何試跑一次較少個人化的搜尋。",
+      "links": [
+        [
+          "OpenAI 搜尋說明",
+          "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization"
+        ],
+        [
+          "文件公開日期與摘要",
+          "https://markenote.jp/article/13117"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    },
+    {
+      "id": "baidu-xiaoda-desktop-beta",
+      "org": "百度",
+      "tag": "企業產品更新",
+      "date": "2026-12-23",
+      "short_title": "百度企業助理「小搭」開放桌面版內測申請",
+      "title": "百度開放企業助理「小搭」PC 內測申請，搭子與秒哒聯合版已上線",
+      "orig": "國內首個企業級主動服務助理「小搭」在滬發布",
+      "one": "企業可申請測試能辨識工作變化、並行推進多項任務的桌面助理。",
+      "summary": "百度在 12 月 23 日的上海活動公布「小搭」，並開放 PC 客戶端內測申請。依產品介紹，助理可用業務脈絡辨識變動，在同一入口協調數項工作。同時上線的「百度搭子 × 百度秒哒」聯合版已可在桌面、網頁與 App 使用，可把常用任務整理成可重複運行的工具。",
+      "links": [
+        [
+          "人民網活動報導",
+          "https://sh.people.com.cn/n2/2026/1224/c134768-41788536.html"
+        ],
+        [
+          "發布與上線範圍備查",
+          "https://finance.eastmoney.com/a/202612233962589121.html"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    },
+    {
+      "id": "tencent-qclaw-shutdown-workbuddy",
+      "org": "騰訊",
+      "tag": "服務停運",
+      "date": "2026-12-24",
+      "short_title": "騰訊 QClaw 停運，開放備份至 2027 年 3 月",
+      "title": "騰訊 QClaw 於 12 月 24 日停止服務，舊用戶仍可備份並轉往 WorkBuddy",
+      "orig": "腾讯 QClaw 微信远程办公 AI 助手宣布 12 月 24 日停运",
+      "one": "舊用戶可在 2027 年 3 月 24 日前從最新版客戶端匯出備份，或依官網流程轉移到 WorkBuddy。",
+      "summary": "QClaw 停止一般功能後，最新版客戶端的備份與遷移入口仍保留到 2027 年 3 月 24 日 00:00。依停運公告，配置、記憶、代理個性及對話可從客戶端備份，WorkBuddy 目前由個人版帳號授權遷移。騰訊也在 QClaw 官網保留退款入口。",
+      "links": [
+        [
+          "QClaw 停服與遷移入口",
+          "https://qclaw.qq.com/"
+        ],
+        [
+          "停運公告與備份細節",
+          "https://m.ithome.com/html/1006528.htm"
+        ],
+        [
+          "12 月 24 日停運追蹤",
+          "https://www.bjnews.com.cn/detail/1798083924129668.html"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    }
+  ],
+  "watch": [
+    {
+      "id": "minimax-h3",
+      "model": "MiniMax H3",
+      "kind": "影片與圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "title": "MiniMax H3 改作即時賽車畫面，能跟著同一條路轉彎",
+          "short_title": "MiniMax H3 改作即時賽車畫面，能跟著同一條路轉彎",
+          "one": "NVIDIA 團隊用賽車引擎先算道路和車姿，再用改造的 H3 把連續訊號變成有材質和光線的畫面。",
+          "summary": "StreamRender-H3 以 MiniMax H3 Ref2VA 為基礎。團隊示範以 1344 × 768、24 fps 渲染 20 段各一分鐘的賽車路線，並改用不同光線與塗裝。原型使用 8 張 NVIDIA GB200，適合觀察低細節模擬如何帶動視覺預覽。",
+          "links": [
+            [
+              "NVIDIA 專案與影片",
+              "https://nvlabs.github.io/Sana/Sol-Engine/StreamRender-H3/"
+            ],
+            [
+              "技術論文",
+              "https://arxiv.org/abs/2612.39090"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    },
+    {
+      "id": "qwen-image-2.1",
+      "model": "Qwen Image 2.1",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "title": "iGEN 工作流先裁參考區，再交給 Qwen 改圖",
+          "short_title": "iGEN 工作流先裁參考區，再交給 Qwen 改圖",
+          "one": "可先確認第二張圖的參考區，再讓 Qwen 依提示編輯第一張圖，避免把整幅參考照都帶進去。",
+          "summary": "iGEN ONE ONE 附有示例與多階段 ComfyUI 工作流。雙圖分支以 Smart Detection 找到參考區，再由 Image Crop by Mask 裁切。M 版可先把裁圖的色調朝第一張修正，再送入 Qwen Image 2.1；文件建議在指令寫清兩張圖各負責什麼。",
+          "links": [
+            [
+              "作者工作流、設定與示例",
+              "https://civarchive.com/models/3094503?modelVersionId=3533350"
+            ],
+            [
+              "ComfyUI 官方模型工作流",
+              "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2-1"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    },
+    {
+      "id": "krea-2",
+      "model": "Krea 2",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-22",
+          "title": "Krea 2 局部改色實測，雨傘案例從 107 秒縮到 31 秒",
+          "short_title": "Krea 2 局部改色實測，雨傘案例從 107 秒縮到 31 秒",
+          "one": "先做兩步全圖取樣，再只算需要變更的區域，適合試改小部位的顏色。",
+          "summary": "開發者在 RTX 4090 以 Krea 2 Turbo 實測，2368 × 1776 的雨傘改色從 107 秒縮為 31 秒。節點先找出變動範圍，完成裁區後再貼回，範圍外沿用原圖。較大的長椅人物案例只從 21.1 秒縮到 16.5 秒，全圖調光等需求則會回到全圖處理。",
+          "links": [
+            [
+              "作者節點與工作流",
+              "https://github.com/BenDLH/comfyui-krea2-efficient-edit"
+            ],
+            [
+              "作者對照測試",
+              "https://www.reddit.com/r/StableDiffusion/comments/1ypqmpu/3x_faster_krea2_edits_with_less_drift/"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    },
+    {
+      "id": "moss-image",
+      "model": "MOSS-Image",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "title": "MOSS-Image 的 Latentia Candid 更新手機照範例與取樣設定",
+          "short_title": "MOSS-Image 的 Latentia Candid 更新手機照範例與取樣設定",
+          "one": "可從公開範例重跑便拍感照片，再微調提示影響強度，觀察高光的變化。",
+          "summary": "Latentia Candid v1.1 Base 提供 1152 × 1536 範例與 ComfyUI 工作流。作者配置用 ER-SDE、30 步與 CFG 3.0，並建議降至 2.6–2.8 試較柔和的高光。最小的 W4A8 權重是 3.68 GiB，作者估計需 6–8 GB 顯存。",
+          "links": [
+            [
+              "AI Radar 工作流與範例整理",
+              "https://www.airadar.tv/ai-radar/zz-radar-moss-image-2026-12-27-am"
+            ],
+            [
+              "Comfy-Org MOSS-Image 權重",
+              "https://huggingface.co/Comfy-Org/MOSS-Image"
+            ]
+          ],
+          "image": null,
+          "gloss": [
+            [
+              "CFG",
+              "控制畫面受提示詞影響的程度。"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grokbot",
+      "model": "Grok Bot",
+      "kind": "教學與實用資訊",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-26",
+          "title": "Grok Bot 展示專案實測，用真實渲染圖修正走覽影片",
+          "short_title": "Grok Bot 展示專案實測，用真實渲染圖修正走覽影片",
+          "one": "使用者讓 Bot 做園區走覽與私有預覽網站，首版地形跑掉後，改為只用原有的渲染圖和照片。",
+          "summary": "作者用真實基地配置圖和渲染圖製作兩分鐘走覽影片，再把影片放進有可點選地圖的展示網站。第一版影片曾自行增添錯誤配置，後來加上只能使用真實素材的指令，並逐格檢查轉場。",
+          "links": [
+            [
+              "使用者實作與修正紀錄",
+              "https://www.reddit.com/r/GrokBot/comments/1yt9u96/what_are_you_building_with_grok_bot_over/"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "col-dseditor-8zUBnsTl",
+      "creator": "松音",
+      "creator_key": "dseditor",
+      "platform": "Facebook",
+      "date": "2026-12-27",
+      "title": "松音實測重跑 H3 片段，修復轉身畫格的動作模糊",
+      "short_title": "松音實測重跑 H3 片段，修復轉身畫格的動作模糊",
+      "orig": "Minmax H3的動作修復。",
+      "one": "用同一個轉身畫格比較原片、重生與 de-rope，快速看出修復有沒有把模糊的臉救回來。",
+      "points": [
+        "作者的三格比較中，原片與未放慢重生的畫格都看不清臉，de-rope 版本在同一個轉身瞬間保留較清楚的臉部。",
+        "作者說 de-rope 會針對模糊段落做影片對影片修復，這次估計會多花約一倍的生成時間。",
+        "若要先試較省時的做法，作者建議在 T8 的節點或 Selflift 配合第二輪取樣調整 Sigmas，貼文附有一組起始值。"
+      ],
+      "url": "https://www.facebook.com/dseditorlab/posts/pfbid038EVgu5igw4kKeTsDYRChsje1vWBfMF5uXfD7q3fihdc9pnNwpCg78DHiL8zUBnsTl",
+      "links": [],
+      "image": {
+        "file": "col-dseditor-8zUBnsTl.webp",
+        "alt": "同一個轉身動作的三格對照，依序為原片、未放慢重生和 de-rope 修復。",
+        "credit": "松音（Facebook 貼文附圖）",
+        "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid038EVgu5igw4kKeTsDYRChsje1vWBfMF5uXfD7q3fihdc9pnNwpCg78DHiL8zUBnsTl"
+      },
+      "gloss": [
+        [
+          "Sigmas",
+          "取樣各步使用的雜訊強度，會影響第二輪保留多少原畫面。"
+        ]
+      ]
+    },
+    {
+      "id": "col-dseditor-U284YzMl",
+      "creator": "松音",
+      "creator_key": "dseditor",
+      "platform": "Facebook",
+      "date": "2026-12-27",
+      "title": "松音用雨夜畫格比較 H3 模型，建議從混合底模逐一加 LoRA",
+      "short_title": "松音用雨夜畫格比較 H3 模型，建議從混合底模逐一加 LoRA",
+      "orig": "更新模型組中，稍微看了一下。",
+      "one": "先固定底模，再一項一項加需要的 LoRA，畫面出問題時比較容易找出是哪個組件造成的。",
+      "points": [
+        "作者用同一個雨夜咖啡廳畫面並排比較 Turbo 4+4、PRISM + LoRA 4+4，以及兩組 V3 取樣設定。",
+        "作者指出這組示例裡 PRISM 偏油亮，也提醒有些 Sulphur3 混合款可能自行帶出字幕。",
+        "作者建議先用帶 ref2va 的 INT8 混合底模，再按需求單獨掛 LoRA，逐次檢查輸出。"
+      ],
+      "url": "https://www.facebook.com/dseditorlab/posts/pfbid02TbWDBaCSdH6fmrTiPzEZCQucxQnBvfhWs8VWoXLzB79mmxbvsYy9sLrvJU284YzMl",
+      "links": [],
+      "image": {
+        "file": "col-dseditor-U284YzMl.webp",
+        "alt": "同一個雨夜咖啡廳畫面，以四種 MiniMax H3 模型或取樣設定並排。",
+        "credit": "松音（Facebook 貼文附圖）",
+        "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid02TbWDBaCSdH6fmrTiPzEZCQucxQnBvfhWs8VWoXLzB79mmxbvsYy9sLrvJU284YzMl"
+      },
+      "gloss": [
+        [
+          "LoRA",
+          "掛在底模上的小型補強檔，可改風格或增加特定能力。"
+        ]
+      ]
+    },
+    {
+      "id": "col-t8-yue2-46b-node",
+      "creator": "T8star-Aix",
+      "creator_key": "t8star-aix",
+      "platform": "YouTube",
+      "date": "2026-12-27",
+      "title": "T8star-Aix 示範在 ComfyUI 切換 YuE2 4.6B v2",
+      "short_title": "T8star-Aix 示範在 ComfyUI 切換 YuE2 4.6B v2",
+      "orig": "开源音乐媲美闭源！YuE2 3B直升4.6B！人声听感大幅度增强，T8开源整合包，节点，训练器",
+      "one": "從現有 3B 流程切到新底模時，可先設定較短的原創曲試聽，再決定是否跑完整輸出。",
+      "points": [
+        "作者提供 ComfyUI 節點及模型下載。既有工作流預設仍用 3B，可打開 4.6B v2 範本，或在模型服務節點選擇新底模。",
+        "4.6B v2 權重要另外下載，放在模型庫指定目錄，與 YuE2-Vae 並列。同一條生成鏈要接同一個模型服務輸出。",
+        "作者建議短曲測試把 max_seconds 先設為 90 秒以減少預留顯存，達到上限時輸出會被截斷。"
+      ],
+      "url": "https://www.youtube.com/watch?v=6GcbAE6idkg",
+      "links": [
+        [
+          "T8 ComfyUI 節點與說明",
+          "https://github.com/T8mars/Comfyui-YuE2-T8"
+        ],
+        [
+          "YuE2 4.6B v2 模型卡",
+          "https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B_v2"
+        ]
+      ],
+      "image": {
+        "file": "col-t8-yue2-46b-node.webp",
+        "alt": "T8star-Aix 介紹 YuE2 新版與 ComfyUI 節點的影片封面。",
+        "credit": "T8star-Aix（YouTube 縮圖）",
+        "credit_url": "https://www.youtube.com/watch?v=6GcbAE6idkg"
+      },
+      "gloss": []
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "krea2-efficient-edit-local-crop",
+      "title": "用 Krea 2 Efficient Edit 只重算車稿的改色區域",
+      "learn": "把既有 Krea 2 Edit 接上局部取樣節點，試改後視鏡殼顏色，再檢查車窗及車身線條是否跑掉。",
+      "level": "中階",
+      "kind": "追蹤模型教學",
+      "vram": "依節點文件與模型版本為準。開發者比較測試使用 RTX 4090。",
+      "steps": [
+        "先安裝 comfyui-krea2edit 1.2.5 以上與所需模型，再安裝 Efficient Edit，載入作者提供的工作流 JSON。",
+        "確認 Krea 2 模型已掛上 Identity Edit LoRA，並將文字編碼的兩個輸出、VAE 與車稿接到 Efficient Edit。在指令中指定只把左側後視鏡外殼改成黑色。",
+        "以相同種子分別跑 crop 和 whole frame。查看 crop_mask 標出的貼回範圍，檢查後視鏡邊緣與周圍鈑件，並比較耗時。"
+      ],
+      "links": [
+        [
+          "節點、接線與範例工作流",
+          "https://github.com/BenDLH/comfyui-krea2-efficient-edit"
+        ],
+        [
+          "Krea2Edit 依賴節點",
+          "https://github.com/lbouaraba/comfyui-krea2edit"
+        ],
+        [
+          "範例工作流 JSON",
+          "https://github.com/BenDLH/comfyui-krea2-efficient-edit/blob/main/example_workflows/krea2_efficient_edit.json"
+        ]
+      ],
+      "gloss": []
+    },
+    {
+      "id": "blender-camera-keyframe-grey-car",
+      "title": "在 Blender 固定車體與燈光，只調整展示鏡頭",
+      "learn": "讓攝影機對準灰模，保存兩個鏡位，先用低畫質預覽找出最能讀到車肩折線的角度。",
+      "level": "入門",
+      "kind": "常青教學",
+      "vram": "依 Blender 場景與渲染器為準，可先用視窗預覽。",
+      "steps": [
+        "打開有車體的 Blender 場景，在車身中央放一個 Empty。對攝影機加 Track To，將 Empty 設為目標，攝影機可用 -Z 朝向、Y 朝上。",
+        "在第 1 格把攝影機移到前 3/4。用 I 插入位置關鍵影格。移到第 96 格，將攝影機移到另一個角度，再插入位置關鍵影格。",
+        "播放時間軸看取景，必要時加一個中段鏡位以免攝影機切過車體。保留同一車體和燈光，先比較起、中、終三張預覽。"
+      ],
+      "links": [
+        [
+          "Blender 關鍵影格手冊",
+          "https://docs.blender.org/manual/en/latest/animation/keyframes/introduction.html"
+        ],
+        [
+          "Blender Track To 手冊",
+          "https://docs.blender.org/manual/en/latest/animation/constraints/tracking/track_to.html"
+        ]
+      ],
+      "gloss": [
+        [
+          "關鍵影格",
+          "儲存某一刻的位置或方向，軟體可補算中間的移動。"
+        ]
+      ]
+    }
+  ],
+  "video": {
+    "title": "Grok Bot 官方工作坊，示範用 Notion 更新與網頁降價觸發任務",
+    "orig": "What's new in Grok Bot #4",
+    "channel": "Grok",
+    "youtube_id": "xl8e_5ukUZc",
+    "url": "https://www.youtube.com/watch?v=xl8e_5ukUZc",
+    "date": "2026-12-23",
+    "thumb": {
+      "file": "video-grok-workshop.webp",
+      "alt": "Grok Bot 官方工作坊第 4 集影片封面。",
+      "credit": "Grok（YouTube 縮圖）",
+      "credit_url": "https://www.youtube.com/watch?v=xl8e_5ukUZc"
+    },
+    "one": "從 26:51 看事件型例行任務的接法，32:00 有監看 Notion 待辦與網頁即時降價的示範。"
+  },
+  "caveats": [
+    "文字榜依 Arena 官方資料集的 12 月 24 日快照。文生圖與文生影片於 12 月 28 日複查，三榜均無重大異動。",
+    "Grok Bot 節慶方案與更新項目依團隊 X 貼文及其文字轉載。百度「小搭」的內測狀態依活動報導。"
+  ],
+  "leaderboards": {
+    "snapshot": "2026-12-28",
+    "compared_to": "2026-12-26",
+    "boards": [
+      {
+        "id": "text",
+        "title": "文字 LLM 總榜",
+        "en": "Text Arena · Overall",
+        "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+        "source_url": "https://arena.ai/leaderboard/chat/text",
+        "metric": "Arena score",
+        "as_of": "2026-12-24",
+        "fetched": "2026-12-28",
+        "carried_from": "2026-12-26",
+        "latest_as_of": "2026-12-24",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT-6.3 Astra (Max)",
+            "org": "OpenAI",
+            "score": 1548,
+            "ci": 10
+          },
+          {
+            "rank": 2,
+            "model": "Gemini 4 Carbon (High)",
+            "org": "Google",
+            "score": 1539,
+            "ci": 6
+          },
+          {
+            "rank": 3,
+            "model": "Gemini 4 Argon (High)",
+            "org": "Google",
+            "score": 1531,
+            "ci": 5
+          },
+          {
+            "rank": 4,
+            "model": "Gemini 4 Neon (xHigh)",
+            "org": "Google",
+            "score": 1528,
+            "ci": 6,
+            "delta": 1
+          },
+          {
+            "rank": 5,
+            "model": "Claude Fable 5.1 (Max)",
+            "org": "Anthropic",
+            "score": 1511,
+            "ci": 5
+          },
+          {
+            "rank": 6,
+            "model": "Claude Opus 5.5 (High)",
+            "org": "Anthropic",
+            "score": 1510,
+            "ci": 5
+          },
+          {
+            "rank": 7,
+            "model": "Muse Wonder (Max)",
+            "org": "Meta",
+            "score": 1507,
+            "ci": 5,
+            "move": 2,
+            "delta": 2
+          },
+          {
+            "rank": 8,
+            "model": "Gemini 4 Hydrogen (xHigh)",
+            "org": "Google",
+            "score": 1506,
+            "ci": 6,
+            "move": -1
+          },
+          {
+            "rank": 9,
+            "model": "Claude Opus 5 (Max)",
+            "org": "Anthropic",
+            "score": 1506,
+            "ci": 5,
+            "move": -1
+          },
+          {
+            "rank": 10,
+            "model": "Gemini Helium (xHigh)",
+            "org": "Google",
+            "score": 1504,
+            "ci": 10
+          }
+        ],
+        "compared_to": "2026-12-26",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      },
+      {
+        "id": "image",
+        "title": "文生圖排行",
+        "en": "Text-to-Image · AA-Image-T2I v2.1",
+        "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+        "metric": "Elo",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-28",
+        "carried_from": "2026-12-25",
+        "latest_as_of": "2026-12-28",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT Image 2.6 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1265,
+            "ci": 13,
+            "released": "Nov 2026",
+            "delta": -1
+          },
+          {
+            "rank": 2,
+            "model": "GPT Image 2.6 Flare (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 11,
+            "released": "Nov 2026",
+            "delta": 1
+          },
+          {
+            "rank": 3,
+            "model": "GPT Image 2.5 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 2
+          },
+          {
+            "rank": 4,
+            "model": "GPT Image 2.5 Flare (max)",
+            "org": "OpenAI",
+            "score": 1214,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 1
+          },
+          {
+            "rank": 5,
+            "model": "Nano Banana 3",
+            "org": "Google",
+            "score": 1214,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 6,
+            "model": "MAI-Image-2.7",
+            "org": "Microsoft AI",
+            "score": 1206,
+            "ci": 12,
+            "released": "Nov 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "GPT Image 2 (high)",
+            "org": "OpenAI",
+            "score": 1200,
+            "ci": 11,
+            "released": "Apr 2026",
+            "delta": 2
+          },
+          {
+            "rank": 8,
+            "model": "Muse Image 2",
+            "org": "Meta",
+            "score": 1186,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 9,
+            "model": "FLUX 3.1 Image (Fast)",
+            "org": "Black Forest Labs",
+            "score": 1185,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "FLUX 3.1 Image (Quality)",
+            "org": "Black Forest Labs",
+            "score": 1183,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 1
+          }
+        ],
+        "compared_to": "2026-12-26",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      },
+      {
+        "id": "video",
+        "title": "文生影片排行",
+        "en": "Text-to-Video · AA-Video-T2V v2.1",
+        "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-28",
+        "metric": "Elo",
+        "carried_from": "2026-12-25",
+        "latest_as_of": "2026-12-28",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "Kling 4.5 Preview",
+            "org": "KlingAI",
+            "score": 1269,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 2,
+            "model": "Muse Video 2 (720p)",
+            "org": "Meta",
+            "score": 1262,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 3,
+            "model": "Dreamina Seedance 2.6",
+            "org": "ByteDance Seed",
+            "score": 1238,
+            "ci": 14,
+            "released": "Dec 2026"
+          },
+          {
+            "rank": 4,
+            "model": "PixVerse V7",
+            "org": "PixVerse",
+            "score": 1208,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 5,
+            "model": "HappyWan",
+            "org": "Alibaba",
+            "score": 1197,
+            "ci": 14,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 6,
+            "model": "Agnes Video 3.0 Preview",
+            "org": "Sapiens AI",
+            "score": 1174,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "Utopai X",
+            "org": "Utopai Studios",
+            "score": 1172,
+            "ci": 11,
+            "released": "Sep 2026",
+            "delta": 0
+          },
+          {
+            "rank": 8,
+            "model": "Wan 3.0",
+            "org": "Alibaba",
+            "score": 1168,
+            "ci": 11,
+            "released": "Aug 2026",
+            "delta": 0
+          },
+          {
+            "rank": 9,
+            "model": "MiniMax H3 (768p)",
+            "org": "MiniMax",
+            "score": 1162,
+            "ci": 11,
+            "released": "Jul 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "Hyperflow H3",
+            "org": "Video Rebirth",
+            "score": 1157,
+            "ci": 12,
+            "released": "Sep 2026",
+            "delta": 0
+          }
+        ],
+        "compared_to": "2026-12-26",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      }
+    ]
+  }
+}
