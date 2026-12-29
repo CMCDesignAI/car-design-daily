@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fetch and deduplicate daily image candidates; cache under a date and source."""
-import argparse, hashlib, json, re, shutil, subprocess, sys, tempfile
+import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile
 from datetime import datetime
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode, unquote
