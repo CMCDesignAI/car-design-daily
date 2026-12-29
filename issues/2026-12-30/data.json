@@ -1,0 +1,682 @@
+{
+  "date": "2026-12-30",
+  "weekday": "週三",
+  "issue_no": 82,
+  "lede": "騰勢 Z 在中國推出硬頂、敞篷與賽道版，三種車尾各有不同做法。Porsche 純電 718 Boxster 的 GTS 字樣出現在充電蓋上，Fiat 用布魯塞爾展場影片預告一輛小車。奧山清行公開 Kode28 的偽裝測試照，低車鼻與圓尾燈已可辨認。專欄看 Renault 如何以兩座縮尺模型定下 8 Gordini Concept 的造型。色材比較 Bentley 漸層紫漆與 Kia 植物基座椅表皮，介面則看 Tesla 如何預覽停車方向。",
+  "design_news": [
+    {
+      "id": "denza-z-china-launch",
+      "brand": "Denza",
+      "tag": "中國上市",
+      "date": "2026-12-29",
+      "title": "騰勢 Z 在中國上市，硬頂與賽道版採兩種尾翼",
+      "orig": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
+      "summary": "騰勢在中國正式推出 Z 純電雙門跑車，硬頂、敞篷與賽道版分別採用不同的車頂與車尾配置。硬頂版從人民幣 53.99 萬元起，賽道版在中國每年限量 65 輛。",
+      "analysis": [
+        [
+          "低寬車頭",
+          "狹長頭燈貼著前輪拱內側，低車鼻上方留出兩道導流開口。"
+        ],
+        [
+          "硬頂車尾",
+          "碳纖維車頂接向低矮尾廂，電控尾翼可隨車速調整角度。"
+        ],
+        [
+          "敞篷收納",
+          "Spider 軟頂可電動折入後車身，收起後讓肩線延伸到車尾。"
+        ],
+        [
+          "賽道空力",
+          "Racing 裝固定式大尾翼，並搭配碳纖維前下擾流板。"
+        ]
+      ],
+      "sources": [
+        [
+          "CnEVPost（12/29）",
+          "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market/"
+        ],
+        [
+          "Main New Energy：各版本配置（12/28）",
+          "https://www.main-newenergy.com/news/new-chery-arrizo-7-denza-z-more-new-car-preview-week-53-of-2026-dec-28-jan-3-438207.html"
+        ],
+        [
+          "BYD：Racing 空力配置",
+          "https://www.byd.com/material/__EU/byd-site/de/news-de/press/2026/12.26/261217-pr_denza-z-nordschleife-rekord-2026/PR-171226_DENZA-Z-setzt-neuen-Rundenrekord-fu%CC%88r-elektrische-Serienfahrzeuge-auf-der-Nu%CC%88rburgring-Nordschleife_DE.pdf#page=2"
+        ]
+      ],
+      "image": {
+        "file": "news-denza-z-china-launch.webp",
+        "alt": "橘色騰勢 Z Racing 從車尾斜向入彎，固定式大尾翼高於後廂",
+        "credit": "Denza (via CnEVPost)",
+        "credit_url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market/"
+      }
+    },
+    {
+      "id": "porsche-718-boxster-gts-electric",
+      "brand": "Porsche",
+      "tag": "車型預告",
+      "date": "2026-12-28",
+      "title": "純電 Porsche 718 Boxster 確認 GTS 版本，徽字出現在充電蓋",
+      "orig": "Confirmed: Porsche's Electric Boxster Will Get The GTS Treatment",
+      "summary": "Motor1 報導，Porsche 的純電 718 Boxster 預告首次露出 GTS 徽字，就在尾部中央的充電蓋上。Porsche 已確認新車將於 2027 年第一季全球首發，GTS 的動力與續航數據仍待公布。",
+      "analysis": [
+        [
+          "充電蓋位置",
+          "蓋板位於尾燈下方，開啟時向內滑開，車側因而少一道開口。"
+        ],
+        [
+          "雙座比例",
+          "原廠將電池集中在座椅後方，讓駕駛維持低坐姿。"
+        ],
+        [
+          "換檔回饋",
+          "E-Shift 透過撥片重現換檔節奏，搭配取自 Boxster GTS 的六缸聲浪。"
+        ]
+      ],
+      "sources": [
+        [
+          "Motor1（12/28）",
+          "https://www.motor1.com/news/820169/porsche-718-boxster-gts-electric/"
+        ],
+        [
+          "Porsche Newsroom：電動 718 開發資料",
+          "https://newsroom.porsche.com/en/2026/products/porsche-all-electric-718-boxster-development-43799.html"
+        ]
+      ],
+      "image": {
+        "file": "news-porsche-718-boxster-gts-electric.webp",
+        "alt": "藍色純電 Porsche 718 Boxster 的車尾特寫，中央充電蓋標有 718 GTS",
+        "credit": "Porsche (via Motor1)",
+        "credit_url": "https://www.motor1.com/news/820169/porsche-718-boxster-gts-electric/"
+      }
+    },
+    {
+      "id": "fiat-brussels-small-car-teaser",
+      "brand": "Fiat",
+      "tag": "車展預告",
+      "date": "2026-12-29",
+      "title": "Fiat 預告布魯塞爾新車，展場影片露出短車頭輪廓",
+      "orig": "Fiat Teases Yet Another Small Car For Brussels Debut",
+      "summary": "Fiat 將於 1 月 8 日在布魯塞爾車展揭曉一項新作。展場影片把一輛覆蓋帆布的小車放在中央，原廠仍未公開車名或量產計畫。",
+      "analysis": [
+        [
+          "兩廂比例",
+          "展場渲染可見短車鼻與高座艙，車尾在後軸之後很快收束。"
+        ],
+        [
+          "圓弧收邊",
+          "帆布呈現較圓的前後端，車頂接向車尾的轉折也較柔和。"
+        ],
+        [
+          "預告範圍",
+          "帆布遮住燈具、車門切線與細部，造型仍以正式揭曉為準。"
+        ]
+      ],
+      "sources": [
+        [
+          "Carscoops（12/29）",
+          "https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027/"
+        ],
+        [
+          "Stellantis Media：Fiat 參展公告",
+          "https://www.media.stellantis.com/be-fr/fiat/press/fiat-au-salon-de-bruxelles-2027-un-loft-italien-au-coeur-de-l-europe-une-gamme-renouvelee-et-les-70-ans-de-la-500"
+        ]
+      ],
+      "image": {
+        "file": "news-fiat-brussels-small-car-teaser.webp",
+        "alt": "Fiat 布魯塞爾車展官方渲染圖中，帆布罩住一輛短車鼻小車",
+        "credit": "Fiat (via Carscoops)",
+        "credit_url": "https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027/"
+      }
+    },
+    {
+      "id": "mitsubishi-pajero-offroad-study",
+      "brand": "Mitsubishi",
+      "tag": "車型研究",
+      "date": "2026-12-28",
+      "title": "報導：Mitsubishi 澳洲研議 Pajero 越野特仕版",
+      "orig": "Think the 2027 Mitsubishi Pajero has been a hit? Just wait until you see the imagined monster Ralliart version coming next to smash Toyota Prado, Ford Everest",
+      "summary": "CarsGuide 引述 Mitsubishi Motors Australia 董事長 John Signoriello 稱，團隊把更強調越野的 Pajero 特仕版列入研究，仍未確認量產。報導點名澳洲 Raider 與全球 Ralliart 兩個方向，Premcar 尚無公開回應。",
+      "analysis": [
+        [
+          "基礎車比例",
+          "量產 Pajero 採直立車頭與水平車頂，車側保留方正輪廓。"
+        ],
+        [
+          "輪拱與下緣",
+          "現行量產車以寬輪拱與分色下護板強調站姿，可作為比較基準。"
+        ],
+        [
+          "版本識別",
+          "Raider 路線可能由澳洲在地開發，Ralliart 則會呼應品牌賽事傳統。"
+        ]
+      ],
+      "sources": [
+        [
+          "CarsGuide（12/28）",
+          "https://www.carsguide.com.au/car-news/think-the-2027-mitsubishi-pajero-has-been-a-hit-just-wait-until-you-see-the-imagined"
+        ],
+        [
+          "Mitsubishi Motors：量產 Pajero",
+          "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261029_1.html"
+        ]
+      ],
+      "image": {
+        "file": "news-mitsubishi-pajero-offroad-study.webp",
+        "alt": "Mitsubishi 官方量產版 Pajero，圖中可見直立車頭與深色輪拱",
+        "credit": "Mitsubishi Motors",
+        "credit_url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20261029_1.html"
+      }
+    },
+    {
+      "id": "ken-okuyama-kode28-shakedown",
+      "brand": "Ken Okuyama Cars",
+      "tag": "原型車",
+      "date": "2026-12-28",
+      "title": "奧山清行的 Kode28 完成首次試跑，公開偽裝原型",
+      "orig": "The designer of the Ferrari Enzo is already working on his next supercar, just four months after releasing his V12—limited to eight units",
+      "summary": "奧山清行公布 Kode28 原型的首次試跑照片，並預告 2027 年在圓石灘首展。這輛雙門跑車仍覆有偽裝，但車頭、側面與車尾的主要比例已可辨認。",
+      "analysis": [
+        [
+          "低車鼻",
+          "前端向下斜收，正面用一個橫向的開口拉寬視覺。"
+        ],
+        [
+          "側面開口",
+          "車門後方的側進氣口切入後葉子板，與向外擴張的後輪拱相接。"
+        ],
+        [
+          "後部細節",
+          "偽裝下可見圓尾燈及百葉式後蓋，車尾維持短而高的輪廓。"
+        ]
+      ],
+      "sources": [
+        [
+          "ItalPassion（12/28）",
+          "https://www.italpassion.fr/en/ken-okuyama/the-designer-of-the-ferrari-enzo-is-already-working-on-his-next-supercar-just-four-months-after-the-release-of-his-v12-limited-to-eight-units/"
+        ],
+        [
+          "Autoblog（12/29）",
+          "https://www.autoblog.com/news/ferrari-enzo-designer-has-a-new-supercar-coming-in-2027"
+        ]
+      ],
+      "image": {
+        "file": "news-ken-okuyama-kode28-shakedown.webp",
+        "alt": "黑白偽裝的 Kode28 原型在試車場行駛，可見斜收車鼻和低車頂",
+        "credit": "Ken Okuyama Cars (via ItalPassion)",
+        "credit_url": "https://www.italpassion.fr/en/ken-okuyama/the-designer-of-the-ferrari-enzo-is-already-working-on-his-next-supercar-just-four-months-after-the-release-of-his-v12-limited-to-eight-units/"
+      }
+    },
+    {
+      "id": "vw-golf-gti-japan-edition-50",
+      "brand": "Volkswagen",
+      "tag": "東京改裝車展",
+      "date": "2026-12-28",
+      "title": "Golf GTI Japan Edition 50 公開展車照，深色車身保留紅線",
+      "orig": "VW's Latest Teaser Looks Like A Camaro, But Don't Get Too Excited",
+      "summary": "Volkswagen 將於東京改裝車展展出日本限定的 Golf GTI Japan Edition 50，以及搭配 Oettinger 空力套件的改裝車。原廠另外安排一款新車在日本首展，車名待揭曉。",
+      "analysis": [
+        [
+          "紀念版車頭",
+          "照片中的窄紅線橫跨格柵與頭燈，延續 GTI 的識別。"
+        ],
+        [
+          "輪圈圖形",
+          "深色五孔輪圈搭配紅色點綴，把視線引向車身四角。"
+        ],
+        [
+          "空力套件",
+          "另一輛展車用前下分流板、後擴散器與尾翼改變上下輪廓。"
+        ],
+        [
+          "車隊彩繪",
+          "Oettinger 展車另用 RB Omiya Ardija 足球隊的聯名貼膜區分。"
+        ]
+      ],
+      "sources": [
+        [
+          "Carscoops（12/28）",
+          "https://www.carscoops.com/2357390/vw-tokyo-auto-salon-teaser-looks-like-camaro/"
+        ],
+        [
+          "Volkswagen Japan：展車資料",
+          "https://www.volkswagen.co.jp/idhub/content/dam/onehub_pkw/importers/jp/pc/volkswagen/news/2026/info_261217_web.pdf"
+        ]
+      ],
+      "image": {
+        "file": "news-vw-golf-gti-japan-edition-50.webp",
+        "alt": "Golf GTI Japan Edition 50 的深色車身、格柵紅線與五孔輪圈",
+        "credit": "Volkswagen Japan (via Carscoops)",
+        "credit_url": "https://www.carscoops.com/2357390/vw-tokyo-auto-salon-teaser-looks-like-camaro/"
+      }
+    },
+    {
+      "id": "star-road-new-fighter-z",
+      "brand": "Star Road",
+      "tag": "改裝車預告",
+      "date": "2026-12-29",
+      "title": "Star Road 重製 S30 Fairlady Z，21 片鋁外板維持原輪廓",
+      "orig": "スターロードが『NEWファイターZ』を東京オートサロン2027で初披露",
+      "summary": "Star Road 宣布，將在 1 月 15 日開幕的東京改裝車展首次公開 New Fighter Z。展車以 Nissan S30 Fairlady Z 為基礎，更新外板和空力件。",
+      "analysis": [
+        [
+          "原車輪廓",
+          "21 件鋁製外板按原車造型重製，保留低斜引擎蓋與原有車身輪廓。"
+        ],
+        [
+          "陽極橘色",
+          "外板採橘色陽極處理，鋁材兼作顯色表面。"
+        ],
+        [
+          "空力零件",
+          "九件式寬體套件改用乾式碳纖維重新製作。"
+        ],
+        [
+          "內部補強",
+          "門內與門檻仍使用高張力鋼，改裝廠稱全車約減重 40 公斤。"
+        ]
+      ],
+      "sources": [
+        [
+          "Tokyo Auto Salon：Star Road 公告（12/29）",
+          "https://www.tokyoautosalon.jp/news/detail/101714"
+        ]
+      ],
+      "image": {
+        "file": "news-star-road-new-fighter-z.webp",
+        "alt": "Star Road 官方製作照，橘色 New Fighter Z 的引擎蓋與車頂已可見",
+        "credit": "Star Road (via Tokyo Auto Salon)",
+        "credit_url": "https://www.tokyoautosalon.jp/news/detail/101714"
+      }
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "ad-renault-8-gordini-concept-a-comeback-in-cafe-racer-style",
+      "source": "Auto&Design",
+      "credit": "Auto&Design",
+      "kind": "concept",
+      "column": "草圖與流程",
+      "date": "2026-09-24",
+      "url": "https://autodesignmagazine.com/en/2026/09/renault-8-gordini-concept-a-comeback-in-cafe-racer-style/",
+      "orig": "Renault 8 Gordini Concept: a comeback in café racer style",
+      "title": "Renault 8 Gordini Concept：從三百張草圖到兩座縮尺模型",
+      "design_tag": "草圖與流程",
+      "image": {
+        "file": "column-gordini-cover.jpg",
+        "alt": "藍色 Renault 8 Gordini Concept 側前方，白色雙條紋越過車頭與車頂",
+        "credit": "Renault",
+        "credit_url": "https://media.renault.com/renault-8-gordini-concept-taking-a-rear-wheel-drive-icon-into-the-electric-era/?lang=eng"
+      },
+      "points": [
+        "Renault 從三百多張草圖挑出兩案，各做成五分之二模型再比較。",
+        "前十九、後二十吋輪圈拉開前後比例，橫向壓線把氣流帶向側面開口。",
+        "原車的鍍鉻側條改成板件上的一道折線，前蓋也減少外露接縫。",
+        "雙白條紋進入座艙後轉為藍色，延伸到儀表板上緣。"
+      ],
+      "detail": {
+        "sections": [
+          {
+            "h": "先做兩座模型，再確定一個方向",
+            "p": [
+              "設計團隊從 1960 年代的 Renault 8 Gordini 出發，在內部徵集了三百多張草圖。提案從復古到偏向 GT 跑車的輪廓都有。團隊選出兩個方向，各做成五分之二的實體模型，再把各自成立的部分合併。先把提案做成立體，可以從同一視點比較車身體量、車頂高度和輪拱如何相接，降低單靠草圖透視選案的誤差。"
+            ]
+          },
+          {
+            "h": "把四門房車的比例改成雙門跑車",
+            "p": [
+              "原型車保留 Renault 8 接近方形的輪拱，並拉寬輪距、降低車廂。新車的後輪圈比前輪圈大一吋，後部也比原車更有斜度。設計主管 Alexandre Malval 指出，前後輪的尺寸差與後葉子板的體量一起強化後部，呼應原車後置引擎的布局。兩代車共有的方輪口在側面仍看得見，新的車身比例也能從遠處辨認。"
+            ]
+          },
+          {
+            "h": "把原有飾條變成有功能的折線",
+            "p": [
+              "團隊借用復古改裝機車的做法，減去多餘的零件與接縫。原車細長的鍍鉻側條改成直接做在外板上的折線，腰部凹下的部分則將氣流帶向新增的側面開口。車頭取消傳統引擎蓋外圈的切線，保留整塊可拆的前段。這讓前葉子板與車鼻的連續關係更清楚，從側面也更容易看見凹面如何接到進氣口。"
+            ]
+          },
+          {
+            "h": "保留六盞圓燈，重做前後的厚薄",
+            "p": [
+              "原拉力版的輔助燈被整合進六顆圓燈，燈體嵌在無格柵的斜面上。尾燈則盡量貼平，熄燈時和車尾收成同一個平面。原廠以 Bleu de France 為靈感，試作三層藍漆，把珠光和帶藍的黏結層疊在一起。光線掠過車身時，邊緣會透出較亮的藍，後輪拱與尾部折面的界線也更容易看清楚。"
+            ]
+          },
+          {
+            "h": "白線從車頭延伸到儀表板",
+            "p": [
+              "外部雙白條紋對齊前擋下方的進氣格柵與尾燈內的圖形，進入座艙後改為藍色，延伸到儀表板上緣。原車直立的金屬儀表板則被改成橫向拉絲鋁飾板，托住一排圓形螢幕。中央通道也用拉絲鋁做成，與座椅的藍色燈芯絨形成觸感對比。設計團隊分別轉用條紋、圓形儀表和金屬表面，讓新座艙保有可辨認的舊車細節。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-gordini-original.jpg",
+            "alt": "Renault 展場中的藍色經典 Renault 8 Gordini，可見直立四門車身與白色雙條紋",
+            "credit": "Renault",
+            "credit_url": "https://media.renault.com/renault-8-gordini-concept-taking-a-rear-wheel-drive-icon-into-the-electric-era/?lang=eng",
+            "section": 0
+          },
+          {
+            "file": "column-gordini-rear.jpg",
+            "alt": "概念車從後方看見加大的輪拱、平整尾燈和越過車尾的白色雙條紋",
+            "credit": "Renault",
+            "credit_url": "https://media.renault.com/renault-8-gordini-concept-taking-a-rear-wheel-drive-icon-into-the-electric-era/?lang=eng",
+            "section": 1
+          },
+          {
+            "file": "column-gordini-front.jpg",
+            "alt": "概念車正面的六顆圓燈與無格柵車鼻",
+            "credit": "Renault",
+            "credit_url": "https://media.renault.com/renault-8-gordini-concept-taking-a-rear-wheel-drive-icon-into-the-electric-era/?lang=eng",
+            "section": 3
+          },
+          {
+            "file": "column-gordini-console.jpg",
+            "alt": "座椅之間的淺色金屬通道及沿車身縱軸排列的控制件",
+            "credit": "Renault",
+            "credit_url": "https://media.renault.com/renault-8-gordini-concept-taking-a-rear-wheel-drive-icon-into-the-electric-era/?lang=eng",
+            "section": 4
+          }
+        ],
+        "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。造型、漆色與座艙細節另據 Renault 原廠說明。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "changan-cs75-plus-2027-two-tone",
+      "kind": "car",
+      "car": "Changan CS75 PLUS",
+      "tag": "內裝色材",
+      "date": "2026-12-29",
+      "title": "淺木紋配雙色方向盤",
+      "points": [
+        "木紋飾板從原配色換成淺色。",
+        "方向盤與座椅都增加雙色搭配。",
+        "中控台揚聲器及出風口重新整形。",
+        "環抱式儀表板保留三螢幕配置。"
+      ],
+      "image": {
+        "file": "cmf-changan-cs75-interior.jpg",
+        "alt": "長安 CS75 PLUS 米色與深色座艙、淺色飾板及三螢幕配置",
+        "credit": "Changan (via ITHome)",
+        "credit_url": "https://www.ithome.com/1/045/922.htm"
+      },
+      "sources": [
+        [
+          "Xcar（12/29）",
+          "https://info.xcar.com.cn/202612/news_2083240_1.html"
+        ],
+        [
+          "ITHome 車室圖（12/22）",
+          "https://www.ithome.com/1/045/922.htm"
+        ]
+      ]
+    },
+    {
+      "id": "bentley-gtc-supernova-purple-ombre",
+      "kind": "paint",
+      "car": "Bentley Continental GTC",
+      "tag": "漸層塗裝",
+      "date": "2026-07-28",
+      "deep": true,
+      "title": "Supernova Purple 由前向後轉深",
+      "points": [
+        "由 Supernova Purple 漸變至同系深紫。",
+        "Mulliner 手工銜接兩色，過渡沿車身延伸。",
+        "車側的「80」圖樣採反向漸層。",
+        "雙色為 Crewe 製車八十週年特別開發。"
+      ],
+      "image": {
+        "file": "cmf-bentley-purple-ombre.jpg",
+        "alt": "Continental GTC 的 Supernova Purple Ombre 漆面與反向漸層的「80」圖樣",
+        "credit": "Bentley (via Cuore Sportivo)",
+        "credit_url": "https://cuoresportivo.com/es/noticias/comunicados-de-prensa/bentley-motors-celebra-los-80-anos-de-artesania-en-crewe-con-un-continental-gtc-unico-en-su-genero/"
+      },
+      "sources": [
+        [
+          "Cuore Sportivo：Bentley 新聞稿（7/28）",
+          "https://cuoresportivo.com/es/noticias/comunicados-de-prensa/bentley-motors-celebra-los-80-anos-de-artesania-en-crewe-con-un-continental-gtc-unico-en-su-genero/"
+        ],
+        [
+          "Bentley：手工漸層塗裝",
+          "https://www.bentleymotors.com/us/en/about-bentley/people-and-expertise/paints.html"
+        ],
+        [
+          "autoevolution：車身漸層方向",
+          "https://www.autoevolution.com/news/one-off-bentley-continental-gtc-honors-eight-decades-of-hand-built-luxury-in-crewe-273469.html"
+        ]
+      ]
+    },
+    {
+      "id": "kia-ev9-bio-pu-upholstery",
+      "kind": "material",
+      "car": "Kia",
+      "tag": "植物基包覆",
+      "deep": true,
+      "title": "Bio PU 用植物成分保留皮革觸感",
+      "points": [
+        "Bio PU 以植物來源原料替代部分石化成分。",
+        "原廠列出的植物原料包含玉米與尤加利。",
+        "表皮保有類皮革觸感，可包覆座椅與飾板。",
+        "Kia 以 EV9 座艙開始導入這套替材策略。"
+      ],
+      "image": {
+        "file": "cmf-kia-bio-pu.jpg",
+        "alt": "Kia 公開的打孔 Bio PU 表皮，邊緣可見兩種顏色和壓紋",
+        "credit": "Kia Global",
+        "credit_url": "https://worldwide.kia.com/en/sustainable-design-strategy"
+      },
+      "sources": [
+        [
+          "Kia Global：Bio PU 材質與應用",
+          "https://worldwide.kia.com/en/sustainable-design-strategy"
+        ],
+        [
+          "Kia UK：EV9 用料",
+          "https://www.kia.com/uk/about/news/why-ev9-makes-perfect-business-partner/"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "tesla-reality-view-tap-to-go",
+      "kind": "case",
+      "brand": "Tesla",
+      "tag": "介面與 HMI",
+      "title": "在環景圖選車位與車頭朝向",
+      "date": "2026-12-28",
+      "points": [
+        "低速時可在 Reality View 直接點選車位。",
+        "目標位置疊出半透明車模，先呈現停好後的姿態。",
+        "再點車模可翻轉朝向，在同一畫面選擇車頭朝內或朝外。",
+        "FSD v15.2 正在早期測試，畫面反映目前的操作流程。"
+      ],
+      "image": {
+        "file": "hmi-tesla-tap-to-go.jpg",
+        "alt": "Tesla 中控螢幕在停車場環景圖上顯示藍色的目標車位車模",
+        "credit": "Tesla (via Not a Tesla App)",
+        "credit_url": "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming"
+      },
+      "sources": [
+        [
+          "Not a Tesla App（12/28）",
+          "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "date": "2026-12-28",
+      "region": "中國",
+      "tag": "市場",
+      "title": "Leapmotor 年銷達百萬輛，明年目標上調至 140 萬",
+      "summary": "Leapmotor 表示，2026 年已達成 100 萬輛銷售目標，2027 年將以 140 萬輛為目標。公司同時公布首任輪值執行長，安排徐軍接任。",
+      "sources": [
+        [
+          "Reuters (via MarketScreener)",
+          "https://uk.marketscreener.com/news/china-s-leapmotor-targets-sales-of-1-4-million-vehicles-in-2027-ce7959dbdc8ff624"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "region": "中國",
+      "tag": "電池",
+      "title": "報導：Leapmotor 與 CATL 接觸，評估高階車型換電",
+      "summary": "CnEVPost 引述媒體報導，Leapmotor 正與 CATL 討論高階車型採用換電的可能性。報導未列出已簽約的車型或導入時程。",
+      "sources": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/29/leapmotor-talks-catl-battery-swap-premium-models/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "region": "中國",
+      "tag": "無人配送",
+      "title": "Neolix 延攬前 Li Auto 自駕主管，擴大無人配送布局",
+      "summary": "曾負責 Li Auto 自動駕駛研發的郎咸朋加入 Neolix，將參與技術研發與量產擴張。Neolix 表示，明年計畫向海外市場交付逾一萬輛無人配送車。",
+      "sources": [
+        [
+          "Digital Today",
+          "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725862"
+        ],
+        [
+          "Economic Observer",
+          "https://www.eeo.news/2026/1223/1696410.shtml"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "region": "英國",
+      "tag": "充電設施",
+      "title": "BYD 與 Be.EV 從曼徹斯特部署儲能快充",
+      "summary": "BYD 與 Be.EV 計畫把最高 1,500 kW 的 FLASH Charging 導入英國，第一站選在曼徹斯特。充電站先以較低功率從電網儲電，再供車輛充電；實際功率仍取決於車輛和電池的支援。",
+      "sources": [
+        [
+          "TechRadar",
+          "https://www.techradar.com/transport/hybrid-electric-vehicles/byds-insane-1-500kw-ev-chargers-are-coming-to-manchester-first-and-they-can-add-200-miles-of-range-in-five-minutes"
+        ],
+        [
+          "BYD Media Hub",
+          "https://media.byd.com/byd-group-announces-first-public-five-minute-electric-car-chargers-for-uk/?lang=eng"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Active rear spoiler",
+    "zh": "主動式尾翼",
+    "layout": "compact",
+    "diagram": "term.svg",
+    "body": [
+      "主動式尾翼是裝在車尾、能依車速或駕駛模式升降或改變角度的翼片。",
+      "騰勢 Z 硬頂版的翼片橫在尾廂蓋後緣，行駛時由電控機構調整角度。",
+      "這種設計可在低風阻與高速穩定之間切換。圖中橘色部位為 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "Porsche Newsroom：主動式尾翼如何分段伸出",
+        "https://newsroom.porsche.com/en/press-kits/the-new-porsche-macan/Design-und-Aerodynamik.html"
+      ],
+      [
+        "Main New Energy：騰勢 Z 硬頂版的電控尾翼",
+        "https://www.main-newenergy.com/news/new-chery-arrizo-7-denza-z-more-new-car-preview-week-53-of-2026-dec-28-jan-3-438207.html"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "深藍、暖灰與紫色點綴",
+      "zh": "深藍、暖灰與紫色點綴",
+      "intro": "取 WGSN 與 Coloro 的 Luminous Blue 作為深藍起點，再用本期 Bentley 漸層漆啟發細部紫色。色值為本刊示意。",
+      "mood": [
+        "沉靜",
+        "柔和",
+        "俐落"
+      ],
+      "mood_text": "深藍留在視線上緣，暖灰大面放在座椅。紫色集中於細飾條，讓藍色與暖灰都能保持清楚。",
+      "parts": [
+        [
+          "上儀表板／門上緣",
+          "靛藍",
+          "#243047",
+          false,
+          "ip-upper",
+          {
+            "src": "WGSN／Coloro：Luminous Blue",
+            "url": "https://www.wgsn.com/en/wgsn/press/press-releases/wgsn-and-coloro-reveal-colour-year-2027-luminous-blue-and-s/s-27-key"
+          }
+        ],
+        [
+          "橫向飾條",
+          "煙紫",
+          "#674765",
+          false,
+          "ip-decor",
+          {
+            "src": "Bentley：Supernova Purple Ombre",
+            "url": "https://cuoresportivo.com/es/noticias/comunicados-de-prensa/bentley-motors-celebra-los-80-anos-de-artesania-en-crewe-con-un-continental-gtc-unico-en-su-genero/"
+          }
+        ],
+        [
+          "座椅中央包覆",
+          "暖灰",
+          "#B7AA9C",
+          false,
+          "seat-center"
+        ],
+        [
+          "座椅側翼",
+          "咖啡灰",
+          "#72655F",
+          false,
+          "seat-bolster"
+        ],
+        [
+          "門板嵌飾",
+          "霧藍灰",
+          "#647484",
+          false,
+          "door-insert"
+        ],
+        [
+          "縫線",
+          "灰粉",
+          "#CDB6C2",
+          false,
+          "stitch"
+        ]
+      ],
+      "evidence": [
+        [
+          "WGSN／Coloro：Luminous Blue",
+          "https://www.wgsn.com/en/wgsn/press/press-releases/wgsn-and-coloro-reveal-colour-year-2027-luminous-blue-and-s/s-27-key"
+        ],
+        [
+          "Bentley：Supernova Purple Ombre",
+          "https://cuoresportivo.com/es/noticias/comunicados-de-prensa/bentley-motors-celebra-los-80-anos-de-artesania-en-crewe-con-un-continental-gtc-unico-en-su-genero/"
+        ]
+      ],
+      "vars": {
+        "ip-upper": "#243047",
+        "ip-decor": "#674765",
+        "seat-center": "#B7AA9C",
+        "seat-bolster": "#72655F",
+        "door-insert": "#647484",
+        "stitch": "#CDB6C2",
+        "door-lower": "#30333C",
+        "ip-lower": "#545663",
+        "armrest": "#756966",
+        "console": "#454654",
+        "steering": "#24262C",
+        "accent-pod": "#674765",
+        "headliner": "dark"
+      }
+    }
+  }
+}
