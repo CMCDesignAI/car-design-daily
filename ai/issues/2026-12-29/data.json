@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-29",
+  "weekday": "週二",
+  "issue_no": 81,
+  "lede": "Elio 用 GPT-6.3 Astra 搭出可駕駛的 Pantera GTS 展示場景，騰訊 Hy World 3 示範把場景拆成可替換物件，Higgsfield 也把時間軸剪輯帶進 Claude 與 ChatGPT。松音比較 H3 的 12 種 VAE，本期教學則用首尾兩張車稿控制展示鏡頭。",
+  "closed": [],
+  "open": [],
+  "news": [],
+  "ainews": [
+    {
+      "id": "elzig-pantera-webgpu-previz",
+      "org": "Elio / AstraOS",
+      "tag": "AI 輔助汽車設計 · 展示案例",
+      "date": "2026-12-25",
+      "title": "用 GPT-6.3 Astra 搭出 Pantera GTS 的可駕駛 3D 場景，再從同一場景拍攝機件特寫",
+      "short_title": "用 GPT-6.3 Astra 搭出 Pantera GTS 的可駕駛 3D 場景",
+      "orig": "GPT-6.3 + Three.js & WebGPU Code-Generated Car 3D Scene by Elio (@ElzigAstraOS)",
+      "one": "車身、道路和相機留在同一套瀏覽器場景，可重拍外觀、內裝與懸吊的視角。",
+      "summary": "Elio 以 De Tomaso Pantera GTS 為題，用 GPT-6.3 與 Three.js、WebGPU 製作 25 秒展示。據作者說法，流程從一張照片出發，再蒐集 45 張參考照，由六個代理並行組裝車輛模型。作者反覆調整場景和鏡頭，最後在約兩公里可駕駛路段中拍攝行進、排檔座、活塞與懸吊特寫。這是獨立創作者的視覺展示案例。",
+      "links": [
+        [
+          "作者原始示範／X",
+          "https://x.com/ElzigAstraOS/status/2136138479654322577"
+        ],
+        [
+          "KARASUKAMI 製作紀錄",
+          "https://karasukami.com/en/news/elzigastraos-gpt-6-3-threejs-webgpu-pantera-gts-3d/"
+        ],
+        [
+          "作者的 Pantera 專案頁",
+          "https://astraos.io/labs/pantera"
+        ]
+      ],
+      "image": {
+        "file": "news-pantera.webp",
+        "alt": "Elio 的 Pantera GTS 三維展示畫格，車頭格柵與徽章近景。",
+        "credit": "Elio（KARASUKAMI 收錄的示範畫格）",
+        "credit_url": "https://karasukami.com/en/news/elzigastraos-gpt-6-3-threejs-webgpu-pantera-gts-3d/"
+      },
+      "gloss": [
+        [
+          "WebGPU",
+          "讓瀏覽器使用 GPU 即時繪製 3D 場景的介面。"
+        ]
+      ]
+    },
+    {
+      "id": "tencent-hy-world-3-composer",
+      "org": "騰訊混元",
+      "tag": "3D 世界模型",
+      "date": "2026-12-22",
+      "title": "騰訊 Hy World 3 示範用白盒規劃可漫遊場景，讓代理拆分及替換物件",
+      "short_title": "騰訊 Hy World 3 可拆分場景並替換物件",
+      "orig": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+      "one": "先用簡單幾何體定位置和尺度，再生成可在裡面走動、也可繼續修改的空間。",
+      "summary": "比起 Hy World 2，官方強調三項改動，包含支援 8K 全景圖、把場景延伸到更多視角，以及用編程代理把前景拆成可替換的物件。官方示範用白盒深度約束生成，再由 Hy3D 提供獨立資產、Hy4 寫玩法，做出五個可玩的瀏覽器範例。生成工具從混元 3D 網站進入，版本權重與 API 定價尚未公布。OrigoTech 拆解了物件分離的做法，Zeniteq 另指出尺寸、碰撞與幾何品質需逐項驗證。",
+      "links": [
+        [
+          "騰訊官方示範及試玩入口",
+          "https://3d-models.hunyuan.tencent.com/world/world3_0/v1/embed.html?lang=en"
+        ],
+        [
+          "技術報告",
+          "https://arxiv.org/abs/2612.34622"
+        ],
+        [
+          "OrigoTech 拆解",
+          "https://origotech.dev/articles/tencent-hy-world-3-editable-3d-worlds/"
+        ],
+        [
+          "Zeniteq 使用範圍與限制",
+          "https://www.zeniteq.com/news/tencent-s-hy-world-3-makes-ai-generated-3d-scenes-editable-feawa4"
+        ]
+      ],
+      "image": {
+        "file": "news-hy-world.webp",
+        "alt": "騰訊 Hy World 3 官方示範中，用藍色和橘色方塊規劃空間與物件的白盒輸入。",
+        "credit": "騰訊混元（官方示範）",
+        "credit_url": "https://3d-models.hunyuan.tencent.com/world/world3_0/v1/embed.html?lang=en"
+      },
+      "gloss": [
+        [
+          "白盒",
+          "用簡單幾何體先定出空間、尺寸和物件位置的草模。"
+        ]
+      ]
+    },
+    {
+      "id": "higgsfield-mcp-3-editing-room",
+      "org": "Higgsfield",
+      "tag": "創作平台更新",
+      "date": "2026-12-26",
+      "title": "Higgsfield 更新 Claude 與 ChatGPT 連接器，加入影片剪輯和照片轉 3D",
+      "short_title": "Higgsfield 連接器加入剪輯和照片轉 3D",
+      "orig": "Higgsfield MCP: video editing in chat, 3D models, music, image layers, and shared memory",
+      "one": "生成片段後可在時間軸標出要修改的位置，也可以把參考圖交給 3D 工具。",
+      "summary": "官方更新列出 Editing Room，可以剪短生成片段、指定時間點並寫下修正要求。3D 功能接受文字或圖片，Meshy 可替模型綁骨架和加動作。更新也支援把圖拆成 2 至 9 個圖層。Claude 與 ChatGPT 連接器沿用 Higgsfield 帳號的用量規則，連接前可先確認工作區和剩餘點數。",
+      "links": [
+        [
+          "Higgsfield 官方 12 月更新",
+          "https://higgsfield.ai/creator-hub/changelog/2026-12"
+        ],
+        [
+          "官方連接器與用量說明",
+          "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp"
+        ],
+        [
+          "Higgsfield 官方示範",
+          "https://www.youtube.com/watch?v=Xfd-BoSUuDQ"
+        ]
+      ],
+      "image": null,
+      "gloss": [
+        [
+          "MCP",
+          "讓 AI 助理連接外部服務和工具的協定。"
+        ]
+      ]
+    },
+    {
+      "id": "hermes-agent-112-file-history",
+      "org": "Nous Research",
+      "tag": "開源工具更新",
+      "date": "2026-12-28",
+      "title": "Hermes Agent v1.1.2 發布，桌面版可比較及還原檔案版本",
+      "short_title": "Hermes Agent 桌面版可比較及還原檔案版本",
+      "orig": "Hermes Agent v1.1.2",
+      "one": "代理改過的文件可先看前後差異，再選要不要回到較早的版本。",
+      "summary": "官方發布紀錄涵蓋桌面、命令列、Docker 與 Hermes Cloud。桌面版加入檔案歷史的預覽、比較與還原，也可檢視待確認的記憶變更。另有把已完成任務排成例行工作的邀請卡試驗，限願意分享用量資料的新安裝，其中半數會看到，排程須由使用者同意才會儲存。",
+      "links": [
+        [
+          "GitHub 正式版說明",
+          "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    },
+    {
+      "id": "google-ai-studio-coding-agent-deploy-preview",
+      "org": "Google",
+      "tag": "部署功能預告",
+      "date": "2026-12-28",
+      "title": "Google AI Studio 測試讓 Codex、Claude Code 等工具直接部署應用",
+      "short_title": "Google AI Studio 測試從編程代理直接部署",
+      "orig": "You will soon be able to deploy to Google AI Studio from the (coding) agent of your choice",
+      "one": "Google 正測試讓使用者留在原本的開發工具裡，把應用部署到 AI Studio。",
+      "summary": "Google AI Studio 的 Logan Kilpatrick 公開說明，Antigravity、Codex、Claude Code 與 OpenCode 都在預計支援的工具之列。他表示此部署入口目前為早期測試，預計免費提供。貼文沒有公布一般帳號開放日，也未交代部署後的運算與模型用量。",
+      "links": [
+        [
+          "Google AI Studio 團隊公告／X",
+          "https://x.com/OfficialLoganK/status/2137237622418530322"
+        ],
+        [
+          "公告文字備查",
+          "https://nitter.cf/OfficialLoganK/status/2137237622418530322"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    },
+    {
+      "id": "claude-holiday-2026-usage-half-rate",
+      "org": "Anthropic",
+      "tag": "訂閱方案 · 限時提醒",
+      "date": "2026-12-21",
+      "title": "Claude 合資格帳號的五小時及每週用量採半速計算，至台灣時間 1 月 4 日早上",
+      "short_title": "Claude 節慶用量半速計算，台灣時間 1 月 4 日結束",
+      "orig": "Holiday 2026 usage promotion",
+      "one": "符合帳號條件的訂戶可在活動期間用原本的額度處理更多 Claude 或 Claude Code 工作。",
+      "summary": "活動涵蓋符合條件的 Pro、Max、Ultra、Team 與按席計價的 Enterprise，至台灣時間 2027 年 1 月 4 日 08:00。五小時及每週用量從活動開始後按一半計入，已用的額度保留。API 及另購用量不在活動內，一次性重設額度的期限已過。個人帳號或團隊組織須在官方規定時間前建立，資格可在用量設定確認。",
+      "links": [
+        [
+          "Anthropic 活動條款",
+          "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        ]
+      ],
+      "image": null,
+      "gloss": []
+    }
+  ],
+  "watch": [
+    {
+      "id": "minimax-h3",
+      "model": "MiniMax H3",
+      "kind": "影片與圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "title": "一張 16 GB 顯卡用 MiniMax H3 完成三段 8 秒短片",
+          "short_title": "MiniMax H3 用 16 GB 顯卡做三段 8 秒短片",
+          "one": "先固定人物和場景參考圖，再分鏡生成，能把單次運算控制在短鏡頭。",
+          "summary": "作者用 RTX 5070 Ti 16 GB 本機跑 H3 參考圖生影片，三段各 8 秒。原始輸出 864 × 480、20 步，最後用 FFmpeg 放大到 720p。作者公開了最後一鏡的工作流，留言也指出大遠景人臉仍會失真。",
+          "links": [
+            [
+              "作者成片、設定與工作流",
+              "https://www.reddit.com/r/StableDiffusion/comments/1yu32md/made_this_short_film_entirely_on_my_own_pc_with/"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    },
+    {
+      "id": "qwen-image-2.1",
+      "model": "Qwen Image 2.1",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-25",
+          "title": "使用者在 WanGP 開壓縮快取，本機跑 Qwen Image 2.1 約一至兩分鐘",
+          "short_title": "Qwen Image 2.1 使用 WanGP 壓縮快取",
+          "one": "有在 WanGP 跑圖的人，可測試同一提示與尺寸開關快取後的耗時。",
+          "summary": "使用者回報以 WanGP 跑 Qwen Image 2.1 約一至兩分鐘，並指出壓縮快取有幫助。同串還有人用 Qwen 2.1 做多參考圖編輯。耗時回報沒有完整列出硬體、尺寸與設定，適合當作測試線索。",
+          "links": [
+            [
+              "社群實測討論",
+              "https://www.reddit.com/r/StableDiffusion/comments/1ysf7o9/whats_new_after_krea2_zimage_turbo_klein_and/"
+            ],
+            [
+              "ComfyUI 官方模型指南",
+              "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2-1"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    },
+    {
+      "id": "krea-2",
+      "model": "Krea 2",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "title": "Krea 2 先做人物與場景定稿，再用作三個影片鏡頭的參考",
+          "short_title": "Krea 2 先做人物與場景定稿",
+          "one": "把角色和場景做成固定參考圖，後續鏡頭可以沿用同一組造型和色調。",
+          "summary": "同一部短片的作者用 Krea 2 微調模型先做兩位角色及兩處場景的靜圖，再把圖交給 H3 逐鏡生成。成片可直接檢查角色在鏡頭間的延續性，公開工作流涵蓋最後一鏡的影片生成。",
+          "links": [
+            [
+              "作者成片與製作紀錄",
+              "https://www.reddit.com/r/StableDiffusion/comments/1yu32md/made_this_short_film_entirely_on_my_own_pc_with/"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    },
+    {
+      "id": "moss-image",
+      "model": "MOSS-Image",
+      "kind": "圖像生成",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "title": "MOSS-Image 社群實測用手機視角寫提示，另有 RTX 5090 的 4 MP 耗時回報",
+          "short_title": "MOSS-Image 手機照提示與 4 MP 耗時",
+          "one": "把廣角、偏心構圖和不均勻光線寫入提示，比只寫「手機拍攝」容易檢查差異。",
+          "summary": "在手機照討論中，有人建議以 MOSS 基礎模型搭配老式手機或低畫質錄影字眼。另有人回報 RTX 5090 生成 4 MP 圖片約 12 至 13 秒，未附權重版本或步數。風格做法和速度分屬社群回報。",
+          "links": [
+            [
+              "社群回報",
+              "https://www.reddit.com/r/comfyui/comments/1yv3lq4/amateur_help_with_making_smart_phone_quality_images/"
+            ]
+          ],
+          "image": null,
+          "gloss": []
+        }
+      ]
+    },
+    {
+      "id": "grokbot",
+      "model": "Grok Bot",
+      "kind": "教學與實用資訊",
+      "status": "1 則實測",
+      "updates": [
+        {
+          "date": "2026-12-28",
+          "title": "Grok Bot 工作交接案例用 Notion 標記進度，透過事件喚醒下一位助理",
+          "short_title": "Grok Bot 用 Notion 狀態交接工作",
+          "one": "把檔案放在共同資料夾，只把任務狀態和連結傳給接手的助理。",
+          "summary": "社群成員回報以 Notion 工作板記錄狀態、由 Zapier 或 Make 轉送觸發，並在共享雲端資料夾放文件。接到 webhook 或電子郵件後，Grok Bot 可開始處理下一步；作者表示 Slack 訊息在其測試中未能直接在兩個機器人之間觸發。官方文件列有事件型例行任務的設定方式。",
+          "links": [
+            [
+              "社群案例",
+              "https://www.reddit.com/r/GrokBot/comments/1yv9cm1/has_anyone_successfully_connected_grok_bot/"
+            ],
+            [
+              "Grok Bot 官方觸發器說明",
+              "https://docs.grok.com/grok-bot/routine-triggers"
+            ]
+          ],
+          "image": null,
+          "gloss": [
+            [
+              "Webhook",
+              "工具有變動時，自動用網路通知另一個服務。"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "id": "col-dseditor-iMDU2KDl",
+      "creator": "松音",
+      "creator_key": "dseditor",
+      "platform": "Facebook",
+      "date": "2026-12-25",
+      "title": "松音比較 12 種 H3 VAE，從解碼速度和保真度選版本",
+      "short_title": "松音比較 12 種 H3 VAE，從解碼速度和保真度選版本",
+      "orig": "這邊整理了一下H3的12種VAE類型。",
+      "one": "先用原廠 INT8 當基準，再針對預覽速度、顯存或動畫選擇其他解碼器。",
+      "points": [
+        "作者建議一般情況先選原廠 INT8，有特定動畫或畫面需求時再換對應版本。",
+        "附圖的 RTX 5060 Ti 測試以 1344 × 768、約 8 秒影片比較，原廠 FP16 解碼 74 秒、原廠 INT8 為 27.6 秒，LightVAE INT8 為 10 秒。",
+        "作者圖表也列出不同 VAE 的顯存與畫面差異，實際挑選時可先用同一段影片對照。"
+      ],
+      "url": "https://www.facebook.com/dseditorlab/posts/pfbid02sszBn9NhyLqcuwAaHUDqJEsH91tBrTpQMWhKN1PCjgP3XWkLz5FfwuJS3iMDU2KDl",
+      "links": [],
+      "gloss": [
+        [
+          "VAE",
+          "影片工作流中負責把模型處理的資料轉回可看的畫面。"
+        ]
+      ],
+      "image": {
+        "file": "col-dseditor-iMDU2KDl.webp",
+        "alt": "資訊圖表「MiniMax H3 的 12 種 VAE——什麼情況用哪一個」。內容包括依目的挑選、5060 Ti 解碼秒數（例如原廠 FP16 74 秒、LightVAE 10 秒）、PSNR 和 VRAM 比較表，以及替換規則。",
+        "credit": "松音（Facebook 貼文附圖）",
+        "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid02sszBn9NhyLqcuwAaHUDqJEsH91tBrTpQMWhKN1PCjgP3XWkLz5FfwuJS3iMDU2KDl"
+      }
+    },
+    {
+      "id": "col-dseditor-vCnEDN2l",
+      "creator": "松音",
+      "creator_key": "dseditor",
+      "platform": "Facebook",
+      "date": "2026-12-25",
+      "title": "松音讓雲端 Muse AI 呼叫家中 GPU 生成影片",
+      "short_title": "松音讓雲端 Muse AI 呼叫家中 GPU 生成影片",
+      "orig": "讓雲端的AI可以用本地模型產生影片。",
+      "one": "把文字交辦和影片運算分開，讓家中的一台電腦負責生成。",
+      "points": [
+        "作者以 Cloudflare Worker 當中介，透過用戶授權與 MCP 把生成工作交給本地 GPU。",
+        "家中電腦用 tela serve 執行 MiniMax H3，透過本地代理取工作再回傳結果。",
+        "作者說已從雲端 Muse AI 跑通本地生成，架構圖另標出登入、工作佇列和結果儲存的分工。"
+      ],
+      "url": "https://www.facebook.com/dseditorlab/posts/pfbid0jhFZdc5fcmXbJAhqKWwXrSUvGvDkBpce6nkEo1CCtNu3Sr813RHrButLnvCnEDN2l",
+      "links": [],
+      "gloss": [],
+      "image": {
+        "file": "col-dseditor-vCnEDN2l.webp",
+        "alt": "架構圖，流程是任意雲端 AI、ChatGPT、Claude 或 Muse，經 Cloudflare Worker 上的 OAuth 登入和 MCP 工具組，連到本地 5090 上的 DSLab Agent 與 tela serve（MiniMax H3）；另列三種玩法和限制說明。",
+        "credit": "松音（Facebook 貼文附圖）",
+        "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid0jhFZdc5fcmXbJAhqKWwXrSUvGvDkBpce6nkEo1CCtNu3Sr813RHrButLnvCnEDN2l"
+      }
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "seedance-26-car-two-end-frames",
+      "title": "用 Seedance 2.6 的首尾影格控制車身展示鏡頭",
+      "learn": "拿同一設計的兩張渲染圖試做前 3/4 到正側的鏡位過渡。",
+      "level": "入門",
+      "kind": "本週新教學",
+      "vram": "使用 ComfyUI 雲端 Partner Node，依服務方案計費。",
+      "steps": [
+        "在 ComfyUI 範本庫開啟 Seedance 2.6 的 Image to Video，放入車輛前 3/4 起始圖。",
+        "把正側圖接到可選的末影格，兩張圖用相同車色、輪圈與比例。在提示寫明鏡頭沿車身移動，車保持靜止。",
+        "先選 720p 和 4 秒出預覽，逐格看輪距、車窗和腰線是否漂移，再決定是否提高輸出規格。"
+      ],
+      "links": [
+        [
+          "ComfyUI Seedance 2.6 官方範本",
+          "https://docs.comfy.org/tutorials/partner-nodes/bytedance/seedance-2-6"
+        ]
+      ],
+      "gloss": []
+    },
+    {
+      "id": "comfy-maskeditor-mirror-edge",
+      "title": "用 ComfyUI 遮罩編輯器圈出後視鏡外殼",
+      "learn": "在車稿中留下可重用的局部遮罩，供後續改色時使用。",
+      "level": "入門",
+      "kind": "常青教學",
+      "vram": "遮罩繪製不需模型。重繪依所選模型需求。",
+      "steps": [
+        "用 Load Image 開啟車稿，右鍵選 Open in MaskEditor，放大後視鏡區域。",
+        "用筆刷蓋住鏡殼，沿分件線收邊，再用橡皮擦把鏡面、車門和背景清出。",
+        "儲存遮罩，將 Load Image 的 MASK 輸出接到工作流的遮罩輸入。預覽時先確認只有外殼被選取，再進行改色。"
+      ],
+      "links": [
+        [
+          "ComfyUI 遮罩編輯器手冊",
+          "https://docs.comfy.org/interface/maskeditor"
+        ]
+      ],
+      "gloss": [
+        [
+          "遮罩",
+          "標出圖片中允許被修改的範圍。"
+        ]
+      ]
+    }
+  ],
+  "video": {
+    "title": "Code Bear 用相同參考圖比較 Astra 與 Opus 的 Blender 車模",
+    "orig": "GPT-6.3 Astra vs Claude Opus 5.6 in Blender (Car Test)",
+    "channel": "Code Bear",
+    "youtube_id": "_FHbSIqavzQ",
+    "url": "https://www.youtube.com/watch?v=_FHbSIqavzQ",
+    "date": "2026-12-23",
+    "thumb": {
+      "file": "video-code-bear-blender.webp",
+      "alt": "Code Bear 比較兩款模型用 Blender 建車的影片封面。",
+      "credit": "Code Bear（YouTube 縮圖）",
+      "credit_url": "https://www.youtube.com/watch?v=_FHbSIqavzQ"
+    },
+    "one": "以 Toyota Fortuner 和 Ford Endeavour 為例，從 01:39 看網格及標誌，03:04 看引擎與懸吊細節。"
+  },
+  "caveats": [
+    "文字榜採 Arena 官方資料集，資料更新日為 12 月 24 日。三榜於 12 月 29 日複查，皆無重大異動。",
+    "Pantera 案例及 Google AI Studio 預告分別依 KARASUKAMI 與公告文字轉載核對。社群實測數字為作者個別回報。"
+  ],
+  "leaderboards": {
+    "snapshot": "2026-12-29",
+    "compared_to": "2026-12-28",
+    "boards": [
+      {
+        "id": "text",
+        "title": "文字 LLM 總榜",
+        "en": "Text Arena · Overall",
+        "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+        "source_url": "https://arena.ai/leaderboard/chat/text",
+        "metric": "Arena score",
+        "as_of": "2026-12-24",
+        "fetched": "2026-12-29",
+        "carried_from": "2026-12-26",
+        "latest_as_of": "2026-12-24",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT-6.3 Astra (Max)",
+            "org": "OpenAI",
+            "score": 1548,
+            "ci": 10
+          },
+          {
+            "rank": 2,
+            "model": "Gemini 4 Carbon (High)",
+            "org": "Google",
+            "score": 1539,
+            "ci": 6
+          },
+          {
+            "rank": 3,
+            "model": "Gemini 4 Argon (High)",
+            "org": "Google",
+            "score": 1531,
+            "ci": 5
+          },
+          {
+            "rank": 4,
+            "model": "Gemini 4 Neon (xHigh)",
+            "org": "Google",
+            "score": 1528,
+            "ci": 6,
+            "delta": 1
+          },
+          {
+            "rank": 5,
+            "model": "Claude Fable 5.1 (Max)",
+            "org": "Anthropic",
+            "score": 1511,
+            "ci": 5
+          },
+          {
+            "rank": 6,
+            "model": "Claude Opus 5.5 (High)",
+            "org": "Anthropic",
+            "score": 1510,
+            "ci": 5
+          },
+          {
+            "rank": 7,
+            "model": "Muse Wonder (Max)",
+            "org": "Meta",
+            "score": 1507,
+            "ci": 5,
+            "move": 2,
+            "delta": 2
+          },
+          {
+            "rank": 8,
+            "model": "Gemini 4 Hydrogen (xHigh)",
+            "org": "Google",
+            "score": 1506,
+            "ci": 6,
+            "move": -1
+          },
+          {
+            "rank": 9,
+            "model": "Claude Opus 5 (Max)",
+            "org": "Anthropic",
+            "score": 1506,
+            "ci": 5,
+            "move": -1
+          },
+          {
+            "rank": 10,
+            "model": "Gemini Helium (xHigh)",
+            "org": "Google",
+            "score": 1504,
+            "ci": 10
+          }
+        ],
+        "compared_to": "2026-12-28",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      },
+      {
+        "id": "image",
+        "title": "文生圖排行",
+        "en": "Text-to-Image · AA-Image-T2I v2.1",
+        "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+        "metric": "Elo",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-29",
+        "carried_from": "2026-12-25",
+        "latest_as_of": "2026-12-29",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "GPT Image 2.6 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1265,
+            "ci": 13,
+            "released": "Nov 2026",
+            "delta": -1
+          },
+          {
+            "rank": 2,
+            "model": "GPT Image 2.6 Flare (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 11,
+            "released": "Nov 2026",
+            "delta": 1
+          },
+          {
+            "rank": 3,
+            "model": "GPT Image 2.5 Sunburst (max)",
+            "org": "OpenAI",
+            "score": 1229,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 2
+          },
+          {
+            "rank": 4,
+            "model": "GPT Image 2.5 Flare (max)",
+            "org": "OpenAI",
+            "score": 1214,
+            "ci": 10,
+            "released": "Sep 2026",
+            "delta": 1
+          },
+          {
+            "rank": 5,
+            "model": "Nano Banana 3",
+            "org": "Google",
+            "score": 1214,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 6,
+            "model": "MAI-Image-2.7",
+            "org": "Microsoft AI",
+            "score": 1206,
+            "ci": 12,
+            "released": "Nov 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "GPT Image 2 (high)",
+            "org": "OpenAI",
+            "score": 1200,
+            "ci": 11,
+            "released": "Apr 2026",
+            "delta": 2
+          },
+          {
+            "rank": 8,
+            "model": "Muse Image 2",
+            "org": "Meta",
+            "score": 1186,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 1
+          },
+          {
+            "rank": 9,
+            "model": "FLUX 3.1 Image (Fast)",
+            "org": "Black Forest Labs",
+            "score": 1185,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "FLUX 3.1 Image (Quality)",
+            "org": "Black Forest Labs",
+            "score": 1183,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 1
+          }
+        ],
+        "compared_to": "2026-12-28",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      },
+      {
+        "id": "video",
+        "title": "文生影片排行",
+        "en": "Text-to-Video · AA-Video-T2V v2.1",
+        "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+        "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "as_of": "2026-12-25",
+        "fetched": "2026-12-29",
+        "metric": "Elo",
+        "carried_from": "2026-12-25",
+        "latest_as_of": "2026-12-29",
+        "status": "unchanged",
+        "rows": [
+          {
+            "rank": 1,
+            "model": "Kling 4.5 Preview",
+            "org": "KlingAI",
+            "score": 1269,
+            "ci": 15,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 2,
+            "model": "Muse Video 2 (720p)",
+            "org": "Meta",
+            "score": 1262,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 3,
+            "model": "Dreamina Seedance 2.6",
+            "org": "ByteDance Seed",
+            "score": 1238,
+            "ci": 14,
+            "released": "Dec 2026"
+          },
+          {
+            "rank": 4,
+            "model": "PixVerse V7",
+            "org": "PixVerse",
+            "score": 1208,
+            "ci": 13,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 5,
+            "model": "HappyWan",
+            "org": "Alibaba",
+            "score": 1197,
+            "ci": 14,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 6,
+            "model": "Agnes Video 3.0 Preview",
+            "org": "Sapiens AI",
+            "score": 1174,
+            "ci": 12,
+            "released": "Dec 2026",
+            "delta": 0
+          },
+          {
+            "rank": 7,
+            "model": "Utopai X",
+            "org": "Utopai Studios",
+            "score": 1172,
+            "ci": 11,
+            "released": "Sep 2026",
+            "delta": 0
+          },
+          {
+            "rank": 8,
+            "model": "Wan 3.0",
+            "org": "Alibaba",
+            "score": 1168,
+            "ci": 11,
+            "released": "Aug 2026",
+            "delta": 0
+          },
+          {
+            "rank": 9,
+            "model": "MiniMax H3 (768p)",
+            "org": "MiniMax",
+            "score": 1162,
+            "ci": 11,
+            "released": "Jul 2026",
+            "delta": 0
+          },
+          {
+            "rank": 10,
+            "model": "Hyperflow H3",
+            "org": "Video Rebirth",
+            "score": 1157,
+            "ci": 12,
+            "released": "Sep 2026",
+            "delta": 0
+          }
+        ],
+        "compared_to": "2026-12-28",
+        "diff": {
+          "summary": [
+            "無變化"
+          ]
+        }
+      }
+    ]
+  }
+}

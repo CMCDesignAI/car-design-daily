@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "key": "col-aisuperdomain-antigravity-6-features",
-  "creator_key": "aisuperdomain",
-  "url": "https://www.youtube.com/watch?v=mXH0yF5bZtw",
-  "topic": "antigravity-rules-plan-grillme-boost-teamwork-goal"
- },
- {
   "date": "2026-11-30",
   "key": "col-dseditor-pUTemBol",
   "creator_key": "dseditor",
@@ -343,5 +336,67 @@
   "latest_upload_date": "2026-12-27",
   "latest_video_id": "5hf04rCNOO0",
   "note": "最新影片主題與說明欄缺少適合本期的實作內容。"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "col-dseditor-iMDU2KDl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02sszBn9NhyLqcuwAaHUDqJEsH91tBrTpQMWhKN1PCjgP3XWkLz5FfwuJS3iMDU2KDl",
+  "topic": "minimax-h3-vae-decode-comparison"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "col-dseditor-vCnEDN2l",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid0jhFZdc5fcmXbJAhqKWwXrSUvGvDkBpce6nkEo1CCtNu3Sr813RHrButLnvCnEDN2l",
+  "topic": "mcp-local-gpu-tela-muse"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "check-2026-12-29-t8star-aix",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/@T8star-Aix/videos",
+  "topic": "youtube-check",
+  "outcome": "metadata_unverified",
+  "latest_upload_date": "2026-12-28",
+  "latest_video_id": "pfImsBwxW_0",
+  "note": "yt-dlp 列出 H3 底模比較新片，日期為列表估計。單片回傳 429，無法核對說明與測試方式。",
+  "date_source": "estimated"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "check-2026-12-29-work-fisher",
+  "creator_key": "work-fisher",
+  "url": "https://www.youtube.com/@Work-Fisher/videos",
+  "topic": "youtube-check",
+  "outcome": "outside_window",
+  "latest_upload_date": "2026-12-18",
+  "latest_video_id": "wnlg4wmZRAU",
+  "note": "yt-dlp 列出 DeepSeek V4.1 Flash 測評，列表估計日期早於七日。單片回傳 429。",
+  "date_source": "estimated"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "check-2026-12-29-aisuperdomain",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/@AIsuperdomain/videos",
+  "topic": "youtube-check",
+  "outcome": "already_published",
+  "latest_upload_date": "2026-12-22",
+  "latest_video_id": "poxbtG6zaCM",
+  "note": "最新影片的實作案例已刊於 12/24，日期由前次成功取得的單片資料核對。",
+  "date_source": "video_metadata"
+ },
+ {
+  "date": "2026-12-29",
+  "key": "check-2026-12-29-lingdujieshuo",
+  "creator_key": "lingdujieshuo",
+  "url": "https://www.youtube.com/@lingdujieshuo/videos",
+  "topic": "youtube-check",
+  "outcome": "not_selected",
+  "latest_upload_date": "2026-12-27",
+  "latest_video_id": "5hf04rCNOO0",
+  "note": "前次取得的單片說明以模型限制與工具推介為主，缺少本期可採用的新工作流程。",
+  "date_source": "video_metadata"
  }
 ]
