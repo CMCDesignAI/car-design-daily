@@ -1824,5 +1824,29 @@
   "angle": "Cayman GT4 賽車座艙改用亞麻",
   "url": "https://www.bcomp.com/news/porsche-gt4-race-car-gains-more-sustainable-interior/",
   "image": "cmf-bcomp-cayman-flax.jpg"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "car",
+  "car_key": "evoque-cloud-kvadrat-dinamica",
+  "angle": "Cloud 羊毛混紡搭配 Dinamica",
+  "url": "https://media.jlr.com/jaguar/en-us/news/2018/11/technical-press-kit-2020-range-rover-evoque",
+  "image": "cmf-evoque-kvadrat.jpg"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "paint",
+  "car_key": "mclaren-750s-spectrum-blue",
+  "angle": "Spectrum Blue 七階疊出速度感",
+  "url": "https://cuoresportivo.com/en/news/press-releases/the-new-mclaren-750s-spectrum-theme-by-mso/",
+  "image": "cmf-mclaren-spectrum.jpg"
+ },
+ {
+  "date": "2026-12-29",
+  "kind": "material",
+  "car_key": "rafale-atelier-alpine-alcantara",
+  "angle": "Alcantara 以藍色背層帶出座椅圖案",
+  "url": "https://www.alcantara.com/paris-motor-show-2024-alcantara-customizations/",
+  "image": "cmf-rafale-alcantara.jpg"
  }
 ]

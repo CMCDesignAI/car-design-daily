@@ -1,0 +1,763 @@
+{
+  "date": "2026-12-29",
+  "weekday": "週二",
+  "issue_no": 81,
+  "lede": "BMW 3 系列與純電 i3 在台同步預售，四眼頭燈與雙腎護罩整合成橫帶。五菱星光 M 公開實車照，薄燈帶下配置主動進氣口。奇瑞艾瑞澤 7 在中國上市，多邊形格柵搭配細長頭燈。Daihatsu Taft 展車採深色輪拱護板與橘色點綴。設計專欄追溯 Suzuki GSX-8TT 從都靈草圖到日本油土模型的過程，並拆解團隊如何挪動圓燈、調整後視鏡以維持轉向手感。色材看 McLaren 750S 的七階藍，介面看蔚來如何並排呈現停車位和環景。",
+  "design_news": [
+    {
+      "id": "bmw-3-series-i3-taiwan",
+      "brand": "BMW",
+      "tag": "台灣預售",
+      "date": "2026-12-28",
+      "title": "全新 BMW 3 系列與 i3 在台同步預售，四眼頭燈接上雙腎",
+      "orig": "全新 BMW 3 系列與 i3 台灣同步開放預售！M350 426 匹、純電續航最高 912 公里",
+      "summary": "汎德於 12 月 28 日在台同步開放新一代 3 系列與純電 i3 預售，共六款車型。兩款房車採用 Neue Klasse 的水平車頭與全視域座艙，預售價格尚未公布。",
+      "analysis": [
+        [
+          "車頭圖形",
+          "四眼頭燈與雙腎護罩整合成橫帶，車鼻維持前傾角度。"
+        ],
+        [
+          "房車比例",
+          "長軸距配短前後懸，外擴輪拱與平整門把分別拉寬站姿、減少側面的凸出物。"
+        ],
+        [
+          "性能識別",
+          "M350 用黃色日行燈、車身同色側裙與四出尾管區別版本。"
+        ],
+        [
+          "視線分工",
+          "前擋下緣橫向顯示資訊，中央 17.9 吋觸控螢幕負責操作。"
+        ]
+      ],
+      "sources": [
+        [
+          "汽車線上",
+          "https://www.auto-online.com.tw/news/45371"
+        ],
+        [
+          "NetCarShow 車型資料",
+          "https://www.netcarshow.com/bmw/2027-3-series/"
+        ]
+      ],
+      "image": {
+        "file": "news-bmw-3-series-i3-taiwan.webp",
+        "alt": "紅色 BMW 3 系列從正前方駛來，可見連成橫帶的頭燈與雙腎護罩",
+        "credit": "BMW 汎德（經汽車線上）",
+        "credit_url": "https://www.auto-online.com.tw/news/45371"
+      }
+    },
+    {
+      "id": "wuling-xingguang-m",
+      "brand": "Wuling",
+      "tag": "實車曝光",
+      "date": "2026-12-28",
+      "title": "五菱星光 M 公開實車照，薄燈帶下藏主動進氣口",
+      "orig": "五菱星光M实车曝光：2027年1月亮相的插混MPV，续航1200km",
+      "summary": "上汽通用五菱公開星光 M 插電式油電 MPV 實車照，並預告 2027 年 1 月全球亮相。車身長 5,150 mm，座艙採 2＋2＋3 七座配置。",
+      "analysis": [
+        [
+          "兩段車頭",
+          "橫貫上方的燈帶接上分體式頭燈，主動進氣口藏在下方橫柵之中。"
+        ],
+        [
+          "側窗與尾柱",
+          "修長平直的側面配深色窗帶，D 柱飾條可選鍍鉻或霧灰。"
+        ],
+        [
+          "座艙動線",
+          "把排檔移至方向盤後方，中央通道下層挖空以增加置物空間。"
+        ],
+        [
+          "前後呼應",
+          "車尾也採貫穿燈帶，車頂末端以短擾流板收尾。"
+        ]
+      ],
+      "sources": [
+        [
+          "PChome 科技",
+          "https://www.pchome.tech/article/news/wuling-xingguang-m-mpv-2027"
+        ],
+        [
+          "IT之家實車圖",
+          "https://www.ithome.com/1/048/551.htm"
+        ],
+        [
+          "電動內參（新浪財經轉載）",
+          "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfsxec0205835.shtml"
+        ]
+      ],
+      "image": {
+        "file": "news-wuling-xingguang-m.webp",
+        "alt": "黑色五菱星光 M 的車頭與側面，細長頭燈下方是橫柵",
+        "credit": "五菱（經 IT之家）",
+        "credit_url": "https://www.ithome.com/1/048/551.htm"
+      }
+    },
+    {
+      "id": "chery-arrizo-7",
+      "brand": "Chery",
+      "tag": "中國上市",
+      "date": "2026-12-28",
+      "title": "奇瑞艾瑞澤 7 上市，多邊形格柵搭配細長頭燈",
+      "orig": "奇瑞全新艾瑞泽 7 上市：搭载 1.5T 发动机，诚意惊喜价 6.99 万元起",
+      "summary": "奇瑞於 12 月 28 日推出新一代艾瑞澤 7，全系先以 1.5T 燃油動力上市，提供三款配備。車頭採狹長燈組與多邊形格柵，座艙沿用環抱式架構。",
+      "analysis": [
+        [
+          "格柵比例",
+          "寬大的網格與兩側細燈形成上下對比，讓車頭視線集中在下半部。"
+        ],
+        [
+          "燈形呼應",
+          "新浪汽車指出，車尾水刃式尾燈與前燈線條呼應，下方另有雙邊排氣造型。"
+        ],
+        [
+          "門把保留",
+          "四扇側門維持傳統外露把手，側窗以黑色窗框勾勒。"
+        ],
+        [
+          "介面分級",
+          "入門採 12.8 吋中央螢幕，兩款較高配備換成 15.6 吋，駕駛儀表維持獨立。"
+        ]
+      ],
+      "sources": [
+        [
+          "IT之家",
+          "https://www.ithome.com/1/048/765.htm"
+        ],
+        [
+          "新浪汽車",
+          "https://auto.sina.com.cn/newcar/2026-12-28/detail-inkfcpni6694574.shtml"
+        ],
+        [
+          "汽車之家車型圖",
+          "https://www.autohome.com.cn/news/202611/1318641.html"
+        ]
+      ],
+      "image": {
+        "file": "news-chery-arrizo-7.webp",
+        "alt": "深藍色奇瑞艾瑞澤 7 前側棚拍，可見多邊形格柵與細長頭燈",
+        "credit": "汽車之家",
+        "credit_url": "https://www.autohome.com.cn/news/202611/1318641.html"
+      }
+    },
+    {
+      "id": "ferrari-hypercar-design-filing",
+      "brand": "Ferrari",
+      "tag": "設計登記報導",
+      "date": "2026-12-28",
+      "title": "報導：Ferrari 越南外觀設計圖曝光，低車頂分成兩道窄脊",
+      "orig": "Ferrari’s Next Hypercar May Have Just Been Revealed In Patent Filing",
+      "summary": "Motor1 報導一組在越南登記的 Ferrari 外觀設計圖，圖面包括前、後、側面和俯視等角度。Ferrari 未回應報導，車名、動力與量產計畫仍未確認。",
+      "analysis": [
+        [
+          "低座艙",
+          "座艙頂線壓低，前後輪拱向外張開，輪廓向寬和低發展。"
+        ],
+        [
+          "車頂導流",
+          "上半部兩側各有一道脊線，圖上可見鰭片與開口。"
+        ],
+        [
+          "車尾上下分層",
+          "上方尾翼和下方擴散器分居車尾兩端，把功能件集中在水平兩層。"
+        ],
+        [
+          "圖面範圍",
+          "越南登記展示外形，美國另有柔性空力構件申請案，兩者能否用在同一輛車仍待確認。"
+        ]
+      ],
+      "sources": [
+        [
+          "Motor1",
+          "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents/"
+        ],
+        [
+          "CarBuzz（Yahoo Autos 轉載）",
+          "https://autos.yahoo.com/ev-and-future-tech/articles/ferraris-hypercar-future-leaks-full-210011414.html"
+        ]
+      ],
+      "image": {
+        "file": "news-ferrari-hypercar-design-filing.webp",
+        "alt": "Ferrari 外觀設計登記四視圖，顯示低座艙、外擴輪拱和尾翼",
+        "credit": "外觀設計登記圖（經 CarBuzz、Yahoo Autos）",
+        "credit_url": "https://autos.yahoo.com/ev-and-future-tech/articles/ferraris-hypercar-future-leaks-full-210011414.html"
+      }
+    },
+    {
+      "id": "daihatsu-taft-active-mode-custom",
+      "brand": "Daihatsu",
+      "tag": "展車預告",
+      "date": "2026-12-28",
+      "title": "Daihatsu Taft 展車加入車頂箱與橘色點綴",
+      "orig": "ダイハツ「小さなSUV」の“アウトドア仕様”をTAS2027で公開へ！ ゴツゴツタイヤ＆オレンジの差し色がイイ「タフト」の遊び心あふれるカスタムカーとは",
+      "summary": "Daihatsu 將在 2027 東京改裝車展展出 Taft Active Mode Style Custom。12 月 28 日報導進一步整理這輛展車的配備，包括橘色點綴、加高懸吊與原創座椅布。",
+      "analysis": [
+        [
+          "下半部護板",
+          "深色外飾件沿輪拱及門檻排開，與 Lake Blue Metallic 車身分色。"
+        ],
+        [
+          "車頂與底盤",
+          "車頂箱拉高上方輪廓，與粗胎紋、加高 30 mm 的懸吊形成戶外取向。"
+        ],
+        [
+          "點綴色位置",
+          "橘色集中在霧燈周圍、拖車環及車頂箱等小面積部位。"
+        ],
+        [
+          "客製範圍",
+          "後側窗加網狀貼膜，座椅布及行李廂墊也配套重做。"
+        ]
+      ],
+      "sources": [
+        [
+          "くるまのニュース（經 Livedoor）",
+          "https://news.livedoor.com/article/detail/33172236/"
+        ],
+        [
+          "Daihatsu 原廠",
+          "https://www.daihatsu.com/news/2026/20261224-2.html"
+        ],
+        [
+          "東京改裝車展展車資料",
+          "https://www.tokyoautosalon.jp/2027/clist02/103101"
+        ]
+      ],
+      "image": {
+        "file": "news-daihatsu-taft-active-mode-custom.webp",
+        "alt": "Daihatsu Taft 展車的藍灰車身、深色輪拱護板與橘色車頂箱",
+        "credit": "Daihatsu（經東京改裝車展）",
+        "credit_url": "https://www.tokyoautosalon.jp/2027/clist02/103101"
+      }
+    },
+    {
+      "id": "dongfeng-xiaolingzhi",
+      "brand": "Dongfeng Forthing",
+      "tag": "預售",
+      "date": "2026-12-28",
+      "title": "東風風行小菱智開預售，窄車身裝雙側滑門",
+      "orig": "权益后7.99/9.38万起 东风风行小菱智/菱智大V正式开启预售",
+      "summary": "東風風行於 12 月 28 日同步開放小菱智與菱智大 V 預售。小菱智提供五座或六座，菱智大 V 則以能載人與載貨的七座廂型車為主。",
+      "analysis": [
+        [
+          "車頭辨識",
+          "小菱智以貫穿燈帶接上矩形大燈，充電口收進封閉式車頭內。"
+        ],
+        [
+          "窄位進出",
+          "小菱智車寬 1,705 mm，以雙側滑門減少狹窄車位需要的開門空間。"
+        ],
+        [
+          "六座變化",
+          "六座車第二排兩張獨立座可前後滑，第三排支援翻折下沉。"
+        ],
+        [
+          "大 V 分工",
+          "菱智大 V 換成圓頭燈，約 50 cm 高的地台方便把貨物移進車內。"
+        ]
+      ],
+      "sources": [
+        [
+          "汽車之家",
+          "https://www.autohome.com.cn/news/202612/1319246.html"
+        ],
+        [
+          "IT之家",
+          "https://www.ithome.com/1/048/788.htm"
+        ]
+      ],
+      "image": {
+        "file": "news-dongfeng-xiaolingzhi.webp",
+        "alt": "東風風行小菱智的封閉車頭、矩形頭燈與側滑門車身",
+        "credit": "汽車之家",
+        "credit_url": "https://www.autohome.com.cn/news/202612/1319246.html"
+      }
+    },
+    {
+      "id": "result-japan-neo86",
+      "brand": "Result Japan",
+      "tag": "套件展車",
+      "date": "2026-12-28",
+      "title": "Result Japan NEO86 將再赴東京，替 Toyota 86 添上 Trueno 翻燈輪廓",
+      "orig": "“名車”トヨタ「パンダトレノ」復活!? 約104万円で「AE86完全再現」な「NEOハチロク」まもなく登場",
+      "summary": "Result Japan 將再度在東京改裝車展帶來 NEO86。這套作品以 ZN6 Toyota 86 為基礎，借用 AE86 Sprinter Trueno 的外形特徵，2027 年展車細節仍待公開。",
+      "analysis": [
+        [
+          "翻燈形狀",
+          "矩形燈座抬高於平坦引擎蓋，保留 Trueno 開燈時最鮮明的車頭輪廓。"
+        ],
+        [
+          "寬體接法",
+          "前後葉子板加寬，套件也包含側裙、門板外飾和前後保桿。"
+        ],
+        [
+          "車尾收法",
+          "在後廂蓋末端加上短尾翼，讓車頭與尾部都比原車更有稜角。"
+        ],
+        [
+          "套件選項",
+          "日本官方商店將翻燈開闔機構另售，標準外觀件與可動機構可分開選。"
+        ]
+      ],
+      "sources": [
+        [
+          "くるまのニュース",
+          "https://kuruma-news.jp/post/1161529"
+        ],
+        [
+          "Result Japan 套件清單",
+          "https://result-japan.net/items/696f0367286e6359c84cba20"
+        ]
+      ],
+      "image": {
+        "file": "news-result-japan-neo86.webp",
+        "alt": "Result Japan NEO86 於 2026 年車展公布的白黑套件車，矩形頭燈立在車頭上方",
+        "credit": "Result Japan（經東京改裝車展）",
+        "credit_url": "https://www.tokyoautosalon.jp/2026/mlist02/indexad99.html?booth_number=910&exhibitor_code=S0260127"
+      }
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "autoby-suzuki-gsx-8tt-developer-interview",
+      "source": "webオートバイ",
+      "credit": "webオートバイ",
+      "kind": "interview",
+      "column": "開發者專訪",
+      "date": "2026-03-10",
+      "url": "https://www.autoby.jp/_ct/17825574",
+      "orig": "【開発者インタビュー】スズキ「GSX-8T/8TT」眺めても乗っても楽しいワクワクさせるレトロスポーツ！",
+      "title": "Suzuki GSX-8TT：把圓燈往後移，保住轉向手感",
+      "design_tag": "設計師專訪",
+      "image": {
+        "file": "column-suzuki-cover.jpg",
+        "alt": "鈴木 GSX-8TT 行駛中，黑色頭罩與紅色輪圈清楚可見",
+        "credit": "Suzuki",
+        "credit_url": "https://www1.suzuki.co.jp/motor/lineup/gsx800ttrqbm7/?page=design"
+      },
+      "points": [
+        "都靈設計團隊畫下草圖，赴日本製作油土模型時，從博物館裡的 T500 找到造型線索。",
+        "8TT 在共用車架上加裝燈罩和下整流罩，頭罩草圖參考經典 GS1000S。",
+        "圓燈跟著車把轉，電裝團隊以毫米為單位把燈組往車身中央移。",
+        "把手端後視鏡反覆調整重量和形狀，兼顧轉向手感、振動與後方視野。"
+      ],
+      "detail": {
+        "sections": [
+          {
+            "h": "從設計團隊想騎的車開始",
+            "p": [
+              "總工程師加藤幸生回憶，GSX-8T 與 8TT 起於團隊想做一輛自己也願意買、平時能騎也想留在車庫欣賞的車。CAR STYLING 將它描述為設計部門自下而上提出的案子。開發沿用 GSX-8S 的引擎與車架，把可調整的資源集中到騎士看得到、碰得到的部位，由造型和試騎一起定義新版本。"
+            ]
+          },
+          {
+            "h": "從都靈草圖到日本油土",
+            "p": [
+              "設計師古橋伸介說，初期二維草圖由都靈設計中心的法國設計師繪製。製作油土模型時，設計師到日本與團隊一起工作，館藏的 T500 給了他們新的靈感。8T 的油箱與外露圓燈延續這條路線，8TT 草圖則從 GS1000S 的小燈罩借形，把燈罩和短下整流罩加到同一副車架，建立更接近早期公路賽車的輪廓。"
+            ]
+          },
+          {
+            "h": "圓燈必須考慮車把轉起來的感覺",
+            "p": [
+              "試車手佐藤洋輔把輕快的轉向手感列為目標。燈組固定在把手轉向的總成上，離轉向軸越遠，就越容易感覺到這塊重量。電裝設計師柴山拓也說，團隊在評估外觀的同時，以毫米為單位把燈具往車身中心移。這件事乍看只是燈與前叉間距的變化，卻同時影響車頭比例與轉動車把的感受。"
+            ]
+          },
+          {
+            "h": "後視鏡要看得到，也要握得穩",
+            "p": [
+              "後視鏡移到兩側把手端後，最外側多了一塊重量。負責電裝的小林銀河說，團隊調整支架和鏡件的重量與形狀，盡量把轉向和振動控制在接近 8S 的感受。鏡面仍設在接近一般後視鏡的實際位置，以保留後視範圍。這也解釋了鏡桿為何從把手末端往上彎，讓安裝點與視線需要的位置各自成立。"
+            ]
+          },
+          {
+            "h": "讓賽車元素留在具體零件上",
+            "p": [
+              "Suzuki 在黑色 8TT 的油箱上加入紅、黃雙直條，呼應過去的 GP 賽車，雙色座墊也用紅線收邊。燈罩和下整流罩是 8TT 與 8T 拉開差異的主要部位，把老賽車的印象落在可辨認的輪廓、零件與配色上。看懂這幾處，就能理解同一個平台如何用不多的外裝變化，做出兩輛性格明確的街車。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-suzuki-t500.jpg",
+            "alt": "團隊從這輛 Suzuki T500 尋找油箱與整車輪廓的線索",
+            "credit": "webオートバイ",
+            "credit_url": "https://www.autoby.jp/_ct/17825574",
+            "section": 1
+          },
+          {
+            "file": "column-suzuki-headlamp.jpg",
+            "alt": "GSX-8T 的圓形燈組及車把正面，呈現同平台的燈具位置",
+            "credit": "webオートバイ",
+            "credit_url": "https://www.autoby.jp/_ct/17825574",
+            "section": 2
+          },
+          {
+            "file": "column-suzuki-mirror.jpg",
+            "alt": "把手端後視鏡支架往上折，呈現鏡面相對於安裝點的位置",
+            "credit": "webオートバイ",
+            "credit_url": "https://www.autoby.jp/_ct/17825574",
+            "section": 3
+          },
+          {
+            "file": "column-suzuki-tank.jpg",
+            "alt": "黑色 GSX-8TT 的油箱以紅、黃雙直條呼應 Suzuki GP 賽車",
+            "credit": "Suzuki",
+            "credit_url": "https://www1.suzuki.co.jp/motor/lineup/gsx800ttrqbm7/?page=design",
+            "section": 4
+          }
+        ],
+        "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。",
+        "sources": [
+          [
+            "CAR STYLING／Motor-Fan",
+            "https://motor-fan.jp/article/1715614/"
+          ],
+          [
+            "Suzuki 設計資料",
+            "https://www1.suzuki.co.jp/motor/lineup/gsx800ttrqbm7/?page=design"
+          ]
+        ]
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "evoque-cloud-kvadrat-dinamica",
+      "kind": "car",
+      "car": "Range Rover Evoque",
+      "tag": "內裝 CMF",
+      "title": "Cloud 羊毛混紡搭配 Dinamica",
+      "date": "2018-11-22",
+      "deep": true,
+      "points": [
+        "Cloud／Ebony 以淺布面配深色座艙。",
+        "Kvadrat 座面採耐磨羊毛混紡。",
+        "Dinamica 麂皮感面料使用回收塑膠。",
+        "兩種面料拼接，用觸感區分座面與飾區。"
+      ],
+      "image": {
+        "file": "cmf-evoque-kvadrat.jpg",
+        "alt": "Range Rover Evoque 淺灰座椅布與下部織紋特寫",
+        "credit": "Range Rover",
+        "credit_url": "https://media.jlr.com/corporate/image-packs/interior-new-range-rover-evoque"
+      },
+      "sources": [
+        [
+          "Range Rover 技術資料",
+          "https://media.jlr.com/jaguar/en-us/news/2018/11/technical-press-kit-2020-range-rover-evoque"
+        ],
+        [
+          "Wallpaper* 設計訪談",
+          "https://www.wallpaper.com/lifestyle/range-rover-evoque-2019-review"
+        ],
+        [
+          "Marie Claire 訪色材設計團隊",
+          "https://www.marieclaire.co.uk/life/cars/range-rover-evoque-sustainable-luxury-629606"
+        ],
+        [
+          "Range Rover 官方型錄",
+          "https://dgv4.xr793.org/wp-content/uploads/2019/02/2019-Land-Rover-Evoque.pdf#page=11"
+        ]
+      ]
+    },
+    {
+      "id": "mclaren-750s-spectrum-blue",
+      "kind": "paint",
+      "car": "McLaren 750S",
+      "tag": "塗料工法",
+      "title": "Spectrum Blue 七階疊出速度感",
+      "date": "2023-08-02",
+      "deep": true,
+      "points": [
+        "Spectrum Blue 由淺藍過渡至金屬極光藍。",
+        "MSO 逐段調出七種深淺，色階各有配方。",
+        "色帶沿蝶翼門曲面和鈑件縫定位。",
+        "末階在車尾以 Velocity 工法柔化接界。"
+      ],
+      "image": {
+        "file": "cmf-mclaren-spectrum.jpg",
+        "alt": "McLaren 750S 蝶翼門側面由淺至深的藍色色帶",
+        "credit": "McLaren（經 Cuore Sportivo）",
+        "credit_url": "https://cuoresportivo.com/en/news/press-releases/the-new-mclaren-750s-spectrum-theme-by-mso/"
+      },
+      "sources": [
+        [
+          "McLaren 新聞稿（Cuore Sportivo 刊載）",
+          "https://cuoresportivo.com/en/news/press-releases/the-new-mclaren-750s-spectrum-theme-by-mso/"
+        ]
+      ]
+    },
+    {
+      "id": "rafale-atelier-alpine-alcantara",
+      "kind": "material",
+      "car": "Renault Rafale Atelier Alpine",
+      "tag": "車用材質",
+      "title": "Alcantara 以藍色背層帶出座椅圖案",
+      "deep": true,
+      "points": [
+        "Atelier Alpine 以車隊藍延伸座艙。",
+        "黑色 Alcantara 接合藍色背層。",
+        "雷射加工讓部分藍色在圖案中顯露。",
+        "座面搭配粒紋 TEP 與藍白紅三色縫線。"
+      ],
+      "image": {
+        "file": "cmf-rafale-alcantara.jpg",
+        "alt": "Rafale Atelier Alpine 黑色座椅及帶藍色圖案的椅背細節",
+        "credit": "Renault",
+        "credit_url": "https://cdn.group.renault.com/ren/es/modelos/rafale/catalogo/catalogo-rafale.pdf.asset.pdf/1778591889006.pdf#page=19"
+      },
+      "sources": [
+        [
+          "Alcantara 巴黎車展資料",
+          "https://www.alcantara.com/paris-motor-show-2024-alcantara-customizations/"
+        ],
+        [
+          "Renault Atelier Alpine",
+          "https://media.renault.com/renault-rafale-e-tech-4x4-300-hp-renault-expertise-elevated-by-alpine/?lang=eng"
+        ],
+        [
+          "Renault 座椅型錄",
+          "https://cdn.group.renault.com/ren/es/modelos/rafale/catalogo/catalogo-rafale.pdf.asset.pdf/1778591889006.pdf#page=19"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "nio-cedar-2-automated-parking",
+      "kind": "case",
+      "brand": "NIO",
+      "tag": "介面與 HMI",
+      "date": "2026-12-29",
+      "title": "蔚來 Cedar 把選車位和環景並排呈現",
+      "points": [
+        "泊車畫面左側顯示車位與動作狀態，右側用俯視環景顯示本車位置。",
+        "方向箭頭疊在本車圖示上，駕駛可同時查看倒車方向與兩側車輛。",
+        "泊車輔助雷達警報新增獨立開關，可按需要設定提示。",
+        "12 月 28 日起，Cedar 2.0.0 推送至 ET9、ES9 與新一代 ES8。"
+      ],
+      "image": {
+        "file": "hmi-nio-cedar-parking.jpg",
+        "alt": "Cedar 2.0.0 智慧泊車介面左側顯示泊車狀態，右側呈現俯視環景",
+        "credit": "NIO (via IT之家)",
+        "credit_url": "https://www.ithome.com/1/048/324.htm"
+      },
+      "sources": [
+        [
+          "IT之家刊載蔚來更新圖解（12/28）",
+          "https://www.ithome.com/1/048/324.htm"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "date": "2026-12-29",
+      "region": "台灣",
+      "tag": "純電車市",
+      "title": "台灣純電車今年截至 12 月 24 日領牌逾 4.7 萬輛",
+      "summary": "香港中通社引述領牌統計，台灣截至 12 月 24 日累計有 47,264 輛電動汽車領牌，市占率超過 11%。鴻華先進約 5,899 輛、Toyota 約 3,520 輛，這是年度結束前的統計。",
+      "sources": [
+        [
+          "香港中通社",
+          "https://www.hkcna.hk/h5/hk/content/s6b31ff63e4b08868105dbe33.html"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "region": "日本",
+      "tag": "型式認證",
+      "title": "日本為無駕駛座車輛增設型式認證路徑",
+      "summary": "日本國土交通省修訂車輛安全標準，符合條件且沒有駕駛座的自動駕駛車輛，可免適用方向盤及踏板等原本為人工操作訂定的要求。自動駕駛系統本身仍有獨立的安全與審查要求。",
+      "sources": [
+        [
+          "日本國土交通省",
+          "https://www.mlit.go.jp/report/press/content/002052292.pdf"
+        ],
+        [
+          "Motor1（12/28）",
+          "https://www.motor1.com/news/820144/japan-driverless-car-rules-tesla/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "region": "韓國",
+      "tag": "市場展望",
+      "title": "韓國車廠明年押注油電與商用純電",
+      "summary": "韓聯社整理明年產品布局，Hyundai 預計在韓國換代 Kona，涵蓋油電與純電。Kia 則打算先向韓國和歐洲導入 PV7 長型載客、載貨版本，再擴充衍生車型。",
+      "sources": [
+        [
+          "韓聯社",
+          "https://www.yna.co.kr/view/AKR20261224116400003?section=industry%2Fautomobile"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "region": "中國",
+      "tag": "充電基礎設施",
+      "title": "比亞迪在吉林啟用第 3,000 座高速閃充站",
+      "summary": "比亞迪的第 3,000 座高速公路閃充站在吉林查干湖服務區啟用，比原訂年底 2,000 座的目標多出一半。公司規劃 2027 年再增 3,000 座高速站。",
+      "sources": [
+        [
+          "Electric Cars Report",
+          "https://electriccarsreport.com/2026/12/byd-3000th-highway-flash-charging-station-china/"
+        ],
+        [
+          "EVs of China",
+          "https://evsofchina.com/news/byd-3000th-expressway-flash-charging-station-2026"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "region": "歐洲",
+      "tag": "產業政策",
+      "title": "歐盟汽車在地化條件進入下一輪協商",
+      "summary": "歐盟會員國在 12 月 21 日未能就本地成分條件與汽車二氧化碳目標達成共識。爭點包括哪些夥伴國製造的車輛與零件可列入歐洲製造，協商將交由 1 月接任輪值主席國的立陶宛接續。",
+      "sources": [
+        [
+          "Aftenposten（12/27）",
+          "https://www.aftenposten.no/verden/i/nLw27B/eu-landene-klarte-ikke-aa-bli-enige-om-nye-elbilregler-i-aar-naa-blir-det-litauens-oppgave"
+        ],
+        [
+          "Reuters（經 Euronext）",
+          "https://live.euronext.com/en/financial-news/eu-talks-made-europe-rules-and-car-co2-targets-collapse"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "region": "美國",
+      "tag": "港區電動運輸",
+      "title": "長灘港承運商增配 20 輛 Volvo 電動曳引車",
+      "summary": "4 Gen Logistics 把 20 輛 VNR Electric 投入南加州港區短程貨櫃運輸，零尾氣排放車隊增至 109 輛。長灘港車隊基地設有 30 個充電站點，支援既有短駁路線。",
+      "sources": [
+        [
+          "Electrek（12/27）",
+          "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work/"
+        ],
+        [
+          "Volvo Trucks 原廠",
+          "https://www.volvotrucks.us/news-and-stories/press-releases/2026/dec/4-gen-logistics-adds-20-volvo-electric-trucks-to-its-zero-emission-fleet-at-the-port-of-long-beach/"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Body cladding",
+    "zh": "車身護板",
+    "layout": "compact",
+    "diagram": "term.svg",
+    "body": [
+      "車身護板是裝在輪拱和車門下方的外側飾板，可以保護容易被碎石打到的漆面。",
+      "Daihatsu Taft 展車的深色護板沿著前後輪口包邊，下方另有一條飾板連接兩端。",
+      "深色護板讓下半部和藍灰車身分得更清楚。圖中橘色為 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "Motor1：休旅車護板的用途",
+        "https://www.motor1.com/features/806422/why-do-suvs-have-black-plastic/"
+      ],
+      [
+        "東京改裝車展：Taft 展車",
+        "https://www.tokyoautosalon.jp/2027/clist02/103101"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "雲灰織物與七階藍",
+      "zh": "雲灰織物與七階藍",
+      "intro": "用 Evoque 的 Cloud／Ebony 布面做淺深對照，再把 McLaren Spectrum Blue 的中段藍縮進細飾條。以下色值均為本刊示意。",
+      "mood": [
+        "冷靜",
+        "清亮",
+        "俐落"
+      ],
+      "mood_text": "深灰處理視線上緣，讓雲灰座面成為最大亮面。藍色沿儀表板和門板走一圈，側翼保留柔和的灰褐色。",
+      "parts": [
+        [
+          "上儀表板／門上緣",
+          "墨灰",
+          "#35383E",
+          false,
+          "ip-upper",
+          {
+            "src": "Range Rover：Ebony",
+            "url": "https://media.jlr.com/corporate/image-packs/interior-new-range-rover-evoque"
+          }
+        ],
+        [
+          "橫向飾條",
+          "光譜中藍",
+          "#477BAA",
+          false,
+          "ip-decor",
+          {
+            "src": "McLaren：Spectrum Blue",
+            "url": "https://cuoresportivo.com/en/news/press-releases/the-new-mclaren-750s-spectrum-theme-by-mso/"
+          }
+        ],
+        [
+          "座椅中央布面",
+          "雲灰",
+          "#C6C7C6",
+          false,
+          "seat-center",
+          {
+            "src": "Range Rover：Cloud",
+            "url": "https://media.jlr.com/corporate/image-packs/interior-new-range-rover-evoque"
+          }
+        ],
+        [
+          "座椅側翼",
+          "灰褐",
+          "#8E8983",
+          false,
+          "seat-bolster"
+        ],
+        [
+          "門板嵌飾",
+          "石藍灰",
+          "#76828E",
+          false,
+          "door-insert"
+        ],
+        [
+          "縫線",
+          "霜藍",
+          "#B5C8D8",
+          false,
+          "stitch"
+        ]
+      ],
+      "evidence": [
+        [
+          "Range Rover：Cloud／Ebony",
+          "https://media.jlr.com/corporate/image-packs/interior-new-range-rover-evoque"
+        ],
+        [
+          "McLaren：Spectrum Blue",
+          "https://cuoresportivo.com/en/news/press-releases/the-new-mclaren-750s-spectrum-theme-by-mso/"
+        ]
+      ],
+      "vars": {
+        "ip-upper": "#35383E",
+        "ip-decor": "#477BAA",
+        "seat-center": "#C6C7C6",
+        "seat-bolster": "#8E8983",
+        "door-insert": "#76828E",
+        "stitch": "#B5C8D8",
+        "door-lower": "#2B3036",
+        "ip-lower": "#5C6069",
+        "armrest": "#746F6A",
+        "console": "#414852",
+        "steering": "#282C31",
+        "accent-pod": "#477BAA",
+        "headliner": "light"
+      }
+    }
+  }
+}
