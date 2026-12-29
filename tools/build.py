@@ -33,9 +33,9 @@ def sec_suffix(date):
     sfx = seasonal(date).get("section_suffix")
     return f'<span class="sec-sfx" aria-hidden="true">{sfx}</span>' if sfx else ""
 def taipei_today():
-    """Build date in Asia/Taipei; override with CDD_BUILD_DATE=YYYY-MM-DD for testing."""
+    """Build date in Asia/Taipei; override with DIGEST_DATE or CDD_BUILD_DATE=YYYY-MM-DD."""
     import datetime
-    return os.environ.get("CDD_BUILD_DATE") or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d")
+    return os.environ.get("DIGEST_DATE") or os.environ.get("CDD_BUILD_DATE") or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d")
 VH = 'position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0'
 def masthead_title(date, base):
     sx = seasonal(date) or (DEFAULT_LOGO if taipei_today() >= DEFAULT_LOGO["start"] else {})

@@ -44,7 +44,7 @@ def day(value):
     return date.fromisoformat(value)
 
 
-def today(): return datetime.now(TAIPEI).date()
+def today(): return day(os.environ['DIGEST_DATE']) if os.environ.get('DIGEST_DATE') else datetime.now(TAIPEI).date()
 def cache(root): return read(root / 'cache.json', {'entries': []})
 
 

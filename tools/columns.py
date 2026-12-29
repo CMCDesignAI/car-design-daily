@@ -26,7 +26,7 @@ AD = 'Auto&Design'
 KINDS = {'Meet the Designer': 'interview', 'Design Story': 'column', 'Concept': 'concept', 'Extra': 'analysis', 'News': 'news'}
 FEEDS = {'': 'News', 'category/meet-the-designer-en-2': 'Meet the Designer', 'category/design-story-en': 'Design Story', 'category/newsstand': 'Design Story', 'category/concept-en': 'Concept', 'category/extra-en': 'Extra', 'category/news-en': 'News'}
 
-def today(): return dt.datetime.now(ZoneInfo('Asia/Taipei')).date().isoformat()
+def today(): return os.environ.get('DIGEST_DATE') or dt.datetime.now(ZoneInfo('Asia/Taipei')).date().isoformat()
 def get(url):
     url = urllib.parse.quote(url, safe="%:/?&=+#@;,!$'()*[]")
     if urllib.parse.urlsplit(url).hostname in ('www.cardesigntv.com', 'cardesigntv.com'):

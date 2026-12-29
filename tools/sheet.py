@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Reuse content-addressed contact sheets for a daily batch."""
-import argparse, hashlib, json, shutil, subprocess, sys
+import argparse, os, hashlib, json, shutil, subprocess, sys
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--cache', default='/tmp/cdd'); p.add_argument('--date', default=datetime.now(ZoneInfo('Asia/Taipei')).date().isoformat())
+    p.add_argument('--cache', default='/tmp/cdd'); p.add_argument('--date', default=os.environ.get('DIGEST_DATE') or datetime.now(ZoneInfo('Asia/Taipei')).date().isoformat())
     p.add_argument('--out', required=True); p.add_argument('--cols', type=int, default=4); p.add_argument('--thumb', type=int, default=320); p.add_argument('--check-edges', action='store_true'); p.add_argument('inputs', nargs='+')
     a = p.parse_args()
     try:

@@ -28,7 +28,7 @@ def parse_date(value):
 
 
 def today():
-    return datetime.now(TAIPEI).date()
+    return parse_date(os.environ['DIGEST_DATE']) if os.environ.get('DIGEST_DATE') else datetime.now(TAIPEI).date()
 
 
 def read_json(path):

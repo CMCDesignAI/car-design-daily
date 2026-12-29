@@ -47,7 +47,7 @@ def info(path):
     return hashlib.md5(raw).hexdigest(),f'{dh:016x}',[w,h]
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('source'); group=p.add_mutually_exclusive_group(required=True); group.add_argument('--page'); group.add_argument('--list'); group.add_argument('--urls',nargs='+'); group.add_argument('--files',nargs='+', help='local image candidates')
-    p.add_argument('--cache',default='/tmp/cdd'); p.add_argument('--date',default=datetime.now(ZoneInfo('Asia/Taipei')).date().isoformat()); p.add_argument('--reuse',action='append',default=[]); p.add_argument('--refresh',action='store_true'); p.add_argument('--retry-failed',action='store_true'); p.add_argument('--max',type=int,default=24); p.add_argument('--sheet'); a=p.parse_args()
+    p.add_argument('--cache',default='/tmp/cdd'); p.add_argument('--date',default=os.environ.get('DIGEST_DATE') or datetime.now(ZoneInfo('Asia/Taipei')).date().isoformat()); p.add_argument('--reuse',action='append',default=[]); p.add_argument('--refresh',action='store_true'); p.add_argument('--retry-failed',action='store_true'); p.add_argument('--max',type=int,default=24); p.add_argument('--sheet'); a=p.parse_args()
     try:
         if not re.fullmatch(r'[\w.-]+',a.source) or a.source in ('.','..') or a.max<0: raise ValueError('invalid source or --max')
         root=Path(a.cache)/a.date; dest=root/'src'/a.source; dest.mkdir(parents=True,exist_ok=True); manifest=dest/'manifest.json'; old=json.loads(manifest.read_text()) if manifest.exists() else {}; records=old.get('urls',{}); pages=root/'pages'; pages.mkdir(parents=True,exist_ok=True)
