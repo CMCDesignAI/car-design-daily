@@ -1848,5 +1848,29 @@
   "angle": "Alcantara 以藍色背層帶出座椅圖案",
   "url": "https://www.alcantara.com/paris-motor-show-2024-alcantara-customizations/",
   "image": "cmf-rafale-alcantara.jpg"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "car",
+  "car_key": "changan-cs75-plus-2027-two-tone",
+  "angle": "淺木紋配雙色方向盤",
+  "url": "https://info.xcar.com.cn/202612/news_2083240_1.html",
+  "image": "cmf-changan-cs75-interior.jpg"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "paint",
+  "car_key": "paint:bentley-gtc-supernova-purple-ombre",
+  "angle": "Supernova Purple 由前向後轉深",
+  "url": "https://cuoresportivo.com/es/noticias/comunicados-de-prensa/bentley-motors-celebra-los-80-anos-de-artesania-en-crewe-con-un-continental-gtc-unico-en-su-genero/",
+  "image": "cmf-bentley-purple-ombre.jpg"
+ },
+ {
+  "date": "2026-12-30",
+  "kind": "material",
+  "car_key": "material:kia-ev9-bio-pu-upholstery",
+  "angle": "Bio PU 用植物成分保留皮革觸感",
+  "url": "https://worldwide.kia.com/en/sustainable-design-strategy",
+  "image": "cmf-kia-bio-pu.jpg"
  }
 ]
