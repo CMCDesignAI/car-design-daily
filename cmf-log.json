@@ -1872,5 +1872,29 @@
   "angle": "Bio PU 用植物成分保留皮革觸感",
   "url": "https://worldwide.kia.com/en/sustainable-design-strategy",
   "image": "cmf-kia-bio-pu.jpg"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "car",
+  "car_key": "genesis-gv90-quince-ondol",
+  "angle": "Quince Brown 配木質暖地板",
+  "url": "https://www.genesis.com/worldwide/en/models/gv90-neolun",
+  "image": "cmf-genesis-quince.jpg"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "trend",
+  "car_key": "trend:edmunds-2026-us-retail-colors",
+  "angle": "美國新車零售八成是黑白灰銀",
+  "url": "https://www.edmunds.com/car-news/most-popular-car-colors-2026.html",
+  "image": "cmf-edmunds-neutral.jpg"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "material",
+  "car_key": "material:cupra-tindaya-ultrasuede-nu",
+  "angle": "Ultrasuede nu 以絨面呈現金屬光",
+  "url": "https://www.ultrasuede.toray/en/features/collabo/activities/CUPRA.html",
+  "image": "cmf-tindaya-ultrasuede.jpg"
  }
 ]

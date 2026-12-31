@@ -454,5 +454,11 @@
   "key": "tesla-reality-view-tap-to-go",
   "url": "https://www.notateslaapp.com/news/5270/tesla-engineer-better-fsd-parking-orientation-other-improvements-are-coming",
   "image": "hmi-tesla-tap-to-go.jpg"
+ },
+ {
+  "date": "2026-12-31",
+  "key": "tesla-tad-2026451001-onboarding",
+  "url": "https://www.notateslaapp.com/software-updates/version/2026.45.100.1/release-notes",
+  "image": "hmi-tesla-assisted-driving.jpg"
  }
 ]

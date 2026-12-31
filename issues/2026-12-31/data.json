@@ -1,0 +1,758 @@
+{
+ "date": "2026-12-31",
+ "weekday": "週四",
+ "issue_no": 83,
+ "lede": "Volkswagen 確認入門純電車將命名 ID. Up，Avatr T09 開放意向預訂並展示可下沉的第三排。台灣小改款 Honda Fit e:HEV 換上蜂巢格柵，JAOS 則公布 Mitsubishi Pajero 東京展車草圖。專欄由 Polestar 設計團隊解釋，Formula 2030 為何放大駕駛正前方的曲面螢幕，讓常用操作回到實體旋鈕。色材看美國新車零售的四種無彩色，介面看 Tesla 歐版輔助駕駛的兩個啟動入口。",
+ "design_news": [
+  {
+   "id": "vw-id-up-name",
+   "brand": "Volkswagen",
+   "tag": "量產命名",
+   "date": "2026-12-29",
+   "title": "Volkswagen 確認 ID. Up 車名，承接 ID. EVERY1 概念車",
+   "orig": "ID. EVERY1 becomes ID. Up",
+   "summary": "Volkswagen 確認純電入門車量產時將採用 ID. Up 車名，延續舊款 up! 在都會小車中的定位。品牌規劃於 2027 年推出新車，現階段可從 ID. EVERY1 概念車理解造型方向。",
+   "analysis": [
+    [
+     "短車身",
+     "概念車把四輪放近車身四角，並以近直立的尾門保留車室長度。"
+    ],
+    [
+     "燈與面板",
+     "窄黑面板連接方形頭燈，兩側直立燈條把車頭視覺寬度推到外緣。"
+    ],
+    [
+     "車側分量",
+     "車窗區採深色，車身下半部保留大片平整板件，讓小車側面顯得扎實。"
+    ],
+    [
+     "車尾開口",
+     "概念車後窗與尾燈由同一片深色區域包住，下方留下大面同色板件。"
+    ]
+   ],
+   "sources": [
+    [
+     "Volkswagen Newsroom（12/29）",
+     "https://www.volkswagen-newsroom.com/en/press-releases/id-every1-becomes-id-up-20916"
+    ],
+    [
+     "Volkswagen Newsroom：概念車設計",
+     "https://www.volkswagen-newsroom.com/en/press-releases/mobility-for-everyone-with-the-id-every1-volkswagen-is-providing-a-preview-of-an-entry-level-electric-model-19039"
+    ]
+   ],
+   "image": {
+    "file": "news-vw-id-up-name.webp",
+    "alt": "金色 Volkswagen ID. EVERY1 概念車前側方，頭燈嵌入橫向黑色面板",
+    "credit": "Volkswagen",
+    "credit_url": "https://www.volkswagen-newsroom.com/en/press-releases/mobility-for-everyone-with-the-id-every1-volkswagen-is-providing-a-preview-of-an-entry-level-electric-model-19039"
+   }
+  },
+  {
+   "id": "avatr-t09-reservations",
+   "brand": "Avatr",
+   "tag": "開放意向預訂",
+   "date": "2026-12-29",
+   "title": "Avatr T09 開放意向預訂，展示三排座艙的休憩配置",
+   "orig": "阿维塔 T09 新一代旗舰SUV 开启盲订",
+   "summary": "Avatr 為 T09 舉辦技術發表會並開放意向預訂，人民幣 5,000 元意向金可在轉正式大訂前退回。這次公布的座艙配置包含可下沉收折的第三排、可滑移的後艙螢幕，以及兩組可組成休憩面的座椅排列。",
+   "analysis": [
+    [
+     "第三排收納",
+     "第三排可電動折進下沉地板，保留兩排座椅並擴出平整的載物面。"
+    ],
+    [
+     "座椅組合",
+     "第一、二排可拼成躺椅，第二、三排則可另組一張約兩米長的休憩面。"
+    ],
+    [
+     "螢幕軌道",
+     "21.4 吋螢幕可沿車頂滑移近 1.2 米，配合不同排乘客調整觀看位置。"
+    ],
+    [
+     "尾門休憩",
+     "第三排椅背可向後放平至 180 度，讓尾門開口成為休息的位置。"
+    ]
+   ],
+   "sources": [
+    [
+     "Avatr：T09 座艙與設計",
+     "https://www.avatr.com/T09"
+    ],
+    [
+     "Avatr 意向預訂條款（12/29）",
+     "https://www.avatr.com/rights?car=T09"
+    ]
+   ],
+   "image": {
+    "file": "news-avatr-t09-reservations.webp",
+    "alt": "深灰色 Avatr T09 純電版申報照，顯示帶直立燈組的車頭與長軸車身",
+    "credit": "Avatr（汽車之家）",
+    "credit_url": "https://www.autohome.com.cn/news/202611/1318598.html"
+   }
+  },
+  {
+   "id": "honda-fit-taiwan-facelift",
+   "brand": "Honda",
+   "tag": "台灣改款預告",
+   "date": "2026-12-29",
+   "title": "Honda Fit e:HEV 台灣釋出改款預告，換上蜂巢格柵",
+   "orig": "運動化外觀造型，Honda小改款Fit e:HEV預告公布，2027年1月6日發表、1月9日店頭上市",
+   "summary": "Honda Taiwan 開放小改款 Fit e:HEV 預約試乘，將於 2027 年 1 月 6 日公布售價，1 月 9 日到店。新車借用日規的運動化外觀，重點集中在格柵、前後保桿與輪圈。",
+   "analysis": [
+    [
+     "上下格柵",
+     "蜂巢形上格柵連接兩側頭燈，前保桿下方另以橫向開口拉寬車鼻。"
+    ],
+    [
+     "車尾收邊",
+     "後保桿下緣改為霧面，油電車徽以貼紙移到後擋風玻璃下側。"
+    ],
+    [
+     "車室操作",
+     "方向盤由雙幅改為三幅，深色座艙保留可翻折座墊的 Ultra Seat。"
+    ]
+   ],
+   "sources": [
+    [
+     "U-CAR（12/29）",
+     "https://news.u-car.com.tw/news/article/90628"
+    ],
+    [
+     "Honda Taiwan：預約試乘",
+     "https://www.honda-taiwan.com.tw/2026FIT/"
+    ]
+   ],
+   "image": {
+    "file": "news-honda-fit-taiwan-facelift.webp",
+    "alt": "Honda Taiwan 預告使用的改款 Fit e:HEV 海外示意車",
+    "credit": "Honda Taiwan",
+    "credit_url": "https://www.honda-taiwan.com.tw/2026FIT/"
+   }
+  },
+  {
+   "id": "pajero-exceed-jaos-tas",
+   "brand": "Mitsubishi × JAOS",
+   "tag": "東京展車預告",
+   "date": "2026-12-28",
+   "title": "JAOS 公開 Mitsubishi Pajero EXCEED 東京展車草圖",
+   "orig": "「TOKYO AUTO SALON 2027」へ出展いたします",
+   "summary": "日本改裝品牌 JAOS 將於 2027 年東京改裝車展推出五輛展車，其中一輛以 Mitsubishi Pajero EXCEED 為底。展前草圖已畫出新輪圈、外擴輪拱與前下護板，實車預定於 1 月 15 日起在幕張展出。",
+   "analysis": [
+    [
+     "輪拱造型",
+     "外擴的深色輪拱沿方形輪口布置，和厚胎壁一起把視覺重心壓低。"
+    ],
+    [
+     "前下護板",
+     "銀灰護板上緣沿保桿折面走，下緣以深色開口留出層次。"
+    ],
+    [
+     "車頂收束",
+     "低矮行李架沿車頂延伸，上部維持原車方正的座艙輪廓。"
+    ]
+   ],
+   "sources": [
+    [
+     "JAOS 出展公告（12/28）",
+     "https://www.jaos.co.jp/news/detail/1729/"
+    ],
+    [
+     "Motor1 圖解（12/30）",
+     "https://www.motor1.com/news/820415/jaos-tokyo-suv-builds/"
+    ]
+   ],
+   "image": {
+    "file": "news-pajero-exceed-jaos-tas.webp",
+    "alt": "JAOS 繪製的 Pajero EXCEED 展車，前下護板與外擴輪拱清楚可見",
+    "credit": "JAOS",
+    "credit_url": "https://www.jaos.co.jp/news/detail/1729/"
+   }
+  },
+  {
+   "id": "neo7-tokyo-build",
+   "brand": "Result Japan",
+   "tag": "實車製作照",
+   "date": "2026-12-30",
+   "title": "NEO-7 公開製作照，以 Mazda MX-5 重畫 RX-7 的低車頭",
+   "orig": "マツダ「RX-7」復活!? 「新たなスポーツカー」まもなく初公開！ “リトラ採用”のデザインが魅力的なロードスターベースのリザルトジャパン「NEO-7」とは",
+   "summary": "Result Japan 公開 NEO-7 製作中的實車，準備於東京改裝車展首度展出成品。這套改裝以 ND 世代 Mazda MX-5 為底，外形取材自第三代 RX-7，開發影片已示範頭燈向上翻起。",
+   "analysis": [
+    [
+     "前車鼻",
+     "圓弧保桿與低矮鼻尖沿用 FD 世代 RX-7 的外形特徵，保桿兩側仍可見獨立開口。"
+    ],
+    [
+     "翻轉頭燈",
+     "兩具頭燈各自藏在前蓋左右，升起後才露出矩形燈面。"
+    ],
+    [
+     "輪拱曲面",
+     "新前葉子板在輪胎上緣隆起，再向車鼻收低，讓車頭看起來更寬。"
+    ],
+    [
+     "原型進度",
+     "工作照中的前蓋仍留補土痕，前保桿和前葉子板已裝上試配。"
+    ]
+   ],
+   "sources": [
+    [
+     "くるまのニュース（12/30）",
+     "https://kuruma-news.jp/post/1153255"
+    ],
+    [
+     "Result Japan 頭燈影片（經 くるまのニュース）",
+     "https://kuruma-news.jp/post/1153255/2"
+    ]
+   ],
+   "image": {
+    "file": "news-neo7-tokyo-build.webp",
+    "alt": "黃色 NEO-7 造型預覽正面，兩具矩形翻轉頭燈已升起",
+    "credit": "Result Japan（くるまのニュース）",
+    "credit_url": "https://kuruma-news.jp/photo/1161469"
+   }
+  },
+  {
+   "id": "fiat-p4nd4-limited",
+   "brand": "Inglourious Basterds Cycles",
+   "tag": "限量改裝",
+   "date": "2026-12-29",
+   "title": "Fiat Panda 4×4 改裝案 P4ND4 轉限量製作，車側擴出方輪拱",
+   "orig": "This Fiat Panda 4x4 Restomod Is The Tiny Off-Roader Of Our Dreams",
+   "summary": "義大利工作室 Inglourious Basterds Cycles 將原先的單輛 P4ND4 專案轉為限量製作，每輛都以一台既有 Fiat Panda 改裝。設計師 Luke Hornung 保留原車直立輪廓，重做多片車身外板。",
+   "analysis": [
+    [
+     "方形輪口",
+     "輪口參考 Lancia Delta Evoluzione，上緣拉平，給大尺寸輪胎留出空間。"
+    ],
+    [
+     "前蓋重塑",
+     "新前蓋的造型取材自 Fiat Campagnola，前端沿著車頭平面收成一道水平邊。"
+    ],
+    [
+     "原車零件",
+     "帶橫向凹槽的保桿沿用早期 Panda 30、45 零件，保留原有車頭辨識度。"
+    ],
+    [
+     "輪距觀感",
+     "15 吋 Delta HF Integrale 輪圈搭配厚胎壁，充滿方輪拱包住的空間。"
+    ]
+   ],
+   "sources": [
+    [
+     "Motor1（12/29）",
+     "https://www.motor1.com/news/820371/fiat-panda-4x4-p4nd4-restomod/"
+    ]
+   ],
+   "image": {
+    "file": "news-fiat-p4nd4-limited.webp",
+    "alt": "綠色 Fiat Panda P4ND4 停在土路，方形輪拱包覆厚胎",
+    "credit": "Pietro Dipace（Motor1）",
+    "credit_url": "https://www.motor1.com/news/820371/fiat-panda-4x4-p4nd4-restomod/"
+   }
+  },
+  {
+   "id": "carlex-icon-bleu-paris",
+   "brand": "Carlex Design",
+   "tag": "巴黎展出預告",
+   "date": "2026-12-30",
+   "title": "Carlex Icon Bleu 將赴巴黎，替 G 63 換上藍銀雙色與白邊胎",
+   "orig": "Carlex Icon Bleu G 63 costs more than Brabus’s 800 hp one-off",
+   "summary": "波蘭改裝廠 Carlex Design 為 Mercedes-AMG G 63 製作 Icon Bleu，限量三輛。首輛預定在 2027 年 2 月的巴黎 Ultimate Supercar Garage 展出，車身以 22 件碳纖維外裝和雙色分界重組原有比例。",
+   "analysis": [
+    [
+     "色塊分界",
+     "上半部銀色、下半部深藍，橫向亮飾條沿側面分色線貫穿車門。"
+    ],
+    [
+     "包覆工法",
+     "碳纖維外裝做成烤漆面，與原車板件共用雙色，同時保留方正車廂。"
+    ],
+    [
+     "輪圈與輪胎",
+     "20 吋鍛造輪圈配白邊胎，明亮環帶將輪胎和深色翼子板隔開。"
+    ],
+    [
+     "車內延伸",
+     "座艙以藍色 Alcantara 配深皮，門板與中央通道加入橘色細節。"
+    ]
+   ],
+   "sources": [
+    [
+     "AutoNext（12/30）",
+     "https://www.autonext.co/news/carlex-icon-bleu-mercedes-amg-g-63-price"
+    ],
+    [
+     "Carlex 車輛頁",
+     "https://carlexdesign.com/product/bleu-icon-1-of-3/"
+    ]
+   ],
+   "image": {
+    "file": "news-carlex-icon-bleu-paris.webp",
+    "alt": "Carlex Icon Bleu 前側方，深藍下車身、銀色上半部與白邊輪胎",
+    "credit": "Carlex Design",
+    "credit_url": "https://carlexdesign.com/product/bleu-icon-1-of-3/"
+   }
+  }
+ ],
+ "autodesign": [
+  {
+   "id": "wp-a-stylish-low-slung-concept-sports-car-the-polestar-formula-2030-is-a-mobile-manifesto",
+   "source": "Wallpaper*",
+   "credit": "Wallpaper*",
+   "kind": "analysis",
+   "date": "2026-11-10",
+   "url": "https://www.wallpaper.com/transportation/a-stylish-low-slung-concept-sports-car-the-polestar-formula-2030-is-a-mobile-manifesto",
+   "orig": "A stylish, low-slung concept sports car, the Polestar Formula 2030 is a mobile manifesto",
+   "column": "設計師專訪",
+   "design_tag": "設計師專訪",
+   "title": "Polestar Formula 2030：把大螢幕移回駕駛視線，旋鈕留在手邊",
+   "points": [
+    "設計長 Philipp Römers 先確定產品方向，再以低車頂的四門車整合前後兩套造型。",
+    "車頭把 Polestar 3 的導流翼與 4、5 的雙片日行燈組成同一張前臉。",
+    "團隊放大駕駛前方的曲面顯示區，將中控的部分操作交給可重排的實體按鍵。",
+    "色材團隊讓淺色調由外板延伸到座艙，並把黃色留給安全帶等操作細節。"
+   ],
+   "image": {
+    "file": "column-polestar-cover.jpg",
+    "alt": "Polestar Formula 2030 概念車前側方，低車頭接上四門旅行式車身",
+    "credit": "Polestar",
+    "credit_url": "https://www.polestar.com/global/concept-cars/formula-2030/"
+   },
+   "detail": {
+    "sections": [
+     {
+      "h": "先確定新車方向，再動手畫概念車",
+      "p": [
+       "設計長 Philipp Römers 告訴 Wallpaper*，團隊先確認產品策略與技術規劃，才在二月啟動 Formula 2030。當時下一代 Polestar 2 的設計已定案，團隊得以在一輛獨立的概念車上檢驗兩款未來產品的語彙。車頭借用下一代 Polestar 2 的特徵，車尾引入 Polestar 7 的元素，兩者以一副低矮的四門車體相接。"
+      ]
+     },
+     {
+      "h": "讓低車身保有四門與行李空間",
+      "p": [
+       "團隊把屋頂壓低，仍讓車頂線一路延伸到車尾，側面因此有較長的座艙輪廓。後門採後鉸鏈，尾艙則用連同部分車身一起掀起的蓋板。把開口納入同一套外板分縫，車門關起時，視線仍能從前擋沿著側窗一路讀到後肩。從俯視角度看，外擴輪拱集中在四角，車身中央往內收。"
+      ]
+     },
+     {
+      "h": "把舊有車頭元素重新配對",
+      "p": [
+       "外觀設計師 Arvid Esser 向 CompleteCar.ie 展示早期手繪稿，並舉出三個辨識點。Polestar 3 的車鼻導流翼提供水平基準，Polestar 4 與 5 的雙片日行燈放在兩端，寬輪距則決定整車站姿。團隊希望保留燈光的精準感，同時讓輪拱與車肩的曲面更柔和，讓品牌特徵在日間與夜間都看得清楚。"
+      ]
+     },
+     {
+      "h": "駕駛眼前看資訊，手邊做調整",
+      "p": [
+       "設計團隊把 20 吋曲面駕駛顯示器放在方向盤後方，縮小中央螢幕承擔的工作。中央通道抬高，容納彈出式螢幕、實體模式切換器和一組可重新配置的按鍵與旋鈕。這樣的安排讓經常查看的車速與行車資訊留在前方，常用控制則集中在右手能觸及的區域，並用旋轉或按壓的觸感確認操作。"
+      ]
+     },
+     {
+      "h": "把色調與材質從外板延伸到車內",
+      "p": [
+       "色材設計師 Komal Singh 說，色材與外形團隊一起發展由外至內的連續色調。官方圖中，車內的大面淺色延伸到門板與座椅，黃色集中於安全帶等局部。部分座椅背殼以亞麻與生質聚丙烯複材製作，門板各層則用同族聚合物，便於評估回收。材質的紋理與細節色在視覺上各司其職，仍維持座艙整體色調一致。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "column-polestar-open.jpg",
+      "alt": "車門與尾艙掀開，可見後鉸鏈車門與尾部開口",
+      "credit": "Polestar",
+      "credit_url": "https://www.polestar.com/global/concept-cars/formula-2030/",
+      "section": 1
+     },
+     {
+      "file": "column-polestar-front.jpg",
+      "alt": "正面光帶與兩側雙片日行燈",
+      "credit": "Polestar",
+      "credit_url": "https://www.polestar.com/global/concept-cars/formula-2030/",
+      "section": 2
+     },
+     {
+      "file": "column-polestar-driver.jpg",
+      "alt": "方向盤前方的曲面駕駛螢幕與中央通道",
+      "credit": "Polestar",
+      "credit_url": "https://www.polestar.com/global/concept-cars/formula-2030/",
+      "section": 3
+     },
+     {
+      "file": "column-polestar-controls.jpg",
+      "alt": "中央通道上的實體旋鈕與按鍵近照",
+      "credit": "Polestar",
+      "credit_url": "https://www.polestar.com/global/concept-cars/formula-2030/",
+      "section": 3
+     },
+     {
+      "file": "column-polestar-seat.jpg",
+      "alt": "淺灰座椅搭黃色安全帶，門板延續同系配色",
+      "credit": "Polestar",
+      "credit_url": "https://www.polestar.com/global/concept-cars/formula-2030/",
+      "section": 4
+     }
+    ],
+    "note": "本文為依 Wallpaper* 訪談、CompleteCar.ie 專訪與原廠資料重點整理改寫的精簡筆記，完整內容請見原文。"
+   },
+   "sources": [
+    [
+     "Wallpaper*：Philipp Römers 專訪",
+     "https://www.wallpaper.com/transportation/a-stylish-low-slung-concept-sports-car-the-polestar-formula-2030-is-a-mobile-manifesto"
+    ],
+    [
+     "CompleteCar.ie：外觀與色材設計團隊",
+     "https://www.completecar.ie/features/post/15480/Polestar-Formula-2030-concept-the-design-story"
+    ],
+    [
+     "Polestar：概念車設計",
+     "https://www.polestar.com/global/concept-cars/formula-2030/"
+    ]
+   ]
+  }
+ ],
+ "cmf": [
+  {
+   "id": "genesis-gv90-quince-ondol",
+   "kind": "car",
+   "car": "Genesis GV90 Neolun",
+   "tag": "內裝深讀",
+   "deep": true,
+   "date": "2026-10-06",
+   "title": "Quince Brown 配木質暖地板",
+   "points": [
+    "Quince Brown 包覆座椅與門飾。",
+    "四座 Executive Suite 用半苯染皮革。",
+    "真木地板內的暖地板取法韓式 Ondol。",
+    "木飾與石飾保留自然紋理及觸感。"
+   ],
+   "image": {
+    "file": "cmf-genesis-quince.jpg",
+    "alt": "Genesis GV90 Neolun 的 Quince Brown 後座與中央扶手",
+    "credit": "Genesis",
+    "credit_url": "https://www.genesis.com/worldwide/en/models/gv90-neolun"
+   },
+   "sources": [
+    [
+     "Genesis：車室色材與配置",
+     "https://www.genesis.com/worldwide/en/models/gv90-neolun"
+    ],
+    [
+     "Genesis Newsroom：暖地板與座艙",
+     "https://newsroom.genesis.com/gv90-deep-dive-part-1-inside-the-genesis-experience/"
+    ]
+   ]
+  },
+  {
+   "id": "edmunds-2026-us-retail-colors",
+   "kind": "trend",
+   "car": "Edmunds",
+   "tag": "車色統計",
+   "date": "2026-12-28",
+   "title": "美國新車零售八成是黑白灰銀",
+   "points": [
+    "統計 2026 年 1–11 月零售，扣除車隊及租賃。",
+    "白色占 25.3%，黑色占 23.9%。",
+    "灰色 20.8%、銀色 10.5%，四者合計 80.5%。",
+    "深藍 6.6%、紅色 5%，是最常見的彩色。"
+   ],
+   "image": {
+    "file": "cmf-edmunds-neutral.jpg",
+    "alt": "銀灰色 GMC Yukon，作為無彩色車漆實例",
+    "credit": "GMC（Motor1）",
+    "credit_url": "https://www.motor1.com/news/820349/most-popular-car-colors-2026/"
+   },
+   "sources": [
+    [
+     "Edmunds 原始統計（12/28）",
+     "https://www.edmunds.com/car-news/most-popular-car-colors-2026.html"
+    ],
+    [
+     "Motor1（12/29）",
+     "https://www.motor1.com/news/820349/most-popular-car-colors-2026/"
+    ]
+   ]
+  },
+  {
+   "id": "cupra-tindaya-ultrasuede-nu",
+   "kind": "material",
+   "car": "Toray × CUPRA",
+   "tag": "材質深讀",
+   "deep": true,
+   "title": "Ultrasuede nu 以絨面呈現金屬光",
+   "points": [
+    "Ultrasuede nu 在柔軟絨面做出金屬光。",
+    "東麗將部分植物來源原料導入材料。",
+    "蠟銅色質感呼應 Tindaya 火山的銅色岩石。",
+    "材質用於儀表板、門板、中控及方向盤。"
+   ],
+   "image": {
+    "file": "cmf-tindaya-ultrasuede.jpg",
+    "alt": "東麗展示 Ultrasuede nu 的絨面與金屬反光特寫",
+    "credit": "Toray",
+    "credit_url": "https://www.ultrasuede.toray/en/features/collabo/activities/CUPRA.html"
+   },
+   "sources": [
+    [
+     "Toray：Tindaya 車內應用與材質",
+     "https://www.ultrasuede.toray/en/features/collabo/activities/CUPRA.html"
+    ],
+    [
+     "Automotive Interiors World：表面工法",
+     "https://www.automotiveinteriorsworld.com/news/materials/cupra-tindaya-showcar-features-first-auto-interior-application-of-torays-metallic-finished-ultrasuede-nu-sustainable-material.html"
+    ],
+    [
+     "CUPRA：色材靈感與部位",
+     "https://www.seat-cupra-mediacenter.com/CUPRA-Brand/presskits/cupra-tindaya/innovative-use-of-material-and-colours"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "tesla-tad-2026451001-onboarding",
+   "kind": "case",
+   "brand": "Tesla",
+   "tag": "介面與 HMI",
+   "title": "歐版輔助駕駛保留兩種啟動入口",
+   "date": "2026-12-29",
+   "points": [
+    "首次使用前先看教學、再做小測驗，將上手流程放在同一處。",
+    "透過中控畫面按鈕或方向盤右滾輪，擇一啟動同一功能。",
+    "畫面以藍色突出本車，鄰車採灰色呈現，便於區分。",
+    "功能仍須駕駛監督，使用者可在輔助駕駛設定關閉。"
+   ],
+   "image": {
+    "file": "hmi-tesla-assisted-driving.jpg",
+    "alt": "Tesla Assisted Driving 畫面，藍色本車與灰色周邊車流",
+    "credit": "Tesla (via Not a Tesla App)",
+    "credit_url": "https://www.notateslaapp.com/software-updates/version/2026.45.100.1/release-notes"
+   },
+   "sources": [
+    [
+     "Not a Tesla App：2026.45.100.1 更新說明",
+     "https://www.notateslaapp.com/software-updates/version/2026.45.100.1/release-notes"
+    ],
+    [
+     "TeslaNT：歐洲版推送紀錄（12/29）",
+     "https://teslant.com/en/changelog/tesla-2026-45-100-holiday-update-tesla-assisted-driving-europe"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "date": "2026-12-30",
+   "region": "韓國／美國",
+   "tag": "電池製造",
+   "title": "Samsung SDI 擬取得 StarPlus Energy 全數股權",
+   "summary": "Samsung SDI 同意收購 Stellantis 持有的 49% 股權。若交易完成，位於美國印第安納州的電池合資事業將由 Samsung SDI 全資持有，雙方仍將探索電池供應與技術合作。",
+   "sources": [
+    [
+     "Samsung SDI",
+     "https://news.samsungsdi.com/global/click?seq=501"
+    ],
+    [
+     "Stellantis",
+     "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "region": "台灣",
+   "tag": "安全評等",
+   "title": "TNCAP 第四季公布三款車評等",
+   "summary": "Mazda CX-5 與 Foxtron Bria 均獲五顆星，Volvo XC40 獲四顆星。XC40 的兒童安全座椅相關標示影響兒童乘員保護評分，整體星級也受各項分數須達門檻的規則影響。",
+   "sources": [
+    [
+     "U-CAR",
+     "https://news.u-car.com.tw/news/article/90626"
+    ],
+    [
+     "TVBS 地球黃金線",
+     "https://cars.tvbs.com.tw/car-news/343351"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "region": "中國",
+   "tag": "新能源補助",
+   "title": "中國 2027 年新增新能源車直接購新補助",
+   "summary": "中國公布 2027 年汽車補助方案，新增無須報廢或置換舊車即可申請的直接購新一檔，單車最高人民幣 1.3 萬元。報廢更新上限 2 萬元，置換更新上限 1.5 萬元，中央方案聚焦新能源車。",
+   "sources": [
+    [
+     "中國政府網／新華社",
+     "https://english.www.gov.cn/news/202612/30/content_WS6b346bacc6d00ca5f9a0f278.html"
+    ],
+    [
+     "每日經濟新聞：三種補助上限",
+     "https://m.nbd.com.cn/articles/2026-12-29/4690835.html"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "region": "歐洲",
+   "tag": "動力策略",
+   "title": "Renault 將增程構想留給較大級距",
+   "summary": "執行長 Fabrice Cambolive 接受訪問時表示，Renault 4、Renault 5 與 Twingo 在歐洲維持純電，品牌評估將增程器留給更大級距。增程器以燃料發電，可減少長途行車對外部充電的依賴。",
+   "sources": [
+    [
+     "auto motor und sport",
+     "https://www.auto-motor-und-sport.de/tech-zukunft/alternative-antriebe/renault-will-mehr-reichweite-range-extender-fuer-europa/"
+    ],
+    [
+     "Motor1",
+     "https://www.motor1.com/news/820407/renault-range-extender-plans-small/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "region": "日本／美國",
+   "tag": "軟體召回",
+   "title": "Nissan 在美召回部分 Kicks 與 Sentra",
+   "summary": "美國 NHTSA 紀錄顯示，部分 2026 年式 Kicks 和 Sentra 的軟體錯誤會使倒車影像間歇空白或失真。原廠預計由經銷商免費更新影音控制器軟體，這批行動涉及 196,617 輛。",
+   "sources": [
+    [
+     "NHTSA 26V833：召回文件",
+     "https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V833-0688.pdf"
+    ],
+    [
+     "SDV Sector",
+     "https://sdvsector.com/news/2026-12-30-nissan-kicks-sentra-rear-camera-software-recall-26v833"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "region": "加拿大",
+   "tag": "電動車市場",
+   "title": "加拿大電動車補助申請逾 10.5 萬件",
+   "summary": "加拿大交通部統計，截至 11 月底聯邦方案收到 105,451 件申請，涉及約 4.608 億加元，金額仍隨審核而變動。Chevrolet Bolt 的申請件數居首，魁北克經銷商送件約占全國一半。",
+   "sources": [
+    [
+     "The EV Report：加拿大交通部資料",
+     "https://theevreport.com/canada-ev-rebate-requests-november-2026"
+    ],
+    [
+     "加拿大交通部：2027 年延續補助額度",
+     "https://www.canada.ca/en/transport-canada/news/2026/12/federal-government-maintains-electric-vehicle-affordability-program-incentive-amounts-in-2027.html"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Pop-up headlights",
+  "zh": "翻轉式頭燈",
+  "layout": "compact",
+  "diagram": "term.svg",
+  "body": [
+   "翻轉式頭燈平時收在車頭面板裡，開啟時整組燈向上翻出，露出照明面。",
+   "本期 Result Japan NEO-7 的兩具方燈從前蓋左右翻起，呼應第三代 Mazda RX-7 的車頭。",
+   "收起時燈蓋貼齊車鼻，保留完整的低斜曲面。圖中橘色燈殼為 GPT 生成的概念示意。"
+  ],
+  "source": [
+   [
+    "くるまのニュース：NEO-7 頭燈開啟影片",
+    "https://kuruma-news.jp/post/1153255/2"
+   ],
+   [
+    "Car and Driver：初代 Mazda MX-5 的翻轉式頭燈",
+    "https://www.caranddriver.com/features/g26111823/mazda-mx-5-miata-history/"
+   ]
+  ]
+ },
+ "color_data": {
+  "interior": {
+   "theme": "霧海綠、煙棕與暖銀",
+   "zh": "霧海綠、煙棕與暖銀",
+   "intro": "從 Pantone 的 Aqua Splash 取藍綠色方向，降低飽和度後用在門板與座椅中央，再以本期 GV90 的棕色皮面搭配。下方色值為本刊示意。",
+   "mood": [
+    "清爽",
+    "沉靜",
+    "溫潤"
+   ],
+   "mood_text": "深灰綠的上儀表板壓住反光，霧海綠留給較靠近乘員的門板與座椅中央。暖棕收在座椅側翼和扶手，暖銀只用於細條與金屬飾件。",
+   "parts": [
+    [
+     "上儀表板／門上緣",
+     "煙墨綠",
+     "#28383A",
+     false,
+     "ip-upper"
+    ],
+    [
+     "橫向飾條",
+     "暖銀",
+     "#A7A398",
+     false,
+     "ip-decor"
+    ],
+    [
+     "門板嵌飾",
+     "霧海綠",
+     "#6C9C98",
+     false,
+     "door-insert",
+     {
+      "src": "Pantone：Aqua Splash",
+      "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+     }
+    ],
+    [
+     "座椅中央包覆",
+     "淺霧綠",
+     "#91B2A9",
+     false,
+     "seat-center",
+     {
+      "src": "Pantone：Aqua Splash",
+      "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+     }
+    ],
+    [
+     "座椅側翼",
+     "煙棕",
+     "#74584D",
+     false,
+     "seat-bolster",
+     {
+      "src": "Genesis：Quince Brown",
+      "url": "https://www.genesis.com/worldwide/en/models/gv90-neolun"
+     }
+    ],
+    [
+     "縫線",
+     "淡沙灰",
+     "#D5C8B2",
+     false,
+     "stitch"
+    ]
+   ],
+   "evidence": [
+    [
+     "Pantone：Aqua Splash",
+     "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
+    ],
+    [
+     "Genesis：Quince Brown",
+     "https://www.genesis.com/worldwide/en/models/gv90-neolun"
+    ]
+   ],
+   "vars": {
+    "ip-upper": "#28383A",
+    "ip-decor": "#A7A398",
+    "ip-lower": "#515854",
+    "door-insert": "#6C9C98",
+    "door-lower": "#363E3D",
+    "armrest": "#6A5147",
+    "seat": "#74584D",
+    "seat-bolster": "#74584D",
+    "seat-center": "#91B2A9",
+    "console": "#424746",
+    "steering": "#283334",
+    "stitch": "#D5C8B2",
+    "accent-pod": "#A7A398",
+    "headliner": "light"
+   }
+  }
+ }
+}
