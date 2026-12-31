@@ -1,0 +1,807 @@
+{
+ "date": "2026-12-31",
+ "weekday": "週四",
+ "issue_no": 83,
+ "leaderboards": {
+  "snapshot": "2026-12-31",
+  "compared_to": "2026-12-30",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "metric": "Arena score",
+    "as_of": "2026-12-28",
+    "fetched": "2026-12-31",
+    "carried_from": "2026-12-30",
+    "latest_as_of": "2026-12-28",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1547,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1541,
+      "ci": 6,
+      "delta": 2
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1532,
+      "ci": 5,
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 6
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (Max)",
+      "org": "Anthropic",
+      "score": 1510,
+      "ci": 5,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1510,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen (xHigh)",
+      "org": "Google",
+      "score": 1509,
+      "ci": 6,
+      "move": 1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (Max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5,
+      "move": 1
+     },
+     {
+      "rank": 9,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1505,
+      "ci": 5,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Gemini Helium (xHigh)",
+      "org": "Google",
+      "score": 1503,
+      "ci": 10,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-30",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-30",
+    "fetched": "2026-12-31",
+    "status": "changed",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1265,
+      "ci": 13,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1229,
+      "ci": 11,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1229,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 4,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1214,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 5,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1214,
+      "ci": 13,
+      "released": "Dec 2026"
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 12,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1200,
+      "ci": 11,
+      "released": "Apr 2026"
+     },
+     {
+      "rank": 8,
+      "model": "Qwen-Image-3.5",
+      "org": "Alibaba",
+      "score": 1190,
+      "ci": 12,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Muse Image 2",
+      "org": "Meta",
+      "score": 1186,
+      "ci": 15,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-30",
+    "diff": {
+     "summary": [
+      "NEW #8 Qwen-Image-3.5 (Alibaba) 1190",
+      "Muse Image 2: #8→#9 (-1 名), 1186→1186 (+0)",
+      "FLUX 3.1 Image (Fast): #9→#10 (-1 名), 1185→1185 (+0)",
+      "OUT FLUX 3.1 Image (Quality) (前次 #10 1183)"
+     ],
+     "dropped": [
+      {
+       "model": "FLUX 3.1 Image (Quality)",
+       "org": "Black Forest Labs",
+       "rank": 10,
+       "score": 1183
+      }
+     ]
+    },
+    "dropped": [
+     {
+      "model": "FLUX 3.1 Image (Quality)",
+      "org": "Black Forest Labs",
+      "rank": 10,
+      "score": 1183
+     }
+    ],
+    "analysis": "Qwen-Image-3.5 首次進入文生圖前十，以 1190 分排名第 8。Muse Image 2 與 FLUX 3.1 Image（Fast）分數持平，各退一名至第 9 與第 10。前一期第 10 的 FLUX 3.1 Image（Quality）跌出前十。榜首仍是 GPT Image 2.6 Sunburst（max），1265 分。",
+    "analysis_short": "Qwen-Image-3.5 以 1190 分首進第 8，Muse Image 2 和 FLUX 3.1 Image（Fast）各退一名。FLUX 3.1 Image（Quality）跌出前十。"
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-25",
+    "fetched": "2026-12-31",
+    "metric": "Elo",
+    "carried_from": "2026-12-25",
+    "latest_as_of": "2026-12-31",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Kling 4.5 Preview",
+      "org": "KlingAI",
+      "score": 1269,
+      "ci": 15,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 2,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1262,
+      "ci": 13,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 3,
+      "model": "Dreamina Seedance 2.6",
+      "org": "ByteDance Seed",
+      "score": 1238,
+      "ci": 14,
+      "released": "Dec 2026"
+     },
+     {
+      "rank": 4,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1208,
+      "ci": 13,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 5,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 6,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 7,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 11,
+      "released": "Sep 2026",
+      "delta": 0
+     },
+     {
+      "rank": 8,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1168,
+      "ci": 11,
+      "released": "Aug 2026",
+      "delta": 0
+     },
+     {
+      "rank": 9,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1162,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": 0
+     },
+     {
+      "rank": 10,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1157,
+      "ci": 12,
+      "released": "Sep 2026",
+      "delta": 0
+     }
+    ],
+    "compared_to": "2026-12-30",
+    "diff": {
+     "summary": [
+      "Kling 4.5 Preview: #1→#1 (0 名), 1269→1270 (+1)",
+      "Dreamina Seedance 2.6: #3→#3 (0 名), 1238→1236 (-2)",
+      "PixVerse V7: #4→#4 (0 名), 1208→1207 (-1)",
+      "HappyWan: #5→#5 (0 名), 1197→1195 (-2)",
+      "Agnes Video 3.0 Preview: #6→#6 (0 名), 1174→1175 (+1)",
+      "Utopai X: #7→#7 (0 名), 1172→1173 (+1)",
+      "Wan 3.0: #8→#8 (0 名), 1168→1169 (+1)",
+      "MiniMax H3 (768p): #9→#9 (0 名), 1162→1161 (-1)",
+      "Hyperflow H3: #10→#10 (0 名), 1157→1155 (-2)"
+     ]
+    }
+   }
+  ]
+ },
+ "lede": "Toyota 的設計短片競賽釋出 356 項原廠素材，《Flower Crown》裡的白色 Corolla 造型引發討論。Qwen-Image-3.5 新增一致性編輯選項並首登文生圖榜第 8 名，字節跳動 SeedWorld 先開放受邀企業試用，松音分享如何縮短本機動畫製作流程，教學則用同一張車稿測試連續改色。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "toyota-directorscut-flower-crown",
+   "org": "Toyota",
+   "tag": "汽車設計 · 生成式 AI",
+   "date": "2026-12-29",
+   "title": "Toyota 開放設計素材供短片創作，Corolla 參賽畫面引發討論",
+   "short_title": "Toyota 開放設計素材供短片創作，Corolla 參賽畫面引發討論",
+   "orig": "TOYOTA DESIGN WAY",
+   "one": "Toyota 提供草圖、油土模型和 CG 圖等 356 項素材，允許創作者在申報用途後加入生成式 AI。",
+   "summary": "素材涵蓋 Corolla Concept、Land Cruiser FJ 與 IMV Origin，參賽短片可將原廠設計資料與自製畫面剪在一起。12 月 29 日 Motor1 指出，參賽作品《Flower Crown》出現一輛較接近量產轎車比例的白色模型。該鏡頭的素材來源與 AI 使用情況尚未獲原廠確認，也無法據此證實新一代 Corolla 的量產造型。官方收件至 2027 年 1 月 4 日日本時間 17:00。",
+   "links": [
+    [
+     "Toyota 官方活動與規則",
+     "https://toyota.jp/toyotadirectorscut/toyotadesignway/"
+    ],
+    [
+     "Motor1 查核",
+     "https://www.motor1.com/news/820255/toyota-corolla-contest-video-reveal/"
+    ]
+   ],
+   "image": {
+    "file": "toyota-directorscut.webp",
+    "alt": "Toyota Directorscut 設計短片競賽官方主視覺",
+    "credit": "Toyota",
+    "credit_url": "https://toyota.jp/toyotadirectorscut/toyotadesignway/"
+   }
+  },
+  {
+   "id": "qwen-image-35-consistent-edits",
+   "org": "Alibaba Qwen",
+   "tag": "模型發布 · 圖像生成",
+   "date": "2026-12-30",
+   "title": "Qwen-Image-3.5 上線，可在同一張圖上連續改稿",
+   "short_title": "Qwen-Image-3.5 上線，可在同一張圖上連續改稿",
+   "orig": "Qwen-Image-3.5: From Generation to the 100th Edit",
+   "one": "同一模型可生圖與改圖，逐次更換車漆、背景或構圖時，可以指定哪些細節要保留。",
+   "summary": "【比上一版進步在哪】阿里稱 3.5 出圖更快、更遵從指令，也更能保留指定區域。新版支援最多 10 張參考圖，可輸出帶透明度的 PNG，API 的一致性編輯和強制 RGBA 不能同時開啟。可用 QwenCloud 或阿里雲 Model Studio，目前未見公開權重。國際站新加坡區，1K／2K 每張輸出分別 0.012／0.024 美元，輸入圖每張另計 0.008 美元。初步實測樣本有限：AI Game Dev 比較兩張圖各 16 輪編輯，一致性模式的色彩漂移較少；apimodels.app 實跑兩段式透明去背，發現低值透明像素仍須按用途檢查。LINUX DO 使用者另公開文生圖樣張。",
+   "links": [
+    [
+     "Qwen 官方發布",
+     "https://qwen.ai/blog?id=qwen-image-3.5"
+    ],
+    [
+     "Model Studio API",
+     "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+    ],
+    [
+     "AI Game Dev 連續編輯測試",
+     "https://ai-game.dev/blog/qwen-image-3-5-consistent-edits-game-art"
+    ],
+    [
+     "apimodels.app 透明度與編輯實測",
+     "https://apimodels.app/ru/models/qwen-image-3.5"
+    ],
+    [
+     "LINUX DO 測試樣張",
+     "https://linux.do/t/topic/3456320"
+    ]
+   ],
+   "image": {
+    "file": "recommend.webp",
+    "alt": "Qwen-Image-3.5 官方發表影片縮圖",
+    "credit": "Qwen（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=7kE-64gBz9A"
+   },
+   "gloss": [
+    [
+     "RGBA",
+     "在紅、綠、藍色彩之外增加透明度，讓物件可以疊在不同背景上。"
+    ]
+   ]
+  },
+  {
+   "id": "bytedance-seedworld-10-preview",
+   "org": "ByteDance Seed",
+   "tag": "模型發布 · 互動場景",
+   "date": "2026-12-29",
+   "title": "SeedWorld 可由草圖搭場景，再指定鏡頭與物件動線",
+   "short_title": "SeedWorld 可由草圖搭場景，再指定鏡頭與物件動線",
+   "orig": "World Model SeedWorld Launch",
+   "one": "可先從草圖、影片或 3D 形狀組場景，再用程式控制鏡頭、物件與事件。",
+   "summary": "SeedWorld 將空間配置、物件動線、鏡頭與事件條件做成可控制的介面，也支援在互動時生成聲音。這類控制可用來規劃展示場景和觀看角度。SeedWorld 1.0 Preview 目前開放受邀企業合作夥伴，官方另提供候補登記。",
+   "links": [
+    [
+     "ByteDance Seed 發布",
+     "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+    ],
+    [
+     "SeedWorld 官方展示",
+     "https://seed.bytedance.com/en/seedworld"
+    ]
+   ],
+   "image": {
+    "file": "seedworld.webp",
+    "alt": "ByteDance Seed 公開的 SeedWorld 場景展示",
+    "credit": "ByteDance Seed",
+    "credit_url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+   },
+   "gloss": [
+    [
+     "世界模型",
+     "能根據場景狀態和操作預測接下來會發生什麼的模型。"
+    ]
+   ]
+  },
+  {
+   "id": "magi2-atomic-q3-5070",
+   "org": "Sand AI／Atomic Chat",
+   "tag": "延伸 · 本地實測",
+   "date": "2026-12-30",
+   "title": "MAGI-2 有單卡量化實測，RTX 5070 跑出 5 秒有聲影片",
+   "short_title": "MAGI-2 有單卡量化實測，RTX 5070 跑出 5 秒有聲影片",
+   "orig": "How to Run MAGI-2 Locally: ComfyUI Setup for a 12 GB GPU",
+   "one": "把大部分權重留在 SSD，Atomic Chat 實測用一張 12 GB 顯卡產出短片。",
+   "summary": "12 月 30 日 Atomic Chat 公開 Linux 與 ComfyUI 的 Q3 工作流。作者在 RTX 5070 跑出 640 × 352、5.2 秒的立體聲影片，用時 11 分 23 秒，顯存峰值 7.80 GiB，整套檔案約需 234 GB SSD 空間。該節點目前支援文生影片；測試代表單一配置。原始權重的商用限制仍適用。",
+   "links": [
+    [
+     "Atomic Chat 實測與安裝",
+     "https://atomic.chat/blog/guides/how-to-run-magi-2-locally"
+    ],
+    [
+     "節點 GitHub",
+     "https://github.com/AtomicBot-ai/ComfyUI-MAGI2-Atomic"
+    ],
+    [
+     "Sand AI 權重與授權",
+     "https://huggingface.co/sand-ai/MAGI-2"
+    ]
+   ],
+   "image": null,
+   "gloss": [
+    [
+     "量化",
+     "降低權重使用的數字精度，換取較小的檔案或較低的記憶體負擔。"
+    ]
+   ]
+  },
+  {
+   "id": "kimi-k32-flash-self-serve-api",
+   "org": "Moonshot AI",
+   "tag": "延伸 · API 上線",
+   "date": "2026-12-29",
+   "title": "Kimi K3.2 Flash 開放 API 自助呼叫，支援圖像和影片輸入",
+   "short_title": "Kimi K3.2 Flash 開放 API 自助呼叫，支援圖像和影片輸入",
+   "orig": "Kimi K3.2 Flash",
+   "one": "先在網頁和 App 推出的 Flash 版，現在可以按量接進自己的大量文件或素材處理流程。",
+   "summary": "Kimi API 平台已列出 kimi-k3.2-flash，可處理文字、圖像和影片，支援約 100 萬 token 的上下文。官方定價每 100 萬 token 輸入 0.30 美元、輸出 1.20 美元，命中快取的輸入為 0.006 美元。官方發布文將權重公開列為後續計畫。",
+   "links": [
+    [
+     "Kimi 官方模型清單",
+     "https://platform.kimi.ai/docs/models"
+    ],
+    [
+     "官方 API 定價",
+     "https://platform.kimi.ai/docs/pricing/chat"
+    ],
+    [
+     "Moonshot 發布文",
+     "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    ]
+   ],
+   "image": {
+    "file": "kimi-flash.webp",
+    "alt": "Kimi K3.2 Flash 發表主視覺",
+    "credit": "Moonshot AI",
+    "credit_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+   },
+   "gloss": [
+    [
+     "Token",
+     "模型計算輸入與輸出長度的單位，文字通常會被拆成許多 token。"
+    ]
+   ]
+  },
+  {
+   "id": "grok-build-2031-capacity-retry",
+   "org": "xAI",
+   "tag": "延伸 · 服務更新",
+   "date": "2026-12-29",
+   "title": "Grok Build 2.0.31 遇到暫時性模型容量不足會自動等待",
+   "short_title": "Grok Build 2.0.31 遇到暫時性模型容量不足會自動等待",
+   "orig": "Grok Build 2.0.31",
+   "one": "長任務遇到暫時性容量錯誤時可等候重試，減少手動重送的次數。",
+   "summary": "官方更新紀錄也修正技能讀取行為：同一份技能若已從啟用的設定路徑載入，就不會因另一個連結到它的 Claude 技能目錄停用或被篩除而消失。此次更新適用 Grok Build。",
+   "links": [
+    [
+     "Grok Build 官方更新紀錄",
+     "https://grok.com/product/build/changelog"
+    ],
+    [
+     "VenHub 更新索引",
+     "https://venhub.dev/news?v=codex"
+    ]
+   ],
+   "image": null
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片與圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "H3 Image 有 12 GB 顯卡編輯回報",
+     "date": "2026-12-30",
+     "short_title": "H3 Image 有 12 GB 顯卡編輯回報",
+     "one": "使用者以 AusBoss 工作流跑過圖片編輯，也提醒高解析輸出會拖慢流程。",
+     "summary": "使用者在 12 GB 顯卡上跑成；8 GB 能否靠系統 RAM 撐住是作者推測。另有留言指出，來源與成圖仍可能位移，並分享用 Qalign 對齊的做法。",
+     "links": [
+      [
+       "社群實跑討論",
+       "https://www.reddit.com/r/StableDiffusion/comments/1yx6cm3/thoughts_on_minimax_h3image_do_you_actually_use_it/"
+      ],
+      [
+       "AusBoss 工作流",
+       "https://civitai.com/models/3046048/minimax-h3-image-generate-edit-upscale-or-8-pictures"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "Qwen Image 2.1 在 RTX 5050 上改一張圖近 4 分鐘",
+     "date": "2026-12-29",
+     "short_title": "Qwen Image 2.1 在 RTX 5050 上改一張圖近 4 分鐘",
+     "one": "使用者公布 8 GB 顯卡的單張改圖時間，方便抓預覽與批次處理的等待成本。",
+     "summary": "作者使用 INT8 ConvRot 版本回報每次編輯接近四分鐘。這是單一系統的實跑時間，討論未提供控制變因的精度對照。",
+     "links": [
+      [
+       "RTX 5050 使用者實測",
+       "https://www.reddit.com/r/generativeAI/comments/1yw83tz/qwen_image_21_taking_almost_4_minutes_per_edit_on/"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "MOSS-Image 在 RTX 4070 Super 跑 8 步約 80 秒",
+     "date": "2026-12-24",
+     "short_title": "MOSS-Image 在 RTX 4070 Super 跑 8 步約 80 秒",
+     "one": "Artmancer 作者公布一筆 1664 × 2496 的出圖回報，可用來估算大圖的等待時間。",
+     "summary": "作者在 12 GB 的 RTX 4070 Super 上以 8 步完成出圖，約 80 秒。作者回憶以前用 ComfyUI 約需 2–3 分鐘，但兩次沒有在相同條件下做對照。",
+     "links": [
+      [
+       "作者測試紀錄",
+       "https://www.reddit.com/r/StableDiffusion/comments/1yse0v3/i_built_an_image_app_in_rust_no_python_no_comfyui/"
+      ],
+      [
+       "Artmancer GitHub",
+       "https://github.com/0velia/artmancer/releases"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "grokbot",
+   "model": "Grok Bot",
+   "kind": "教學與實用資訊",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "Grok Bot 實例用太陽能餘電調節電動車充電",
+     "date": "2026-12-28",
+     "short_title": "Grok Bot 實例用太陽能餘電調節電動車充電",
+     "one": "使用者讓 Bot 以太陽能外送餘電作為調整充電速度的依據。",
+     "summary": "作者回報已讓 Bot 監看太陽能發電，日間依外送餘電調整充電速度。貼文提供了運作原則，未公開接線、控制設定或實測帳單。",
+     "links": [
+      [
+       "Grok Bot 使用者回報",
+       "https://www.reddit.com/r/GrokBot/comments/1yvf19n/what_did_you_delegate_to_grok_bot_this_week/"
+      ]
+     ],
+     "image": null
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-dseditor-6ML7XLYl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-30",
+   "title": "松音縮短本機動畫流程，先固定資產再生成",
+   "short_title": "松音縮短本機動畫流程，先固定資產再生成",
+   "orig": "在SD年會中特別講過這段，今天跟 數據女巫 𝔻.𝕡𝕪𝕤也有聊到，整條就是本地模型的搭線。",
+   "one": "把長片流程縮成短片可用的步驟，再讓角色、場景和聲音沿用同一組參考。",
+   "points": [
+    "松音先移除長片才需要的驗證和反覆讀圖步驟，再試跑幾次確認縮減後的劇情仍合理。",
+    "生成階段之前，先定下人物聲音、背景、道具與素材，再讓各鏡頭沿用。",
+    "作者採用線條較簡單的 3D 人物、Pi 四步生成後放大，並回報約 20 分鐘完成 90 秒動畫。",
+    "松音指出，這套速度優先的做法適合造型簡潔的風格，快速動作和細節仍有取捨。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02GjUN663vPAKABiuXkZ3o7qcMqeMzcF4JTby3LosQHSYECpyrd4CsBBakW6ML7XLYl",
+   "links": [],
+   "image": {
+    "file": "col-dseditor-6ML7XLYl.webp",
+    "alt": "本地模型製作 90 秒動畫的四步管線貼文附圖",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid02GjUN663vPAKABiuXkZ3o7qcMqeMzcF4JTby3LosQHSYECpyrd4CsBBakW6ML7XLYl"
+   }
+  },
+  {
+   "id": "col-dseditor-2paoPUGl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-29",
+   "title": "松音估算 MAGI-2 不同量化版的 DGX Spark 配置",
+   "short_title": "松音估算 MAGI-2 不同量化版的 DGX Spark 配置",
+   "orig": "年底開源影音模型的大事，看量化一晚爆出來就知道是大事了。",
+   "one": "用權重大小先排除裝不下的版本，再確認多台機器是否已有分工推論的實作。",
+   "points": [
+    "作者初步估計，較小的 2 位元版本可能可放入一台 DGX Spark，179 GB 的動態量化方案可能需要兩台。",
+    "作者估計 INT8 可能需要四台，並指出把不同專家分散到多台機器的推論方式當時仍缺社群實作。",
+    "這些數量是作者的容量評估，貼文沒有給出在該配置完成生成的實測。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid096jdfhFkCm1jrDEhWNiazk4fJCL6LaZvcLDgdwFkBgwdHgKuKv1LMQBcD2paoPUGl",
+   "links": [],
+   "image": {
+    "file": "col-dseditor-2paoPUGl.webp",
+    "alt": "MAGI2 開源量化現況與 ComfyUI 部署整理附圖",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid096jdfhFkCm1jrDEhWNiazk4fJCL6LaZvcLDgdwFkBgwdHgKuKv1LMQBcD2paoPUGl"
+   }
+  },
+  {
+   "id": "col-t8-nano-code2video",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2026-12-30",
+   "title": "T8star-Aix 示範 nano-code2video 的 ComfyUI 節點",
+   "short_title": "T8star-Aix 示範 nano-code2video 的 ComfyUI 節點",
+   "orig": "创作进入新时代！T8开源神器Nano-Code2video，指哪打哪！本地整合包，comfyui节点，在线使用",
+   "one": "從作者分享的節點或整合包入手，再對照 NVIDIA 公開的 Blender 製片流程。",
+   "points": [
+    "影片說明列出 ComfyUI 節點與本地整合包，也提供線上使用選項。",
+    "NVIDIA 原始專案用可編輯的 Blender 場景製作影片，公開的雨中拉力賽案例可用來了解場景與鏡頭的組成。"
+   ],
+   "url": "https://www.youtube.com/watch?v=BAzp4_VxLWU",
+   "links": [
+    [
+     "NVIDIA 原始專案",
+     "https://github.com/NVlabs/nanolize/tree/main/nano-code2video"
+    ],
+    [
+     "原專案的拉力賽示範",
+     "https://nanolize.github.io/nanolize-rally/"
+    ]
+   ],
+   "image": {
+    "file": "col-t8-nano-code2video.webp",
+    "alt": "T8star-Aix 的 nano-code2video 操作影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=BAzp4_VxLWU"
+   }
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "qwen35-consistent-edit-car-paint",
+   "title": "用 Qwen-Image-3.5 逐次試車漆顏色",
+   "learn": "同一張車稿做兩輪局部修改，並排檢查車身細節有沒有跟著漂移。",
+   "level": "中階",
+   "kind": "本週新教學",
+   "vram": "不適用（雲端 API）",
+   "gloss": [],
+   "steps": [
+    "在 Model Studio 選可用地區與 qwen-image-3.5，準備一張自己有權使用的車稿作為輸入。",
+    "第一次只要求改車漆，明確保留輪圈、燈形、背景和構圖。把輸出當作下一輪輸入，開啟 consistent_edit，再改另一個指定部位。",
+    "將原稿、第一輪及第二輪並排，逐項檢查未指定區域。若需要透明背景，另用一次請求啟用 force_rgba。"
+   ],
+   "links": [
+    [
+     "Alibaba Cloud 官方 API 文件",
+     "https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference"
+    ]
+   ]
+  },
+  {
+   "id": "moss-image-bounding-box-layout",
+   "title": "用 MOSS-Image 的配置框安排展示圖",
+   "learn": "先標出主物件與配件的位置，再讓模型根據各區描述出圖。",
+   "level": "入門",
+   "kind": "追蹤模型教學",
+   "vram": "依官方範本、模型精度與輸出尺寸而定",
+   "gloss": [
+    [
+     "邊界框",
+     "用矩形框指定畫面裡的物件應出現在哪裡。"
+    ]
+   ],
+   "steps": [
+    "在 ComfyUI 開啟官方 Layout-Guided Text to Image 工作流，依範本補齊所需模型。",
+    "在 Create Bounding Boxes 框出構圖區域，各自寫上物件描述。整體提示寫共用風格和光線。",
+    "先跑一張檢查物件位置，再只移動一個框重跑，以對照位置是否跟著設定改變。"
+   ],
+   "links": [
+    [
+     "Comfy 官方 MOSS-Image 版面範本",
+     "https://comfy.org/hub/workflows/moss-image-layout-guided-text-to-image/"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "Qwen 官方示範 3.5 的圖像生成與連續編輯",
+  "orig": "Qwen-Image-3.5 is now available",
+  "channel": "Qwen",
+  "youtube_id": "7kE-64gBz9A",
+  "url": "https://www.youtube.com/watch?v=7kE-64gBz9A",
+  "date": "2026-12-30",
+  "thumb": {
+   "file": "recommend.webp",
+   "alt": "Qwen-Image-3.5 官方示範影片縮圖",
+   "credit": "Qwen（YouTube 縮圖）"
+  },
+  "one": "對照新生成、以圖改圖和多輪編輯三種用法，再挑一種拿自己的參考圖試做。"
+ },
+ "caveats": [
+  "文字榜以 Arena 官方公開資料集核對，最新一批為 12 月 28 日。文生圖榜資料日期採 Qwen 新列的站方上榜時間。"
+ ]
+}
