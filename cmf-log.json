@@ -1896,5 +1896,29 @@
   "angle": "Ultrasuede nu 以絨面呈現金屬光",
   "url": "https://www.ultrasuede.toray/en/features/collabo/activities/CUPRA.html",
   "image": "cmf-tindaya-ultrasuede.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "car",
+  "car_key": "xiaomi-pengcheng",
+  "angle": "砂陶米與摩卡棕分配上下層",
+  "url": "https://m.sohu.com/a/1122173924_115831",
+  "image": "cmf-xiaomi-sand-mocha.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "material",
+  "car_key": "material:bugatti-tourbillon-washi",
+  "angle": "京都和紙與金屬紗一起織",
+  "url": "https://newsroom.bugatti.com/en/press-releases/automotive-couture",
+  "image": "cmf-bugatti-washi.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "material",
+  "car_key": "material:bmw-m-neue-klasse-merino-knit",
+  "angle": "Merino 雙色座椅配黑針織",
+  "url": "https://newsroom.bmwgroup.com/americas/design-meets-performance-the-bmw-m-concept-neue-klasse---world-premiere-at-the-24-hours-of-le-mans/",
+  "image": "cmf-bmw-m-interior.jpg"
  }
 ]

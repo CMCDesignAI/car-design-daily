@@ -1,0 +1,697 @@
+{
+  "date": "2027-01-01",
+  "weekday": "週五",
+  "issue_no": 84,
+  "lede": "第七代 Honda CR-V 在泰國路試，偽裝下露出上下兩層燈位。奇瑞瑞虎 8 更新年式，虎款與豹款統一橫向中控。智己 LS6 NEO 增程版排定 1 月 7 日上市，車頭延續封閉面板與 T 形燈組。第三代 Hyundai Kona 傳出 3 月投產。設計專欄回看 Peugeot 1007 如何從窄車位出發，讓滑門決定整台小車的側面。色材看小米澎程的砂陶米與摩卡棕，介面看 Rivian R2 如何用方向盤滾輪切換儀表資訊。",
+  "design_news": [
+    {
+      "id": "honda-crv-prototype",
+      "brand": "Honda",
+      "tag": "原型車諜照",
+      "date": "2026-12-30",
+      "title": "報導｜第七代 Honda CR-V 泰國路試，偽裝露出上下兩層燈位",
+      "orig": "七代Honda CR-V泰國街頭捕獲！確定2027年發表、搭新世代Honda Hybrid對決RAV4",
+      "summary": "第七代 CR-V 測試車在泰國被拍到。Honda 已確認北美新世代車型將在 2027 年登場，全面採新一代雙馬達油電系統，外觀仍待原廠公布。",
+      "analysis": [
+        [
+          "燈具位置",
+          "引擎蓋下緣與保桿外側各有開孔，媒體據此推測燈組將分成上下兩層。"
+        ],
+        [
+          "車鼻輪廓",
+          "頭燈所在的上緣壓得較平，車頭下方則留出較高的進氣區。"
+        ],
+        [
+          "車室比例",
+          "側面仍看得到較直立的尾門和延伸到後座的車頂。"
+        ],
+        [
+          "車尾圖像",
+          "兩側燈具仍往後窗外緣延伸，遮蔽區內是否有相接的燈帶尚待確認。"
+        ]
+      ],
+      "sources": [
+        [
+          "地球黃金線：泰國路試",
+          "https://cars.tvbs.com.tw/car-news/343371"
+        ],
+        [
+          "Honda Newsroom：北美動力與時間",
+          "https://hondanews.com/en-US/honda-automobiles/releases/all-new-honda-cr-v-to-go-100-hybrid-next-year-americas-best-selling-suv-to-debut-new-platform-powertrain-and-design"
+        ]
+      ],
+      "image": {
+        "file": "news-honda-crv-prototype.webp",
+        "alt": "第七代 Honda CR-V 偽裝測試車的前側方",
+        "credit": "Kurdistan Automotive Blog（via 地球黃金線）",
+        "credit_url": "https://cars.tvbs.com.tw/car-news/343371"
+      }
+    },
+    {
+      "id": "chery-tiggo8-2027",
+      "brand": "Chery",
+      "tag": "年式更新",
+      "date": "2026-12-31",
+      "title": "奇瑞 2027 年式瑞虎 8 上市，虎款與豹款統一橫向中控",
+      "orig": "售9.99万起/统一内饰风格 2027款奇瑞瑞虎8正式上市",
+      "summary": "奇瑞在中國推出 2027 年式瑞虎 8，虎款與豹款各四種等級。兩種車頭風格仍並行，座艙都換上 15.6 吋橫置懸浮中控螢幕。",
+      "analysis": [
+        [
+          "橫向螢幕",
+          "兩款共用長方形的橫置螢幕，資訊集中在儀表板中段上方。"
+        ],
+        [
+          "車頭區分",
+          "虎、豹兩款繼續使用各自的前飾板與保桿，辨識重點留在外觀。"
+        ],
+        [
+          "乘員區比例",
+          "兩款車長相差 24 毫米，軸距同為 2,825 毫米。"
+        ],
+        [
+          "接觸體驗",
+          "豪華型新增副駕電調與前座加熱、通風，配備調整也延伸到乘坐介面。"
+        ]
+      ],
+      "sources": [
+        [
+          "汽車之家：年式上市與配置",
+          "https://www.autohome.com.cn/news/202612/1319296.html?from=m&platform-key=pc"
+        ]
+      ],
+      "image": {
+        "file": "news-chery-tiggo8-2027.webp",
+        "alt": "2027 年式奇瑞瑞虎 8 的車身外觀",
+        "credit": "奇瑞汽車（via 汽車之家）",
+        "credit_url": "https://www.autohome.com.cn/news/202612/1319296.html?from=m&platform-key=pc"
+      }
+    },
+    {
+      "id": "im-ls6-neo-erev",
+      "brand": "IM Motors",
+      "tag": "增程版定檔",
+      "date": "2026-12-30",
+      "title": "智己 LS6 NEO 增程版定於 1 月 7 日上市，延續 T 形燈組",
+      "orig": "配备全线控灵蜥底盘 智己LS6 NEO超级增程将于2027年1月7日上市",
+      "summary": "智己為新一代 LS6 補上 NEO 超級增程版本，預定 1 月 7 日正式上市。依公開資料，外觀延續封閉式車頭、獵鷹燈組與溜背輪廓。",
+      "analysis": [
+        [
+          "門窗接合",
+          "無框車門和隱藏式把手減少側面的突出構件。"
+        ],
+        [
+          "燈組位置",
+          "兩側 T 形頭燈放在封閉前臉外緣，中央維持一片連續面。"
+        ],
+        [
+          "尾門收束",
+          "車頂往後下降，尾門末端微微上翹，水平尾燈位於其下。"
+        ],
+        [
+          "螢幕分工",
+          "儀表與中控以雙聯螢幕相接，副駕另有獨立娛樂螢幕。"
+        ]
+      ],
+      "sources": [
+        [
+          "汽車之家：上市預告與設計",
+          "https://www.autohome.com.cn/news/202612/1319281.html?from=m&platform-key=pc"
+        ],
+        [
+          "中國質量新聞網：增程版車身",
+          "https://www.cqn.com.cn/auto/content/2026-12/31/content_9187049.htm"
+        ]
+      ],
+      "image": {
+        "file": "news-im-ls6-neo-erev.webp",
+        "alt": "新一代智己 LS6 車身，供對照增程版沿用的外觀設計",
+        "credit": "智己汽車（via 汽車之家）",
+        "credit_url": "https://www.autohome.com.cn/news/202612/1319281.html?from=m&platform-key=pc"
+      }
+    },
+    {
+      "id": "hyundai-kona-third-gen",
+      "brand": "Hyundai",
+      "tag": "投產報導",
+      "date": "2026-12-30",
+      "title": "報導｜第三代 Hyundai Kona 傳 3 月投產，原型車側窗變俐落",
+      "orig": "Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz",
+      "summary": "Carscoops 報導，第三代 Kona 預計 2027 年 3 月開始投產，北美版時程落在 8 月。現有外觀線索來自先前曝光的測試車，量產燈具細節仍待 Hyundai 確認。",
+      "analysis": [
+        [
+          "車窗輪廓",
+          "側窗下緣往後抬升，搭配更明顯的後窗折角。"
+        ],
+        [
+          "車頭燈位",
+          "照片可辨認車鼻上緣的橫向區域和兩側較低處的主燈。"
+        ],
+        [
+          "門板表面",
+          "原型車採貼平車門的把手，輪拱間留下較完整的板面。"
+        ],
+        [
+          "尾門線條",
+          "後窗上方有外伸尾翼，尾門開口往兩側拉寬。"
+        ]
+      ],
+      "sources": [
+        [
+          "Carscoops：投產報導",
+          "https://www.carscoops.com/2360059/kia-sportage-kona-report/"
+        ],
+        [
+          "Carscoops：原型車影像",
+          "https://www.carscoops.com/2026/09/2028-hyundai-kona-spied-lightly-disguised/"
+        ]
+      ],
+      "image": {
+        "file": "news-hyundai-kona-third-gen.webp",
+        "alt": "第三代 Hyundai Kona 的偽裝原型車",
+        "credit": "Carscoops 試車諜照",
+        "credit_url": "https://www.carscoops.com/2026/09/2028-hyundai-kona-spied-lightly-disguised/"
+      }
+    },
+    {
+      "id": "toyota-gac-mpv-teaser",
+      "brand": "Toyota",
+      "tag": "造型預告",
+      "date": "2026-12-30",
+      "title": "廣汽 Toyota 的 MPV 剪影呼應初代 Previa，車名待定",
+      "orig": "Toyota Seems To Be Teasing A New Previa And They Best Not Be Playing With Us",
+      "summary": "The Autopian 拆解廣汽 Toyota 設計部門本月釋出的雙車剪影。新設計與初代 Previa 並列，官方預告只揭示輪廓，車名、動力與量產計畫仍待確認。",
+      "analysis": [
+        [
+          "前艙與前擋",
+          "新車鼻很短，前擋延伸的斜線接近前蓋，兩者之間的折角很小。"
+        ],
+        [
+          "車頂最高點",
+          "弧形車頂的最高點靠近前座上方，後段再慢慢向尾部落下。"
+        ],
+        [
+          "造型線索",
+          "頭、尾的窄條燈光是剪影中最清楚的細節，側窗和車門分縫仍在暗部。"
+        ]
+      ],
+      "sources": [
+        [
+          "The Autopian：預告與造型比較",
+          "https://www.theautopian.com/toyota-seems-to-be-teasing-a-new-previa-and-they-best-not-be-playing-with-us/"
+        ]
+      ],
+      "image": {
+        "file": "news-toyota-gac-mpv-teaser.webp",
+        "alt": "廣汽 Toyota 的原始預告圖，並列初代 Previa 與未命名 MPV 剪影",
+        "credit": "廣汽 Toyota（via The Autopian）",
+        "credit_url": "https://www.theautopian.com/toyota-seems-to-be-teasing-a-new-previa-and-they-best-not-be-playing-with-us/"
+      }
+    },
+    {
+      "id": "nissan-frontier-pro-phev",
+      "brand": "Nissan",
+      "tag": "上市預告",
+      "date": "2026-12-29",
+      "title": "鄭州日產鋒坦 Frontier Pro PHEV 預定元旦上市",
+      "orig": "锋坦PHEV预售21.49万起：跨年购车怎么排",
+      "summary": "汽車之家車家號報導，鄭州日產的 2027 年式鋒坦 Frontier Pro PHEV 預定 1 月 1 日在中國上市。預售資料列出改款的 15.6 吋中控螢幕與可擴充的貨斗配置。",
+      "analysis": [
+        [
+          "車鼻圖像",
+          "橫向燈帶拉近左右兩側燈組，貨卡仍保留直立的大面車頭。"
+        ],
+        [
+          "貨斗配件",
+          "可加裝伸縮蓋及承載平台，貨斗也能成為安裝露營配件的基礎。"
+        ],
+        [
+          "上下車",
+          "後門可接近直角打開，部分車型提供電動側踏。"
+        ],
+        [
+          "座艙配置",
+          "中控改用 15.6 吋螢幕，儀表板與出風口仍以水平線布置。"
+        ]
+      ],
+      "sources": [
+        [
+          "汽車之家車家號：預定上市日期",
+          "https://chejiahao.autohome.com.cn/info/27209094"
+        ],
+        [
+          "汽車之家：2027 年式車型圖",
+          "https://www.autohome.com.cn/news/202612/1318813.html?from=m&platform-key=pc"
+        ],
+        [
+          "汽車之家：向鄭州日產查證上市日",
+          "https://www.autohome.com.cn/news/202612/1319175.html?from=m&platform-key=pc"
+        ]
+      ],
+      "image": {
+        "file": "news-nissan-frontier-pro-phev.webp",
+        "alt": "鄭州日產鋒坦 Frontier Pro PHEV 的雙廂貨卡外觀",
+        "credit": "鄭州日產（via 汽車之家）",
+        "credit_url": "https://www.autohome.com.cn/news/202612/1318813.html?from=m&platform-key=pc"
+      }
+    },
+    {
+      "id": "mercedes-cla-hybrid-awd",
+      "brand": "Mercedes-Benz",
+      "tag": "北美車系",
+      "date": "2026-12-29",
+      "title": "Mercedes-Benz CLA 油電車系預告四驅版，延續低斜車頂",
+      "orig": "The AWD Version of the New Mercedes-Benz CLA Hybrid Will Arrive in Mid-2027",
+      "summary": "Mercedes-Benz 向 Car and Driver 確認，美規油電 CLA 將在 2027 年中加入 CLA 250 4MATIC，補足先上市的前驅 CLA 220。第三代油電車與純電版同屬新一代 CLA 車系。",
+      "analysis": [
+        [
+          "側面輪廓",
+          "車頂弧線越過後座後繼續往行李廂下降，保留 CLA 的斜背比例。"
+        ],
+        [
+          "燈內圖形",
+          "Mercedes-Benz 星徽形體進入燈組，頭燈與尾燈都有品牌線索。"
+        ],
+        [
+          "前端辨識",
+          "油電版的前臉有開放式格柵，深色區域內再放入星形紋樣。"
+        ]
+      ],
+      "sources": [
+        [
+          "Car and Driver（via Yahoo Autos）：四驅版本",
+          "https://autos.yahoo.com/new-vehicles-and-reviews/articles/awd-version-mercedes-benz-cla-215209546.html"
+        ],
+        [
+          "Car and Driver：第三代油電款",
+          "https://www.caranddriver.com/mercedes-benz/cla-class"
+        ]
+      ],
+      "image": {
+        "file": "news-mercedes-cla-hybrid-awd.webp",
+        "alt": "同世代 CLA 油電版的前側方，供對照車頂與前格柵",
+        "credit": "Mercedes-Benz（via Car and Driver）",
+        "credit_url": "https://www.caranddriver.com/mercedes-benz/cla-class"
+      }
+    }
+  ],
+  "autodesign": [
+    {
+      "id": "ap-two-decades-ago-peugeot-made-a-car-that-solved-the-biggest-problem-with-parking-in-a-city-then-failed-miserably",
+      "source": "The Autopian",
+      "kind": "analysis",
+      "credit": "The Autopian",
+      "date": "2026-12-17",
+      "url": "https://www.theautopian.com/two-decades-ago-peugeot-made-a-car-that-solved-the-biggest-problem-with-parking-in-a-city-then-failed-miserably/",
+      "orig": "Two Decades Ago, Peugeot Made A Car That Solved The Biggest Problem With Parking In A City, Then Failed Miserably",
+      "column": "設計故事",
+      "design_tag": "設計故事",
+      "title": "Peugeot 1007：從窄車位出發，用滑門決定車側造型",
+      "points": [
+        "Peugeot 從都會窄車位的上下車困擾出發，用 Sésame 概念車測試雙側滑門。",
+        "一側一扇滑門兼顧前後排，開門時沿車身向後移，減少對側向空間的要求。",
+        "Pininfarina 用向前指的箭形統整車側，把滑門機構造成的分界納入造型。",
+        "短車身配直立車尾及可滑移、折收的後座，讓乘客與行李共用有限車長。"
+      ],
+      "image": {
+        "file": "column-peugeot-cover.jpg",
+        "alt": "Peugeot 1007 量產車，短車鼻、直立車頂與前側方造型",
+        "credit": "Peugeot（via The Autopian）",
+        "credit_url": "https://www.theautopian.com/two-decades-ago-peugeot-made-a-car-that-solved-the-biggest-problem-with-parking-in-a-city-then-failed-miserably/"
+      },
+      "detail": {
+        "sections": [
+          {
+            "h": "先解窄車位，才決定門怎麼開",
+            "p": [
+              "車子停得進窄格，乘客卻可能因鄰車太近而下不來。Peugeot 接到這類回饋，便與 Pininfarina 開始試驗小車的上下車方式。小型雙門車尤為棘手，因為門得開得夠寬，才能讓人越過前座進入後排。團隊把 MPV 常見的側滑門縮到小車尺度，做成 2002 年的 Sésame 概念車。兩側各一片門，沿著車側往後移，概念車用按鈕控制開門，把留給門扇迴轉的空間還給乘客。"
+            ]
+          },
+          {
+            "h": "滑門機構先定車身，箭形接住分縫",
+            "p": [
+              "Auto&Design 採訪專案主管 Aude Brille 與 Pininfarina 設計主管 Lorenzo Ramaciotti 時，兩人回顧團隊在 2000 年春天的提案。滑門的行程與機構已牽動大部分外板，設計師先以朝前的箭形安排整台車的量體，再把門的分界變成側面的辨識線條。車頭另保留 Peugeot 熟悉的斜長燈形與較醒目的進氣口，讓人從正面仍能辨認品牌。"
+            ]
+          },
+          {
+            "h": "後排座椅加入空間調度",
+            "p": [
+              "來到量產 1007，長度約 3.73 公尺，高度約 1.62 公尺，尾部接近直立。這種比例讓駕駛較容易判斷車尾位置，也把高度留給後排與行李。兩側滑門各自有遙控按鈕，乘客可先選要開哪一側。後排座椅可以分別前後滑動和折收，副駕椅背也能放平當置物面。滑門處理車外的空間分配，座椅的機構則處理車內的人和物。"
+            ]
+          },
+          {
+            "h": "解決一個動作，也改變整台車",
+            "p": [
+              "量產後的試駕肯定上下車與車室調度，也指出手動開門較費力，緊急情況下能不能迅速開門值得留意。電動滑門帶來額外的機構和成本，1007 的售價因而更接近大一級的車款。這個案例顯示，當一個日常動作成為設計起點，門的路徑、車側分件、後座與車型定位都得同步調整。"
+            ]
+          }
+        ],
+        "images": [
+          {
+            "file": "column-peugeot-sesame.jpg",
+            "alt": "2002 年 Peugeot Sésame 概念車，從後側方可看出高而短的車室",
+            "credit": "Peugeot（via The Autopian）",
+            "credit_url": "https://www.theautopian.com/two-decades-ago-peugeot-made-a-car-that-solved-the-biggest-problem-with-parking-in-a-city-then-failed-miserably/",
+            "section": 0
+          },
+          {
+            "file": "column-peugeot-side.jpg",
+            "alt": "Peugeot 1007 的車身側面與滑門開口",
+            "credit": "Peugeot（via The Autopian）",
+            "credit_url": "https://www.theautopian.com/two-decades-ago-peugeot-made-a-car-that-solved-the-biggest-problem-with-parking-in-a-city-then-failed-miserably/",
+            "section": 1
+          },
+          {
+            "file": "column-peugeot-cabin.jpg",
+            "alt": "Peugeot 1007 前乘客椅背放平，滑門開啟後可從側面取用",
+            "credit": "Peugeot（via The Autopian）",
+            "credit_url": "https://www.theautopian.com/two-decades-ago-peugeot-made-a-car-that-solved-the-biggest-problem-with-parking-in-a-city-then-failed-miserably/",
+            "section": 2
+          }
+        ],
+        "note": "本文為依原文重點整理改寫的精簡筆記，完整內容請見原文。另參考 Auto&Design 第 149 期的公開開發訪談節錄。"
+      }
+    }
+  ],
+  "cmf": [
+    {
+      "id": "xiaomi-pengcheng-sand-mocha",
+      "kind": "car",
+      "car": "小米澎程",
+      "tag": "雙色內裝",
+      "date": "2026-12-31",
+      "title": "砂陶米與摩卡棕分配上下層",
+      "points": [
+        "砂陶米落在座椅、頭枕及頂棚。",
+        "摩卡棕用於儀表板、方向盤及門板。",
+        "中央通道下層用深色，扶手用淺色。",
+        "品牌宣布元旦起開放全系選配。"
+      ],
+      "image": {
+        "file": "cmf-xiaomi-sand-mocha.jpg",
+        "alt": "小米澎程的摩卡棕儀表板、方向盤與淺色頂棚",
+        "credit": "小米汽車（via CNMO）",
+        "credit_url": "https://m.sohu.com/a/1122173924_115831"
+      },
+      "sources": [
+        [
+          "CNMO／搜狐：新年雙色內裝",
+          "https://m.sohu.com/a/1122173924_115831"
+        ]
+      ]
+    },
+    {
+      "id": "bugatti-tourbillon-washi-yarn",
+      "kind": "material",
+      "car": "Bugatti Tourbillon",
+      "tag": "材質深讀",
+      "date": "2026-04-09",
+      "deep": true,
+      "title": "京都和紙與金屬紗一起織",
+      "points": [
+        "京都工坊將和紙裁條，與金屬紗手織。",
+        "紙條提供柔軟度，金屬紗增加光澤。",
+        "京都手織樣布屬 Tourbillon 客製選材。",
+        "另一款品牌織布將 EB 字樣織進紋理。"
+      ],
+      "image": {
+        "file": "cmf-bugatti-washi.jpg",
+        "alt": "Bugatti Tourbillon 個人化材質的手織面料與近看紋理",
+        "credit": "Bugatti Newsroom",
+        "credit_url": "https://newsroom.bugatti.com/en/press-releases/automotive-couture"
+      },
+      "sources": [
+        [
+          "Bugatti Newsroom：Tourbillon 工藝",
+          "https://newsroom.bugatti.com/en/press-releases/automotive-couture"
+        ]
+      ]
+    },
+    {
+      "id": "bmw-m-neue-klasse-merino-knit",
+      "kind": "material",
+      "car": "BMW M Concept Neue Klasse",
+      "tag": "材質深讀",
+      "date": "2026-06-12",
+      "deep": true,
+      "title": "Merino 雙色座椅配黑針織",
+      "points": [
+        "Bathurst Blue 與 Berry Red 取自 M 色系。",
+        "雙色 Merino 皮革包覆四張桶椅。",
+        "黑色針織面覆在懸浮式儀表板上。",
+        "六角背光透過織面顯示品牌圖樣。"
+      ],
+      "image": {
+        "file": "cmf-bmw-m-interior.jpg",
+        "alt": "BMW M Concept Neue Klasse 的雙色桶椅與黑色儀表板",
+        "credit": "BMW（via Car and Driver）",
+        "credit_url": "https://www.caranddriver.com/photos/g71562436/2026-bmw-concept-m-neue-klasse-interior-gallery/"
+      },
+      "sources": [
+        [
+          "BMW Newsroom：內裝材料",
+          "https://newsroom.bmwgroup.com/americas/design-meets-performance-the-bmw-m-concept-neue-klasse---world-premiere-at-the-24-hours-of-le-mans/"
+        ],
+        [
+          "Car and Driver：座艙圖集",
+          "https://www.caranddriver.com/photos/g71562436/2026-bmw-concept-m-neue-klasse-interior-gallery/"
+        ]
+      ]
+    }
+  ],
+  "hmi": [
+    {
+      "id": "rivian-r2-halo-wheels",
+      "kind": "case",
+      "brand": "Rivian",
+      "tag": "介面與 HMI",
+      "date": "2026-12-29",
+      "title": "R2 讓方向盤滾輪切換儀表內容",
+      "points": [
+        "左滾輪拉向駕駛，即可選擇儀表要顯示的資訊。",
+        "左側處理媒體與通話，右側負責車輛與空調設定。",
+        "右滾輪左右推可切換溫度、風量及駕駛顯示模式。",
+        "相同滾輪可從方向盤前後側觸及，操作時有觸覺回饋。"
+      ],
+      "image": {
+        "file": "hmi-rivian-r2.jpg",
+        "alt": "Rivian R2 駕駛儀表畫面，並列行車資訊與道路視覺化",
+        "credit": "Rivian (via TechRadar)",
+        "credit_url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/im-an-ev-expert-and-these-are-the-surprising-reasons-why-rivian-r2-might-be-a-better-pick-than-tesla"
+      },
+      "sources": [
+        [
+          "TechRadar：R2 滾輪與座艙實測",
+          "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/im-an-ev-expert-and-these-are-the-surprising-reasons-why-rivian-r2-might-be-a-better-pick-than-tesla"
+        ]
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "date": "2026-12-31",
+      "region": "中國",
+      "tag": "補能",
+      "title": "蔚來年底在中國達 4,524 座換電站",
+      "summary": "蔚來在 12 月 31 日開出 30 座換電站和 13 座超充站。按公司公布的數據，中國換電站總數達 4,524 座，2027 年目標再增加 1,000 座。",
+      "sources": [
+        [
+          "CnEVPost：蔚來年度換電站數",
+          "https://cnevpost.com/2026/12/31/nio-ends-2026-with-4524-battery-swap-stations-china/"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "region": "歐洲",
+      "tag": "通路",
+      "title": "Volvo Cars 元旦起接手 Lynk & Co 歐洲總代理",
+      "summary": "依品牌公告，Volvo Cars 自 1 月 1 日起負責 Lynk & Co 在歐洲的商業營運。Lynk & Co 可利用 Volvo 既有經銷與服務據點，車輛研發與認證仍歸吉利汽車集團體系。",
+      "sources": [
+        [
+          "Lynk & Co：通路合作與生效日",
+          "https://press.lynkco.com/en-WW/278031-lynk-co-to-make-brussels-motor-show-debut-in-january-2027/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "region": "韓國",
+      "tag": "商用電動車",
+      "title": "Kia PV5 前十月銷逾 5.5 萬輛，PV7 規劃 23 種衍生配置",
+      "summary": "《南道日報》引述 Kia 資料，PV5 前十月韓國與出口合計銷售 55,221 輛。Kia 規劃 2027 年下半年先在韓國和歐洲推出 PV7 長軸乘用與貨運版，再擴充衍生與改裝配置。",
+      "sources": [
+        [
+          "南道日報：銷量與上市布局",
+          "https://www.namdonews.com/pdf/php/check.php?category=&d=31&hosu=0&m=12&page=9&y=2026#page=1"
+        ],
+        [
+          "Kia Europe：PV7 車系",
+          "https://www.press-eu.kia.com/document/633"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "region": "美國",
+      "tag": "駕駛輔助",
+      "title": "Tesla 工程主管預告家用充電車位選項",
+      "summary": "Tesla 駕駛輔助工程主管 Phil Duan 表示，系統將新增家用充電位置選項。現有測試版可在停車畫面手動切換車頭朝向，新選項的實際操作與普及時程仍待正式推出。",
+      "sources": [
+        [
+          "Drive Tesla：工程主管回應與現有介面",
+          "https://driveteslacanada.ca/news/tesla-fsd-home-charger-option/"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "region": "台灣",
+      "tag": "市場",
+      "title": "裕日車估 2027 台灣新車市場約 42 萬輛",
+      "summary": "裕日車預估 2027 年台灣新車市場約 42 萬輛，和 2026 年估值接近，並計畫在台導入兩款新車。中央社引述統計，2026 年前 11 月共掛牌 37 萬 6,485 輛，較前一年同期增加 2.5%。",
+      "sources": [
+        [
+          "中央社：裕日車銷售展望",
+          "https://www.cna.com.tw/news/afe/202612280173.aspx"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "region": "日本",
+      "tag": "車用物流",
+      "title": "日本把無人貨運的遠端監看納入推進計畫",
+      "summary": "日本國土交通省的行動計畫把幹線貨運列為優先場景。前期透過道路測試檢查停靠與現場支援，後續規劃以道路設施協助遠端監看，將無人卡車運行擴展到更多地區。",
+      "sources": [
+        [
+          "物流日本：國交省行動計畫",
+          "https://www.logistics.jp/?p=59319"
+        ],
+        [
+          "日本內閣府：無人貨運路徑",
+          "https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_02.pdf#page=52"
+        ]
+      ]
+    }
+  ],
+  "term": {
+    "name": "Split headlights",
+    "zh": "分離式頭燈",
+    "layout": "compact",
+    "diagram": "term.svg",
+    "body": [
+      "分離式頭燈把日行燈與主照明燈分到不同燈殼，通常是窄窄的日行燈在上、照亮路面的主燈在下。",
+      "本期第七代 Honda CR-V 的偽裝原型可見兩層開口，上方貼近引擎蓋，下方靠近保桿兩側，量產樣式仍待確認。",
+      "圖中的橘色部位是 GPT 生成的概念示意。"
+    ],
+    "source": [
+      [
+        "Motor1：分離式頭燈的設計",
+        "https://www.motor1.com/news/775651/cars-with-split-headlights/"
+      ],
+      [
+        "地球黃金線：CR-V 偽裝車",
+        "https://cars.tvbs.com.tw/car-news/343371"
+      ]
+    ]
+  },
+  "color_data": {
+    "interior": {
+      "theme": "深可可、陶砂與灰莓",
+      "zh": "深可可、陶砂與灰莓",
+      "intro": "以小米澎程的砂陶米和摩卡棕為起點，加入 Axalta 報告提到的深紅方向，重新分配到不同車室部位。下方色值為本刊示意。",
+      "mood": [
+        "溫暖",
+        "沉靜",
+        "柔和"
+      ],
+      "mood_text": "上儀表板和門上緣維持深可可，座椅中央改用陶砂色，座椅側翼用灰莓色。霧銅飾條與細縫線只留在邊緣，讓色差集中在乘員摸得到的地方。",
+      "parts": [
+        [
+          "上儀表板／門上緣",
+          "深可可",
+          "#392A27",
+          false,
+          "ip-upper",
+          {
+            "src": "小米澎程：摩卡棕",
+            "url": "https://m.sohu.com/a/1122173924_115831"
+          }
+        ],
+        [
+          "儀表板及門板飾條",
+          "霧銅",
+          "#A78369",
+          false,
+          "ip-decor"
+        ],
+        [
+          "門板嵌飾",
+          "暖砂陶",
+          "#C2A087",
+          false,
+          "door-insert"
+        ],
+        [
+          "座椅中央",
+          "淡陶砂",
+          "#D9BDA5",
+          false,
+          "seat-center",
+          {
+            "src": "小米澎程：砂陶米",
+            "url": "https://m.sohu.com/a/1122173924_115831"
+          }
+        ],
+        [
+          "座椅側翼",
+          "灰莓",
+          "#79515B",
+          false,
+          "seat-bolster",
+          {
+            "src": "Axalta：深紅與棕色趨勢",
+            "url": "https://ir.axalta.com/news/press-releases/detail/694/axalta-releases-2026-2027-global-automotive-color-trends-highlighting-the-future-of-automotive-color-design"
+          }
+        ],
+        [
+          "縫線",
+          "粉砂",
+          "#E5C9B5",
+          false,
+          "stitch"
+        ]
+      ],
+      "evidence": [
+        [
+          "小米澎程雙色內裝",
+          "https://m.sohu.com/a/1122173924_115831"
+        ],
+        [
+          "Axalta：2026–2027 車色趨勢",
+          "https://ir.axalta.com/news/press-releases/detail/694/axalta-releases-2026-2027-global-automotive-color-trends-highlighting-the-future-of-automotive-color-design"
+        ]
+      ],
+      "vars": {
+        "ip-upper": "#392A27",
+        "ip-decor": "#A78369",
+        "ip-lower": "#634941",
+        "door-upper": "#392A27",
+        "door-insert": "#C2A087",
+        "door-lower": "#4A3632",
+        "armrest": "#775D54",
+        "seat": "#79515B",
+        "seat-center": "#D9BDA5",
+        "seat-bolster": "#79515B",
+        "stitch": "#E5C9B5",
+        "steering": "#352725",
+        "headliner": "light",
+        "console": "#4A3734",
+        "console-arm": "#775D54"
+      }
+    }
+  },
+  "design_fallback": {
+    "reason": "新刊與近期公開候選未同時符合單一車款、開發細節與全文可讀門檻，改用 Peugeot 1007 的設計回顧，並核對 Auto&Design 當年開發訪談。"
+  }
+}

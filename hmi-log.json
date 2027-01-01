@@ -460,5 +460,11 @@
   "key": "tesla-tad-2026451001-onboarding",
   "url": "https://www.notateslaapp.com/software-updates/version/2026.45.100.1/release-notes",
   "image": "hmi-tesla-assisted-driving.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "rivian-r2-halo-wheels",
+  "url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/im-an-ev-expert-and-these-are-the-surprising-reasons-why-rivian-r2-might-be-a-better-pick-than-tesla",
+  "image": "hmi-rivian-r2.jpg"
  }
 ]
