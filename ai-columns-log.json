@@ -1,26 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "key": "col-dseditor-fTPxFcwl",
-  "creator_key": "dseditor",
-  "url": "https://www.facebook.com/dseditorlab/posts/pfbid0d3qHBTKBVygxmygoAzEnfQS6SiswPSzBcLJSdzNiA6SLhwxrCKDN2F63vfTPxFcwl",
-  "topic": "minimax-h3-merge-sulphur3-colab"
- },
- {
-  "date": "2026-12-01",
-  "key": "col-t8-sulphur3-h3",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=6CHtco7q-XY",
-  "topic": "sulphur3-minimax-h3-usage-nodes"
- },
- {
-  "date": "2026-12-01",
-  "key": "col-t8-video-edit-skills",
-  "creator_key": "t8star-aix",
-  "url": "https://www.youtube.com/watch?v=ye-ooRh4FPI",
-  "topic": "hyperframes-shotcraft-ffmpeg-skill-compare"
- },
- {
   "date": "2026-12-03",
   "key": "col-dseditor-BuyPbzJl",
   "creator_key": "dseditor",
@@ -449,5 +428,74 @@
   "outcome": "metadata_unverified",
   "latest_video_id": "KBMSsnTHSes",
   "note": "yt-dlp 最新片為 Qwen4 35B 本機部署。單片遭 429／登入限制，日期與實作條件未核實。"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "col-dseditor-hrY8QKKl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid0ND4EkfihWkf7pdv3zj12VV7RubqTJVzquZuEDbNULUa1A7oY7PmSJHrqchrY8QKKl",
+  "topic": "magi2-single-gpu-speed-quality"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "col-dseditor-TKpXtrZl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02kuapRqnmR6VxxJdQktEKhw8qCD3mjrmXYrkWwjV73J54S4bUphQqRnmkwTKpXtrZl",
+  "topic": "mcp-comfyui-remote-workflow"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "col-t8-magi2-lightning",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/watch?v=lLAJ05Vd7RU",
+  "topic": "magi2-lightning-t8"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "check-2027-01-01-t8star-aix",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/@T8star-Aix/videos",
+  "topic": "youtube-check",
+  "outcome": "published",
+  "latest_video_id": "lLAJ05Vd7RU",
+  "latest_upload_date": "2027-01-01",
+  "date_source": "yt-dlp",
+  "note": "yt-dlp 取得日期、時間戳與說明欄。台北時間 1 月 1 日 03:47，選錄 Lightning 工作流與原專案測試條件。"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "check-2027-01-01-work-fisher",
+  "creator_key": "work-fisher",
+  "url": "https://www.youtube.com/@Work-Fisher/videos",
+  "topic": "youtube-check",
+  "outcome": "not_selected",
+  "latest_video_id": "3eyEoHAhY08",
+  "latest_upload_date": "2026-12-31",
+  "date_source": "yt-dlp",
+  "note": "yt-dlp 核實最新片為年終回顧，說明欄無流程資料。其餘片單與上期核對。"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "check-2027-01-01-aisuperdomain",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/@AIsuperdomain/videos",
+  "topic": "youtube-check",
+  "outcome": "already_published",
+  "latest_video_id": "poxbtG6zaCM",
+  "latest_upload_date": "2026-12-22",
+  "date_source": "verified_previous_run",
+  "note": "yt-dlp 列表首片仍是 12 月 24 日已刊的 Claude Opus 5.6 案例。單片擷取遇到登入限制。"
+ },
+ {
+  "date": "2027-01-01",
+  "key": "check-2027-01-01-lingdujieshuo",
+  "creator_key": "lingdujieshuo",
+  "url": "https://www.youtube.com/@lingdujieshuo/videos",
+  "topic": "youtube-check",
+  "outcome": "not_selected",
+  "latest_video_id": "KBMSsnTHSes",
+  "latest_upload_date": "2026-12-30",
+  "date_source": "aiwulin_public_index",
+  "note": "yt-dlp 取得片單，單片遇到匿名存取限制。AI 武林的公開索引核實 Qwen4 本機部署片為 12 月 30 日，五款生圖模型合輯為 12 月 27 日。本期選材未採。"
  }
 ]

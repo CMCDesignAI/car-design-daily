@@ -1,0 +1,742 @@
+{
+ "date": "2027-01-01",
+ "weekday": "週五",
+ "issue_no": 84,
+ "lede": "OpenBMB 公開可邊看邊聽、也能接受插話的 MiniCPM-o 5.5 權重，NAVER 發表能操作韓國網站的 HyperCLOVA X OMNI，vLLM-Omni 則公布 MAGI-2 在八張 B300 上的量化實測。松音整理單卡出片的時間與畫質取捨，T8star-Aix 示範本機工作流，教學用同一張車稿規劃鏡頭、動作和聲音的時間點。",
+ "leaderboards": {
+  "snapshot": "2027-01-01",
+  "compared_to": "2026-12-31",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "metric": "Arena score",
+    "as_of": "2026-12-28",
+    "fetched": "2027-01-01",
+    "carried_from": "2026-12-30",
+    "latest_as_of": "2026-12-28",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1547,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1541,
+      "ci": 6,
+      "delta": 2
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1532,
+      "ci": 5,
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 6
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (Max)",
+      "org": "Anthropic",
+      "score": 1510,
+      "ci": 5,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1510,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen (xHigh)",
+      "org": "Google",
+      "score": 1509,
+      "ci": 6,
+      "move": 1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (Max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5,
+      "move": 1
+     },
+     {
+      "rank": 9,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1505,
+      "ci": 5,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Gemini Helium (xHigh)",
+      "org": "Google",
+      "score": 1503,
+      "ci": 10,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2026-12-31",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-30",
+    "fetched": "2027-01-01",
+    "carried_from": "2026-12-31",
+    "latest_as_of": "2026-12-30",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1265,
+      "ci": 13,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1229,
+      "ci": 11,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1229,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 4,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1214,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 5,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1214,
+      "ci": 13,
+      "released": "Dec 2026"
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 12,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1200,
+      "ci": 11,
+      "released": "Apr 2026"
+     },
+     {
+      "rank": 8,
+      "model": "Qwen-Image-3.5",
+      "org": "Alibaba",
+      "score": 1190,
+      "ci": 12,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Muse Image 2",
+      "org": "Meta",
+      "score": 1186,
+      "ci": 15,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2026-12-31",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-25",
+    "fetched": "2027-01-01",
+    "metric": "Elo",
+    "carried_from": "2026-12-25",
+    "latest_as_of": "2027-01-01",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Kling 4.5 Preview",
+      "org": "KlingAI",
+      "score": 1269,
+      "ci": 15,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 2,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1262,
+      "ci": 13,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 3,
+      "model": "Dreamina Seedance 2.6",
+      "org": "ByteDance Seed",
+      "score": 1238,
+      "ci": 14,
+      "released": "Dec 2026"
+     },
+     {
+      "rank": 4,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1208,
+      "ci": 13,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 5,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 6,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 7,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 11,
+      "released": "Sep 2026",
+      "delta": 0
+     },
+     {
+      "rank": 8,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1168,
+      "ci": 11,
+      "released": "Aug 2026",
+      "delta": 0
+     },
+     {
+      "rank": 9,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1162,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": 0
+     },
+     {
+      "rank": 10,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1157,
+      "ci": 12,
+      "released": "Sep 2026",
+      "delta": 0
+     }
+    ],
+    "compared_to": "2026-12-31",
+    "diff": {
+     "summary": [
+      "Kling 4.5 Preview: #1→#1 (0 名), 1269→1270 (+1)",
+      "Dreamina Seedance 2.6: #3→#3 (0 名), 1238→1236 (-2)",
+      "PixVerse V7: #4→#4 (0 名), 1208→1207 (-1)",
+      "HappyWan: #5→#5 (0 名), 1197→1195 (-2)",
+      "Agnes Video 3.0 Preview: #6→#6 (0 名), 1174→1175 (+1)",
+      "Utopai X: #7→#7 (0 名), 1172→1173 (+1)",
+      "Wan 3.0: #8→#8 (0 名), 1168→1169 (+1)",
+      "MiniMax H3 (768p): #9→#9 (0 名), 1162→1161 (-1)",
+      "Hyperflow H3: #10→#10 (0 名), 1157→1155 (-2)"
+     ]
+    }
+   }
+  ]
+ },
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "minicpm-o55-open-weights",
+   "org": "OpenBMB",
+   "tag": "開放權重 · 即時多模態",
+   "date": "2026-12-29",
+   "title": "MiniCPM-o 5.5 開放權重，可邊看邊聽並接受插話",
+   "short_title": "MiniCPM-o 5.5 開放權重，可邊看邊聽並接受插話",
+   "orig": "MiniCPM-o 5.5 is now open source",
+   "one": "開發者可下載模型，自架能讀取鏡頭與麥克風的即時助理。",
+   "summary": "12 月 23 日先開放託管 API，29 日再公開權重與部署指南。模型共有 350 億參數，每次啟用約 30 億，可接收文字、影像與聲音，輸出文字或語音。官方文件列出 BF16 和量化版本，程式與權重採 Apache 2.0 授權。開發者可先用官方範例檢查插話時的反應與工具呼叫行為。",
+   "links": [
+    [
+     "OpenBMB 模型卡與權重",
+     "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    ],
+    [
+     "官方模型文件",
+     "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5"
+    ],
+    [
+     "OpenBMB 專案",
+     "https://github.com/OpenBMB/MiniCPM-o"
+    ]
+   ],
+   "image": {
+    "file": "recommend.webp",
+    "alt": "OpenBMB 播放示範的 MiniCPM-o 5.5 主視覺",
+    "credit": "OpenBMB（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=VZRT1rIzvOo"
+   },
+   "gloss": [
+    [
+     "全雙工",
+     "助理說話或呼叫工具的同時，仍能繼續接收使用者的聲音和畫面。"
+    ]
+   ]
+  },
+  {
+   "id": "naver-hyperclova-x-omni",
+   "org": "NAVER",
+   "tag": "模型發布 · 網頁操作",
+   "date": "2026-12-30",
+   "title": "NAVER 發表 HyperCLOVA X OMNI，示範跨頁查詢與填表",
+   "short_title": "NAVER 發表 HyperCLOVA X OMNI，示範跨頁查詢與填表",
+   "orig": "HyperCLOVA X OMNI: From AI that works alone to AI that leads a team",
+   "one": "模型能看懂網頁畫面，再決定按哪裡、填什麼，以及何時交給使用者確認。",
+   "summary": "NAVER 示範模型用 Naver Map 查路線與票價，也能在預約網站填人數與時間，再交回登入或最後確認。官方以 24 個韓國網站的 692 個任務進行測試，整體完成率為 88.3%。這是站方在韓國網站的測試結果，官方發表文目前提供示範與技術報告。",
+   "links": [
+    [
+     "CLOVA 官方發表及示範",
+     "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team"
+    ],
+    [
+     "ChosunBiz 報導",
+     "https://biz.chosun.com/en/en-it/2026/12/31/S7UD46CH35GHFG2HAQ2CPV6PYM/"
+    ]
+   ],
+   "image": {
+    "file": "naver-omni.webp",
+    "alt": "HyperCLOVA X OMNI 官方發表主視覺",
+    "credit": "NAVER CLOVA",
+    "credit_url": "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team"
+   },
+   "gloss": []
+  },
+  {
+   "id": "magi2-vllm-b300-nvfp4",
+   "org": "vLLM-Omni／Sand AI",
+   "tag": "延伸 · 影片部署實測",
+   "date": "2026-12-29",
+   "title": "vLLM-Omni 支援 MAGI-2，八卡實測量化可降顯存峰值",
+   "short_title": "vLLM-Omni 支援 MAGI-2，八卡實測量化可降顯存峰值",
+   "orig": "MAGI-2 on vLLM-Omni: Day-0 Support",
+   "one": "同一段 10 秒有聲短片，團隊把部分運算換成低精度，顯存占用明顯下降。",
+   "summary": "vLLM 團隊在 8 張 B300 以相同提示、種子和 16 步生成 720p、25 fps 的咖啡館短片。把 FlashInfer 路由專家由 BF16 改為 NVFP4 後，峰值由 173.42 降至 89.41 GiB，耗時由 113.36 降至 111.58 秒。兩組各只跑一次，現有結果主要顯示顯存差異。MAGI-2 權重仍有商用限制。",
+   "links": [
+    [
+     "vLLM 技術實測與樣片",
+     "https://vllm.ai/blog/2026-12-29-magi2-day0"
+    ],
+    [
+     "Sand AI 權重與授權",
+     "https://huggingface.co/sand-ai/MAGI-2"
+    ]
+   ],
+   "image": {
+    "file": "vllm-magi2.webp",
+    "alt": "vLLM 團隊比較四卡與八卡的 MAGI-2 路由配置",
+    "credit": "vLLM",
+    "credit_url": "https://vllm.ai/blog/2026-12-29-magi2-day0"
+   },
+   "gloss": [
+    [
+     "量化",
+     "用較少位元儲存部分模型數值，以降低記憶體需求。"
+    ]
+   ]
+  },
+  {
+   "id": "qwen4-35b-unsloth-dynamic35",
+   "org": "Unsloth／Alibaba Qwen",
+   "tag": "延伸 · 本機部署",
+   "date": "2026-12-29",
+   "title": "Unsloth 更新 Qwen4 35B 量化檔，公布長上下文測試",
+   "short_title": "Unsloth 更新 Qwen4 35B 量化檔，公布長上下文測試",
+   "orig": "Qwen4 Dynamic v3.5 Unsloth GGUFs",
+   "one": "本機使用者可依記憶體挑選檔案，再用自己的長文件或程式碼測試。",
+   "summary": "Dynamic v3.5 是 Unsloth 對 Qwen4-35B-A3B 更新的量化檔，已放在 Hugging Face。Unsloth 用 100 萬 token 上下文測 Terminal Bench 4.1，並另以 51.2 萬測試 Terminal Bench 2.1 和 DeepSWE v1.1。ASUS 整理指出，含 Engram 等額外檔案的完整下載仍可能達約 36.6 GB。下載大小、執行記憶體和長上下文的成本要分開估算。",
+   "links": [
+    [
+     "Unsloth 權重與說明",
+     "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+    ],
+    [
+     "Unsloth 測試方法",
+     "https://www.reddit.com/r/LocalLLaMA/comments/1yvptcd/introducing_qwen4_dynamic_v35_unsloth_ggufs/"
+    ],
+    [
+     "ASUS 檔案及測試解讀",
+     "https://www.asus.com/blog/qwen4-35b-a3b-dynamic-v3-5-did-your-gguf-silently-get-better-overnight/"
+    ]
+   ],
+   "image": {
+    "file": "unsloth-qwen4.webp",
+    "alt": "Unsloth Qwen4 35B GGUF 模型頁分享圖",
+    "credit": "Unsloth（Hugging Face）",
+    "credit_url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+   },
+   "gloss": [
+    [
+     "GGUF",
+     "常見的本機模型檔案格式，可用相容的推論工具載入。"
+    ]
+   ]
+  },
+  {
+   "id": "codex-holiday-new-year-reset-announced",
+   "org": "OpenAI",
+   "tag": "服務動態 · 用量",
+   "date": "2027-01-01",
+   "title": "Codex 跨年用量重置預告，台灣時間上午 9 點",
+   "short_title": "Codex 跨年用量重置預告，台灣時間上午 9 點",
+   "orig": "Codex New Year’s Eve usage reset",
+   "one": "Codex 團隊成員預告重置時間，帳戶是否更新以用量頁為準。",
+   "summary": "Thibault Sottiaux 先回覆將在 12 月 31 日重置，後續貼文給出美西標準時間下午 5 點，換算為台灣時間 1 月 1 日 09:00。追蹤站將這次狀態列為已預告；截至本期截稿，尚未到預告時間，也未確認帳戶的實際更新。",
+   "links": [
+    [
+     "Sottiaux 時間貼文",
+     "https://x.com/thsottiaux/status/2138759663550452084"
+    ],
+    [
+     "重置預告原貼文",
+     "https://x.com/thsottiaux/status/2138509638547222619"
+    ],
+    [
+     "Retro AI Tracker 交叉核對",
+     "https://retroaitracker.com/codex-resets/2026-12-31-reset-announced-2210"
+    ]
+   ],
+   "image": null,
+   "gloss": []
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片與圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "date": "2026-12-31",
+     "title": "MiniMax H3 用 12 GB 顯卡分段把短片放大到 200 萬像素",
+     "short_title": "MiniMax H3 用 12 GB 顯卡分段把短片放大到 200 萬像素",
+     "one": "先用簡化 3D 動畫固定鏡頭，再分段放大短片，可降低單次處理的顯存壓力。",
+     "summary": "作者用 RTX 4070 Ti 跑 50 萬像素的版本，再把同一段影片分成每次 56 格重新取樣，放大到 200 萬像素。作者觀察到細紋閃動變少，成片略暗。原生 100 萬與 200 萬像素的版本在雲端生成，兩組結果可直接看樣片。",
+     "links": [
+      [
+       "ComfyUI 社群實測與參數",
+       "https://www.reddit.com/r/comfyui/comments/1yxlm5j/3d_previs_to_minimax_h3_in_comfyui_at_05_mp/"
+      ],
+      [
+       "3D 預演工具",
+       "https://github.com/cth9191/cpp-motion-guide"
+      ]
+     ],
+     "image": null,
+     "gloss": []
+    }
+   ]
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成",
+   "status": "今天沒有新消息。",
+   "updates": []
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "date": "2026-12-31",
+     "title": "Krea 2 兩階段出圖仍可能生成相似人臉",
+     "short_title": "Krea 2 兩階段出圖仍可能生成相似人臉",
+     "one": "使用者用 Raw 再加 Turbo LoRA 出圖，發現多張人像的長相仍過於相近。",
+     "summary": "作者回報兩階段都使用 Raw，第二段才加權重 0.7 的 Turbo LoRA。作者觀察到角色多樣性仍有限，留言提出改用專門調整臉部的 LoRA 或逐個重繪，可作下一輪對照。",
+     "links": [
+      [
+       "Krea 2 使用者設定與回報",
+       "https://www.reddit.com/r/StableDiffusion/comments/1yx5jhd/face_variance_in_krea_2/"
+      ]
+     ],
+     "image": null,
+     "gloss": []
+    }
+   ]
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "date": "2026-12-31",
+     "title": "MOSS-Image 用原生範本試做低底盤車節慶廣告稿",
+     "short_title": "MOSS-Image 用原生範本試做低底盤車節慶廣告稿",
+     "one": "同一份廣告提示詞交給五個模型，MOSS-Image SFT 的成圖抓住了主角服裝與表情。",
+     "summary": "測試者在 ComfyUI 使用原生範本，固定畫面比例、讓各模型使用各自適合的解析度，也未加風格 LoRA。MOSS 成圖讓人物貼近車頭，配角造型偏離原 brief。原帖並列出圖，可比較人車位置與畫面留白。",
+     "links": [
+      [
+       "五模型對照與出圖",
+       "https://www.reddit.com/r/StableDiffusion/comments/1yxavsc/5_rush_orders_5_local_models_out_of_the_box_1/"
+      ]
+     ],
+     "image": null,
+     "gloss": []
+    }
+   ]
+  },
+  {
+   "id": "grokbot",
+   "model": "Grok Bot",
+   "kind": "教學與實用資訊",
+   "status": "今天沒有新消息。",
+   "updates": []
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-dseditor-hrY8QKKl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-29",
+   "title": "松音整理 MAGI-2 單卡出片的時間與畫質取捨",
+   "short_title": "松音整理 MAGI-2 單卡出片的時間與畫質取捨",
+   "orig": "MAGI2已經正式開源，不過，我先不介紹任何他有多強這件事。",
+   "one": "同為 480p、10 秒，兩種方案的處理時間和影格率差異很大。",
+   "points": [
+    "松音列出 RTX PRO 6000 96 GB 單卡的 INT8 ConvRot 紀錄，480p、25 fps 的 10 秒短片，去噪耗時 44 分 30 秒。",
+    "作者另列 NVFP4 方案，480p、12 fps 的 10 秒短片約需 12 分鐘，並指出畫面清晰度較低。",
+    "兩組的影格率也有差異。先用交付需要的畫面規格選方案，再用同一段素材估算時間。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid0ND4EkfihWkf7pdv3zj12VV7RubqTJVzquZuEDbNULUa1A7oY7PmSJHrqchrY8QKKl",
+   "links": [],
+   "gloss": [],
+   "image": {
+    "file": "col-dseditor-hrY8QKKl.webp",
+    "alt": "MAGI2 本地推理效能數據貼文附圖",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid0ND4EkfihWkf7pdv3zj12VV7RubqTJVzquZuEDbNULUa1A7oY7PmSJHrqchrY8QKKl"
+   }
+  },
+  {
+   "id": "col-dseditor-TKpXtrZl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-28",
+   "title": "松音用雲端助理呼叫家中已定稿的 ComfyUI 工作流",
+   "short_title": "松音用雲端助理呼叫家中已定稿的 ComfyUI 工作流",
+   "orig": "現在我的雲端MCP不只是生成圖片、影片、音樂，它還具備了長片規劃功能、虛擬人口播規劃、音樂生成、影片延伸，只要點點點就能做影片了。",
+   "one": "先把工作流留在家中電腦，外出時從雲端把參數送進既有流程。",
+   "points": [
+    "作者先在家中把 ComfyUI 工作流調好，讓雲端助理透過 MCP 呼叫固定流程。",
+    "作者在遠端入口加上 Zero Trust 存取管理，再用相同入口回到已配置的工具。",
+    "作者展示的雲端流程包括長片與虛擬人口播規劃，也能處理影片延伸。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02kuapRqnmR6VxxJdQktEKhw8qCD3mjrmXYrkWwjV73J54S4bUphQqRnmkwTKpXtrZl",
+   "links": [],
+   "gloss": [
+    [
+     "MCP",
+     "讓助理以統一介面呼叫其他服務或已設定好的工具。"
+    ]
+   ],
+   "image": {
+    "file": "col-dseditor-TKpXtrZl.webp",
+    "alt": "雲端 MCP 加 Zero Trust 串接本地 ComfyUI 貼文附圖",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid02kuapRqnmR6VxxJdQktEKhw8qCD3mjrmXYrkWwjV73J54S4bUphQqRnmkwTKpXtrZl"
+   }
+  },
+  {
+   "id": "col-t8-magi2-lightning",
+   "creator": "T8star-Aix",
+   "creator_key": "t8star-aix",
+   "platform": "YouTube",
+   "date": "2027-01-01",
+   "title": "T8star-Aix 示範 MAGI-2 Lightning 的低顯存工作流",
+   "short_title": "T8star-Aix 示範 MAGI-2 Lightning 的低顯存工作流",
+   "orig": "新年礼物！8G可玩Magi2 4倍加速！T8开源新节点，5秒只要4分钟，无数种优化方式大成之作",
+   "one": "作者用分批載入權重和磁碟預讀實作本機出片，並公布各組測試條件。",
+   "points": [
+    "節點支援分片量化權重、分層從 SSD 讀取，並提供 5 秒和 10 秒的預設工作流。",
+    "作者的其中一組單次測試在 RTX 5090 Laptop 上，用 FITQ 1.35 和 INT8 跑 848 × 480、20 fps 的 5 秒片，整段約 634 秒，顯存峰值約 6.0 GiB。",
+    "作者的另一組表格以不同快取設定減少讀盤，但 10 秒成片沒有變快。比較時應把 SSD、系統記憶體和顯存一起記下。"
+   ],
+   "url": "https://www.youtube.com/watch?v=lLAJ05Vd7RU",
+   "links": [
+    [
+     "T8star-Aix 節點與完整測試",
+     "https://github.com/T8mars/Comfyui-Magi2-Lightning-T8"
+    ]
+   ],
+   "gloss": [],
+   "image": {
+    "file": "col-t8-magi2-lightning.webp",
+    "alt": "T8star-Aix 的 MAGI-2 Lightning 示範影片縮圖",
+    "credit": "T8star-Aix（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=lLAJ05Vd7RU"
+   }
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "magi2-timed-car-reveal",
+   "title": "替 MAGI-2 車身展示寫鏡頭與聲音時間表",
+   "learn": "在同一份提示裡安排鏡頭何時移動、燈何時亮，並檢查聲音有沒有對上。",
+   "level": "入門",
+   "kind": "本週新教學",
+   "vram": "不適用（官方雲端工作流）",
+   "gloss": [],
+   "steps": [
+    "在 MAGI-2 選 4–8 秒的短片，將有權使用的車身圖加為影像參考。先交代要保留的車身比例與背景光線。",
+    "按時間寫兩段動作，例如 0–2 秒鏡頭沿車側移動，2–4 秒日行燈亮起，同時加一個很輕的開關聲。",
+    "逐格檢查亮燈與聲音落點，重跑時只改一個時間點。官方規格會隨服務而異，以操作頁顯示為準。"
+   ],
+   "links": [
+    [
+     "Sand AI 官方 MAGI-2 提示詞指南",
+     "https://sand.ai/resource/magi-2-prompt-guide/"
+    ]
+   ]
+  },
+  {
+   "id": "forge-classic-235-batch-paint-prompts",
+   "title": "用 Forge Classic 2.35 批次比較車漆提示詞",
+   "learn": "保留種子與其他生成設定，以同一張對照表檢查不同車漆詞的效果。",
+   "level": "入門",
+   "kind": "本週新教學",
+   "vram": "依模型與生成尺寸而定",
+   "gloss": [],
+   "steps": [
+    "更新到 Forge Classic 2.35 的 neo 分支版本，在 Settings → Optimizations 開啟 Batched Conditioning。",
+    "固定模型、種子、解析度與採樣步數，用 Prompt Matrix 或從文字框匯入數組只差車漆描述的提示詞。",
+    "用相同的提示詞清單分別跑開啟與關閉的版本，記下整批耗時與顯存峰值，再逐張確認構圖和顏色。"
+   ],
+   "links": [
+    [
+     "Forge Classic 2.35 正式版本",
+     "https://github.com/Haoming02/sd-webui-forge-classic/releases/tag/2.35"
+    ],
+    [
+     "Forge Classic 使用說明",
+     "https://github.com/Haoming02/sd-webui-forge-classic"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "OpenBMB 示範 MiniCPM-o 5.5 如何邊看邊對話",
+  "orig": "🚀 MiniCPM-o 5.5 is now open source, the first native full-duplex omnimodal agent model.",
+  "channel": "OpenBMB",
+  "youtube_id": "VZRT1rIzvOo",
+  "url": "https://www.youtube.com/watch?v=VZRT1rIzvOo",
+  "date": "2026-12-29",
+  "thumb": {
+   "file": "recommend.webp",
+   "alt": "MiniCPM-o 5.5 官方影片縮圖",
+   "credit": "OpenBMB（YouTube 縮圖）"
+  },
+  "one": "看官方示範如何在持續接收影像與聲音時回答，並在使用者插話後接續互動。"
+ },
+ "caveats": [
+  "文字榜經 Arena 官方 Hugging Face 資料集核對，最新批次為 12 月 28 日。三榜均未達重大變動門檻。",
+  "Codex 用量預告以原貼文和追蹤站交叉核對，實際生效時間依帳戶顯示。"
+ ]
+}
