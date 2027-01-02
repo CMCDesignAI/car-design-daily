@@ -1920,5 +1920,29 @@
   "angle": "Merino 雙色座椅配黑針織",
   "url": "https://newsroom.bmwgroup.com/americas/design-meets-performance-the-bmw-m-concept-neue-klasse---world-premiere-at-the-24-hours-of-le-mans/",
   "image": "cmf-bmw-m-interior.jpg"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "car",
+  "car_key": "car:dacia-spring-journey-agave",
+  "angle": "Spring 以 Agave 車色延伸座艙藍調",
+  "url": "https://media.dacia.com/new-dacia-spring-100-per-cent-electric-100-per-cent-dacia/?lang=eng",
+  "image": "cmf-dacia-spring-journey.jpg"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "paint",
+  "car_key": "paint:mazda-rhodium-white",
+  "angle": "Rhodium White 用薄鋁片顯出車身折面",
+  "url": "https://newsroom.mazda.com/en/publicity/release/2022/202206/220610a.html",
+  "image": "cmf-mazda-rhodium-white.jpg"
+ },
+ {
+  "date": "2027-01-02",
+  "kind": "material",
+  "car_key": "material:materiact-ocean-bound-plastics",
+  "angle": "NAFILean 以海岸回收料製作藍色飾板",
+  "url": "https://www.materiact.com/cases-studies/ocean-bound-plastics-star-in-the-concept-car-cockpit/",
+  "image": "cmf-materiact-obp.jpg"
  }
 ]

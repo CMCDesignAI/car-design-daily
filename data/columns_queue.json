@@ -2024,8 +2024,7 @@
       "craft": 8,
       "craft_news": 5,
       "craft_ok": true,
-      "design_tag": "造型手法",
-      "skipped_reason": "fetch_failed"
+      "design_tag": "造型手法"
     },
     "cdtv-steenstra-gcm-styletto-renewed-interest-in-limited-production-of-the-electric-supercar-in-california": {
       "id": "cdtv-steenstra-gcm-styletto-renewed-interest-in-limited-production-of-the-electric-supercar-in-california",
@@ -2084,7 +2083,8 @@
       "craft": 17,
       "craft_news": 0,
       "craft_ok": true,
-      "design_tag": "造型手法"
+      "design_tag": "造型手法",
+      "skipped_reason": "fetch_failed"
     },
     "cdtv-mercedes-amg-gt-suv-bringing-supercar-performance-to-the-electric-suv": {
       "id": "cdtv-mercedes-amg-gt-suv-bringing-supercar-performance-to-the-electric-suv",
@@ -9041,7 +9041,9 @@
       "image": "https://autodesignmagazine.com/wp-content/uploads/2026/12/20261215_172734.jpg?x51934",
       "excerpt": "Beyond the historical references evoked by its name (a tribute to Swiss carmaker Peter Monteverdi and his 1976 Safari), the Microverdi, unveiled at the La Loggia plant near Turin where the Microlino is already manufactured, marks a paradigm shift for Micro and its Italian sister company AMFI (Automotive Micro Factory Italy). It is the first product developed on a new modular platform conceived to accommodate a variety of vehicles, including those for third-party manufacturers. On the one hand, the ambition is to create a truly affordable vehicle with mass-market appeal; on the other, the desir",
       "added": "2026-12-25",
-      "used": false
+      "used": false,
+      "craft_ok": false,
+      "skipped_reason": "not_design_craft"
     },
     "ap-honda-wants-to-alert-you-to-creeps-near-you-via-ai-and-project-their-location-onto-your-cars-window": {
       "id": "ap-honda-wants-to-alert-you-to-creeps-near-you-via-ai-and-project-their-location-onto-your-cars-window",
@@ -9315,7 +9317,8 @@
       "excerpt": "軽自動車規格（全長3,400mm以下、全幅1,480mm以下）において、床下に重い駆動用バッテリーを搭載するBEVを仕立てる場合、内燃機関車と比べて車両重量が大幅に増加する。重量が増えるほど衝突時の運動エネルギー（$E […]",
       "added": "2026-12-28",
       "used": false,
-      "language": "ja"
+      "language": "ja",
+      "skipped_reason": "body_too_short"
     },
     "autocarpro-how-tata-motors-balanced-nostalgia-and-modernity-while-redesigning-the-new-sierra-129918": {
       "id": "autocarpro-how-tata-motors-balanced-nostalgia-and-modernity-while-redesigning-the-new-sierra-129918",
@@ -9681,6 +9684,36 @@
       "excerpt": "It’s been no secret that Harley Davidson’s LiveWire electric motorcycle venture produced some compelling bikes but precious few sales, with the affordable Honcho models (Grom-sized multi-terrain mini-motos) arriving only this summer, too late to change LiveWire’s fortunes. The brand was still making moves back in May when it announced it had acquired Dust Moto, the fledgling off-road motorcycle maker readying a potent MX-style machine to tap the current (no pun intended) electric dirt bike zeitgeist. That all changed earlier this month, when LiveWire filed for bankruptcy , followed by news of",
       "added": "2027-01-01",
       "used": false
+    },
+    "ap-subaru-is-killing-the-impreza-in-its-home-market-on-its-35th-birthday": {
+      "id": "ap-subaru-is-killing-the-impreza-in-its-home-market-on-its-35th-birthday",
+      "source": "The Autopian",
+      "credit": "The Autopian",
+      "paywalled": false,
+      "kind": "analysis",
+      "column": "Design stories",
+      "title_en": "Subaru Is Killing The Impreza In Its Home Market On Its 35th Birthday",
+      "date": "2027-01-01",
+      "url": "https://www.theautopian.com/subaru-is-killing-the-impreza-in-its-home-market-on-its-35th-birthday/",
+      "image": "https://images-stag.jazelc.com/uploads/theautopian-m2en/20261231234551/Subaru-Impreza-Hatchback.jpg",
+      "excerpt": "Happy new year from Subaru, which quietly dropped the automotive equivalent of a break-up text. The automaker is ending production and sales of the Subaru Impreza in its home market in 2027, coinciding with the 35th anniversary of its debut in 1992. Still, the hatchback will remain on sale in other markets, including the US, although its future is uncertain. Subaru announced the sad news on its Japanese website with a farewell message and a quick rundown of the Impreza bloodline across six generations. The company mentioned the model’s “compact and easy-to-handle body size,” and its target aud",
+      "added": "2027-01-02",
+      "used": false
+    },
+    "ad-aston-martin-db9-una-supercar-fatta-a-mano": {
+      "id": "ad-aston-martin-db9-una-supercar-fatta-a-mano",
+      "source": "Auto&Design",
+      "credit": "Auto&Design",
+      "paywalled": false,
+      "kind": "interview",
+      "column": "Meet the Designer",
+      "title_en": "Aston Martin DB9, a “hand-made” supercar",
+      "date": "2004-08-18",
+      "url": "https://autodesignmagazine.com/en/2004/08/aston-martin-db9-una-supercar-fatta-a-mano/",
+      "image": "",
+      "excerpt": "A car which came to life on the drawing board, carefully sculpted first on paper and then with a full size model, with the aim of creating a unique object in terms of style and quality. The new sporty, elegant, alluring Aston Martin DB9, the latest addition to the British manufacturer’s product range, is the result of a working approach which has become increasingly difficult to implement in the modern car design context, but which is still feasible with the luxury of a limited production run. T",
+      "added": "2027-01-02",
+      "used": true
     }
   }
 }

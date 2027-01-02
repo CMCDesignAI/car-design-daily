@@ -466,5 +466,11 @@
   "key": "rivian-r2-halo-wheels",
   "url": "https://www.techradar.com/vehicle-tech/hybrid-electric-vehicles/im-an-ev-expert-and-these-are-the-surprising-reasons-why-rivian-r2-might-be-a-better-pick-than-tesla",
   "image": "hmi-rivian-r2.jpg"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "android-auto-three-aspect-ratios",
+  "url": "https://autos.yahoo.com/ev-and-future-tech/articles/ran-android-autos-redesign-3-180020691.html",
+  "image": "hmi-android-auto-aspect.jpg"
  }
 ]
