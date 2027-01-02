@@ -1,737 +1,738 @@
 {
-  "date": "2027-01-02",
-  "weekday": "週六",
-  "issue_no": 85,
-  "lede": "方程豹 Formula X 量產測試車現身，保留低車頂。Hyundai IONIQ P 預計 1 月 16 日在印度首發，偽裝車露出短前後懸。鄭州日產鋒坦 Frontier Pro PHEV 元旦上市，阿維塔 T09 則公布具橫移滑軌的第二排座椅。設計專欄回看 Aston Martin DB9 如何以同一座全尺寸模型反覆推敲車身比例。色彩與材質拆解海岸塑膠製成的深藍飾板，介面案例比較 Android Auto 在三種螢幕上的配置。",
-  "design_news": [
-    {
-      "id": "formula-x",
-      "brand": "方程豹",
-      "tag": "原型車諜照",
-      "date": "2027-01-01",
-      "title": "報導｜方程豹 Formula X 量產測試車現身，低車頂延續概念車比例",
-      "orig": "比亚迪方程豹首款跑车 Formula X 量产版谍照曝光，今年上市",
-      "summary": "IT之家引述 SugarDesign 公開的側面諜照，方程豹首款跑車 Formula X 已有偽裝測試車現身。照片能辨認低矮的車身，燈組、車門與空力部件則有待原廠公布量產細節。",
-      "analysis": [
-        [
-          "車身比例",
-          "測試車的車頂壓得低，乘員艙前後的車身都貼近地面。"
-        ],
-        [
-          "燈組圖形",
-          "概念車前燈收成細長眼形，尾燈以成對的環形光帶對應，量產樣式待確認。"
-        ],
-        [
-          "車門開啟",
-          "概念車採向上開啟的龍翼門，側面視覺重點集中在低車頂與寬門檻之間。"
-        ],
-        [
-          "尾部空力",
-          "概念車把主動尾翼留在上方，後擴散器則設在尾部下緣，兩個部件各有位置。"
-        ]
-      ],
-      "sources": [
-        [
-          "IT之家｜量產測試車與概念車細節",
-          "https://m.ithome.com/html/1050793.htm"
-        ],
-        [
-          "汽車之家｜北京車展實車圖庫",
-          "https://www.autohome.com.cn/8606/"
-        ]
-      ],
-      "image": {
-        "file": "news-formula-x.webp",
-        "alt": "綠色方程豹 Formula X 概念車正後方，環形尾燈下方可見後擴散器",
-        "credit": "方程豹（via IT之家）",
-        "credit_url": "https://m.ithome.com/html/1050793.htm"
-      }
-    },
-    {
-      "id": "hyundai-ioniq-p",
-      "brand": "Hyundai",
-      "tag": "發表前瞻",
-      "date": "2026-12-30",
-      "title": "報導｜Hyundai IONIQ P 進入印度首發倒數，原型採短懸方正車身",
-      "orig": "Hyundai’s next IONIQ electric SUV is almost ready for its debut",
-      "summary": "Electrek 報導，為印度市場開發的 Hyundai IONIQ P 預計 1 月 16 日亮相。偽裝車已能看出站姿，另一組座艙照片則顯示較大的中控觸控區，量產介面待原廠確認。",
-      "analysis": [
-        [
-          "比例",
-          "車輪靠近前後兩端，四公尺內的車長保留給較方正的乘員艙。"
-        ],
-        [
-          "車頂",
-          "偏水平的車頂配上直立車尾，行李廂上半部仍保有完整高度。"
-        ],
-        [
-          "燈號",
-          "原型燈具可見像素式元素，呼應 IONIQ 家族常用的幾何燈號。"
-        ],
-        [
-          "座艙",
-          "獨立中央觸控區較寬，駕駛前方則保留較低的資訊顯示區。"
-        ]
-      ],
-      "sources": [
-        [
-          "Electrek｜發表時程與測試車",
-          "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/"
-        ],
-        [
-          "India Today｜座艙路試照",
-          "https://www.indiatoday.in/auto/cars/story/hyundai-ioniq-p-to-likely-debut-with-new-pleos-connect-infotainment-system-3069945-2026-12-28"
-        ]
-      ],
-      "image": {
-        "file": "news-hyundai-ioniq-p.webp",
-        "alt": "印度路試中的 Hyundai IONIQ P 偽裝車，帶短前懸和直立車室",
-        "credit": "91Wheels（via Electrek）",
-        "credit_url": "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/"
-      }
-    },
-    {
-      "id": "nissan-frontier-pro-phev",
-      "brand": "Nissan",
-      "tag": "年式上市",
-      "date": "2027-01-01",
-      "title": "鄭州 Nissan Frontier Pro PHEV 元旦上市，升級橫向中控螢幕",
-      "orig": "2027款锋坦Frontier Pro PHEV正式上市 售价21.49万元起",
-      "summary": "鄭州日產 2027 年式鋒坦 Frontier Pro PHEV 元旦在中國正式上市。這次改用 2.0 升渦輪插電式系統，座艙換上 15.6 吋橫向中控，車斗可選電動伸縮蓋板。",
-      "analysis": [
-        [
-          "前臉",
-          "上層橫向燈帶與下方兩側燈組分開，遠看仍能一眼辨認車頭寬度。"
-        ],
-        [
-          "車身",
-          "雙廂後方留有開放式貨斗，把前排乘坐空間與載物區清楚分開。"
-        ],
-        [
-          "載具介面",
-          "貨斗可配重載擴充平台，車頂帳篷與自行車架等配件各有安裝位置。"
-        ],
-        [
-          "車艙",
-          "10 吋駕駛儀表與放大的 15.6 吋中控分置，資訊和影音各有主要顯示區。"
-        ]
-      ],
-      "sources": [
-        [
-          "易車｜元旦上市與座艙變更",
-          "https://news.yiche.com/xinchexiaoxi/20270101/11115903813.html"
-        ],
-        [
-          "汽車之家｜年式車外觀與貨斗",
-          "https://chejiahao.m.autohome.com.cn/info/27231055"
-        ],
-        [
-          "Nissan Global｜車型開發與原始設計",
-          "https://global.nissannews.com/en/releases/250423-01-j"
-        ]
-      ],
-      "image": {
-        "file": "news-nissan-frontier-pro-phev.webp",
-        "alt": "黃色 Nissan Frontier Pro PHEV 前側方，橫向車頭燈帶清楚可見",
-        "credit": "Nissan（via 鳳凰網）",
-        "credit_url": "https://auto.ifeng.com/c/8zIpxeDQbSU"
-      }
-    },
-    {
-      "id": "hongqi-ehs4-hong-kong",
-      "brand": "紅旗",
-      "tag": "香港上市",
-      "date": "2026-12-31",
-      "title": "紅旗 EHS4 在香港上市，青瓷綠車漆搭配引擎蓋紅色光帶",
-      "orig": "紅旗EHS4香港正式上市　提速全球化布局",
-      "summary": "紅旗 EHS4 在香港推出右舵車，推出普通版與豪華版。香港展車的 Celadon Green 車身與引擎蓋上的紅色光帶形成明顯色差，座艙則保留獨立儀表。",
-      "analysis": [
-        [
-          "品牌識別",
-          "車頭把細紅光帶安在引擎蓋中央，識別位置跟兩側照明分開。"
-        ],
-        [
-          "車尾",
-          "左右燈組由橫向光帶連接，讓視線沿尾門寬度橫移。"
-        ],
-        [
-          "側面",
-          "半隱藏式門把讓門板表面更平整，仍保留可見的握取位置。"
-        ],
-        [
-          "座艙",
-          "中控大屏和駕駛小儀表分開，台面另以水晶旋鈕做觸覺區分。"
-        ]
-      ],
-      "sources": [
-        [
-          "大公文匯｜香港發表",
-          "https://www.tkww.hk/a/202612/31/AP6b360587e4b0c7e15e222d42.html"
-        ],
-        [
-          "Car1.hk｜香港車型與設計細節",
-          "https://www.car1.hk/news/hongqi-ehs4-hk-price-review-range-specs/"
-        ]
-      ],
-      "image": {
-        "file": "news-hongqi-ehs4-hong-kong.webp",
-        "alt": "紅旗 EHS4 香港發表現場，前方可見青瓷綠車漆和細長頭燈",
-        "credit": "大公文匯網",
-        "credit_url": "https://www.tkww.hk/a/202612/31/AP6b360587e4b0c7e15e222d42.html"
-      }
-    },
-    {
-      "id": "avatr-t09-seats",
-      "brand": "阿維塔",
-      "tag": "座艙公開",
-      "date": "2026-12-31",
-      "title": "阿維塔 T09 公布座椅布局，第二排可獨立前後與橫向移動",
-      "orig": "已开启盲订 提供第二代4D机械按摩 阿维塔T09座椅配置公布",
-      "summary": "阿維塔公布 T09 六座版本的座椅細節。除了前排按摩機構，第二排也加入獨立橫移滑軌，並公布前兩排相接及後兩排放平的休息方案。",
-      "analysis": [
-        [
-          "前排機構",
-          "按摩頭沿椅背上下移動，操作範圍涵蓋腰背不同位置。"
-        ],
-        [
-          "第二排承托",
-          "加寬坐墊分區承托臀腿，深躺姿勢可以記成個人設定。"
-        ],
-        [
-          "滑軌布局",
-          "座椅設前後電動滑軌，橫向另有獨立行程，可改變座位與門側的距離。"
-        ],
-        [
-          "空間切換",
-          "第二、三排椅背放倒後可鋪床墊，保留前排駕駛席原有位置。"
-        ]
-      ],
-      "sources": [
-        [
-          "汽車之家｜座椅配置與實拍",
-          "https://www.autohome.com.cn/news/202612/1319308.html"
-        ],
-        [
-          "同花順｜發布直播與空間示範",
-          "https://m.10jqka.com.cn/20261231/c683487859.shtml"
-        ]
-      ],
-      "image": {
-        "file": "news-avatr-t09-seats.webp",
-        "alt": "阿維塔 T09 第二排雙座椅，帶腿托、獨立扶手和加寬坐墊",
-        "credit": "阿維塔（via 汽車之家）",
-        "credit_url": "https://www.autohome.com.cn/news/202612/1319308.html"
-      }
-    },
-    {
-      "id": "chery-tiggo-8",
-      "brand": "Chery",
-      "tag": "年式上市",
-      "date": "2026-12-31",
-      "title": "奇瑞第五代瑞虎 8 年式更新，虎款與豹款改用同一套橫向座艙",
-      "orig": "2027款第五代瑞虎8正式上市：限时先享价9.29万至11.69万元",
-      "summary": "2027 年式瑞虎 8 在中國上市，虎款與豹款保留兩套車頭造型。座艙同時統一為 15.6 吋橫向中控螢幕，另新增灰綠色車漆「煙嵐黛」。",
-      "analysis": [
-        [
-          "前臉區分",
-          "虎款以點陣格柵為主，豹款則用上下分離的燈組建立辨識。"
-        ],
-        [
-          "中控布局",
-          "豹款原本的直式螢幕換成橫式，讓兩款的螢幕和台面布局一致。"
-        ],
-        [
-          "色彩",
-          "新增低彩度灰綠外漆，內裝可選墨竹黑或琥珀棕。"
-        ]
-      ],
-      "sources": [
-        [
-          "汽車之家｜上市與外觀配色",
-          "https://chejiahao.m.autohome.com.cn/info/27227030"
-        ],
-        [
-          "快科技｜車型與座艙圖片",
-          "https://news.mydrivers.com/1/1177/1177294.htm"
-        ]
-      ],
-      "image": {
-        "file": "news-chery-tiggo-8.webp",
-        "alt": "奇瑞第五代瑞虎 8 年式更新的橫向中控與琥珀棕座艙",
-        "credit": "奇瑞（via 汽車之家）",
-        "credit_url": "https://chejiahao.m.autohome.com.cn/info/27227030"
-      }
-    },
-    {
-      "id": "lexus-gx550h-jaos",
-      "brand": "Lexus × JAOS",
-      "tag": "展車預告",
-      "date": "2027-01-01",
-      "title": "Lexus GX550h 拉力版將赴東京展出，前護板與方輪拱加大",
-      "orig": "Lexus 招牌越野休旅 GX 化身拉力悍將！全方位霸氣升級無懼縱橫沙場",
-      "summary": "JAOS 將在 1 月 15 日開幕的東京改裝車展，展出以 Lexus GX550h Overtrail 為基礎的 2026 年規格越野競賽車。官方展車資料將它列為專用競技車。",
-      "analysis": [
-        [
-          "車頭防護",
-          "金屬防撞桿把額外照明整合在同一列，下護板延伸至車頭底部。"
-        ],
-        [
-          "輪拱",
-          "輪拱改成向外加寬的方形開口，容納 37 吋越野胎。"
-        ],
-        [
-          "照明位置",
-          "輔助燈分設在保桿與車頂前緣，形成兩個高度的照明位置。"
-        ],
-        [
-          "車側",
-          "抬高的進氣口沿前柱往上，保留原車近垂直的車室輪廓。"
-        ]
-      ],
-      "sources": [
-        [
-          "自由時報｜展車改裝細節",
-          "https://auto.ltn.com.tw/news/33850/3"
-        ],
-        [
-          "Tokyo Auto Salon｜展車資料",
-          "https://www.tokyoautosalon.jp/2027/clist02/80905"
-        ]
-      ],
-      "image": {
-        "file": "news-lexus-gx550h-jaos.webp",
-        "alt": "Lexus GX550h Overtrail JAOS 競賽車前側方，配金屬護板與黃色輔助燈",
-        "credit": "JAOS（via CarSauce）",
-        "credit_url": "https://carsauce.com/news/2027-mitsubishi-pajero-jaos-tokyo-auto-salon"
-      }
-    }
-  ],
-  "autodesign": [
-    {
-      "id": "ad-aston-martin-db9-una-supercar-fatta-a-mano",
-      "source": "Auto&Design",
-      "kind": "interview",
-      "credit": "Auto&Design",
-      "date": "2004-08-18",
-      "url": "https://autodesignmagazine.com/en/2004/08/aston-martin-db9-una-supercar-fatta-a-mano/",
-      "orig": "Aston Martin DB9, a “hand-made” supercar",
-      "column": "設計師專訪",
-      "design_tag": "設計師專訪",
-      "title": "Aston Martin DB9：用一座全尺寸模型定下長車頭與乾淨車側",
-      "points": [
-        "Ian Callum 奠定車身形態，Henrik Fisker 接手推敲量產設計與車身比例。",
-        "團隊在加州 Irvine 以同一座全尺寸模型反覆檢視車頭、座艙與車尾的關係。",
-        "把保桿收進外板輪廓，讓長車頭的視覺重量延伸到車側，維持整體平衡。",
-        "保留低寬格柵與前葉子板側飾條，讓乾淨的外板仍有清楚的品牌辨識。"
-      ],
-      "image": {
-        "file": "column-db9-cover.jpg",
-        "alt": "Aston Martin DB9 前側方，長引擎蓋與窄車窗形成鮮明比例",
-        "credit": "Aston Martin",
-        "credit_url": "https://media.astonmartin.com/db9/?lang=eng"
-      },
-      "detail": {
-        "sections": [
-          {
-            "h": "先在紙上確定車頭要佔多少份量",
-            "p": [
-              "Aston Martin 要用 DB9 接替 DB7，並把新一代車型移到 Gaydon 生產。經銷商 HWM 的歷史整理指出，Ian Callum 奠定早期車身形態，Henrik Fisker 隨後把造型推到量產。Auto&Design 的同期訪談從 Fisker 的工作切入。他反覆畫草圖，先處理最影響辨識的三個部分：長引擎蓋、往後收的乘員艙和車尾。引擎位置本來就需要前段容積，設計師順著這項條件安排視覺份量。"
-            ]
-          },
-          {
-            "h": "同一座模型持續調整近一年",
-            "p": [
-              "草圖有了方向，團隊轉做一座全尺寸模型。Auto&Design 記載，這座模型在加州 Irvine 的造型中心用了近一年，量產外形在 2002 年中逐漸定型。全尺寸讓團隊能從接近日常的視線高度看車，也能沿著車側來回比較車頂弧線和輪拱之間的距離。這些關係在紙上可以成立，放到一台與人同尺度的實物上還得再檢視。"
-            ]
-          },
-          {
-            "h": "把保桿接進外板，留下兩個辨識點",
-            "p": [
-              "定型後，DB9 的前後保桿都接進外板的主要輪廓。從車側看，前端的量體延續到輪拱及車門，車尾則平順收合。品牌原有的格柵和前葉子板側飾條留在容易辨認的位置。前側角度先看到低寬的格柵，走到旁邊才看到側飾條如何將前輪後方的視線帶向車門。幾個主要線條就能交代車頭長度和座艙位置。"
-            ]
-          },
-          {
-            "h": "外形定案後，還要平衡高速氣流",
-            "p": [
-              "原廠資料記載，開發也用縮尺模型在 Cranfield University 的風洞驗證車身。工程團隊希望前後軸在高速時能保持平衡，這讓前段車底到尾部的氣流，同車身輪廓一樣必須在定型過程中一起考量。從紙上研究比例、以全尺寸模型核對整車，到用縮尺模型檢查氣流，三個階段分別回答了眼睛看到什麼、人站在車旁感受到什麼，以及造型在行駛中會怎麼表現。"
-            ]
-          }
-        ],
-        "images": [
-          {
-            "file": "column-db9-side.jpg",
-            "alt": "Aston Martin DB9 車側，車室後移並保留較長的引擎蓋",
-            "credit": "Aston Martin",
-            "credit_url": "https://media.astonmartin.com/db9/?lang=eng",
-            "section": 0
-          },
-          {
-            "file": "column-db9-front.jpg",
-            "alt": "Aston Martin DB9 前葉子板的金屬側飾條特寫",
-            "credit": "Aston Martin",
-            "credit_url": "https://media.astonmartin.com/db9/?lang=eng",
-            "section": 2
-          },
-          {
-            "file": "column-db9-rear.jpg",
-            "alt": "Aston Martin DB9 後側方，尾部量體與保桿平順相接",
-            "credit": "Aston Martin",
-            "credit_url": "https://media.astonmartin.com/db9/?lang=eng",
-            "section": 3
-          }
-        ],
-        "note": "本文依 Auto&Design 第 147 期公開訪談節錄、原廠資料和 HWM 車型檔案整理改寫。完整訪談請見原文。",
-        "sources": [
-          [
-            "Auto&Design｜Fisker 訪談節錄",
-            "https://autodesignmagazine.com/en/2004/08/aston-martin-db9-una-supercar-fatta-a-mano/"
-          ],
-          [
-            "Aston Martin｜原廠車型檔案",
-            "https://media.astonmartin.com/db9/?lang=eng"
-          ],
-          [
-            "HWM Aston Martin｜開發沿革",
-            "https://www.hwmastonmartin.co.uk/blog/a-complete-guide-to-the-aston-martin-db9/"
-          ],
-          [
-            "NetCarShow｜原廠技術資料與風洞開發",
-            "https://www.netcarshow.com/aston_martin/2004-db9/"
-          ]
-        ]
-      }
-    }
-  ],
-  "cmf": [
-    {
-      "id": "dacia-spring-journey-agave",
-      "kind": "car",
-      "car": "Dacia Spring Journey",
-      "tag": "藍色織物與仿皮",
-      "title": "Spring 以 Agave 車色延伸座艙藍調",
-      "date": "2026-09-08",
-      "deep": true,
-      "points": [
-        "座椅的藍調取自外觀的 Agave 車色。",
-        "Journey 將藍色織物和仿皮拼接在座椅上。",
-        "上儀表板用藍色飾件呼應座椅。",
-        "車頂黑帶的幾何紋樣在座艙內再次出現。"
-      ],
-      "image": {
-        "file": "cmf-dacia-spring-journey.jpg",
-        "alt": "Dacia Spring 前座的偏藍座椅、儀表板飾件與黑色門板",
-        "credit": "Dacia Global Media",
-        "credit_url": "https://media.dacia.com/new-dacia-spring-100-per-cent-electric-100-per-cent-dacia/?lang=eng"
-      },
-      "sources": [
-        [
-          "Dacia Global Media｜車色、幾何紋樣與座艙",
-          "https://media.dacia.com/new-dacia-spring-100-per-cent-electric-100-per-cent-dacia/?lang=eng"
-        ],
-        [
-          "Dacia 法國型錄｜Journey 座椅面料",
-          "https://e-brochure.dacia.fr/nouvelle_spring/mobile/m_ebro_dacia_nouvelle_spring_fr_septembre_2026.pdf#page=5"
-        ]
-      ]
-    },
-    {
-      "id": "mazda-rhodium-white",
-      "kind": "paint",
-      "car": "Mazda",
-      "tag": "三層白色塗裝",
-      "title": "Rhodium White 用薄鋁片顯出車身折面",
-      "date": "2022-06-10",
-      "deep": true,
-      "points": [
-        "Rhodium White Premium 取意於日式留白。",
-        "底色使用細緻白色顏料，保持白色純度。",
-        "反射層讓鋁片沿外板曲面平行排列。",
-        "白底、反射層與透明層依序疊在 CX-60 外板。"
-      ],
-      "image": {
-        "file": "cmf-mazda-rhodium-white.jpg",
-        "alt": "採 Rhodium White Premium 的 Mazda CX-60 車身實拍",
-        "credit": "Mazda Australia",
-        "credit_url": "https://www.mazda.com.au/mazda-news/zoom-zoom-magazine/rhodium-white-mazda-masterstrokes/"
-      },
-      "sources": [
-        [
-          "Mazda Newsroom｜命名、反射層及製程",
-          "https://newsroom.mazda.com/en/publicity/release/2022/202206/220610a.html"
-        ],
-        [
-          "Mazda Australia｜實車與塗裝開發",
-          "https://www.mazda.com.au/mazda-news/zoom-zoom-magazine/rhodium-white-mazda-masterstrokes/"
-        ]
-      ]
-    },
-    {
-      "id": "materiact-ocean-bound-plastics",
-      "kind": "material",
-      "car": "MATERI’ACT／FORVIA",
-      "tag": "回收塑料與牡蠣殼",
-      "title": "NAFILean 以海岸回收料製作藍色飾板",
-      "date": "2024-04-10",
-      "deep": true,
-      "points": [
-        "取材自 Plastic Odyssey 收集的海岸塑膠。",
-        "將回收塑膠與牡蠣殼顆粒混成深藍複材。",
-        "NAFILean Vision 配方可含最高 20% 海岸塑膠。",
-        "先做門板樣品，再擴至四門及儀表板。"
-      ],
-      "image": {
-        "file": "cmf-materiact-obp.jpg",
-        "alt": "MATERI’ACT 示範車的深藍儀表板與門板飾件",
-        "credit": "MATERI’ACT",
-        "credit_url": "https://www.materiact.com/cases-studies/ocean-bound-plastics-star-in-the-concept-car-cockpit/"
-      },
-      "sources": [
-        [
-          "MATERI’ACT｜材料配方與示範車",
-          "https://www.materiact.com/cases-studies/ocean-bound-plastics-star-in-the-concept-car-cockpit/"
-        ],
-        [
-          "MATERI’ACT｜原始發布與部位",
-          "https://www.materiact.com/press/materiact-introduces-a-sustainable-car-interior-featuring-ocean-bound-plastics/"
-        ]
-      ]
-    }
-  ],
-  "hmi": [
-    {
-      "id": "android-auto-three-aspect-ratios",
-      "kind": "case",
-      "brand": "Google Android Auto",
-      "tag": "介面與 HMI",
-      "title": "Android Auto 依螢幕比例移動工作列",
-      "date": "2026-12-31",
-      "points": [
-        "3:2 畫面可把工作列放左側或底部，決定應用程式清單是否占滿螢幕。",
-        "20:9 畫面把工作列固定在左側，讓地圖與四欄捷徑並列。",
-        "接近正方形時，上半部放地圖，下半部給媒體或設定。",
-        "超寬畫面以圖示取代部分設定文字，接近正方形時再顯示標籤。"
-      ],
-      "image": {
-        "file": "hmi-android-auto-aspect.jpg",
-        "alt": "以 Open Headunit 擷取的超寬 Android Auto 畫面，左側工作列與程式列表、右側地圖",
-        "credit": "Google (via How-To Geek)",
-        "credit_url": "https://autos.yahoo.com/ev-and-future-tech/articles/ran-android-autos-redesign-3-180020691.html"
-      },
-      "sources": [
-        [
-          "How-To Geek（Yahoo Autos 刊載）｜以 Open Headunit 測試三種比例",
-          "https://autos.yahoo.com/ev-and-future-tech/articles/ran-android-autos-redesign-3-180020691.html"
-        ]
-      ]
-    }
-  ],
-  "knowledge": [
-    {
-      "date": "2026-12-31",
-      "region": "台灣",
-      "tag": "補能建設",
-      "title": "台北內湖民善快充站擴增至 28 席",
-      "summary": "U-POWER 民善站由 20 席增為 28 席，設備總功率由 2,040 kW 提至 3,000 kW。業者建站時已預留擴充空間，這次把原規劃的車位投入服務。",
-      "sources": [
-        [
-          "U-CAR｜完工規模與日期",
-          "https://news.u-car.com.tw/news/article/90639"
-        ],
-        [
-          "U-POWER｜站點擴建計畫",
-          "https://www.u-power.com.tw/event/stationupprogram.html"
-        ]
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "region": "日本",
-      "tag": "電池材料",
-      "title": "出光千葉固態電解質試驗設備預計今年完工",
-      "summary": "出光興產在千葉市原興建固態電解質大型試驗設備，用來驗證後續量產技術。Response 的元旦回顧指出，出光與 Toyota 仍以 2027 至 2028 年實用化為目標。",
-      "sources": [
-        [
-          "Response｜年初技術進度整理",
-          "https://response.jp/article/2027/01/01/420906.html"
-        ],
-        [
-          "出光興產｜工程進度及預定時程",
-          "https://www.idemitsu.com/jp/news/2026/261111_2.pdf#page=14"
-        ]
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "region": "法國",
-      "tag": "新車市場",
-      "title": "法國 2026 年新車登記回升，純電約占 35%",
-      "summary": "依 PFA 元旦公布的數據，法國 2026 年新車登記約 174 萬輛，較前一年增加 6.55%。純電車約占全年三分之一，Tesla Model Y 在 12 月居車型排行榜首。",
-      "sources": [
-        [
-          "Ouest-France｜PFA 年度與 12 月登記資料",
-          "https://www.ouest-france.fr/economie/automobile/la-vente-de-voitures-neuves-rebondit-en-2026-en-france-lelectrique-represente-desormais-un-tiers-des-immatriculations-752a7a96-05c4-11f2-8f3f-4b9fb244b22a"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "region": "美國",
-      "tag": "市場法規",
-      "title": "美國簽署聯網車法案，中國車禁令至少 15 年",
-      "summary": "美聯社報導，美國總統簽署《Connected Vehicle Security Act》，把針對中國汽車的限制寫入法律，期限至少 15 年。法案延伸先前針對車輛及相關聯網技術的規範。",
-      "sources": [
-        [
-          "美聯社｜簽署與適用範圍",
-          "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
-        ],
-        [
-          "美國國會紀錄｜參議院文本",
-          "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-pt1-PgS6174-2.pdf#page=153"
-        ]
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "region": "中國",
-      "tag": "海外市場",
-      "title": "比亞迪 2026 年海外乘用車銷量接近 190 萬輛",
-      "summary": "CarNewsChina 依公司資料整理，比亞迪集團全年在中國以外售出近 190 萬輛乘用車，較 2025 年多約 80 萬輛。該統計包含純電與插電式油電，並納入騰勢、方程豹及仰望。",
-      "sources": [
-        [
-          "CarNewsChina｜年度銷量及統計口徑",
-          "https://carnewschina.com/2027/01/01/byd-sold-nearly-1-9-million-vehicles-outside-china-in-2026-up-from-50000-in-2022/"
-        ]
-      ]
-    },
-    {
-      "date": "2026-12-29",
-      "region": "中國",
-      "tag": "購車補助",
-      "title": "中國 2027 年新能源補助納入皮卡，增列新購級距",
-      "summary": "中國公布 2027 年補助標準，新能源乘用車和皮卡依報廢換購、置換、新購分三級。新購補助為車價 6%、上限人民幣 1.3 萬元，另兩級的補助比例與上限較高。",
-      "sources": [
-        [
-          "中國國家發改委｜2027 年補助標準表",
-          "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf#page=1"
-        ]
-      ]
-    }
-  ],
-  "term": {
-    "name": "Rear diffuser",
-    "zh": "後擴散器",
-    "layout": "compact",
-    "diagram": "term.svg",
-    "body": [
-      "後擴散器是車底尾端逐漸抬高的通道，讓底盤下的氣流在車尾有較大的空間展開。",
-      "方程豹 Formula X 概念車將擴散器放在尾燈下方、兩個後輪之間，出口接到後保桿下緣。",
-      "設計得宜時可讓車底氣流平順離開，幫助車尾增加下壓力。橘色為 GPT 生成的概念示意。"
+ "date": "2027-01-02",
+ "weekday": "週六",
+ "issue_no": 85,
+ "lede": "方程豹 Formula X 量產測試車現身，保留低車頂。Hyundai IONIQ P 預計 1 月 16 日在印度首發，偽裝車露出短前後懸。鄭州日產鋒坦 Frontier Pro PHEV 元旦上市，阿維塔 T09 則公布具橫移滑軌的第二排座椅。設計專欄回看 Aston Martin DB9 如何以同一座全尺寸模型反覆推敲車身比例。色彩與材質拆解海岸塑膠製成的深藍飾板，介面案例比較 Android Auto 在三種螢幕上的配置。",
+ "design_news": [
+  {
+   "id": "formula-x",
+   "brand": "方程豹",
+   "tag": "原型車諜照",
+   "date": "2027-01-01",
+   "title": "報導｜方程豹 Formula X 量產測試車現身，低車頂延續概念車比例",
+   "orig": "比亚迪方程豹首款跑车 Formula X 量产版谍照曝光，今年上市",
+   "summary": "IT之家引述 SugarDesign 公開的側面諜照，方程豹首款跑車 Formula X 已有偽裝測試車現身。照片能辨認低矮的車身，燈組、車門與空力部件則有待原廠公布量產細節。",
+   "analysis": [
+    [
+     "車身比例",
+     "測試車的車頂壓得低，乘員艙前後的車身都貼近地面。"
     ],
-    "source": [
-      [
-        "Racecar Engineering｜後擴散器如何作用",
-        "https://www.racecar-engineering.com/tech-explained/diffusers-engineering-basics-aerodynamics/"
-      ],
-      [
-        "IT之家｜Formula X 概念車的車尾空力",
-        "https://m.ithome.com/html/1050793.htm"
-      ]
+    [
+     "燈組圖形",
+     "概念車前燈收成細長眼形，尾燈以成對的環形光帶對應，量產樣式待確認。"
+    ],
+    [
+     "車門開啟",
+     "概念車採向上開啟的龍翼門，側面視覺重點集中在低車頂與寬門檻之間。"
+    ],
+    [
+     "尾部空力",
+     "概念車把主動尾翼留在上方，後擴散器則設在尾部下緣，兩個部件各有位置。"
     ]
+   ],
+   "sources": [
+    [
+     "IT之家｜量產測試車與概念車細節",
+     "https://m.ithome.com/html/1050793.htm"
+    ],
+    [
+     "汽車之家｜北京車展實車圖庫",
+     "https://www.autohome.com.cn/8606/"
+    ]
+   ],
+   "image": {
+    "file": "news-formula-x.webp",
+    "alt": "綠色方程豹 Formula X 概念車正後方，環形尾燈下方可見後擴散器",
+    "credit": "方程豹（via IT之家）",
+    "credit_url": "https://m.ithome.com/html/1050793.htm"
+   }
   },
-  "color_data": {
-    "interior": {
-      "theme": "潮藍、礦白與霧青",
-      "zh": "潮藍、礦白與霧青",
-      "intro": "取 MATERI’ACT 深藍複材、Rhodium White 的冷白，以及 Dacia Spring 的 Agave 車色，重新配置三種色彩在座艙中的位置。色值皆為本刊示意。",
-      "mood": [
-        "沉靜",
-        "清爽",
-        "溫潤"
-      ],
-      "mood_text": "潮藍放在儀表板與門上緣，壓低擋風玻璃附近的反光感。礦白集中在座椅中央，霧青收進門扶手與縫線，視覺重點落在乘員經常接觸的位置。",
-      "parts": [
-        [
-          "上儀表板／門上緣",
-          "潮藍",
-          "#253B51",
-          false,
-          "ip-upper",
-          {
-            "src": "MATERI’ACT 深藍複材",
-            "url": "https://www.materiact.com/cases-studies/ocean-bound-plastics-star-in-the-concept-car-cockpit/"
-          }
-        ],
-        [
-          "儀表板及門板飾條",
-          "冷霧鋁",
-          "#ABB6BE",
-          false,
-          "ip-decor"
-        ],
-        [
-          "門板嵌飾",
-          "霧潮藍",
-          "#50697A",
-          false,
-          "door-insert"
-        ],
-        [
-          "座椅中央",
-          "礦白",
-          "#E3E6E4",
-          false,
-          "seat-center",
-          {
-            "src": "Mazda Rhodium White",
-            "url": "https://newsroom.mazda.com/en/publicity/release/2022/202206/220610a.html"
-          }
-        ],
-        [
-          "門扶手",
-          "霧青",
-          "#607F79",
-          false,
-          "armrest",
-          {
-            "src": "Dacia Spring Agave",
-            "url": "https://media.dacia.com/new-dacia-spring-100-per-cent-electric-100-per-cent-dacia/?lang=eng"
-          }
-        ],
-        [
-          "座椅側翼",
-          "藍灰",
-          "#687783",
-          false,
-          "seat-bolster"
-        ],
-        [
-          "縫線",
-          "淺霧青",
-          "#97B5AE",
-          false,
-          "stitch"
-        ]
-      ],
-      "vars": {
-        "ip-upper": "#253B51",
-        "ip-decor": "#ABB6BE",
-        "ip-lower": "#3A4A56",
-        "door-upper": "#253B51",
-        "door-insert": "#50697A",
-        "door-lower": "#272F35",
-        "armrest": "#607F79",
-        "console-arm": "#607F79",
-        "seat": "#687783",
-        "seat-center": "#E3E6E4",
-        "seat-bolster": "#687783",
-        "stitch": "#97B5AE",
-        "steering": "#26313B",
-        "headliner": "light",
-        "console": "#3A4A56"
-      }
-    }
+  {
+   "id": "hyundai-ioniq-p",
+   "brand": "Hyundai",
+   "tag": "發表前瞻",
+   "date": "2026-12-30",
+   "title": "報導｜Hyundai IONIQ P 進入印度首發倒數，原型採短懸方正車身",
+   "orig": "Hyundai’s next IONIQ electric SUV is almost ready for its debut",
+   "summary": "Electrek 報導，為印度市場開發的 Hyundai IONIQ P 預計 1 月 16 日亮相。偽裝車已能看出站姿，另一組座艙照片則顯示較大的中控觸控區，量產介面待原廠確認。",
+   "analysis": [
+    [
+     "比例",
+     "車輪靠近前後兩端，四公尺內的車長保留給較方正的乘員艙。"
+    ],
+    [
+     "車頂",
+     "偏水平的車頂配上直立車尾，行李廂上半部仍保有完整高度。"
+    ],
+    [
+     "燈號",
+     "原型燈具可見像素式元素，呼應 IONIQ 家族常用的幾何燈號。"
+    ],
+    [
+     "座艙",
+     "獨立中央觸控區較寬，駕駛前方則保留較低的資訊顯示區。"
+    ]
+   ],
+   "sources": [
+    [
+     "Electrek｜發表時程與測試車",
+     "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/"
+    ],
+    [
+     "India Today｜座艙路試照",
+     "https://www.indiatoday.in/auto/cars/story/hyundai-ioniq-p-to-likely-debut-with-new-pleos-connect-infotainment-system-3069945-2026-12-28"
+    ]
+   ],
+   "image": {
+    "file": "news-hyundai-ioniq-p.webp",
+    "alt": "印度路試中的 Hyundai IONIQ P 偽裝車，帶短前懸和直立車室",
+    "credit": "91Wheels（via Electrek）",
+    "credit_url": "https://electrek.co/2026/12/30/hyundais-next-ioniq-electric-suv-debut/"
+   }
   },
-  "design_fallback": {
-    "reason": "近期候選與已刊設計題材重複，或公開內容缺少足夠的開發細節。改用 Auto&Design 的 Aston Martin DB9 歷史訪談節錄，搭配原廠資料與開發沿革。"
+  {
+   "id": "nissan-frontier-pro-phev",
+   "brand": "Nissan",
+   "tag": "年式上市",
+   "date": "2027-01-01",
+   "title": "鄭州 Nissan Frontier Pro PHEV 元旦上市，升級橫向中控螢幕",
+   "orig": "2027款锋坦Frontier Pro PHEV正式上市 售价21.49万元起",
+   "summary": "鄭州日產 2027 年式鋒坦 Frontier Pro PHEV 元旦在中國正式上市。這次改用 2.0 升渦輪插電式系統，座艙換上 15.6 吋橫向中控，車斗可選電動伸縮蓋板。",
+   "analysis": [
+    [
+     "前臉",
+     "上層橫向燈帶與下方兩側燈組分開，遠看仍能一眼辨認車頭寬度。"
+    ],
+    [
+     "車身",
+     "雙廂後方留有開放式貨斗，把前排乘坐空間與載物區清楚分開。"
+    ],
+    [
+     "載具介面",
+     "貨斗可配重載擴充平台，車頂帳篷與自行車架等配件各有安裝位置。"
+    ],
+    [
+     "車艙",
+     "10 吋駕駛儀表與放大的 15.6 吋中控分置，資訊和影音各有主要顯示區。"
+    ]
+   ],
+   "sources": [
+    [
+     "易車｜元旦上市與座艙變更",
+     "https://news.yiche.com/xinchexiaoxi/20270101/11115903813.html"
+    ],
+    [
+     "汽車之家｜年式車外觀與貨斗",
+     "https://chejiahao.m.autohome.com.cn/info/27231055"
+    ],
+    [
+     "Nissan Global｜車型開發與原始設計",
+     "https://global.nissannews.com/en/releases/250423-01-j"
+    ]
+   ],
+   "image": {
+    "file": "news-nissan-frontier-pro-phev.webp",
+    "alt": "黃色 Nissan Frontier Pro PHEV 前側方，橫向車頭燈帶清楚可見",
+    "credit": "Nissan（via 鳳凰網）",
+    "credit_url": "https://auto.ifeng.com/c/8zIpxeDQbSU"
+   }
+  },
+  {
+   "id": "hongqi-ehs4-hong-kong",
+   "brand": "紅旗",
+   "tag": "香港上市",
+   "date": "2026-12-31",
+   "title": "紅旗 EHS4 在香港上市，青瓷綠車漆搭配引擎蓋紅色光帶",
+   "orig": "紅旗EHS4香港正式上市　提速全球化布局",
+   "summary": "紅旗 EHS4 在香港推出右舵車，推出普通版與豪華版。香港展車的 Celadon Green 車身與引擎蓋上的紅色光帶形成明顯色差，座艙則保留獨立儀表。",
+   "analysis": [
+    [
+     "品牌識別",
+     "車頭把細紅光帶安在引擎蓋中央，識別位置跟兩側照明分開。"
+    ],
+    [
+     "車尾",
+     "左右燈組由橫向光帶連接，讓視線沿尾門寬度橫移。"
+    ],
+    [
+     "側面",
+     "半隱藏式門把讓門板表面更平整，仍保留可見的握取位置。"
+    ],
+    [
+     "座艙",
+     "中控大屏和駕駛小儀表分開，台面另以水晶旋鈕做觸覺區分。"
+    ]
+   ],
+   "sources": [
+    [
+     "大公文匯｜香港發表",
+     "https://www.tkww.hk/a/202612/31/AP6b360587e4b0c7e15e222d42.html"
+    ],
+    [
+     "Car1.hk｜香港車型與設計細節",
+     "https://www.car1.hk/news/hongqi-ehs4-hk-price-review-range-specs/"
+    ]
+   ],
+   "image": {
+    "file": "news-hongqi-ehs4-hong-kong.webp",
+    "alt": "紅旗 EHS4 香港發表現場，前方可見青瓷綠車漆和細長頭燈",
+    "credit": "大公文匯網",
+    "credit_url": "https://www.tkww.hk/a/202612/31/AP6b360587e4b0c7e15e222d42.html"
+   }
+  },
+  {
+   "id": "avatr-t09-seats",
+   "brand": "阿維塔",
+   "tag": "座艙公開",
+   "date": "2026-12-31",
+   "title": "阿維塔 T09 公布座椅布局，第二排可獨立前後與橫向移動",
+   "orig": "已开启盲订 提供第二代4D机械按摩 阿维塔T09座椅配置公布",
+   "summary": "阿維塔公布 T09 六座版本的座椅細節。除了前排按摩機構，第二排也加入獨立橫移滑軌，並公布前兩排相接及後兩排放平的休息方案。",
+   "analysis": [
+    [
+     "前排機構",
+     "按摩頭沿椅背上下移動，操作範圍涵蓋腰背不同位置。"
+    ],
+    [
+     "第二排承托",
+     "加寬坐墊分區承托臀腿，深躺姿勢可以記成個人設定。"
+    ],
+    [
+     "滑軌布局",
+     "座椅設前後電動滑軌，橫向另有獨立行程，可改變座位與門側的距離。"
+    ],
+    [
+     "空間切換",
+     "第二、三排椅背放倒後可鋪床墊，保留前排駕駛席原有位置。"
+    ]
+   ],
+   "sources": [
+    [
+     "汽車之家｜座椅配置與實拍",
+     "https://www.autohome.com.cn/news/202612/1319308.html"
+    ],
+    [
+     "同花順｜發布直播與空間示範",
+     "https://m.10jqka.com.cn/20261231/c683487859.shtml"
+    ]
+   ],
+   "image": {
+    "file": "news-avatr-t09-seats.webp",
+    "alt": "阿維塔 T09 第二排雙座椅，帶腿托、獨立扶手和加寬坐墊",
+    "credit": "阿維塔（via 汽車之家）",
+    "credit_url": "https://www.autohome.com.cn/news/202612/1319308.html"
+   }
+  },
+  {
+   "id": "chery-tiggo-8",
+   "brand": "Chery",
+   "tag": "年式上市",
+   "date": "2026-12-31",
+   "title": "奇瑞第五代瑞虎 8 年式更新，虎款與豹款改用同一套橫向座艙",
+   "orig": "2027款第五代瑞虎8正式上市：限时先享价9.29万至11.69万元",
+   "summary": "2027 年式瑞虎 8 在中國上市，虎款與豹款保留兩套車頭造型。座艙同時統一為 15.6 吋橫向中控螢幕，另新增灰綠色車漆「煙嵐黛」。",
+   "analysis": [
+    [
+     "前臉區分",
+     "虎款以點陣格柵為主，豹款則用上下分離的燈組建立辨識。"
+    ],
+    [
+     "中控布局",
+     "豹款原本的直式螢幕換成橫式，讓兩款的螢幕和台面布局一致。"
+    ],
+    [
+     "色彩",
+     "新增低彩度灰綠外漆，內裝可選墨竹黑或琥珀棕。"
+    ]
+   ],
+   "sources": [
+    [
+     "汽車之家｜上市與外觀配色",
+     "https://chejiahao.m.autohome.com.cn/info/27227030"
+    ],
+    [
+     "快科技｜車型與座艙圖片",
+     "https://news.mydrivers.com/1/1177/1177294.htm"
+    ]
+   ],
+   "image": {
+    "file": "news-chery-tiggo-8.webp",
+    "alt": "奇瑞第五代瑞虎 8 年式更新的橫向中控與琥珀棕座艙",
+    "credit": "奇瑞（via 汽車之家）",
+    "credit_url": "https://chejiahao.m.autohome.com.cn/info/27227030"
+   }
+  },
+  {
+   "id": "lexus-gx550h-jaos",
+   "brand": "Lexus × JAOS",
+   "tag": "展車預告",
+   "date": "2027-01-01",
+   "title": "Lexus GX550h 拉力版將赴東京展出，前護板與方輪拱加大",
+   "orig": "Lexus 招牌越野休旅 GX 化身拉力悍將！全方位霸氣升級無懼縱橫沙場",
+   "summary": "JAOS 將在 1 月 15 日開幕的東京改裝車展，展出以 Lexus GX550h Overtrail 為基礎的 2026 年規格越野競賽車。官方展車資料將它列為專用競技車。",
+   "analysis": [
+    [
+     "車頭防護",
+     "金屬防撞桿把額外照明整合在同一列，下護板延伸至車頭底部。"
+    ],
+    [
+     "輪拱",
+     "輪拱改成向外加寬的方形開口，容納 37 吋越野胎。"
+    ],
+    [
+     "照明位置",
+     "輔助燈分設在保桿與車頂前緣，形成兩個高度的照明位置。"
+    ],
+    [
+     "車側",
+     "抬高的進氣口沿前柱往上，保留原車近垂直的車室輪廓。"
+    ]
+   ],
+   "sources": [
+    [
+     "自由時報｜展車改裝細節",
+     "https://auto.ltn.com.tw/news/33850/3"
+    ],
+    [
+     "Tokyo Auto Salon｜展車資料",
+     "https://www.tokyoautosalon.jp/2027/clist02/80905"
+    ]
+   ],
+   "image": {
+    "file": "news-lexus-gx550h-jaos.webp",
+    "alt": "Lexus GX550h Overtrail JAOS 競賽車前側方，配金屬護板與黃色輔助燈",
+    "credit": "JAOS（via CarSauce）",
+    "credit_url": "https://carsauce.com/news/2027-mitsubishi-pajero-jaos-tokyo-auto-salon"
+   }
   }
+ ],
+ "autodesign": [
+  {
+   "id": "ad-aston-martin-db9-una-supercar-fatta-a-mano",
+   "source": "Auto&Design",
+   "kind": "interview",
+   "credit": "Auto&Design",
+   "date": "2004-08-18",
+   "url": "https://autodesignmagazine.com/en/2004/08/aston-martin-db9-una-supercar-fatta-a-mano/",
+   "orig": "Aston Martin DB9, a “hand-made” supercar",
+   "column": "設計師專訪",
+   "design_tag": "設計師專訪",
+   "title": "Aston Martin DB9：用一座全尺寸模型定下長車頭與乾淨車側",
+   "points": [
+    "Ian Callum 奠定車身形態，Henrik Fisker 接手推敲量產設計與車身比例。",
+    "團隊在加州 Irvine 以同一座全尺寸模型反覆檢視車頭、座艙與車尾的關係。",
+    "把保桿收進外板輪廓，讓長車頭的視覺重量延伸到車側，維持整體平衡。",
+    "保留低寬格柵與前葉子板側飾條，讓乾淨的外板仍有清楚的品牌辨識。"
+   ],
+   "image": {
+    "file": "column-db9-cover.jpg",
+    "alt": "Aston Martin DB9 前側方，長引擎蓋與窄車窗形成鮮明比例",
+    "credit": "Aston Martin",
+    "credit_url": "https://media.astonmartin.com/db9/?lang=eng"
+   },
+   "detail": {
+    "sections": [
+     {
+      "h": "先在紙上確定車頭要佔多少份量",
+      "p": [
+       "Aston Martin 要用 DB9 接替 DB7，並把新一代車型移到 Gaydon 生產。經銷商 HWM 的歷史整理指出，Ian Callum 奠定早期車身形態，Henrik Fisker 隨後把造型推到量產。Auto&Design 的同期訪談從 Fisker 的工作切入。他反覆畫草圖，先處理最影響辨識的三個部分：長引擎蓋、往後收的乘員艙和車尾。引擎位置本來就需要前段容積，設計師順著這項條件安排視覺份量。"
+      ]
+     },
+     {
+      "h": "同一座模型持續調整近一年",
+      "p": [
+       "草圖有了方向，團隊轉做一座全尺寸模型。Auto&Design 記載，這座模型在加州 Irvine 的造型中心用了近一年，量產外形在 2002 年中逐漸定型。全尺寸讓團隊能從接近日常的視線高度看車，也能沿著車側來回比較車頂弧線和輪拱之間的距離。這些關係在紙上可以成立，放到一台與人同尺度的實物上還得再檢視。"
+      ]
+     },
+     {
+      "h": "把保桿接進外板，留下兩個辨識點",
+      "p": [
+       "定型後，DB9 的前後保桿都接進外板的主要輪廓。從車側看，前端的量體延續到輪拱及車門，車尾則平順收合。品牌原有的格柵和前葉子板側飾條留在容易辨認的位置。前側角度先看到低寬的格柵，走到旁邊才看到側飾條如何將前輪後方的視線帶向車門。幾個主要線條就能交代車頭長度和座艙位置。"
+      ]
+     },
+     {
+      "h": "外形定案後，還要平衡高速氣流",
+      "p": [
+       "原廠資料記載，開發也用縮尺模型在 Cranfield University 的風洞驗證車身。工程團隊希望前後軸在高速時能保持平衡，這讓前段車底到尾部的氣流，同車身輪廓一樣必須在定型過程中一起考量。從紙上研究比例、以全尺寸模型核對整車，到用縮尺模型檢查氣流，三個階段分別回答了眼睛看到什麼、人站在車旁感受到什麼，以及造型在行駛中會怎麼表現。"
+      ]
+     }
+    ],
+    "images": [
+     {
+      "file": "column-db9-side.jpg",
+      "alt": "Aston Martin DB9 車側，車室後移並保留較長的引擎蓋",
+      "credit": "Aston Martin",
+      "credit_url": "https://media.astonmartin.com/db9/?lang=eng",
+      "section": 0
+     },
+     {
+      "file": "column-db9-front.jpg",
+      "alt": "Aston Martin DB9 前葉子板的金屬側飾條特寫",
+      "credit": "Aston Martin",
+      "credit_url": "https://media.astonmartin.com/db9/?lang=eng",
+      "section": 2
+     },
+     {
+      "file": "column-db9-rear.jpg",
+      "alt": "Aston Martin DB9 後側方，尾部量體與保桿平順相接",
+      "credit": "Aston Martin",
+      "credit_url": "https://media.astonmartin.com/db9/?lang=eng",
+      "section": 3
+     }
+    ],
+    "note": "本文依 Auto&Design 第 147 期公開訪談節錄、原廠資料和 HWM 車型檔案整理改寫。完整訪談請見原文。",
+    "sources": [
+     [
+      "Auto&Design｜Fisker 訪談節錄",
+      "https://autodesignmagazine.com/en/2004/08/aston-martin-db9-una-supercar-fatta-a-mano/"
+     ],
+     [
+      "Aston Martin｜原廠車型檔案",
+      "https://media.astonmartin.com/db9/?lang=eng"
+     ],
+     [
+      "HWM Aston Martin｜開發沿革",
+      "https://www.hwmastonmartin.co.uk/blog/a-complete-guide-to-the-aston-martin-db9/"
+     ],
+     [
+      "NetCarShow｜原廠技術資料與風洞開發",
+      "https://www.netcarshow.com/aston_martin/2004-db9/"
+     ]
+    ]
+   }
+  }
+ ],
+ "cmf": [
+  {
+   "id": "dacia-spring-journey-agave",
+   "kind": "car",
+   "car": "Dacia Spring Journey",
+   "tag": "藍色織物與仿皮",
+   "title": "Spring 以 Agave 車色延伸座艙藍調",
+   "date": "2026-09-08",
+   "deep": true,
+   "points": [
+    "座椅的藍調取自外觀的 Agave 車色。",
+    "Journey 將藍色織物和仿皮拼接在座椅上。",
+    "上儀表板用藍色飾件呼應座椅。",
+    "車頂黑帶的幾何紋樣在座艙內再次出現。"
+   ],
+   "image": {
+    "file": "cmf-dacia-spring-journey.jpg",
+    "alt": "Dacia Spring 前座的偏藍座椅、儀表板飾件與黑色門板",
+    "credit": "Dacia Global Media",
+    "credit_url": "https://media.dacia.com/new-dacia-spring-100-per-cent-electric-100-per-cent-dacia/?lang=eng"
+   },
+   "sources": [
+    [
+     "Dacia Global Media｜車色、幾何紋樣與座艙",
+     "https://media.dacia.com/new-dacia-spring-100-per-cent-electric-100-per-cent-dacia/?lang=eng"
+    ],
+    [
+     "Dacia 法國型錄｜Journey 座椅面料",
+     "https://e-brochure.dacia.fr/nouvelle_spring/mobile/m_ebro_dacia_nouvelle_spring_fr_septembre_2026.pdf#page=5"
+    ]
+   ]
+  },
+  {
+   "id": "mazda-rhodium-white",
+   "kind": "paint",
+   "car": "Mazda",
+   "tag": "三層白色塗裝",
+   "title": "Rhodium White 用薄鋁片顯出車身折面",
+   "date": "2022-06-10",
+   "deep": true,
+   "points": [
+    "Rhodium White Premium 取意於日式留白。",
+    "底色使用細緻白色顏料，保持白色純度。",
+    "反射層讓鋁片沿外板曲面平行排列。",
+    "白底、反射層與透明層依序疊在 CX-60 外板。"
+   ],
+   "image": {
+    "file": "cmf-mazda-rhodium-white.jpg",
+    "alt": "採 Rhodium White Premium 的 Mazda CX-60 車身實拍",
+    "credit": "Mazda Australia",
+    "credit_url": "https://www.mazda.com.au/mazda-news/zoom-zoom-magazine/rhodium-white-mazda-masterstrokes/"
+   },
+   "sources": [
+    [
+     "Mazda Newsroom｜命名、反射層及製程",
+     "https://newsroom.mazda.com/en/publicity/release/2022/202206/220610a.html"
+    ],
+    [
+     "Mazda Australia｜實車與塗裝開發",
+     "https://www.mazda.com.au/mazda-news/zoom-zoom-magazine/rhodium-white-mazda-masterstrokes/"
+    ]
+   ]
+  },
+  {
+   "id": "materiact-ocean-bound-plastics",
+   "kind": "material",
+   "car": "MATERI’ACT／FORVIA",
+   "tag": "回收塑料與牡蠣殼",
+   "title": "NAFILean 以海岸回收料製作藍色飾板",
+   "date": "2024-04-10",
+   "deep": true,
+   "points": [
+    "取材自 Plastic Odyssey 收集的海岸塑膠。",
+    "將回收塑膠與牡蠣殼顆粒混成深藍複材。",
+    "NAFILean Vision 配方可含最高 20% 海岸塑膠。",
+    "先做門板樣品，再擴至四門及儀表板。"
+   ],
+   "image": {
+    "file": "cmf-materiact-obp.jpg",
+    "alt": "MATERI’ACT 示範車的深藍儀表板與門板飾件",
+    "credit": "MATERI’ACT",
+    "credit_url": "https://www.materiact.com/cases-studies/ocean-bound-plastics-star-in-the-concept-car-cockpit/"
+   },
+   "sources": [
+    [
+     "MATERI’ACT｜材料配方與示範車",
+     "https://www.materiact.com/cases-studies/ocean-bound-plastics-star-in-the-concept-car-cockpit/"
+    ],
+    [
+     "MATERI’ACT｜原始發布與部位",
+     "https://www.materiact.com/press/materiact-introduces-a-sustainable-car-interior-featuring-ocean-bound-plastics/"
+    ]
+   ]
+  }
+ ],
+ "hmi": [
+  {
+   "id": "android-auto-three-aspect-ratios",
+   "kind": "case",
+   "brand": "Google Android Auto",
+   "tag": "介面與 HMI",
+   "title": "Android Auto 依螢幕比例移動工作列",
+   "date": "2026-12-31",
+   "points": [
+    "3:2 畫面可把工作列放左側或底部，決定應用程式清單是否占滿螢幕。",
+    "20:9 畫面把工作列固定在左側，讓地圖與四欄捷徑並列。",
+    "接近正方形時，上半部放地圖，下半部給媒體或設定。",
+    "超寬畫面以圖示取代部分設定文字，接近正方形時再顯示標籤。"
+   ],
+   "image": {
+    "file": "hmi-android-auto-aspect.jpg",
+    "alt": "以 Open Headunit 擷取的超寬 Android Auto 畫面，左側工作列與程式列表、右側地圖",
+    "credit": "Google (via How-To Geek)",
+    "credit_url": "https://autos.yahoo.com/ev-and-future-tech/articles/ran-android-autos-redesign-3-180020691.html"
+   },
+   "sources": [
+    [
+     "How-To Geek（Yahoo Autos 刊載）｜以 Open Headunit 測試三種比例",
+     "https://autos.yahoo.com/ev-and-future-tech/articles/ran-android-autos-redesign-3-180020691.html"
+    ]
+   ]
+  }
+ ],
+ "knowledge": [
+  {
+   "date": "2026-12-31",
+   "region": "台灣",
+   "tag": "補能建設",
+   "title": "台北內湖民善快充站擴增至 28 席",
+   "summary": "U-POWER 民善站由 20 席增為 28 席，設備總功率由 2,040 kW 提至 3,000 kW。業者建站時已預留擴充空間，這次把原規劃的車位投入服務。",
+   "sources": [
+    [
+     "U-CAR｜完工規模與日期",
+     "https://news.u-car.com.tw/news/article/90639"
+    ],
+    [
+     "U-POWER｜站點擴建計畫",
+     "https://www.u-power.com.tw/event/stationupprogram.html"
+    ]
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "region": "日本",
+   "tag": "電池材料",
+   "title": "出光千葉固態電解質試驗設備預計今年完工",
+   "summary": "出光興產在千葉市原興建固態電解質大型試驗設備，用來驗證後續量產技術。Response 的元旦回顧指出，出光與 Toyota 仍以 2027 至 2028 年實用化為目標。",
+   "sources": [
+    [
+     "Response｜年初技術進度整理",
+     "https://response.jp/article/2027/01/01/420906.html"
+    ],
+    [
+     "出光興產｜工程進度及預定時程",
+     "https://www.idemitsu.com/jp/news/2026/261111_2.pdf#page=14"
+    ]
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "region": "法國",
+   "tag": "新車市場",
+   "title": "法國 2026 年新車登記回升，純電約占 35%",
+   "summary": "依 PFA 元旦公布的數據，法國 2026 年新車登記約 174 萬輛，較前一年增加 6.55%。純電車約占全年三分之一，Tesla Model Y 在 12 月居車型排行榜首。",
+   "sources": [
+    [
+     "Ouest-France｜PFA 年度與 12 月登記資料",
+     "https://www.ouest-france.fr/economie/automobile/la-vente-de-voitures-neuves-rebondit-en-2026-en-france-lelectrique-represente-desormais-un-tiers-des-immatriculations-752a7a96-05c4-11f2-8f3f-4b9fb244b22a"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "region": "美國",
+   "tag": "市場法規",
+   "title": "美國簽署聯網車法案，中國車禁令至少 15 年",
+   "summary": "美聯社報導，美國總統簽署《Connected Vehicle Security Act》，把針對中國汽車的限制寫入法律，期限至少 15 年。法案延伸先前針對車輛及相關聯網技術的規範。",
+   "sources": [
+    [
+     "美聯社｜簽署與適用範圍",
+     "https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d"
+    ],
+    [
+     "美國國會紀錄｜參議院文本",
+     "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-pt1-PgS6174-2.pdf#page=153"
+    ]
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "region": "中國",
+   "tag": "海外市場",
+   "title": "比亞迪 2026 年海外乘用車銷量接近 190 萬輛",
+   "summary": "CarNewsChina 依公司資料整理，比亞迪集團全年在中國以外售出近 190 萬輛乘用車，較 2025 年多約 80 萬輛。該統計包含純電與插電式油電，並納入騰勢、方程豹及仰望。",
+   "sources": [
+    [
+     "CarNewsChina｜年度銷量及統計口徑",
+     "https://carnewschina.com/2027/01/01/byd-sold-nearly-1-9-million-vehicles-outside-china-in-2026-up-from-50000-in-2022/"
+    ]
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "region": "中國",
+   "tag": "購車補助",
+   "title": "中國 2027 年新能源補助納入皮卡，增列新購級距",
+   "summary": "中國公布 2027 年補助標準，新能源乘用車和皮卡依報廢換購、置換、新購分三級。新購補助為車價 6%、上限人民幣 1.3 萬元，另兩級的補助比例與上限較高。",
+   "sources": [
+    [
+     "中國國家發改委｜2027 年補助標準表",
+     "https://www.ndrc.gov.cn/xwdt/tzgg/202612/P020261229674372709351.pdf#page=1"
+    ]
+   ]
+  }
+ ],
+ "term": {
+  "name": "Rear diffuser",
+  "zh": "後擴散器",
+  "layout": "compact",
+  "diagram": "term.svg",
+  "body": [
+   "後擴散器是車底尾端逐漸抬高的通道，讓底盤下的氣流在車尾有較大的空間展開。",
+   "方程豹 Formula X 概念車將擴散器放在尾燈下方、兩個後輪之間，出口接到後保桿下緣。",
+   "設計得宜時可讓車底氣流平順離開，幫助車尾增加下壓力。橘色為 GPT 生成的概念示意。"
+  ],
+  "source": [
+   [
+    "Racecar Engineering｜後擴散器如何作用",
+    "https://www.racecar-engineering.com/tech-explained/diffusers-engineering-basics-aerodynamics/"
+   ],
+   [
+    "IT之家｜Formula X 概念車的車尾空力",
+    "https://m.ithome.com/html/1050793.htm"
+   ]
+  ]
+ },
+ "color_data": {
+  "interior": {
+   "theme": "潮藍、礦白與霧青",
+   "zh": "潮藍、礦白與霧青",
+   "intro": "取 MATERI’ACT 深藍複材、Rhodium White 的冷白，以及 Dacia Spring 的 Agave 車色，重新配置三種色彩在座艙中的位置。色值皆為本刊示意。",
+   "mood": [
+    "沉靜",
+    "清爽",
+    "溫潤"
+   ],
+   "mood_text": "潮藍放在儀表板與門上緣，壓低擋風玻璃附近的反光感。礦白集中在座椅中央，霧青收進門扶手與縫線，視覺重點落在乘員經常接觸的位置。",
+   "parts": [
+    [
+     "上儀表板／門上緣",
+     "潮藍",
+     "#253B51",
+     false,
+     "ip-upper",
+     {
+      "src": "MATERI’ACT 深藍複材",
+      "url": "https://www.materiact.com/cases-studies/ocean-bound-plastics-star-in-the-concept-car-cockpit/"
+     }
+    ],
+    [
+     "儀表板及門板飾條",
+     "冷霧鋁",
+     "#ABB6BE",
+     false,
+     "ip-decor"
+    ],
+    [
+     "門板嵌飾",
+     "霧潮藍",
+     "#50697A",
+     false,
+     "door-insert"
+    ],
+    [
+     "座椅中央",
+     "礦白",
+     "#E3E6E4",
+     false,
+     "seat-center",
+     {
+      "src": "Mazda Rhodium White",
+      "url": "https://newsroom.mazda.com/en/publicity/release/2022/202206/220610a.html"
+     }
+    ],
+    [
+     "門扶手",
+     "霧青",
+     "#607F79",
+     false,
+     "armrest",
+     {
+      "src": "Dacia Spring Agave",
+      "url": "https://media.dacia.com/new-dacia-spring-100-per-cent-electric-100-per-cent-dacia/?lang=eng"
+     }
+    ],
+    [
+     "座椅側翼",
+     "藍灰",
+     "#687783",
+     false,
+     "seat-bolster"
+    ],
+    [
+     "縫線",
+     "淺霧青",
+     "#97B5AE",
+     false,
+     "stitch"
+    ]
+   ],
+   "vars": {
+    "ip-upper": "#253B51",
+    "ip-decor": "#ABB6BE",
+    "ip-lower": "#3A4A56",
+    "door-upper": "#253B51",
+    "door-insert": "#50697A",
+    "door-lower": "#272F35",
+    "armrest": "#607F79",
+    "console-arm": "#607F79",
+    "seat": "#687783",
+    "seat-center": "#E3E6E4",
+    "seat-bolster": "#687783",
+    "stitch": "#97B5AE",
+    "steering": "#26313B",
+    "headliner": "light",
+    "console": "#3A4A56"
+   }
+  }
+ },
+ "design_fallback": {
+  "reason": "近期候選與已刊設計題材重複，或公開內容缺少足夠的開發細節。改用 Auto&Design 的 Aston Martin DB9 歷史訪談節錄，搭配原廠資料與開發沿革。"
+ },
+ "parts_added": 5
 }
