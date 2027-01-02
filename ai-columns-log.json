@@ -497,5 +497,67 @@
   "latest_upload_date": "2026-12-30",
   "date_source": "aiwulin_public_index",
   "note": "yt-dlp 取得片單，單片遇到匿名存取限制。AI 武林的公開索引核實 Qwen4 本機部署片為 12 月 30 日，五款生圖模型合輯為 12 月 27 日。本期選材未採。"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "col-work-fisher-wf-magi2-4070ti",
+  "creator_key": "work-fisher",
+  "url": "https://www.youtube.com/watch?v=XzMTWx2ot1Y",
+  "topic": "work-fisher-wf-magi2-4070ti"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "col-dseditor-FntoGuDl",
+  "creator_key": "dseditor",
+  "url": "https://www.facebook.com/dseditorlab/posts/pfbid02uY6Ppfjt8hUVKvqGHx3DyckiJoPNJnomoUwCttUNHUDg4m5sFBpCqZsuhFntoGuDl",
+  "topic": "dseditor-FntoGuDl"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "check-2027-01-02-t8star-aix",
+  "creator_key": "t8star-aix",
+  "url": "https://www.youtube.com/@T8star-Aix/videos",
+  "topic": "youtube-check",
+  "outcome": "not_selected",
+  "latest_video_id": "qMP0k2CFmSo",
+  "latest_upload_date": "2027-01-01",
+  "date_source": "yt-dlp",
+  "note": "逐片核實首片為新聞整理，Lightning 片前一期已刊。12 月 28 日 H3 模型比較亦在七天內，本期選錄 Work-Fisher 的同片計時。"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "check-2027-01-02-work-fisher",
+  "creator_key": "work-fisher",
+  "url": "https://www.youtube.com/@Work-Fisher/videos",
+  "topic": "youtube-check",
+  "outcome": "published",
+  "latest_video_id": "XzMTWx2ot1Y",
+  "latest_upload_date": "2027-01-01",
+  "date_source": "yt-dlp",
+  "note": "台北時間 23:18 發布，已讀說明欄與專案對照表。刊出表內兩次實測的採樣與整單耗時。"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "check-2027-01-02-aisuperdomain",
+  "creator_key": "aisuperdomain",
+  "url": "https://www.youtube.com/@AIsuperdomain/videos",
+  "topic": "youtube-check",
+  "outcome": "outside_window",
+  "latest_video_id": "poxbtG6zaCM",
+  "latest_upload_date": "2026-12-22",
+  "date_source": "yt-dlp",
+  "note": "清單首片和第二片上架日期已由單片資訊核實，皆早於七天窗。"
+ },
+ {
+  "date": "2027-01-02",
+  "key": "check-2027-01-02-lingdujieshuo",
+  "creator_key": "lingdujieshuo",
+  "url": "https://www.youtube.com/@lingdujieshuo/videos",
+  "topic": "youtube-check",
+  "outcome": "not_selected",
+  "latest_video_id": "vutMIzYXHhc",
+  "latest_upload_date": "2027-01-01",
+  "date_source": "yt-dlp",
+  "note": "首片主題為 Windows 系統外殼。12 月 30 日 Qwen4 本機部署及 12 月 27 日生圖模型合輯亦已核對，本期選材未採。"
  }
 ]

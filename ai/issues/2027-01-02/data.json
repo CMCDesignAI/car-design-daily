@@ -1,0 +1,796 @@
+{
+ "date": "2027-01-02",
+ "weekday": "週六",
+ "issue_no": 85,
+ "lede": "Grok 5 開放申請封測，並展示迭代 18 輪的賽車原型；River-1-Base 公開 2.66 兆參數權重，Qwen-Audio-4 的語音合成已可用新加坡端點。Work-Fisher 公開單卡 MAGI-2 的同片計時，教學用車稿比較深度圖與輪廓遮罩對車身比例的影響。",
+ "closed": [],
+ "open": [],
+ "news": [],
+ "ainews": [
+  {
+   "id": "grok-5-beta-racing-prototypes",
+   "org": "SpaceX Super Intelligence",
+   "tag": "旗艦模型 · 封閉測試",
+   "orig": "Introducing Grok 5",
+   "title": "Grok 5 開放申請封測，官方用它迭代瀏覽器賽車原型",
+   "short_title": "Grok 5 開放申請封測，官方用它迭代瀏覽器賽車原型",
+   "one": "開發者可申請試用新模型，官方同時放出能玩到的 3D 賽車範例。",
+   "summary": "SpaceXSI 公布新一代程式與工程模型。官方的 Grand Detour 在 18 輪改稿中以不同代理盲評改動，做出會切換天候與時段的海岸賽道。與 Grok 4.7 相比，Artificial Analysis 綜合指數由 34 升至 60，Grok 5 的 High 和 Max 在該指數同分。Peter Yang 用封測版與 Claude Opus 5.6 比較自己的卡丁車原型修改，並另用 GPT-6.3 Astra 對照 3D 場景。Mr and Mrs Linux 在一台 8 GB 舊筆電只跑到 Grand Detour 選車，曼哈頓場景則未能啟動。兩項都是小樣本測試。封測期間可申請試用，API 暫限獲邀企業。標準價每百萬輸入／輸出 token 為 2／6 美元，封測減半，長輸入另計。",
+   "date": "2026-12-31",
+   "links": [
+    [
+     "SpaceXSI 發表與賽車展示",
+     "https://spacexsi.com/news/grok-5"
+    ],
+    [
+     "Grand Detour 原型",
+     "https://grand-detour.vercel.app/"
+    ],
+    [
+     "Grok 官方公告",
+     "https://x.com/grok/status/2138742482674540769"
+    ],
+    [
+     "封測 API 與費率",
+     "https://docs.grok.com/developers/grok-5-beta"
+    ],
+    [
+     "Artificial Analysis 跨模型實測",
+     "https://artificialanalysis.ai/models/grok-5"
+    ],
+    [
+     "Peter Yang 的模型與卡丁車原型比較",
+     "https://www.youtube.com/watch?v=d5uphFZPono"
+    ],
+    [
+     "Mr and Mrs Linux 試跑官方 3D 範例",
+     "https://www.youtube.com/watch?v=gAtFe5fvBDI"
+    ]
+   ],
+   "image": {
+    "file": "grok5-grand-detour.webp",
+    "alt": "Grok 5 官方示範的 Grand Detour 瀏覽器賽車畫面",
+    "credit": "SpaceX Super Intelligence",
+    "credit_url": "https://spacexsi.com/news/grok-5"
+   },
+   "gloss": [
+    [
+     "token",
+     "模型處理文字時切分出的片段，服務商常用它計算用量。"
+    ]
+   ]
+  },
+  {
+   "id": "river-1-base-open-weights",
+   "org": "River AI",
+   "tag": "大型模型 · 開放權重",
+   "orig": "Introducing River-1-Base: Beyond Frontier Efficiency",
+   "title": "River-1-Base 公開 2.66 兆參數權重",
+   "short_title": "River-1-Base 公開 2.66 兆參數權重",
+   "one": "研究團隊可下載原始基礎模型，拿自己的程式碼或資料再訓練。",
+   "summary": "River-1-Base 每個 token 約啟用 528 億參數，原生上下文上限為 100 萬 token。官方稱四人團隊用約 60 天完成專案，主要訓練使用 NVIDIA GB300。首發提供基礎模型權重，可用於後訓練。授權第 10 條要求公開散布用它建立或改良的模型時，名稱須包含 River。",
+   "date": "2026-12-31",
+   "links": [
+    [
+     "River AI 發表",
+     "https://river.ai/river-1-base"
+    ],
+    [
+     "Hugging Face 模型卡與權重",
+     "https://huggingface.co/riverai-org/River-1-Base"
+    ],
+    [
+     "River Open Model License",
+     "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE"
+    ]
+   ],
+   "image": {
+    "file": "river-1-base.webp",
+    "alt": "River-1-Base 官方發布主視覺",
+    "credit": "River AI",
+    "credit_url": "https://river.ai/river-1-base"
+   },
+   "gloss": [
+    [
+     "基礎模型",
+     "完成預訓練、可用來開發專用模型的起始版本。"
+    ]
+   ]
+  },
+  {
+   "id": "qwen-audio-4-international",
+   "org": "Alibaba Qwen",
+   "tag": "語音模型 · 國際 API",
+   "orig": "Qwen-Audio-4-Live / ASR / TTS",
+   "title": "Qwen-Audio-4 推出三款語音服務，合成版可走新加坡端點",
+   "short_title": "Qwen-Audio-4 推出三款語音服務，合成版可走新加坡端點",
+   "one": "即時對話可邊說邊查資料，配音可分開指定音色和說話風格。",
+   "summary": "Live 版支援雙向插話，背景任務進行中可以口頭追問或改變指令。ASR 負責把聲音轉成文字，TTS 則生成語音，可分別控制音色、語氣和時長。QwenCloud 的 Live 文件列出新加坡和北京端點，TTS 國際版按輸入字元計費，每 1 萬字元 0.20 美元。",
+   "date": "2026-12-31",
+   "links": [
+    [
+     "QwenCloud Live 官方文件",
+     "https://docs.qwencloud.com/developer-guides/speech/qwen-audio-live"
+    ],
+    [
+     "QwenCloud TTS 官方文件",
+     "https://docs.qwencloud.com/models/qwen-audio-4-tts"
+    ],
+    [
+     "QwenCloud 國際區費率",
+     "https://docs.qwencloud.com/developer-guides/getting-started/model-prices"
+    ],
+    [
+     "三款模型發布與服務範圍",
+     "https://neuralbrew.ai/en/articles/2026/12/qwen-audio-4-alibaba-tts-asr-live-artificial-analysis-pricing/"
+    ]
+   ],
+   "image": null,
+   "gloss": [
+    [
+     "全雙工",
+     "助理說話時也能接收聲音，使用者可以在它說完前插話。"
+    ]
+   ]
+  },
+  {
+   "id": "anthropic-sift-chat-titles-disclosure",
+   "org": "Anthropic",
+   "tag": "服務動態 · 資料隱私",
+   "orig": "Chat titles and location data erroneously shared with our fraud prevention provider",
+   "title": "Anthropic 證實曾把 Claude 對話標題傳給反詐欺供應商",
+   "short_title": "Anthropic 證實曾把 Claude 對話標題傳給反詐欺供應商",
+   "one": "Claude 網頁版與桌面版各方案都在公告範圍，官方正在修正並要求供應商刪除資料。",
+   "summary": "Anthropic 指出，2024 年 6 月至 2026 年 12 月，Claude 網頁版及桌面版曾把聊天、專案及成品標題送往 Sift。標題可能含原提示詞片段，另有少數已授權定位的行動裝置涉及位置資料。官方說明完整對話與 API 請求、回應未被分享，並請網頁使用者重新整理分頁、桌面版重啟，行動版更新至 1.260709 以上。",
+   "date": "2027-01-01",
+   "links": [
+    [
+     "Claude Help Center 原始公告與影響範圍",
+     "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    ]
+   ],
+   "image": null,
+   "gloss": []
+  },
+  {
+   "id": "perplexity-holiday-credits-january-extension",
+   "org": "Perplexity",
+   "tag": "訂閱動態 · 使用期限",
+   "orig": "Perplexity holiday credits extension",
+   "title": "Perplexity 將 10 萬點假期額度延至台灣時間 2 月 1 日",
+   "short_title": "Perplexity 將 10 萬點假期額度延至台灣時間 2 月 1 日",
+   "one": "合資格付費用戶可在 Mac、Windows 應用程式與命令列工具使用既有額度。",
+   "summary": "執行長 Aravind Srinivas 說，原定美西 1 月 2 日到期的 10 萬點改至美西 1 月 31 日 23:59，換算台灣時間是 2 月 1 日 15:59。他也引用原本的發放說明，新貼文確認的是同一筆額度的延期。帳戶內的餘額以使用頁顯示為準。",
+   "date": "2027-01-01",
+   "links": [
+    [
+     "Srinivas 延期貼文",
+     "https://x.com/AravSrinivas/status/2138791701322080523"
+    ],
+    [
+     "LimitDigest 核對期限與適用平台",
+     "https://limitdigest.com/resets/#full-log"
+    ]
+   ],
+   "image": null,
+   "gloss": []
+  },
+  {
+   "id": "new-year-antigravity-codex-quota-confirmations",
+   "org": "Google／OpenAI",
+   "tag": "延伸 · 用量重置",
+   "orig": "Antigravity Gemini quota reset / Codex New Year full usage reset",
+   "title": "Antigravity 宣布重置 Gemini 額度，Codex 跨年重置也有後續確認",
+   "short_title": "Antigravity 宣布重置 Gemini 額度，Codex 跨年重置也有後續確認",
+   "one": "兩項工具的使用額度各自更新，可到對應的用量頁確認。",
+   "summary": "Google Antigravity 的 Varun Mohan 在台灣時間 1 月 2 日 06:48 發文，宣布重置 Antigravity 的 Gemini 額度。OpenAI 的 Thibault Sottiaux 也在 1 月 1 日 09:10 發文確認跨年完整重置，接續前一期的預告。這兩個時間是發文時間，各帳戶實際套用時間可能不同。",
+   "date": "2027-01-02",
+   "links": [
+    [
+     "Mohan 公告",
+     "https://x.com/_mohansolo/status/2139131737057951781"
+    ],
+    [
+     "Antigravity 公告時間核對",
+     "https://resetgemini.com/resets/2027-01-01/"
+    ],
+    [
+     "Sottiaux 完整重置貼文",
+     "https://x.com/thsottiaux/status/2138805081932001443"
+    ],
+    [
+     "Codex 重置後續核對",
+     "https://retroaitracker.com/codex-resets/2027-01-01-reset-completed"
+    ]
+   ],
+   "image": null,
+   "gloss": []
+  }
+ ],
+ "watch": [
+  {
+   "id": "minimax-h3",
+   "model": "MiniMax H3",
+   "kind": "影片與圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "用 MiniMax H3 先出 240p 試片再挑鏡頭重跑",
+     "short_title": "用 MiniMax H3 先出 240p 試片再挑鏡頭重跑",
+     "one": "作者讓代理先出低解析草稿，再由自己評分，保留有用的鏡頭才升解析度。",
+     "summary": "作者用 Markdown 定義製作流程，讓代理透過 ComfyUI 生成鏡頭，再用自建網頁以 0–10 分逐段評審。先跑 240p，方向合適才升到 480p 或 720p。這支 30 秒泥地機器人試片共花約九小時，作者自述大部分時間用在反覆選片和改稿。",
+     "date": "2026-12-31",
+     "links": [
+      [
+       "作者試片與製作紀錄",
+       "https://www.reddit.com/r/StableDiffusion/comments/1yxcdv9/minimax_h3_agent_driven_test_2_mud_bot/"
+      ]
+     ],
+     "image": null,
+     "gloss": []
+    }
+   ]
+  },
+  {
+   "id": "qwen-image-2.1",
+   "model": "Qwen Image 2.1",
+   "kind": "圖像生成與編輯",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "Qwen Image 2.1 試做合成物件的補光與接地陰影",
+     "short_title": "Qwen Image 2.1 試做合成物件的補光與接地陰影",
+     "one": "PxC 的 Harmonize 可讓貼進背景的物件重新匹配環境光，並保留原始圖層。",
+     "summary": "PhotoCraft 將頂層去背物件與下方背景交給 ComfyUI，在物件周圍重繪光色與陰影。作者公開了人物合成樣張。勾選獨立圖層選項可輸出帶遮罩的物件與陰影；Qwen 版需另下載約 168 MB 的設定所需檔案，功能仍屬實驗性。",
+     "date": "2026-12-31",
+     "links": [
+      [
+       "PxC 1.4.1 版本說明",
+       "https://github.com/phil-haderer/pxc/releases/tag/v1.4.1"
+      ],
+      [
+       "作者實作與樣張",
+       "https://www.reddit.com/r/StableDiffusion/comments/1yy4vvk/pxc_141_free_local_generative_ai_for_photocraft/"
+      ]
+     ],
+     "image": null,
+     "gloss": []
+    }
+   ]
+  },
+  {
+   "id": "krea-2",
+   "model": "Krea 2",
+   "kind": "圖像生成與編輯",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "Krea 2 重用部分運算，單張由 58 秒縮至 48 秒",
+     "short_title": "Krea 2 重用部分運算，單張由 58 秒縮至 48 秒",
+     "one": "固定提示詞、種子和 14 步，在四個較後的步驟重用模型中段結果。",
+     "summary": "作者在 Radeon RX 9060 XT 16 GB 用 Krea 2 Bonsai INT8 生成 1280 × 1920 圖像，Fast 由 58 秒減至 48 秒。Very Fast 到 46 秒，但有一個市集場景的棚頂變形。作者比了三種場景，背景結構重要時可先比對原設定和 Fast。",
+     "date": "2026-12-31",
+     "links": [
+      [
+       "作者的原圖、對照圖與計時表",
+       "https://civarchive.com/articles/42851/same-14-steps-about-17-20-less-time-skipping-the-middle-of-the-model-krea-2-and-moss-measu"
+      ]
+     ],
+     "image": null,
+     "gloss": []
+    }
+   ]
+  },
+  {
+   "id": "moss-image",
+   "model": "MOSS-Image",
+   "kind": "圖像生成",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "MOSS-Image 比較八張參考照與訓練 LoRA 的角色一致性",
+     "short_title": "MOSS-Image 比較八張參考照與訓練 LoRA 的角色一致性",
+     "one": "同一批場景先比較角色定稿的做法，再挑圖交給影片模型。",
+     "summary": "Stuubzzz 在 RTX 5090 同時比較八張圖免訓練的 SnapRef、用 24 張圖訓練的 LoRA，以及只用一張參考圖的編輯流程。四個角色中，SnapRef 在一個插畫角色的盲選占優，訓練 LoRA 在其餘三個角色占優。作者也記錄兩者約 25 GB 顯存用量，SnapRef 首張約 30 GB。",
+     "date": "2026-12-28",
+     "links": [
+      [
+       "Stuubzzz 比較影片與設定",
+       "https://www.youtube.com/watch?v=4XfTvLulzjo"
+      ],
+      [
+       "SnapRef Moss v4 模型卡",
+       "https://huggingface.co/0ppxnhximxr/SnapRef-Moss-v4"
+      ]
+     ],
+     "image": null,
+     "gloss": [
+      [
+       "LoRA",
+       "加在基礎模型上的小型權重，用來補充角色、風格或操作能力。"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grokbot",
+   "model": "Grok Bot",
+   "kind": "教學與實用資訊",
+   "status": "今日有更新。",
+   "updates": [
+    {
+     "title": "Grok Bot 封測量到較快的首回應，可分開記錄等待與完成時間",
+     "short_title": "Grok Bot 封測量到較快的首回應，可分開記錄等待與完成時間",
+     "one": "長任務先量從送出到看到第一段回應，再另外量到交付成果的時間。",
+     "summary": "SpaceXSI 公布 Grok 5 在 Bot 內的早期資料，稱每輪平均快約 25–40%，首次回應約快 60%。這是官方封測數據，這組數字適合當作比較項目。若帳戶已開通封測，可用同一份資料整理任務比較兩個模型，分開記錄首答、交付及是否需要人工補件。",
+     "date": "2026-12-31",
+     "links": [
+      [
+       "SpaceXSI 的 Grok Bot 測試",
+       "https://spacexsi.com/news/grok-5#grok-bot"
+      ]
+     ],
+     "image": null,
+     "gloss": []
+    }
+   ]
+  }
+ ],
+ "columns": [
+  {
+   "id": "col-work-fisher-wf-magi2-4070ti",
+   "creator": "Work-Fisher",
+   "creator_key": "work-fisher",
+   "platform": "YouTube",
+   "date": "2027-01-01",
+   "title": "Work-Fisher 用 RTX 4070 Ti 跑 MAGI-2，公開同片計時",
+   "short_title": "Work-Fisher 用 RTX 4070 Ti 跑 MAGI-2，公開同片計時",
+   "orig": "【MAGI2】提速超300%｜12G显存 10秒只需15分钟！！！！！",
+   "one": "固定種子、首幀和八步採樣後，再看新增的 FP8 運算是否縮短時間。",
+   "points": [
+    "作者在 RTX 4070 Ti 12 GB、32 GB 系統記憶體及 NVMe 固態硬碟上，以同圖、同提示詞、種子 42 跑 848 × 480 的 10 秒片。",
+    "專案表格中，兩組都啟用 SAGE 和 SOL。再打開 FP8 融合後，採樣時間由 22 分 15 秒降至 18 分 10 秒，含編碼與存檔則由 24 分 47 秒降至 20 分 05 秒。",
+    "兩組各跑一次，可用系統記憶體也有差異。專案另提供兩支原生 20 fps 樣片供對照。"
+   ],
+   "url": "https://www.youtube.com/watch?v=XzMTWx2ot1Y",
+   "image": {
+    "file": "col-work-fisher-wf-magi2.webp",
+    "alt": "Work-Fisher 的 MAGI-2 加速影片縮圖",
+    "credit": "Work-Fisher（YouTube 縮圖）",
+    "credit_url": "https://www.youtube.com/watch?v=XzMTWx2ot1Y"
+   },
+   "links": [
+    [
+     "Work-Fisher 專案庫與作者計時表",
+     "https://github.com/Work-Fisher/WF-MAGI2"
+    ]
+   ],
+   "gloss": []
+  },
+  {
+   "id": "col-dseditor-FntoGuDl",
+   "creator": "松音",
+   "creator_key": "dseditor",
+   "platform": "Facebook",
+   "date": "2026-12-26",
+   "title": "松音追蹤 Claude 連載九個月，從教室道具看出年代偏移",
+   "short_title": "松音追蹤 Claude 連載九個月，從教室道具看出年代偏移",
+   "orig": "那個自我寫作，時光倒流的Claude。",
+   "one": "寫固定年代的長篇故事時，教室設備、季節與生活習慣可用來檢查設定是否一致。",
+   "points": [
+    "作者讓 Claude 接續寫角色日記約九個月，並以一段教室日記舉例。",
+    "在設定於台灣的故事裡，作者發現日記用了教室蒸飯箱，且從十月就開始描寫寒冷，兩個細節與他預想的年代背景有落差。",
+    "作者推測長期接續寫作、缺少外部資訊可能有關。這篇紀錄呈現的是單一作品的情節觀察，訓練資料來源屬作者推測。"
+   ],
+   "url": "https://www.facebook.com/dseditorlab/posts/pfbid02uY6Ppfjt8hUVKvqGHx3DyckiJoPNJnomoUwCttUNHUDg4m5sFBpCqZsuhFntoGuDl",
+   "image": {
+    "file": "col-dseditor-FntoGuDl.webp",
+    "alt": "松音談 Claude 連載年代偏移的貼文附圖",
+    "credit": "松音（Facebook 貼文附圖）",
+    "credit_url": "https://www.facebook.com/dseditorlab/posts/pfbid02uY6Ppfjt8hUVKvqGHx3DyckiJoPNJnomoUwCttUNHUDg4m5sFBpCqZsuhFntoGuDl"
+   },
+   "links": [],
+   "gloss": []
+  }
+ ],
+ "tutorials": [
+  {
+   "id": "moss-color-depth-car-framing",
+   "title": "用 MOSS-Image 深度控制保留車身輪廓",
+   "learn": "用同一張車稿比較輪廓遮罩和深度圖，選出較適合保留比例的設定。",
+   "level": "中階",
+   "kind": "追蹤模型教學",
+   "vram": "依模型精度與畫布尺寸而定，官方未列固定值。",
+   "gloss": [
+    [
+     "深度圖",
+     "用灰階表達物件離鏡頭的遠近。"
+    ]
+   ],
+   "steps": [
+    "更新至 ComfyUI 0.43.0 或更新版本，打開 MOSS-Image: Color & Depth Control 範本，依文件放入控制 LoRA 與 MoGe 3。",
+    "用同一張車身參考和同一顆種子，先在 Render MoGe Geometry 跑預設 mask，再切 depth 跑一張。比較輪拱、車頂線和前後懸是否移位。",
+    "在深度圖模式把 end_percent 設為 0.6 與 1.0 各跑一次，固定其他設定。觀察放開最後幾步後，鈑件光影和輪廓如何改變。"
+   ],
+   "links": [
+    [
+     "ComfyUI 官方範本及模型列表",
+     "https://github.com/Comfy-Org/docs/blob/main/tutorials/image/moss-image/moss-image.mdx"
+    ]
+   ]
+  },
+  {
+   "id": "blender-camera-focal-length-car-review",
+   "title": "在 Blender 對照車身正投影和透視",
+   "learn": "先從正投影檢查比例，再用兩種透視焦段挑選提案圖的鏡位。",
+   "level": "入門",
+   "kind": "常青教學",
+   "vram": "依場景、解析度與渲染引擎而定。",
+   "gloss": [
+    [
+     "正投影",
+     "畫面上物件大小不隨遠近改變，可用來對照車身幾何。"
+    ]
+   ],
+   "steps": [
+    "複製相機並新增一個 Orthographic 側視鏡位，讓視線垂直車身側面，用 Orthographic Scale 將整輛車放進畫面。",
+    "用另外兩台相機從同一個前四分之三方向取景，設 35 mm 與 70 mm。沿視線移動 70 mm 相機，讓兩張圖車身佔畫框的比例大致一致。",
+    "並排比較兩個透視鏡位的前輪、車頭和車側遠端。比例回到正投影核對，透視圖用來比較前後體量與展示效果。"
+   ],
+   "links": [
+    [
+     "Blender 官方相機、焦距與正投影文件",
+     "https://docs.blender.org/manual/en/latest/render/cameras.html"
+    ]
+   ]
+  }
+ ],
+ "video": {
+  "title": "Peter Yang 用 Grok 5 與 Claude Opus 5.6 改卡丁車原型",
+  "orig": "I Tested Grok 5 (Full Breakdown vs Opus 5.6, Astra 6.3 & Neon)",
+  "channel": "Peter Yang",
+  "youtube_id": "d5uphFZPono",
+  "url": "https://www.youtube.com/watch?v=d5uphFZPono",
+  "date": "2027-01-01",
+  "thumb": {
+   "file": "recommend-grok5.webp",
+   "alt": "Peter Yang 的 Grok 5 與其他旗艦模型比較影片縮圖",
+   "credit": "Peter Yang（YouTube 縮圖）"
+  },
+  "one": "從 05:53 看作者在同一個卡丁車原型比較兩款模型的程式修改，再對照 3D 與介面案例。"
+ },
+ "caveats": [
+  "三榜均未達重大變動門檻。文字榜以 Arena 官方 Hugging Face 資料集核對。",
+  "Antigravity、Codex 與 Perplexity 的 X 公告時間或期限另以用量追蹤站交叉核對。"
+ ],
+ "leaderboards": {
+  "snapshot": "2027-01-02",
+  "compared_to": "2027-01-01",
+  "boards": [
+   {
+    "id": "text",
+    "title": "文字 LLM 總榜",
+    "en": "Text Arena · Overall",
+    "source": "LMArena（arena.ai）Text Arena · Overall（官方 Hugging Face 資料集 lmarena-ai/leaderboard-dataset）",
+    "source_url": "https://arena.ai/leaderboard/chat/text",
+    "metric": "Arena score",
+    "as_of": "2026-12-28",
+    "fetched": "2027-01-02",
+    "carried_from": "2026-12-30",
+    "latest_as_of": "2026-12-28",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT-6.3 Astra (Max)",
+      "org": "OpenAI",
+      "score": 1547,
+      "ci": 10,
+      "delta": -1
+     },
+     {
+      "rank": 2,
+      "model": "Gemini 4 Carbon (High)",
+      "org": "Google",
+      "score": 1541,
+      "ci": 6,
+      "delta": 2
+     },
+     {
+      "rank": 3,
+      "model": "Gemini 4 Argon (High)",
+      "org": "Google",
+      "score": 1532,
+      "ci": 5,
+      "delta": 1
+     },
+     {
+      "rank": 4,
+      "model": "Gemini 4 Neon (xHigh)",
+      "org": "Google",
+      "score": 1528,
+      "ci": 6
+     },
+     {
+      "rank": 5,
+      "model": "Claude Fable 5.1 (Max)",
+      "org": "Anthropic",
+      "score": 1510,
+      "ci": 5,
+      "delta": -1
+     },
+     {
+      "rank": 6,
+      "model": "Claude Opus 5.5 (High)",
+      "org": "Anthropic",
+      "score": 1510,
+      "ci": 5
+     },
+     {
+      "rank": 7,
+      "model": "Gemini 4 Hydrogen (xHigh)",
+      "org": "Google",
+      "score": 1509,
+      "ci": 6,
+      "move": 1,
+      "delta": 3
+     },
+     {
+      "rank": 8,
+      "model": "Claude Opus 5 (Max)",
+      "org": "Anthropic",
+      "score": 1506,
+      "ci": 5,
+      "move": 1
+     },
+     {
+      "rank": 9,
+      "model": "Muse Wonder (Max)",
+      "org": "Meta",
+      "score": 1505,
+      "ci": 5,
+      "move": -2,
+      "delta": -2
+     },
+     {
+      "rank": 10,
+      "model": "Gemini Helium (xHigh)",
+      "org": "Google",
+      "score": 1503,
+      "ci": 10,
+      "delta": -1
+     }
+    ],
+    "compared_to": "2027-01-01",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "image",
+    "title": "文生圖排行",
+    "en": "Text-to-Image · AA-Image-T2I v2.1",
+    "source": "Artificial Analysis · AA-Image-T2I v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "metric": "Elo",
+    "as_of": "2026-12-30",
+    "fetched": "2027-01-02",
+    "carried_from": "2026-12-31",
+    "latest_as_of": "2026-12-30",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "GPT Image 2.6 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1265,
+      "ci": 13,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 2,
+      "model": "GPT Image 2.6 Flare (max)",
+      "org": "OpenAI",
+      "score": 1229,
+      "ci": 11,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 3,
+      "model": "GPT Image 2.5 Sunburst (max)",
+      "org": "OpenAI",
+      "score": 1229,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 4,
+      "model": "GPT Image 2.5 Flare (max)",
+      "org": "OpenAI",
+      "score": 1214,
+      "ci": 10,
+      "released": "Sep 2026"
+     },
+     {
+      "rank": 5,
+      "model": "Nano Banana 3",
+      "org": "Google",
+      "score": 1214,
+      "ci": 13,
+      "released": "Dec 2026"
+     },
+     {
+      "rank": 6,
+      "model": "MAI-Image-2.7",
+      "org": "Microsoft AI",
+      "score": 1206,
+      "ci": 12,
+      "released": "Nov 2026"
+     },
+     {
+      "rank": 7,
+      "model": "GPT Image 2 (high)",
+      "org": "OpenAI",
+      "score": 1200,
+      "ci": 11,
+      "released": "Apr 2026"
+     },
+     {
+      "rank": 8,
+      "model": "Qwen-Image-3.5",
+      "org": "Alibaba",
+      "score": 1190,
+      "ci": 12,
+      "released": "Dec 2026",
+      "new": true
+     },
+     {
+      "rank": 9,
+      "model": "Muse Image 2",
+      "org": "Meta",
+      "score": 1186,
+      "ci": 15,
+      "released": "Dec 2026",
+      "move": -1
+     },
+     {
+      "rank": 10,
+      "model": "FLUX 3.1 Image (Fast)",
+      "org": "Black Forest Labs",
+      "score": 1185,
+      "ci": 12,
+      "released": "Dec 2026",
+      "move": -1
+     }
+    ],
+    "compared_to": "2027-01-01",
+    "diff": {
+     "summary": [
+      "無變化"
+     ]
+    }
+   },
+   {
+    "id": "video",
+    "title": "文生影片排行",
+    "en": "Text-to-Video · AA-Video-T2V v2.1",
+    "source": "Artificial Analysis · AA-Video-T2V v2.1（盲測 Elo）",
+    "source_url": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+    "as_of": "2026-12-25",
+    "fetched": "2027-01-02",
+    "metric": "Elo",
+    "carried_from": "2026-12-25",
+    "latest_as_of": "2027-01-02",
+    "status": "unchanged",
+    "rows": [
+     {
+      "rank": 1,
+      "model": "Kling 4.5 Preview",
+      "org": "KlingAI",
+      "score": 1269,
+      "ci": 15,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 2,
+      "model": "Muse Video 2 (720p)",
+      "org": "Meta",
+      "score": 1262,
+      "ci": 13,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 3,
+      "model": "Dreamina Seedance 2.6",
+      "org": "ByteDance Seed",
+      "score": 1238,
+      "ci": 14,
+      "released": "Dec 2026"
+     },
+     {
+      "rank": 4,
+      "model": "PixVerse V7",
+      "org": "PixVerse",
+      "score": 1208,
+      "ci": 13,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 5,
+      "model": "HappyWan",
+      "org": "Alibaba",
+      "score": 1197,
+      "ci": 14,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 6,
+      "model": "Agnes Video 3.0 Preview",
+      "org": "Sapiens AI",
+      "score": 1174,
+      "ci": 12,
+      "released": "Dec 2026",
+      "delta": 0
+     },
+     {
+      "rank": 7,
+      "model": "Utopai X",
+      "org": "Utopai Studios",
+      "score": 1172,
+      "ci": 11,
+      "released": "Sep 2026",
+      "delta": 0
+     },
+     {
+      "rank": 8,
+      "model": "Wan 3.0",
+      "org": "Alibaba",
+      "score": 1168,
+      "ci": 11,
+      "released": "Aug 2026",
+      "delta": 0
+     },
+     {
+      "rank": 9,
+      "model": "MiniMax H3 (768p)",
+      "org": "MiniMax",
+      "score": 1162,
+      "ci": 11,
+      "released": "Jul 2026",
+      "delta": 0
+     },
+     {
+      "rank": 10,
+      "model": "Hyperflow H3",
+      "org": "Video Rebirth",
+      "score": 1157,
+      "ci": 12,
+      "released": "Sep 2026",
+      "delta": 0
+     }
+    ],
+    "compared_to": "2027-01-01",
+    "diff": {
+     "summary": [
+      "Kling 4.5 Preview: #1→#1 (0 名), 1269→1270 (+1)",
+      "Dreamina Seedance 2.6: #3→#3 (0 名), 1238→1236 (-2)",
+      "PixVerse V7: #4→#4 (0 名), 1208→1207 (-1)",
+      "HappyWan: #5→#5 (0 名), 1197→1195 (-2)",
+      "Agnes Video 3.0 Preview: #6→#6 (0 名), 1174→1175 (+1)",
+      "Utopai X: #7→#7 (0 名), 1172→1173 (+1)",
+      "Wan 3.0: #8→#8 (0 名), 1168→1169 (+1)",
+      "MiniMax H3 (768p): #9→#9 (0 名), 1162→1161 (-1)",
+      "Hyperflow H3: #10→#10 (0 名), 1157→1155 (-2)"
+     ]
+    }
+   }
+  ]
+ }
+}
