@@ -6,6 +6,7 @@ import datetime as dt
 import email.utils
 import html
 from html.parser import HTMLParser
+import itertools
 import json
 import os
 import shutil
@@ -21,8 +22,30 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 Q = ROOT / 'data/columns_queue.json'
 LOG = ROOT / 'data/columns_log.json'
+WEEKLY_STATE = ROOT / 'data/columns_weekly_state.json'
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36'}
 AD = 'Auto&Design'
+DTW = 'Driven to Write'
+HAG = 'Hagerty Media'
+CJ = 'カー・アンド・ドライバー Japan'
+AJ = 'AUTOCAR JAPAN'
+RG = 'Renault Group'
+CH = 'Porsche Christophorus'
+BB = 'BMWBLOG'
+AJ_SERIES = 'https://www.autocar.jp/series/column21'
+RG_LISTING = 'https://www.renaultgroup.com/en/magazine/our-group-news/'
+CH_HOME = 'https://christophorus.porsche.com/en/'
+DESIGN_JA = r'デザイナー|デザイン|造形|スケッチ|インタビュー'
+CJ_DESIGN_TITLE = r'デザイナー|造形|スケッチ|カーデザイン|デザインを語|デザインの'
+DESIGN_EN = r'\bdesign(?:s|ers?|ed|ing)?\b'
+BMW_NEWS = (r'\b(?:leak(?:s|ed)?|trademark filing|crackdown|debuts?|range tests?|black friday|'
+            r'tuning|aero kit|comes? standard|gets? AWD|replaces|designed to flex)\b')
+ARTICLE_CONTENT = {
+    'driventowrite.com': 'entry-content',
+    'www.hagerty.com': 'article_body',
+    'www.caranddriver.co.jp': 'post_body',
+    'www.bmwblog.com': 'post-content',
+}
 KINDS = {'Meet the Designer': 'interview', 'Design Story': 'column', 'Concept': 'concept', 'Extra': 'analysis', 'News': 'news'}
 FEEDS = {'': 'News', 'category/meet-the-designer-en-2': 'Meet the Designer', 'category/design-story-en': 'Design Story', 'category/newsstand': 'Design Story', 'category/concept-en': 'Concept', 'category/extra-en': 'Extra', 'category/news-en': 'News'}
 
@@ -85,16 +108,23 @@ class ArticleHTML(HTMLParser):
     """Collect visible paragraphs and images only within public article containers."""
     VOID = {'img', 'meta', 'link', 'br', 'hr', 'input', 'source', 'wbr', 'area', 'base', 'embed', 'param', 'track', 'col'}
 
-    def __init__(self, raw, url):
+    def __init__(self, raw, url, content_class=None):
         super().__init__(convert_charrefs=True)
         self.url = url; self.stack = []; self.paragraphs = []; self.images = []; self.p = None
         self.paywalled = False
+        self.content_class = content_class
+        self.found_content = False
         self.feed(raw); self.close()
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         tokens = (a.get('class', '') + ' ' + a.get('id', '')).lower()
-        active = (self.stack[-1][1] if self.stack else False) or tag in ('article', 'main') or 'entry-content' in tokens
+        if self.content_class:
+            container = self.content_class in a.get('class', '').split()
+            self.found_content = self.found_content or container
+        else:
+            container = tag in ('article', 'main') or 'entry-content' in tokens
+        active = container or (self.stack[-1][1] if self.stack else False)
         blocked = (self.stack[-1][2] if self.stack else False) or tag in ('nav', 'footer', 'header', 'script', 'style', 'noscript', 'aside', 'form') or bool(re.search(r'\b(?:paywall|subscription|related|social|share|advertisement|cookie|navigation)\b', tokens)) or 'hidden' in a or a.get('aria-hidden') == 'true' or bool(re.search(r'display\s*:\s*none', a.get('style', '')))
         if tag == 'meta' and a.get('itemprop') == 'isAccessibleForFree' and a.get('content', '').lower() == 'false': self.paywalled = True
         if active and not blocked:
@@ -134,11 +164,13 @@ class ArticleHTML(HTMLParser):
 
 
 def extract_article(raw, url):
-    parsed = ArticleHTML(raw, url)
+    parsed = ArticleHTML(raw, url, ARTICLE_CONTENT.get(urllib.parse.urlsplit(url).hostname))
+    if parsed.content_class and not parsed.found_content:
+        parsed = ArticleHTML(raw, url)
     metadata = Page(raw)
     paywalled = parsed.paywalled or any(v is False or str(v).lower() == 'false' for v in values(metadata.scripts, 'isAccessibleForFree'))
     body, images = '\n\n'.join(parsed.paragraphs), parsed.images
-    if len(body) < 800 and not paywalled:
+    if len(body) < 800 and not paywalled and not parsed.found_content:
         # Lenient fallback for themes whose wrappers confuse the stack parser (Autopian, Car Body Design):
         # long <p> runs in document order, plus <figure> images, minus nav/footer/aside blocks.
         core = re.sub(r'(?is)<(nav|footer|aside|header|script|style|noscript|form)\b.*?</\1>', ' ', raw)
@@ -149,6 +181,46 @@ def extract_article(raw, url):
             figs = ArticleHTML('<article>' + ' '.join(re.findall(r'(?is)<figure\b.*?</figure>', core)) + '</article>', url).images
             images = images or figs
     return body, images, paywalled
+
+
+def local_links(base, links, pattern):
+    origin = urllib.parse.urlsplit(base).netloc
+    urls = {}
+    for link in links:
+        parts = urllib.parse.urlsplit(urllib.parse.urljoin(base, link))
+        path = parts.path.rstrip('/')
+        if parts.netloc == origin and parts.scheme == 'https' and re.fullmatch(pattern, path):
+            urls[path] = parts._replace(path=path, query='', fragment='').geturl()
+    return list(urls.values())
+
+
+def read_article(url):
+    raw = get(url).decode('utf-8', 'replace')
+    parts = urllib.parse.urlsplit(url)
+    if parts.hostname != 'www.autocar.jp' or not re.fullmatch(r'/post/\d+/?', parts.path):
+        return extract_article(raw, url)
+
+    post_path = parts.path.rstrip('/')
+    pattern = re.escape(post_path) + r'/(?:[2-9]|[1-9]\d+)'
+    pages = {1: extract_article(raw, url)}
+    pending = {}
+    while True:
+        for link in local_links(url, Page(raw).links, pattern):
+            number = int(link.rsplit('/', 1)[1])
+            if number not in pages:
+                pending[number] = link
+        if not pending:
+            break
+        number = min(pending)
+        link = pending.pop(number)
+        raw = get(link).decode('utf-8', 'replace')
+        pages[number] = extract_article(raw, link)
+
+    paragraphs, images = {}, {}
+    for body, pictures, _ in (pages[n] for n in sorted(pages)):
+        paragraphs.update(dict.fromkeys(p for p in body.split('\n\n') if p))
+        images.update(dict.fromkeys(pictures))
+    return '\n\n'.join(paragraphs), list(images), any(result[2] for result in pages.values())
 
 
 def values(obj, key):
@@ -177,12 +249,20 @@ def disegno_keep(value):
     if re.search(r'car|automotive|vehicle|mobility|jaguar|transport|bmw|porsche|ferrari|volvo|polestar|renault', value, re.I): return True
     return bool(re.search(r'design studio', value, re.I) and re.search(r'mercedes|audi|bentley|rolls.royce|ford|lincoln|toyota|lexus|honda|acura|nissan|infiniti|mazda|hyundai|kia|genesis|peugeot|citro[eë]n|fiat|alfa romeo|lamborghini|maserati|aston martin|mclaren|lotus|tesla|buick|cadillac|chevrolet|gmc|rivian|lucid|volkswagen|skoda|seat|cupra|bugatti|suzuki|subaru|mitsubishi|land rover|range rover', value, re.I))
 
+def rss_entries(url):
+    return ET.fromstring(get(url)).findall('./channel/item')
+
+
 def rss(url, source, prefix, label=None):
-    root = ET.fromstring(get(url))
-    for it in root.findall('./channel/item'):
+    yield from rss_items(rss_entries(url), source, prefix, label)
+
+
+def rss_items(entries, source, prefix, label):
+    for it in entries:
         link = (it.findtext('link') or '').strip()
         title = text(it.findtext('title')); cats = [text(c.text) for c in it.findall('category')]
-        body = it.findtext('{http://purl.org/rss/1.0/modules/content/}encoded') or it.findtext('description') or ''
+        description = it.findtext('description') or ''
+        body = it.findtext('{http://purl.org/rss/1.0/modules/content/}encoded') or description
         excerpt = text(body)[:600]; col = label or 'News'; kind = 'news'
         if source == AD:
             if title.upper().startswith('MEET THE DESIGNER'): col = 'Meet the Designer'
@@ -217,13 +297,50 @@ def rss(url, source, prefix, label=None):
         elif source == 'Dezeen':
             kind = 'interview' if re.search(r'\binterview\b|["“][^"”]{8,}["”]\s*(?:says|said|explains|according)', title+' '+excerpt, re.I) else ('concept' if 'concept' in (title+' '+excerpt).lower() else 'news')
             col = kind.title()
+        elif source in (DTW, HAG, CJ, BB):
+            tags = ' '.join(cats)
+            if source == CJ:
+                search = title + ' ' + tags
+                if not re.search(DESIGN_JA, search) or not re.search(CJ_DESIGN_TITLE, title):
+                    continue
+                if re.search(r'占い|トミカ|用品|パーツ|\b(?:accessories|parts)\b', search, re.I):
+                    continue
+                excerpt = text(description) or excerpt
+                kind = 'interview' if re.search(r'デザイナー|インタビュー|語る', search + ' ' + excerpt) else 'analysis'
+            elif source == BB:
+                if re.search(BMW_NEWS, title, re.I):
+                    continue
+                # The editorial slug sometimes names a design history that the display title omits.
+                if not re.search(DESIGN_EN, title + ' ' + tags, re.I) and 'design-history' not in urllib.parse.urlsplit(link).path:
+                    continue
+                kind = 'analysis'
+            else:
+                kind = 'interview' if source == HAG and re.search(r'\binterview\b', title + ' ' + tags, re.I) else 'analysis'
+            col = 'Designer Interview' if kind == 'interview' else 'Design Story'
         else:
             design = re.search(r'sketch|design|making', title, re.I)
             if 'Production Cars' in cats and not design: continue
             kind = 'making_of' if design else ('concept' if 'Concept Cars' in cats else 'news')
             col = 'Making-of' if kind == 'making_of' else kind.title()
         image = re.search(r'<img[^>]+src=[\'"]([^\'"]+)', body)
-        yield item(source, prefix, link, title, iso(it.findtext('pubDate')), kind, col, excerpt, html.unescape(image[1]) if image else None)
+        row = item(source, prefix, link, title, iso(it.findtext('pubDate')), kind, col, excerpt, html.unescape(image[1]) if image else None)
+        if source == CJ: row['language'] = 'ja'
+        if source in (DTW, BB): row['grade'] = 'fallback'
+        yield row
+
+
+def recent_rss(url, source, prefix, cutoff):
+    seen = set()
+    for number in itertools.count(1):
+        entries = rss_entries(url if number == 1 else f'{url}?paged={number}')
+        links = {entry.findtext('link') for entry in entries}
+        if not links - seen:
+            break
+        seen.update(links)
+        yield from rss_items(entries, source, prefix, None)
+        dates = [iso(entry.findtext('pubDate')) for entry in entries if entry.findtext('pubDate')]
+        if dates and min(dates) < cutoff:
+            break
 
 # 02: specific vehicles and lower-priority agricultural/construction machinery; design craft, not launch news.
 CRAFT = {
@@ -291,19 +408,150 @@ def public_article(source, prefix, url):
     return x
 
 
-def fetch(days):
-    migrate(); q = load(Q, {'items': {}}); cut = (dt.date.fromisoformat(today()) - dt.timedelta(days=days)).isoformat(); count = 0
+def autocar_japan_listing(raw, url):
+    cards = re.findall(
+        r'<h2\b[^>]*>\s*<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>\s*</h2>'
+        r'\s*<div class="list-meta">\s*<p class="date">(.*?)</p>\s*<p>(.*?)</p>',
+        raw, re.S | re.I)
+    for link, heading, stamp, excerpt in cards:
+        links = local_links(url, [link], r'/post/\d+')
+        date = re.search(r'\d{4}\.\d{2}\.\d{2}', text(stamp))
+        if links and date:
+            yield links[0], text(heading), date[0].replace('.', '-'), excerpt
+
+
+def autocar_japan(cutoff):
+    pending = [AJ_SERIES]
+    seen = set(pending)
+    while pending:
+        url = pending.pop(0)
+        raw = get(url).decode('utf-8', 'replace')
+        cards = list(autocar_japan_listing(raw, url))
+        for link, title, date, excerpt in cards:
+            if re.search(r'デザイナー|デザイン|キーマンたちが語る', title):
+                row = item(AJ, 'aj-', link, title, date, 'interview', 'Designer Interview', excerpt)
+                row['language'] = 'ja'
+                yield row
+        if not cards or min(card[2] for card in cards) < cutoff:
+            break
+        for link in local_links(url, Page(raw).links, r'/series/column21/page/\d+'):
+            if link not in seen:
+                seen.add(link)
+                pending.append(link)
+
+
+def publication_date(p):
+    return iso(p.meta.get('article:published_time') or next(values(p.scripts, 'datePublished'), None)
+               or p.meta.get('datePublished') or next(iter(p.times), None))
+
+
+def renault_group():
+    links = local_links(RG_LISTING, page(RG_LISTING).links, r'/en/magazine/[^?#]*from-vision-to-road[^/]*')
+    for link in links:
+        url = link + '/'
+        try:
+            p = page(url)
+            yield item(RG, 'rg-', url, p.meta.get('og:title', ''), publication_date(p),
+                       'analysis', 'From vision to road', p.meta.get('og:description'), p.meta.get('og:image'))
+        except Exception as e:
+            print(f'{RG} {url}: {e}', file=sys.stderr)
+
+
+def document_title(raw):
+    match = re.search(r'<title\b[^>]*>(.*?)</title>', raw, re.S | re.I)
+    return text(match[1]) if match else ''
+
+
+def christophorus(cutoff):
+    links = local_links(CH_HOME, page(CH_HOME).links, r'/en/20\d\d/\d+/[^/]+\.html')
+    issues = {}
+    for url in links:
+        issue_url = url.rsplit('/', 1)[0] + '.html'
+        year = urllib.parse.urlsplit(url).path.split('/')[2]
+        if year >= cutoff[:4]:
+            issues.setdefault(issue_url, []).append(url)
+    for issue_url, urls in issues.items():
+        try:
+            issue = get(issue_url).decode('utf-8', 'replace')
+        except Exception as e:
+            print(f'{CH} {issue_url}: {e}', file=sys.stderr)
+            issue = ''
+        # The issue label is a quarter and year, for example 04/2026.
+        # Use the first day of the quarter's last month as an estimated date.
+        match = re.match(r'0([1-4])/(20\d\d)\b', document_title(issue))
+        estimate = f'{match[2]}-{int(match[1]) * 3:02d}-01' if match else None
+        if estimate and estimate < cutoff:
+            continue
+        urls = list(dict.fromkeys(urls + local_links(CH_HOME, Page(issue).links,
+                                                     re.escape(urllib.parse.urlsplit(issue_url).path.removesuffix('.html')) + r'/[^/]+\.html')))
+        for url in urls:
+            try:
+                raw = get(url).decode('utf-8', 'replace')
+                p = Page(raw)
+                title = p.meta.get('og:title') or document_title(raw).removesuffix(' | Porsche Christophorus')
+                paragraphs = ArticleHTML(raw, url).paragraphs
+                excerpt = ' '.join(paragraphs[:1]) or p.meta.get('description', '')
+                if not re.search(DESIGN_EN + r'|\b(?:styling|coachbuilding|bodywork)\b',
+                                 title + ' ' + excerpt, re.I):
+                    continue
+                date = publication_date(p)
+                row = item(CH, 'ch-', url, title, date or estimate, 'analysis', 'Design Story',
+                           excerpt, urllib.parse.urljoin(url, p.meta.get('og:image', '')) if p.meta.get('og:image') else None)
+                if not date and estimate: row['date_estimated'] = True
+                yield row
+            except Exception as e:
+                print(f'{CH} {url}: {e}', file=sys.stderr)
+
+
+def weekly_due(last_checked, date):
+    return not last_checked or (date - dt.date.fromisoformat(last_checked)).days >= 7
+
+
+def fetch(days, force_weekly=False):
+    migrate(); q = load(Q, {'items': {}})
+    date = dt.date.fromisoformat(today())
+    cut = (date - dt.timedelta(days=days)).isoformat()
+    weekly_cut = (date - dt.timedelta(days=max(days, 90))).isoformat()
+    count = 0
     for x in q['items'].values():
         if x['source'] == 'Core77':
             x['title_en'] = core77_title(x['title_en'])
             if not core77_keep(x['title_en']): x['removed'] = True
-    def add(x):
+    def add(x, cutoff=cut):
         nonlocal count
-        if not x['date'] or (x['date'] < cut and x['kind'] != 'tutorial' and x['source'] != ADP) or (x['kind'] == 'news' and x['source'] != AD): return
+        if not x['date'] or (x['date'] < cutoff and x['kind'] != 'tutorial' and x['source'] != ADP) or (x['kind'] == 'news' and x['source'] != AD): return
         old = q['items'].get(x['id'])
         if old:
             if x['source'] == AD and list(KINDS).index(x['column']) < list(KINDS).index(old['column']): old.update(column=x['column'], kind=x['kind'])
         else: q['items'][x['id']] = x; count += 1
+
+    daily_jobs = [
+        (DTW, lambda: recent_rss('https://driventowrite.com/category/car-styling-and-design/feed/', DTW, 'dtw-', cut)),
+        (HAG, lambda: rss('https://www.hagerty.com/media/category/design/feed/', HAG, 'hag-')),
+        (CJ, lambda: recent_rss('https://www.caranddriver.co.jp/feed/', CJ, 'cj-', cut)),
+        (AJ, lambda: autocar_japan(cut)),
+    ]
+    weekly_jobs = [
+        (RG, renault_group),
+        (CH, lambda: christophorus(weekly_cut)),
+        (BB, lambda: recent_rss('https://www.bmwblog.com/feed/', BB, 'bb-', weekly_cut)),
+    ]
+
+    def fetch_source(source, articles, cutoff):
+        try:
+            for x in articles():
+                add(x, cutoff)
+        except Exception as e:
+            print(f'{source}: {e}', file=sys.stderr)
+
+    for source, articles in daily_jobs:
+        fetch_source(source, articles, cut)
+    state = load(WEEKLY_STATE, {})
+    checked = dict(state)
+    for source, articles in weekly_jobs:
+        if force_weekly or weekly_due(state.get(source), date):
+            fetch_source(source, articles, weekly_cut)
+            checked[source] = date.isoformat()
     jobs = [(AD, f'https://autodesignmagazine.com/en/{path+"/" if path else ""}feed/', 'ad-', col) for path,col in FEEDS.items()]
     jobs += [('Dezeen','https://www.dezeen.com/tag/cars/feed/','dz-',None), ('Car Body Design','https://www.carbodydesign.com/feed/','cbd-',None)]
     jobs += [('designboom','https://www.designboom.com/tag/car-design/feed/','db-','Car Design'), ('designboom','https://www.designboom.com/category/interviews/feed/','db-','Interviews')]
@@ -361,7 +609,10 @@ def fetch(days):
             try: add(public_article(source, prefix, url))
             except Exception as e: print(f'{source} {url}: {e}', file=sys.stderr)
     for job in cdtv: fetch_feed(*job)
-    save(Q,q); return count
+    save(Q,q)
+    if checked != state:
+        save(WEEKLY_STATE, checked)
+    return count
 
 def expired(x,date):
     # zley: back-issue sample cards only while the issue is within 12 months of release.
@@ -384,6 +635,9 @@ def tier(x):
         ('The Autopian', 'analysis'): 3, ('Car Design TV', 'analysis'): 3,
         ('Car Body Design', 'tutorial'): 3, ('Formtrends', 'interview'): 3, ('Formtrends', 'analysis'): 5,
         (ADP, 'interview'): 1, (ADP, 'analysis'): 2, ('Motor-Fan TECH', 'analysis'): 4,
+        (CJ, 'interview'): 3, (CJ, 'analysis'): 3, (AJ, 'interview'): 3,
+        (RG, 'analysis'): 3, (CH, 'analysis'): 4, (HAG, 'analysis'): 4, (HAG, 'interview'): 4,
+        (DTW, 'analysis'): 6, (BB, 'analysis'): 6,
         ('Car Body Design', 'making_of'): 5, ('Car Body Design', 'concept'): 5,
         ('Car Design TV', 'concept'): 5, (MF, 'concept'): 5,
         ('Dezeen', 'interview'): 6, ('Dezeen', 'concept'): 6,
@@ -410,7 +664,7 @@ def select(items, used, date, n=None, exclude=''):
     # zley: diversify. A source used yesterday sorts after other qualifying sources of the same rank.
     byid={y['id']:y for y in items}; prev=(dt.date.fromisoformat(date)-dt.timedelta(days=1)).isoformat()
     yesterday={byid[i]['source'] for i,d in used.items() if d==prev and i in byid}
-    pool.sort(key=lambda x:(machinery(x['title_en']+' '+x.get('excerpt','')),tier(x)+(0 if tier(x)==0 else hint(x)),x['source'] in yesterday,x.get('due',x['date']),x['id']))
+    pool.sort(key=lambda x:(x.get('grade') == 'fallback',machinery(x['title_en']+' '+x.get('excerpt','')),tier(x)+(0 if tier(x)==0 else hint(x)),x['source'] in yesterday,x.get('due',x['date']),x['id']))
     result = []
     ad_used = any(used.get(x['id'])==date and x['source']==AD for x in items)
     for x in pool:
@@ -453,7 +707,7 @@ def pick(date,n,exclude,imgdir,dry_run=False):
             elif len(body)<200: reason='no_notes'
         else:
             try:
-                body,images,paywalled=extract_article(get(x['url']).decode('utf-8','replace'),x['url'])
+                body,images,paywalled=read_article(x['url'])
                 if x.get('needs_browser'): pass  # partial public text is fine; browser fills the rest
                 elif paywalled: x['paywalled']=True; reason='paywalled'
                 elif len(body)<800: reason='body_too_short'
@@ -468,6 +722,7 @@ def pick(date,n,exclude,imgdir,dry_run=False):
         x.pop('skipped_reason',None)
         candidates=[y for y in candidates if y['source']!=x['source']]  # 1 per source per day
         o={k:x.get(k) for k in ('id','source','credit','kind','column','date','url','paywalled','excerpt','needs_browser')}
+        o.update({k: x[k] for k in ('grade', 'language', 'date_estimated') if k in x})
         o.update(orig=x['title_en'],title='',browser_task=None,design_tag=design_tag(body+' '+x['title_en']),points=[],craft_score=craft_score(body),body=body if cache_entry else body[:12000],images=images,image=None,image2=None,more_images=[])
         if cache_entry: o['from_cache']=True
         if x['kind']=='issue_sample':
@@ -516,7 +771,7 @@ def rescore(fetch_body=False, limit=None):
             try:
                 if x['kind']=='issue_sample': body=x.get('notes','')
                 else:
-                    body, _, paywalled = extract_article(get(x['url']).decode('utf-8','replace'),x['url'])
+                    body, _, paywalled = read_article(x['url'])
                     if paywalled: x['paywalled']=True; x['skipped_reason']='paywalled'; continue
                 if x['kind']!='issue_sample' and len(body)<800 and not x.get('needs_browser'): x['craft_ok']=False; x['craft']=0; x['skipped_reason']='body_too_short'; continue
                 if x.get('needs_browser'): x['craft']=craft_score(body+' '+x['title_en']); x['craft_ok']=True; x['design_tag']=design_tag(body+' '+x['title_en']); continue
@@ -542,13 +797,14 @@ def status():
 def main():
     ap=argparse.ArgumentParser(description=__doc__); ap.add_argument('cmd',choices=['fetch','pick','commit','status','rescore']); ap.add_argument('--date'); ap.add_argument('--days',type=int,default=14); ap.add_argument('--n',type=int); ap.add_argument('--exclude',default=''); ap.add_argument('--img-dir'); ap.add_argument('--ids',default=''); ap.add_argument('--fetch-body',action='store_true'); ap.add_argument('--limit',type=int)
     ap.add_argument('--dry-run',action='store_true',help='do not persist queue changes (pick still fetches public HTML)')
+    ap.add_argument('--weekly', action='store_true', help='check weekly sources even if already checked this week')
     a=ap.parse_args()
     if a.cmd in ('pick','commit'):
         if not a.date: ap.error('--date is required')
         dt.date.fromisoformat(a.date)
     if a.cmd == 'commit' and not a.ids.strip(): ap.error('--ids is required')
     if a.n is not None and a.n<1: ap.error('--n must be positive')
-    if a.cmd=='fetch': print('new',fetch(a.days)); status()
+    if a.cmd=='fetch': print('new',fetch(a.days,a.weekly)); status()
     elif a.cmd=='pick': pick(a.date,a.n,a.exclude,a.img_dir,a.dry_run)
     elif a.cmd=='commit': commit(a.date,[x.strip() for x in a.ids.split(',') if x.strip()])
     elif a.cmd=='rescore': rescore(a.fetch_body,a.limit)

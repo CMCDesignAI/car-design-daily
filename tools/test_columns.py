@@ -126,6 +126,132 @@ class SourceTests(unittest.TestCase):
             self.assertEqual(dg[0]['excerpt'], 'Public automotive teaser')
             self.assertEqual(dg[0]['date'], '2026-11-01')
 
+    def test_design_rss_keywords_and_metadata(self):
+        feed = '''<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+          <item><title>カイエンの造形</title><link>https://example.com/131/</link>
+            <description>デザイナーが語る</description><content:encoded>取材本文</content:encoded>
+            <pubDate>Fri, 30 Oct 2026 03:01:00 +0000</pubDate></item>
+          <item><title>開発秘話</title><link>https://example.com/132/</link><category>スケッチ</category></item>
+          <item><title>トミカの造形</title><link>https://example.com/133/</link></item>
+          <item><title>クルマの造形で占う今月の運勢</title><link>https://example.com/134/</link><category>占い</category></item>
+          <item><title>カスタムパーツの造形</title><link>https://example.com/135/</link></item>
+          <item><title>新車情報</title><link>https://example.com/136/</link>
+            <content:encoded>本文にだけデザイナーが出る</content:encoded></item>
+          <item><title>新型車が登場</title><link>https://example.com/137/</link>
+            <description>デザイナーが造形を語る</description></item>
+          <item><title>新型車が日本デビュー。ブランド伝統のデザイン要素を受け継ぎ</title>
+            <link>https://example.com/138/</link><category>デザイン</category></item>
+          <item><title>【カーデザインを語ろう2027】クルマのカタチ</title><link>https://example.com/139/</link></item>
+          <item><title>マシュー・ウィーバー氏が日産デザインのトップに立つ</title><link>https://example.com/140/</link></item>
+          <item><title>日本人デザイナー山下周一氏が語るカイエン</title><link>https://example.com/141/</link></item>
+          <item><title>スケッチで見るクルマ</title><link>https://example.com/142/</link><category>用品</category></item>
+          <item><title>スケッチから量産へ</title><link>https://example.com/143/</link><category>インタビュー</category></item>
+          <item><title>The MINI He Designed</title><link>https://example.com/mini/</link></item>
+          <item><title>The 6 Series Almost Never Happened</title><link>https://example.com/6-series-design-history/</link></item>
+          <item><title>Behind the Z1</title><link>https://example.com/z1/</link><category>Design History</category></item>
+          <item><title>BMW M3 Design Leaked In Trademark Filing</title><link>https://example.com/leak/</link></item>
+          <item><title>Aero Kit For the New MINI</title><link>https://example.com/kit/</link><category>3D Design</category></item>
+          <item><title>New mileages announced</title><link>https://example.com/new/</link><description>Design</description></item>
+        </channel></rss>'''.encode()
+        with patch.object(c, 'get', return_value=feed):
+            cj = list(c.rss('fixture', c.CJ, 'cj-'))
+            bb = list(c.rss('fixture', c.BB, 'bb-'))
+        self.assertEqual([(x['id'], x['language'], x['kind']) for x in cj],
+                         [('cj-131', 'ja', 'interview'), ('cj-139', 'ja', 'analysis'),
+                          ('cj-140', 'ja', 'analysis'), ('cj-141', 'ja', 'interview'),
+                          ('cj-143', 'ja', 'interview')])
+        self.assertEqual(cj[0]['excerpt'], 'デザイナーが語る')
+        self.assertEqual(cj[0]['date'], '2026-10-30')
+        self.assertEqual([x['id'] for x in bb], ['bb-mini', 'bb-6-series-design-history', 'bb-z1'])
+        self.assertTrue(all(x['grade'] == 'fallback' for x in bb))
+
+    def test_rss_pagination_uses_unfiltered_dates_and_stops_at_cutoff(self):
+        def feed(title, slug, date):
+            return (f'<rss><channel><item><title>{title}</title><link>https://example.com/{slug}</link>'
+                    f'<pubDate>{date}</pubDate></item></channel></rss>').encode()
+        pages = [feed('新車', 'new', '2026-11-01'), feed('造形', 'design', '2026-10-30'),
+                 feed('新車', 'older', '2026-10-01')]
+        url = 'https://example.com/feed/'
+        with patch.object(c, 'get', side_effect=pages) as get:
+            self.assertEqual([x['id'] for x in c.recent_rss(url, c.CJ, 'cj-', '2026-10-29')], ['cj-design'])
+        self.assertEqual([call.args[0] for call in get.call_args_list], [url, url+'?paged=2', url+'?paged=3'])
+
+    def test_autocar_japan_listing(self):
+        def card(post, title, date):
+            return (f'<h2><a href="{post}">{title}</a></h2><div class="list-meta">'
+                    f'<p class="date"><span>NEW</span>公開 : {date} 11:45</p><p>公開の抜粋</p></div>')
+        first = (card('/post/1309913', '日本人デザイナーに訊く（前編）', '2027.01.01')
+                 + card('/post/1309914', '日本人デザイナーに訊く（後編）', '2027.01.01')
+                 + card('/post/999', '新車情報', '2026.12.31')
+                 + card('https://example.com/post/888', 'デザイン', '2026.12.31')
+                 + '<a href="/series/column21/page/2">次へ</a><h3><a href="/post/444">デザイン</a></h3>')
+        second = card('/post/1287242', 'キーマンたちが語るベントレー', '2026.10.20')
+        with patch.object(c, 'get', side_effect=[first.encode(), second.encode()]) as get:
+            got = list(c.autocar_japan('2026-10-01'))
+        self.assertEqual([x['id'] for x in got], ['aj-1309913', 'aj-1309914', 'aj-1287242'])
+        self.assertEqual([(x['language'], x['date']) for x in got],
+                         [('ja', '2027-01-01'), ('ja', '2027-01-01'), ('ja', '2026-10-20')])
+        self.assertEqual([call.args[0] for call in get.call_args_list], [c.AJ_SERIES, c.AJ_SERIES+'/page/2'])
+
+    def test_autocar_japan_article_follows_same_post_and_deduplicates(self):
+        url = 'https://www.autocar.jp/post/1309913'
+        pages = {
+            url: '<article><p>第一段落</p><img src="/first.jpg"></article>'
+                 '<a href="/post/1309913/3#s3">3</a><a href="/post/1309914/2">別の記事</a>'
+                 '<a href="https://example.com/post/1309913/4">外部</a>',
+            url+'/3': '<article><p>第一段落</p><p>第三段落</p><img src="/first.jpg"></article>'
+                      '<a href="/post/1309913/2?ref=prev">2</a>',
+            url+'/2': '<article><p>第二段落</p><img src="/second.jpg"></article>'
+                      '<a href="/post/1309913/3">次へ</a>',
+        }
+        with patch.object(c, 'get', side_effect=lambda link: pages[link].encode()) as get:
+            body, images, paid = c.read_article(url)
+        self.assertEqual(body.split('\n\n'), ['第一段落', '第二段落', '第三段落'])
+        self.assertEqual(images, ['https://www.autocar.jp/first.jpg', 'https://www.autocar.jp/second.jpg'])
+        self.assertFalse(paid)
+        self.assertEqual(get.call_count, 3)
+
+    def test_source_body_extraction_ignores_reader_comments(self):
+        noise = 'A reader comments about sketches, clay, proportions and aerodynamics. ' * 20
+        for url, container in [('https://driventowrite.com/story/', 'entry-content'),
+                               ('https://www.hagerty.com/media/design/story/', 'article_body'),
+                               ('https://www.caranddriver.co.jp/newcar/130126/', 'post_body'),
+                               ('https://www.bmwblog.com/story/', 'post-content')]:
+            with self.subTest(url=url):
+                raw = (f'<main><div class="{container}"><p>Editorial body.</p><img src="/photo.jpg"></div>'
+                       f'<div id="comments"><p>{noise}</p></div></main>')
+                body, images, paywalled = c.extract_article(raw, url)
+                self.assertEqual(body, 'Editorial body.')
+                self.assertEqual(images, [c.urllib.parse.urljoin(url, '/photo.jpg')])
+                self.assertFalse(paywalled)
+
+    def test_christophorus_uses_issue_date_and_article_intro(self):
+        issue = 'https://christophorus.porsche.com/en/2026/421'
+        mission = issue + '/showroom-mission-s.html'
+        race = issue + '/racing.html'
+        pages = {c.CH_HOME: f'<a href="{mission}">Showroom</a><a href="{race}">Racing</a>',
+                 issue+'.html': '<title>04/2026 | Porsche Christophorus</title>',
+                 mission: '<title>Showroom: Mission S | Porsche Christophorus</title>'
+                          '<article><p>Chief designer Tobias Sühlmann on the Mission S.</p></article>',
+                 race: '<title>Race report | Porsche Christophorus</title><article><p>Race results.</p></article>'}
+        with patch.object(c, 'get', side_effect=lambda link: pages[link].encode()):
+            rows = list(c.christophorus('2026-10-04'))
+        self.assertEqual([(x['id'], x['date'], x['date_estimated']) for x in rows],
+                         [('ch-showroom-mission-s.html', '2026-12-01', True)])
+
+    def test_new_source_tiers_and_fallback_order(self):
+        for source, kind, expected in [(c.DTW, 'analysis', 6), (c.HAG, 'analysis', 4),
+                                       (c.HAG, 'interview', 4), (c.CJ, 'analysis', 3),
+                                       (c.CJ, 'interview', 3), (c.AJ, 'interview', 3),
+                                       (c.RG, 'analysis', 3), (c.CH, 'analysis', 4), (c.BB, 'analysis', 6)]:
+            with self.subTest(source=source, kind=kind):
+                self.assertEqual(c.tier(entry('new', source, kind)), expected)
+        story = entry('older', c.DTW, 'analysis', grade='fallback',
+                      excerpt='Sketches, design story, proportions and clay.')
+        feature = entry('newer', 'Wallpaper*', 'analysis')
+        self.assertEqual([x['id'] for x in c.select([story, feature], {}, '2026-11-04', 2)],
+                         ['newer', 'older'])
+
     def test_page_publication_dates(self):
         for raw in ('<meta property="article:published_time" content="2026-11-30T01:00:00Z">', '<script type="application/ld+json">{"datePublished":"2026-11-30"}</script>', '<time datetime="2026-11-30">today</time>'):
             p = c.Page(raw)
@@ -165,8 +291,11 @@ class FileTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
         self.stack = contextlib.ExitStack()
-        for name, val in [('ROOT', self.root), ('Q', self.root/'data/columns_queue.json'), ('LOG', self.root/'data/columns_log.json')]:
+        for name, val in [('ROOT', self.root), ('Q', self.root/'data/columns_queue.json'), ('LOG', self.root/'data/columns_log.json'),
+                          ('WEEKLY_STATE', self.root/'data/columns_weekly_state.json')]:
             self.stack.enter_context(patch.object(c, name, val))
+        for name in ('recent_rss', 'autocar_japan', 'renault_group', 'christophorus'):
+            self.stack.enter_context(patch.object(c, name, return_value=[]))
         self.stack.enter_context(patch.object(od, 'SAMPLES', self.root/'samples'))
         self.stack.enter_context(patch.object(od, 'STATE', self.root/'state.json'))
         self.stack.enter_context(contextlib.redirect_stdout(io.StringIO()))
@@ -247,6 +376,25 @@ class FileTests(unittest.TestCase):
         self.assertEqual(queue['cdn']['skipped_reason'], 'paywalled')
         self.assertGreater(c.tier(rows[-1]), c.tier(entry('core', 'Core77', 'analysis')))
 
+    def test_pick_and_rescore_share_autocar_japan_pagination(self):
+        url = 'https://www.autocar.jp/post/1309913'
+        row = entry('aj-1309913', c.AJ, 'interview', url=url, language='ja')
+        c.save(c.Q, {'items': {row['id']: row}})
+        text1 = 'デザイナーはスケッチでプロポーションを検討した。'
+        text2 = 'クレイモデルでキャラクターラインとシルエットを確認した。' * 32
+        pages = {url: f'<article><p>{text1}</p><a href="/post/1309913/2">2</a></article>',
+                 url+'/2': f'<article><p>{text2}</p></article>'}
+        output = io.StringIO()
+        with patch.object(c, 'get', side_effect=lambda link: pages[link].encode()) as get:
+            with contextlib.redirect_stdout(output):
+                c.pick('2026-11-04', 1, '', None, dry_run=True)
+            c.rescore(fetch_body=True)
+        picked = json.loads(output.getvalue())[0]
+        self.assertEqual(picked['body'], text1+'\n\n'+text2)
+        self.assertEqual(picked['language'], 'ja')
+        self.assertTrue(c.load(c.Q, {})['items'][row['id']]['craft_ok'])
+        self.assertEqual([call.args[0] for call in get.call_args_list], [url, url+'/2'] * 2)
+
     def test_seed_and_backfill(self):
         rec = dict(issue=280, crid='x', overdrive_url='https://example.com/280')
         with patch.object(od, 'discover', return_value={280:rec}), patch.object(od, 'capture', return_value=['page']) as cap:
@@ -290,6 +438,46 @@ class FileTests(unittest.TestCase):
             c.fetch(14)
         self.assertIn('Car Design TV: timeout, skipped', errors.getvalue())
         self.assertIn('other', c.load(c.Q, {})['items'])
+
+    def test_weekly_fetch_gating_cutoff_force_and_failure_isolation(self):
+        c.save(c.WEEKLY_STATE, {c.RG: '2026-11-01', c.CH: '2026-11-02'})
+        old = entry('older-bmw', c.BB, 'analysis', date='2026-09-01')
+        hag = entry('older-hagerty', c.HAG, 'analysis', date='2026-09-01')
+        calls = []
+
+        def recent_feed(url, source, prefix, cutoff):
+            if source == c.BB:
+                calls.append((source, cutoff))
+                return [old]
+            return []
+
+        def renault():
+            calls.append(c.RG)
+            raise TimeoutError('offline')
+
+        def porsche(cutoff):
+            calls.append((c.CH, cutoff))
+            return []
+
+        errors = io.StringIO()
+        with patch.object(c, 'rss', side_effect=lambda url, source, prefix, label=None: [hag] if source == c.HAG else []), \
+             patch.object(c, 'page', side_effect=RuntimeError('offline')), \
+             patch.object(c, 'recent_rss', side_effect=recent_feed), \
+             patch.object(c, 'renault_group', side_effect=renault), \
+             patch.object(c, 'christophorus', side_effect=porsche), \
+             patch.object(c, 'today', return_value='2026-11-08') as date, contextlib.redirect_stderr(errors):
+            c.fetch(14)
+            self.assertEqual(calls, [c.RG, (c.BB, '2026-08-10')])
+            self.assertEqual(list(c.load(c.Q, {})['items']), ['older-bmw'])
+            self.assertEqual(c.load(c.WEEKLY_STATE, {}), {c.RG: '2026-11-08', c.CH: '2026-11-02', c.BB: '2026-11-08'})
+            date.return_value = '2026-11-09'
+            calls.clear()
+            c.fetch(14)
+            self.assertEqual(calls, [(c.CH, '2026-08-11')])
+            calls.clear()
+            c.fetch(14, force_weekly=True)
+            self.assertEqual(calls, [c.RG, (c.CH, '2026-08-11'), (c.BB, '2026-08-11')])
+        self.assertIn(f'{c.RG}: offline', errors.getvalue())
 
     def test_cdtv_subprocess_timeouts_log_exactly(self):
         import subprocess
